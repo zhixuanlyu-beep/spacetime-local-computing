@@ -1,0 +1,5811 @@
+{
+  "format": 1,
+  "protocol": "38abc33f6c6f18e3e8c3ec710178859a351cf16a7cc6b82e1d951d5d292f1861",
+  "raw_sha256": {
+    "M16-circuits.json.gz": "52cf086c57e76a90d7098f442add46a3b8c688d237c83470f1f3419e3586ede0"
+  },
+  "result": {
+    "groups": {
+      "all": {
+        "methods": {
+          "anf": {
+            "depth": 2427,
+            "execution_events": 4027,
+            "first_read": 2415,
+            "gates": 2795,
+            "scratch": 711,
+            "solved": 75,
+            "trials": 10496
+          },
+          "best_order": {
+            "depth": 1776,
+            "execution_events": 3333,
+            "first_read": 1557,
+            "gates": 2380,
+            "scratch": 432,
+            "solved": 75,
+            "trials": 10496
+          },
+          "dictionary": {
+            "depth": 860,
+            "execution_events": 1582,
+            "first_read": 625,
+            "gates": 1025,
+            "scratch": 246,
+            "solved": 45,
+            "trials": 6016
+          },
+          "ordered": {
+            "depth": 2197,
+            "execution_events": 4517,
+            "first_read": 2078,
+            "gates": 3409,
+            "scratch": 587,
+            "solved": 75,
+            "trials": 10496
+          }
+        },
+        "paired": {
+          "anf_vs_best_order": {
+            "depth": {
+              "equal": 5,
+              "larger": 35,
+              "smaller": 35,
+              "totals": [
+                2427,
+                1776
+              ]
+            },
+            "execution_events": {
+              "equal": 8,
+              "larger": 35,
+              "smaller": 32,
+              "totals": [
+                4027,
+                3333
+              ]
+            },
+            "gates": {
+              "equal": 9,
+              "larger": 30,
+              "smaller": 36,
+              "totals": [
+                2795,
+                2380
+              ]
+            },
+            "scratch": {
+              "equal": 8,
+              "larger": 42,
+              "smaller": 25,
+              "totals": [
+                711,
+                432
+              ]
+            }
+          },
+          "best_order_vs_ordered": {
+            "depth": {
+              "equal": 22,
+              "larger": 4,
+              "smaller": 49,
+              "totals": [
+                1776,
+                2197
+              ]
+            },
+            "execution_events": {
+              "equal": 20,
+              "larger": 0,
+              "smaller": 55,
+              "totals": [
+                3333,
+                4517
+              ]
+            },
+            "gates": {
+              "equal": 21,
+              "larger": 0,
+              "smaller": 54,
+              "totals": [
+                2380,
+                3409
+              ]
+            },
+            "scratch": {
+              "equal": 23,
+              "larger": 0,
+              "smaller": 52,
+              "totals": [
+                432,
+                587
+              ]
+            }
+          },
+          "dictionary_vs_anf": {
+            "depth": {
+              "equal": 2,
+              "larger": 25,
+              "smaller": 18,
+              "totals": [
+                860,
+                881
+              ]
+            },
+            "execution_events": {
+              "equal": 1,
+              "larger": 25,
+              "smaller": 19,
+              "totals": [
+                1582,
+                1603
+              ]
+            },
+            "gates": {
+              "equal": 3,
+              "larger": 25,
+              "smaller": 17,
+              "totals": [
+                1025,
+                1021
+              ]
+            },
+            "scratch": {
+              "equal": 8,
+              "larger": 19,
+              "smaller": 18,
+              "totals": [
+                246,
+                271
+              ]
+            }
+          },
+          "dictionary_vs_best_order": {
+            "depth": {
+              "equal": 9,
+              "larger": 18,
+              "smaller": 18,
+              "totals": [
+                860,
+                923
+              ]
+            },
+            "execution_events": {
+              "equal": 0,
+              "larger": 32,
+              "smaller": 13,
+              "totals": [
+                1582,
+                1551
+              ]
+            },
+            "gates": {
+              "equal": 4,
+              "larger": 28,
+              "smaller": 13,
+              "totals": [
+                1025,
+                1035
+              ]
+            },
+            "scratch": {
+              "equal": 2,
+              "larger": 39,
+              "smaller": 4,
+              "totals": [
+                246,
+                205
+              ]
+            }
+          }
+        },
+        "tasks": 75
+      },
+      "constructed": {
+        "methods": {
+          "anf": {
+            "depth": 881,
+            "execution_events": 1603,
+            "first_read": 950,
+            "gates": 1021,
+            "scratch": 271,
+            "solved": 45,
+            "trials": 6016
+          },
+          "best_order": {
+            "depth": 923,
+            "execution_events": 1551,
+            "first_read": 723,
+            "gates": 1035,
+            "scratch": 205,
+            "solved": 45,
+            "trials": 6016
+          },
+          "dictionary": {
+            "depth": 860,
+            "execution_events": 1582,
+            "first_read": 625,
+            "gates": 1025,
+            "scratch": 246,
+            "solved": 45,
+            "trials": 6016
+          },
+          "ordered": {
+            "depth": 1283,
+            "execution_events": 2483,
+            "first_read": 1139,
+            "gates": 1851,
+            "scratch": 321,
+            "solved": 45,
+            "trials": 6016
+          }
+        },
+        "paired": {
+          "anf_vs_best_order": {
+            "depth": {
+              "equal": 2,
+              "larger": 17,
+              "smaller": 26,
+              "totals": [
+                881,
+                923
+              ]
+            },
+            "execution_events": {
+              "equal": 5,
+              "larger": 22,
+              "smaller": 18,
+              "totals": [
+                1603,
+                1551
+              ]
+            },
+            "gates": {
+              "equal": 4,
+              "larger": 20,
+              "smaller": 21,
+              "totals": [
+                1021,
+                1035
+              ]
+            },
+            "scratch": {
+              "equal": 3,
+              "larger": 25,
+              "smaller": 17,
+              "totals": [
+                271,
+                205
+              ]
+            }
+          },
+          "best_order_vs_ordered": {
+            "depth": {
+              "equal": 2,
+              "larger": 3,
+              "smaller": 40,
+              "totals": [
+                923,
+                1283
+              ]
+            },
+            "execution_events": {
+              "equal": 0,
+              "larger": 0,
+              "smaller": 45,
+              "totals": [
+                1551,
+                2483
+              ]
+            },
+            "gates": {
+              "equal": 1,
+              "larger": 0,
+              "smaller": 44,
+              "totals": [
+                1035,
+                1851
+              ]
+            },
+            "scratch": {
+              "equal": 3,
+              "larger": 0,
+              "smaller": 42,
+              "totals": [
+                205,
+                321
+              ]
+            }
+          },
+          "dictionary_vs_anf": {
+            "depth": {
+              "equal": 2,
+              "larger": 25,
+              "smaller": 18,
+              "totals": [
+                860,
+                881
+              ]
+            },
+            "execution_events": {
+              "equal": 1,
+              "larger": 25,
+              "smaller": 19,
+              "totals": [
+                1582,
+                1603
+              ]
+            },
+            "gates": {
+              "equal": 3,
+              "larger": 25,
+              "smaller": 17,
+              "totals": [
+                1025,
+                1021
+              ]
+            },
+            "scratch": {
+              "equal": 8,
+              "larger": 19,
+              "smaller": 18,
+              "totals": [
+                246,
+                271
+              ]
+            }
+          },
+          "dictionary_vs_best_order": {
+            "depth": {
+              "equal": 9,
+              "larger": 18,
+              "smaller": 18,
+              "totals": [
+                860,
+                923
+              ]
+            },
+            "execution_events": {
+              "equal": 0,
+              "larger": 32,
+              "smaller": 13,
+              "totals": [
+                1582,
+                1551
+              ]
+            },
+            "gates": {
+              "equal": 4,
+              "larger": 28,
+              "smaller": 13,
+              "totals": [
+                1025,
+                1035
+              ]
+            },
+            "scratch": {
+              "equal": 2,
+              "larger": 39,
+              "smaller": 4,
+              "totals": [
+                246,
+                205
+              ]
+            }
+          }
+        },
+        "tasks": 45
+      },
+      "fresh": {
+        "methods": {
+          "anf": {
+            "depth": 817,
+            "execution_events": 1289,
+            "first_read": 766,
+            "gates": 944,
+            "scratch": 240,
+            "solved": 15,
+            "trials": 2240
+          },
+          "best_order": {
+            "depth": 520,
+            "execution_events": 1078,
+            "first_read": 496,
+            "gates": 834,
+            "scratch": 139,
+            "solved": 15,
+            "trials": 2240
+          },
+          "dictionary": {
+            "depth": 0,
+            "execution_events": 0,
+            "first_read": 0,
+            "gates": 0,
+            "scratch": 0,
+            "solved": 0,
+            "trials": 0
+          },
+          "ordered": {
+            "depth": 581,
+            "execution_events": 1330,
+            "first_read": 601,
+            "gates": 1047,
+            "scratch": 178,
+            "solved": 15,
+            "trials": 2240
+          }
+        },
+        "paired": {
+          "anf_vs_best_order": {
+            "depth": {
+              "equal": 0,
+              "larger": 9,
+              "smaller": 6,
+              "totals": [
+                817,
+                520
+              ]
+            },
+            "execution_events": {
+              "equal": 0,
+              "larger": 6,
+              "smaller": 9,
+              "totals": [
+                1289,
+                1078
+              ]
+            },
+            "gates": {
+              "equal": 2,
+              "larger": 5,
+              "smaller": 8,
+              "totals": [
+                944,
+                834
+              ]
+            },
+            "scratch": {
+              "equal": 2,
+              "larger": 9,
+              "smaller": 4,
+              "totals": [
+                240,
+                139
+              ]
+            }
+          },
+          "best_order_vs_ordered": {
+            "depth": {
+              "equal": 5,
+              "larger": 1,
+              "smaller": 9,
+              "totals": [
+                520,
+                581
+              ]
+            },
+            "execution_events": {
+              "equal": 5,
+              "larger": 0,
+              "smaller": 10,
+              "totals": [
+                1078,
+                1330
+              ]
+            },
+            "gates": {
+              "equal": 5,
+              "larger": 0,
+              "smaller": 10,
+              "totals": [
+                834,
+                1047
+              ]
+            },
+            "scratch": {
+              "equal": 5,
+              "larger": 0,
+              "smaller": 10,
+              "totals": [
+                139,
+                178
+              ]
+            }
+          },
+          "dictionary_vs_anf": {
+            "depth": {
+              "equal": 0,
+              "larger": 0,
+              "smaller": 0,
+              "totals": [
+                0,
+                0
+              ]
+            },
+            "execution_events": {
+              "equal": 0,
+              "larger": 0,
+              "smaller": 0,
+              "totals": [
+                0,
+                0
+              ]
+            },
+            "gates": {
+              "equal": 0,
+              "larger": 0,
+              "smaller": 0,
+              "totals": [
+                0,
+                0
+              ]
+            },
+            "scratch": {
+              "equal": 0,
+              "larger": 0,
+              "smaller": 0,
+              "totals": [
+                0,
+                0
+              ]
+            }
+          },
+          "dictionary_vs_best_order": {
+            "depth": {
+              "equal": 0,
+              "larger": 0,
+              "smaller": 0,
+              "totals": [
+                0,
+                0
+              ]
+            },
+            "execution_events": {
+              "equal": 0,
+              "larger": 0,
+              "smaller": 0,
+              "totals": [
+                0,
+                0
+              ]
+            },
+            "gates": {
+              "equal": 0,
+              "larger": 0,
+              "smaller": 0,
+              "totals": [
+                0,
+                0
+              ]
+            },
+            "scratch": {
+              "equal": 0,
+              "larger": 0,
+              "smaller": 0,
+              "totals": [
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "tasks": 15
+      },
+      "predicate": {
+        "methods": {
+          "anf": {
+            "depth": 729,
+            "execution_events": 1135,
+            "first_read": 699,
+            "gates": 830,
+            "scratch": 200,
+            "solved": 15,
+            "trials": 2240
+          },
+          "best_order": {
+            "depth": 333,
+            "execution_events": 704,
+            "first_read": 338,
+            "gates": 511,
+            "scratch": 88,
+            "solved": 15,
+            "trials": 2240
+          },
+          "dictionary": {
+            "depth": 0,
+            "execution_events": 0,
+            "first_read": 0,
+            "gates": 0,
+            "scratch": 0,
+            "solved": 0,
+            "trials": 0
+          },
+          "ordered": {
+            "depth": 333,
+            "execution_events": 704,
+            "first_read": 338,
+            "gates": 511,
+            "scratch": 88,
+            "solved": 15,
+            "trials": 2240
+          }
+        },
+        "paired": {
+          "anf_vs_best_order": {
+            "depth": {
+              "equal": 3,
+              "larger": 9,
+              "smaller": 3,
+              "totals": [
+                729,
+                333
+              ]
+            },
+            "execution_events": {
+              "equal": 3,
+              "larger": 7,
+              "smaller": 5,
+              "totals": [
+                1135,
+                704
+              ]
+            },
+            "gates": {
+              "equal": 3,
+              "larger": 5,
+              "smaller": 7,
+              "totals": [
+                830,
+                511
+              ]
+            },
+            "scratch": {
+              "equal": 3,
+              "larger": 8,
+              "smaller": 4,
+              "totals": [
+                200,
+                88
+              ]
+            }
+          },
+          "best_order_vs_ordered": {
+            "depth": {
+              "equal": 15,
+              "larger": 0,
+              "smaller": 0,
+              "totals": [
+                333,
+                333
+              ]
+            },
+            "execution_events": {
+              "equal": 15,
+              "larger": 0,
+              "smaller": 0,
+              "totals": [
+                704,
+                704
+              ]
+            },
+            "gates": {
+              "equal": 15,
+              "larger": 0,
+              "smaller": 0,
+              "totals": [
+                511,
+                511
+              ]
+            },
+            "scratch": {
+              "equal": 15,
+              "larger": 0,
+              "smaller": 0,
+              "totals": [
+                88,
+                88
+              ]
+            }
+          },
+          "dictionary_vs_anf": {
+            "depth": {
+              "equal": 0,
+              "larger": 0,
+              "smaller": 0,
+              "totals": [
+                0,
+                0
+              ]
+            },
+            "execution_events": {
+              "equal": 0,
+              "larger": 0,
+              "smaller": 0,
+              "totals": [
+                0,
+                0
+              ]
+            },
+            "gates": {
+              "equal": 0,
+              "larger": 0,
+              "smaller": 0,
+              "totals": [
+                0,
+                0
+              ]
+            },
+            "scratch": {
+              "equal": 0,
+              "larger": 0,
+              "smaller": 0,
+              "totals": [
+                0,
+                0
+              ]
+            }
+          },
+          "dictionary_vs_best_order": {
+            "depth": {
+              "equal": 0,
+              "larger": 0,
+              "smaller": 0,
+              "totals": [
+                0,
+                0
+              ]
+            },
+            "execution_events": {
+              "equal": 0,
+              "larger": 0,
+              "smaller": 0,
+              "totals": [
+                0,
+                0
+              ]
+            },
+            "gates": {
+              "equal": 0,
+              "larger": 0,
+              "smaller": 0,
+              "totals": [
+                0,
+                0
+              ]
+            },
+            "scratch": {
+              "equal": 0,
+              "larger": 0,
+              "smaller": 0,
+              "totals": [
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "tasks": 15
+      }
+    },
+    "items": {
+      "adjacent_5": {
+        "bank": "fresh",
+        "compile": {
+          "anf_coefficient_xors": 80,
+          "anf_terms": 11,
+          "best_nodes": 7,
+          "best_order": [
+            0,
+            1,
+            3,
+            2,
+            4
+          ],
+          "first_nodes": 8,
+          "orders": 120,
+          "retained_nodes_over_all_orders": 900,
+          "row_reads": 3840
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 23
+            },
+            "depth": 22,
+            "execution_events": 35,
+            "first_read": 20,
+            "gates": 23,
+            "scratch": 6,
+            "trials": 64
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 20,
+              "CX": 15
+            },
+            "depth": 24,
+            "execution_events": 47,
+            "first_read": 22,
+            "gates": 35,
+            "scratch": 6,
+            "trials": 64
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 22,
+              "CX": 19
+            },
+            "depth": 26,
+            "execution_events": 54,
+            "first_read": 25,
+            "gates": 41,
+            "scratch": 7,
+            "trials": 64
+          }
+        },
+        "truth": "ffeaf8c8",
+        "width": 5
+      },
+      "adjacent_6": {
+        "bank": "fresh",
+        "compile": {
+          "anf_coefficient_xors": 192,
+          "anf_terms": 21,
+          "best_nodes": 10,
+          "best_order": [
+            0,
+            1,
+            2,
+            4,
+            3,
+            5
+          ],
+          "first_nodes": 12,
+          "orders": 720,
+          "retained_nodes_over_all_orders": 7920,
+          "row_reads": 46080
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 53
+            },
+            "depth": 47,
+            "execution_events": 76,
+            "first_read": 40,
+            "gates": 53,
+            "scratch": 16,
+            "trials": 128
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 30,
+              "CX": 23
+            },
+            "depth": 30,
+            "execution_events": 69,
+            "first_read": 31,
+            "gates": 53,
+            "scratch": 9,
+            "trials": 128
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 34,
+              "CX": 31
+            },
+            "depth": 32,
+            "execution_events": 83,
+            "first_read": 37,
+            "gates": 65,
+            "scratch": 11,
+            "trials": 128
+          }
+        },
+        "truth": "fffffaeaffc8f8c8",
+        "width": 6
+      },
+      "adjacent_7": {
+        "bank": "fresh",
+        "compile": {
+          "anf_coefficient_xors": 448,
+          "anf_terms": 43,
+          "best_nodes": 13,
+          "best_order": [
+            0,
+            1,
+            3,
+            2,
+            5,
+            4,
+            6
+          ],
+          "first_nodes": 16,
+          "orders": 5040,
+          "retained_nodes_over_all_orders": 78960,
+          "row_reads": 645120
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 117
+            },
+            "depth": 100,
+            "execution_events": 162,
+            "first_read": 83,
+            "gates": 117,
+            "scratch": 37,
+            "trials": 256
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 38,
+              "CX": 33
+            },
+            "depth": 44,
+            "execution_events": 91,
+            "first_read": 40,
+            "gates": 71,
+            "scratch": 12,
+            "trials": 256
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 46,
+              "CX": 43
+            },
+            "depth": 38,
+            "execution_events": 112,
+            "first_read": 49,
+            "gates": 89,
+            "scratch": 15,
+            "trials": 256
+          }
+        },
+        "truth": "ffffffffffeafaeafffff8c8ffc8f8c8",
+        "width": 7
+      },
+      "comparison_5": {
+        "bank": "fresh",
+        "compile": {
+          "anf_coefficient_xors": 80,
+          "anf_terms": 17,
+          "best_nodes": 6,
+          "best_order": [
+            0,
+            2,
+            1,
+            3,
+            4
+          ],
+          "first_nodes": 9,
+          "orders": 120,
+          "retained_nodes_over_all_orders": 984,
+          "row_reads": 3840
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 22,
+              "CX": 3
+            },
+            "depth": 22,
+            "execution_events": 35,
+            "first_read": 24,
+            "gates": 25,
+            "scratch": 4,
+            "trials": 64
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 14,
+              "CX": 11
+            },
+            "depth": 23,
+            "execution_events": 36,
+            "first_read": 17,
+            "gates": 25,
+            "scratch": 5,
+            "trials": 64
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 22,
+              "CX": 17
+            },
+            "depth": 26,
+            "execution_events": 53,
+            "first_read": 24,
+            "gates": 39,
+            "scratch": 8,
+            "trials": 64
+          }
+        },
+        "truth": "80e0f8fe",
+        "width": 5
+      },
+      "comparison_6": {
+        "bank": "fresh",
+        "compile": {
+          "anf_coefficient_xors": 192,
+          "anf_terms": 26,
+          "best_nodes": 7,
+          "best_order": [
+            0,
+            3,
+            1,
+            4,
+            2,
+            5
+          ],
+          "first_nodes": 15,
+          "orders": 720,
+          "retained_nodes_over_all_orders": 8376,
+          "row_reads": 46080
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 47,
+              "CX": 3
+            },
+            "depth": 41,
+            "execution_events": 69,
+            "first_read": 45,
+            "gates": 50,
+            "scratch": 12,
+            "trials": 128
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 16,
+              "CX": 13
+            },
+            "depth": 27,
+            "execution_events": 42,
+            "first_read": 19,
+            "gates": 29,
+            "scratch": 6,
+            "trials": 128
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 40,
+              "CX": 29
+            },
+            "depth": 40,
+            "execution_events": 90,
+            "first_read": 39,
+            "gates": 69,
+            "scratch": 14,
+            "trials": 128
+          }
+        },
+        "truth": "80c0e0f0f8fcfe",
+        "width": 6
+      },
+      "comparison_7": {
+        "bank": "fresh",
+        "compile": {
+          "anf_coefficient_xors": 448,
+          "anf_terms": 53,
+          "best_nodes": 9,
+          "best_order": [
+            0,
+            3,
+            1,
+            4,
+            2,
+            5,
+            6
+          ],
+          "first_nodes": 21,
+          "orders": 5040,
+          "retained_nodes_over_all_orders": 88200,
+          "row_reads": 645120
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 89,
+              "CX": 4
+            },
+            "depth": 78,
+            "execution_events": 121,
+            "first_read": 80,
+            "gates": 93,
+            "scratch": 20,
+            "trials": 256
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 22,
+              "CX": 17
+            },
+            "depth": 35,
+            "execution_events": 55,
+            "first_read": 24,
+            "gates": 39,
+            "scratch": 8,
+            "trials": 256
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 54,
+              "CX": 41
+            },
+            "depth": 46,
+            "execution_events": 123,
+            "first_read": 52,
+            "gates": 95,
+            "scratch": 20,
+            "trials": 256
+          }
+        },
+        "truth": "8000e000f800fe00ff80ffe0fff8fffe",
+        "width": 7
+      },
+      "dense_5": {
+        "bank": "fresh",
+        "compile": {
+          "anf_coefficient_xors": 80,
+          "anf_terms": 21,
+          "best_nodes": 8,
+          "best_order": [
+            1,
+            4,
+            2,
+            0,
+            3
+          ],
+          "first_nodes": 11,
+          "orders": 120,
+          "retained_nodes_over_all_orders": 1244,
+          "row_reads": 3840
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 36,
+              "CX": 3
+            },
+            "depth": 39,
+            "execution_events": 54,
+            "first_read": 33,
+            "gates": 39,
+            "scratch": 9,
+            "trials": 64
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 26,
+              "CX": 19
+            },
+            "depth": 28,
+            "execution_events": 58,
+            "first_read": 27,
+            "gates": 45,
+            "scratch": 7,
+            "trials": 64
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 30,
+              "CX": 28
+            },
+            "depth": 30,
+            "execution_events": 74,
+            "first_read": 34,
+            "gates": 58,
+            "scratch": 10,
+            "trials": 64
+          }
+        },
+        "truth": "bc679026",
+        "width": 5
+      },
+      "dense_6": {
+        "bank": "fresh",
+        "compile": {
+          "anf_coefficient_xors": 192,
+          "anf_terms": 30,
+          "best_nodes": 17,
+          "best_order": [
+            0,
+            4,
+            1,
+            2,
+            3,
+            5
+          ],
+          "first_nodes": 18,
+          "orders": 720,
+          "retained_nodes_over_all_orders": 13356,
+          "row_reads": 46080
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 63,
+              "CX": 3
+            },
+            "depth": 57,
+            "execution_events": 91,
+            "first_read": 51,
+            "gates": 66,
+            "scratch": 18,
+            "trials": 128
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 48,
+              "CX": 44
+            },
+            "depth": 64,
+            "execution_events": 115,
+            "first_read": 51,
+            "gates": 92,
+            "scratch": 16,
+            "trials": 128
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 56,
+              "CX": 46
+            },
+            "depth": 74,
+            "execution_events": 126,
+            "first_read": 56,
+            "gates": 102,
+            "scratch": 17,
+            "trials": 128
+          }
+        },
+        "truth": "37db696b452673cc",
+        "width": 6
+      },
+      "dense_7": {
+        "bank": "fresh",
+        "compile": {
+          "anf_coefficient_xors": 448,
+          "anf_terms": 64,
+          "best_nodes": 31,
+          "best_order": [
+            3,
+            6,
+            0,
+            1,
+            4,
+            2,
+            5
+          ],
+          "first_nodes": 34,
+          "orders": 5040,
+          "retained_nodes_over_all_orders": 168816,
+          "row_reads": 645120
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 138,
+              "CX": 4
+            },
+            "depth": 123,
+            "execution_events": 189,
+            "first_read": 106,
+            "gates": 142,
+            "scratch": 39,
+            "trials": 256
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 100,
+              "CX": 72
+            },
+            "depth": 82,
+            "execution_events": 210,
+            "first_read": 91,
+            "gates": 172,
+            "scratch": 30,
+            "trials": 256
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 114,
+              "CX": 91
+            },
+            "depth": 98,
+            "execution_events": 246,
+            "first_read": 107,
+            "gates": 205,
+            "scratch": 33,
+            "trials": 256
+          }
+        },
+        "truth": "3b06222608778a0415d8370553796b4c",
+        "width": 7
+      },
+      "mod_three_5": {
+        "bank": "fresh",
+        "compile": {
+          "anf_coefficient_xors": 80,
+          "anf_terms": 22,
+          "best_nodes": 9,
+          "best_order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "first_nodes": 9,
+          "orders": 120,
+          "retained_nodes_over_all_orders": 1080,
+          "row_reads": 3840
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 32,
+              "CX": 5,
+              "X": 1
+            },
+            "depth": 33,
+            "execution_events": 52,
+            "first_read": 33,
+            "gates": 38,
+            "scratch": 8,
+            "trials": 64
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 26,
+              "CX": 26,
+              "X": 1
+            },
+            "depth": 32,
+            "execution_events": 67,
+            "first_read": 34,
+            "gates": 53,
+            "scratch": 8,
+            "trials": 64
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 26,
+              "CX": 26,
+              "X": 1
+            },
+            "depth": 32,
+            "execution_events": 67,
+            "first_read": 34,
+            "gates": 53,
+            "scratch": 8,
+            "trials": 64
+          }
+        },
+        "truth": "16686881",
+        "width": 5
+      },
+      "mod_three_6": {
+        "bank": "fresh",
+        "compile": {
+          "anf_coefficient_xors": 192,
+          "anf_terms": 43,
+          "best_nodes": 12,
+          "best_order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "first_nodes": 12,
+          "orders": 720,
+          "retained_nodes_over_all_orders": 8640,
+          "row_reads": 46080
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 78,
+              "CX": 6,
+              "X": 1
+            },
+            "depth": 71,
+            "execution_events": 113,
+            "first_read": 67,
+            "gates": 85,
+            "scratch": 21,
+            "trials": 128
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 38,
+              "CX": 36,
+              "X": 1
+            },
+            "depth": 42,
+            "execution_events": 93,
+            "first_read": 45,
+            "gates": 75,
+            "scratch": 11,
+            "trials": 128
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 38,
+              "CX": 36,
+              "X": 1
+            },
+            "depth": 42,
+            "execution_events": 93,
+            "first_read": 45,
+            "gates": 75,
+            "scratch": 11,
+            "trials": 128
+          }
+        },
+        "truth": "8116166816686881",
+        "width": 6
+      },
+      "mod_three_7": {
+        "bank": "fresh",
+        "compile": {
+          "anf_coefficient_xors": 448,
+          "anf_terms": 86,
+          "best_nodes": 15,
+          "best_order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "first_nodes": 15,
+          "orders": 5040,
+          "retained_nodes_over_all_orders": 75600,
+          "row_reads": 645120
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 172,
+              "CX": 7,
+              "X": 1
+            },
+            "depth": 151,
+            "execution_events": 235,
+            "first_read": 136,
+            "gates": 180,
+            "scratch": 47,
+            "trials": 256
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 50,
+              "CX": 46,
+              "X": 1
+            },
+            "depth": 52,
+            "execution_events": 119,
+            "first_read": 56,
+            "gates": 97,
+            "scratch": 14,
+            "trials": 256
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 50,
+              "CX": 46,
+              "X": 1
+            },
+            "depth": 52,
+            "execution_events": 119,
+            "first_read": 56,
+            "gates": 97,
+            "scratch": 14,
+            "trials": 256
+          }
+        },
+        "truth": "68818116811616688116166816686881",
+        "width": 7
+      },
+      "q00": {
+        "bank": "predicate",
+        "compile": {
+          "anf_coefficient_xors": 80,
+          "anf_terms": 20,
+          "best_nodes": 9,
+          "best_order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "first_nodes": 9,
+          "orders": 120,
+          "retained_nodes_over_all_orders": 1080,
+          "row_reads": 3840
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 32
+            },
+            "depth": 29,
+            "execution_events": 44,
+            "first_read": 29,
+            "gates": 32,
+            "scratch": 6,
+            "trials": 64
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 24,
+              "CX": 25
+            },
+            "depth": 28,
+            "execution_events": 63,
+            "first_read": 29,
+            "gates": 49,
+            "scratch": 8,
+            "trials": 64
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 24,
+              "CX": 25
+            },
+            "depth": 28,
+            "execution_events": 63,
+            "first_read": 29,
+            "gates": 49,
+            "scratch": 8,
+            "trials": 64
+          }
+        },
+        "truth": "1161668",
+        "width": 5
+      },
+      "q01": {
+        "bank": "predicate",
+        "compile": {
+          "anf_coefficient_xors": 192,
+          "anf_terms": 36,
+          "best_nodes": 12,
+          "best_order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "first_nodes": 12,
+          "orders": 720,
+          "retained_nodes_over_all_orders": 8640,
+          "row_reads": 46080
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 62
+            },
+            "depth": 57,
+            "execution_events": 82,
+            "first_read": 52,
+            "gates": 62,
+            "scratch": 13,
+            "trials": 128
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 34,
+              "CX": 35
+            },
+            "depth": 38,
+            "execution_events": 87,
+            "first_read": 39,
+            "gates": 69,
+            "scratch": 11,
+            "trials": 128
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 34,
+              "CX": 35
+            },
+            "depth": 38,
+            "execution_events": 87,
+            "first_read": 39,
+            "gates": 69,
+            "scratch": 11,
+            "trials": 128
+          }
+        },
+        "truth": "1011601161668",
+        "width": 6
+      },
+      "q02": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 448,
+          "anf_terms": 13,
+          "best_nodes": 6,
+          "best_order": [
+            5,
+            6,
+            4,
+            3,
+            2,
+            0,
+            1
+          ],
+          "first_nodes": 8,
+          "orders": 5040,
+          "retained_nodes_over_all_orders": 61548,
+          "row_reads": 645120
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 33
+            },
+            "depth": 30,
+            "execution_events": 51,
+            "first_read": 26,
+            "gates": 33,
+            "scratch": 10,
+            "trials": 256
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 8,
+              "CX": 13
+            },
+            "depth": 22,
+            "execution_events": 34,
+            "first_read": 15,
+            "gates": 21,
+            "scratch": 5,
+            "trials": 256
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 8,
+              "CX": 17
+            },
+            "depth": 22,
+            "execution_events": 39,
+            "first_read": 15,
+            "gates": 25,
+            "scratch": 6,
+            "trials": 256
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 28,
+              "CX": 13
+            },
+            "depth": 34,
+            "execution_events": 56,
+            "first_read": 25,
+            "gates": 41,
+            "scratch": 7,
+            "trials": 256
+          }
+        },
+        "truth": "8aa88aa88a8a8aa88a8a8aa88aa88aa8",
+        "width": 7
+      },
+      "q03": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 448,
+          "anf_terms": 7,
+          "best_nodes": 6,
+          "best_order": [
+            5,
+            0,
+            4,
+            1,
+            3,
+            2,
+            6
+          ],
+          "first_nodes": 13,
+          "orders": 5040,
+          "retained_nodes_over_all_orders": 58080,
+          "row_reads": 645120
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 20,
+              "CX": 1
+            },
+            "depth": 19,
+            "execution_events": 36,
+            "first_read": 18,
+            "gates": 21,
+            "scratch": 7,
+            "trials": 256
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 10,
+              "CX": 8
+            },
+            "depth": 18,
+            "execution_events": 31,
+            "first_read": 14,
+            "gates": 18,
+            "scratch": 5,
+            "trials": 256
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 8,
+              "CX": 13
+            },
+            "depth": 16,
+            "execution_events": 35,
+            "first_read": 13,
+            "gates": 21,
+            "scratch": 6,
+            "trials": 256
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 34,
+              "CX": 35
+            },
+            "depth": 38,
+            "execution_events": 89,
+            "first_read": 39,
+            "gates": 69,
+            "scratch": 12,
+            "trials": 256
+          }
+        },
+        "truth": "996633cccccccccc9c6c3ccccccccccc",
+        "width": 7
+      },
+      "q04": {
+        "bank": "predicate",
+        "compile": {
+          "anf_coefficient_xors": 448,
+          "anf_terms": 127,
+          "best_nodes": 6,
+          "best_order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "first_nodes": 6,
+          "orders": 5040,
+          "retained_nodes_over_all_orders": 30240,
+          "row_reads": 645120
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 234,
+              "CX": 7
+            },
+            "depth": 219,
+            "execution_events": 306,
+            "first_read": 187,
+            "gates": 241,
+            "scratch": 57,
+            "trials": 256
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 11,
+              "CX": 22
+            },
+            "depth": 34,
+            "execution_events": 46,
+            "first_read": 21,
+            "gates": 33,
+            "scratch": 5,
+            "trials": 256
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 11,
+              "CX": 22
+            },
+            "depth": 34,
+            "execution_events": 46,
+            "first_read": 21,
+            "gates": 33,
+            "scratch": 5,
+            "trials": 256
+          }
+        },
+        "truth": "fffffffffffffffffffffffffffffffe",
+        "width": 7
+      },
+      "q05": {
+        "bank": "predicate",
+        "compile": {
+          "anf_coefficient_xors": 448,
+          "anf_terms": 35,
+          "best_nodes": 15,
+          "best_order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "first_nodes": 15,
+          "orders": 5040,
+          "retained_nodes_over_all_orders": 75600,
+          "row_reads": 645120
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 95
+            },
+            "depth": 65,
+            "execution_events": 133,
+            "first_read": 68,
+            "gates": 95,
+            "scratch": 30,
+            "trials": 256
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 46,
+              "CX": 29
+            },
+            "depth": 30,
+            "execution_events": 97,
+            "first_read": 42,
+            "gates": 75,
+            "scratch": 14,
+            "trials": 256
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 46,
+              "CX": 29
+            },
+            "depth": 30,
+            "execution_events": 97,
+            "first_read": 42,
+            "gates": 75,
+            "scratch": 14,
+            "trials": 256
+          }
+        },
+        "truth": "fffefee8fee8e880fee8e880e8808000",
+        "width": 7
+      },
+      "q06": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 192,
+          "anf_terms": 5,
+          "best_nodes": 6,
+          "best_order": [
+            5,
+            4,
+            3,
+            2,
+            0,
+            1
+          ],
+          "first_nodes": 9,
+          "orders": 720,
+          "retained_nodes_over_all_orders": 7524,
+          "row_reads": 46080
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 13
+            },
+            "depth": 10,
+            "execution_events": 24,
+            "first_read": 15,
+            "gates": 13,
+            "scratch": 4,
+            "trials": 128
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 15,
+              "CX": 12
+            },
+            "depth": 22,
+            "execution_events": 39,
+            "first_read": 17,
+            "gates": 27,
+            "scratch": 5,
+            "trials": 128
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 8,
+              "CX": 13
+            },
+            "depth": 16,
+            "execution_events": 34,
+            "first_read": 13,
+            "gates": 21,
+            "scratch": 6,
+            "trials": 128
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 28,
+              "CX": 15
+            },
+            "depth": 24,
+            "execution_events": 58,
+            "first_read": 26,
+            "gates": 43,
+            "scratch": 8,
+            "trials": 128
+          }
+        },
+        "truth": "a8a802a822888888",
+        "width": 6
+      },
+      "q07": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 80,
+          "anf_terms": 11,
+          "best_nodes": 4,
+          "best_order": [
+            0,
+            4,
+            2,
+            1,
+            3
+          ],
+          "first_nodes": 9,
+          "orders": 120,
+          "retained_nodes_over_all_orders": 808,
+          "row_reads": 3840
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 21,
+              "CX": 2
+            },
+            "depth": 21,
+            "execution_events": 35,
+            "first_read": 22,
+            "gates": 23,
+            "scratch": 6,
+            "trials": 64
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 8,
+              "CX": 11
+            },
+            "depth": 20,
+            "execution_events": 28,
+            "first_read": 14,
+            "gates": 19,
+            "scratch": 3,
+            "trials": 64
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 6,
+              "CX": 13
+            },
+            "depth": 14,
+            "execution_events": 29,
+            "first_read": 12,
+            "gates": 19,
+            "scratch": 4,
+            "trials": 64
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 26,
+              "CX": 25
+            },
+            "depth": 34,
+            "execution_events": 65,
+            "first_read": 30,
+            "gates": 51,
+            "scratch": 8,
+            "trials": 64
+          }
+        },
+        "truth": "f3fcb3ec",
+        "width": 5
+      },
+      "q08": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 192,
+          "anf_terms": 11,
+          "best_nodes": 6,
+          "best_order": [
+            0,
+            1,
+            3,
+            4,
+            2,
+            5
+          ],
+          "first_nodes": 7,
+          "orders": 720,
+          "retained_nodes_over_all_orders": 6876,
+          "row_reads": 46080
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 39
+            },
+            "depth": 32,
+            "execution_events": 60,
+            "first_read": 28,
+            "gates": 39,
+            "scratch": 14,
+            "trials": 128
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 18,
+              "CX": 11
+            },
+            "depth": 26,
+            "execution_events": 41,
+            "first_read": 19,
+            "gates": 29,
+            "scratch": 5,
+            "trials": 128
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 10,
+              "CX": 13
+            },
+            "depth": 18,
+            "execution_events": 36,
+            "first_read": 14,
+            "gates": 23,
+            "scratch": 6,
+            "trials": 128
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 18,
+              "CX": 11
+            },
+            "depth": 22,
+            "execution_events": 42,
+            "first_read": 19,
+            "gates": 29,
+            "scratch": 6,
+            "trials": 128
+          }
+        },
+        "truth": "ffffaa08aa80aa80",
+        "width": 6
+      },
+      "q09": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 192,
+          "anf_terms": 16,
+          "best_nodes": 6,
+          "best_order": [
+            1,
+            3,
+            0,
+            5,
+            2,
+            4
+          ],
+          "first_nodes": 9,
+          "orders": 720,
+          "retained_nodes_over_all_orders": 5688,
+          "row_reads": 46080
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 32,
+              "CX": 4
+            },
+            "depth": 33,
+            "execution_events": 53,
+            "first_read": 30,
+            "gates": 36,
+            "scratch": 10,
+            "trials": 128
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 12,
+              "CX": 16
+            },
+            "depth": 24,
+            "execution_events": 40,
+            "first_read": 19,
+            "gates": 28,
+            "scratch": 5,
+            "trials": 128
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 8,
+              "CX": 21
+            },
+            "depth": 26,
+            "execution_events": 42,
+            "first_read": 17,
+            "gates": 29,
+            "scratch": 6,
+            "trials": 128
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 16,
+              "CX": 28
+            },
+            "depth": 32,
+            "execution_events": 59,
+            "first_read": 27,
+            "gates": 44,
+            "scratch": 8,
+            "trials": 128
+          }
+        },
+        "truth": "202fdfd0105fefa",
+        "width": 6
+      },
+      "q10": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 80,
+          "anf_terms": 9,
+          "best_nodes": 4,
+          "best_order": [
+            4,
+            3,
+            2,
+            0,
+            1
+          ],
+          "first_nodes": 5,
+          "orders": 120,
+          "retained_nodes_over_all_orders": 724,
+          "row_reads": 3840
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 10,
+              "CX": 3
+            },
+            "depth": 12,
+            "execution_events": 21,
+            "first_read": 15,
+            "gates": 13,
+            "scratch": 2,
+            "trials": 64
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 5,
+              "CX": 10
+            },
+            "depth": 16,
+            "execution_events": 24,
+            "first_read": 12,
+            "gates": 15,
+            "scratch": 3,
+            "trials": 64
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 6,
+              "CX": 13
+            },
+            "depth": 18,
+            "execution_events": 29,
+            "first_read": 12,
+            "gates": 19,
+            "scratch": 4,
+            "trials": 64
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 14,
+              "CX": 15
+            },
+            "depth": 25,
+            "execution_events": 39,
+            "first_read": 19,
+            "gates": 29,
+            "scratch": 4,
+            "trials": 64
+          }
+        },
+        "truth": "bbbebebe",
+        "width": 5
+      },
+      "q11": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 192,
+          "anf_terms": 5,
+          "best_nodes": 6,
+          "best_order": [
+            1,
+            0,
+            5,
+            4,
+            2,
+            3
+          ],
+          "first_nodes": 9,
+          "orders": 720,
+          "retained_nodes_over_all_orders": 7524,
+          "row_reads": 46080
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 13
+            },
+            "depth": 11,
+            "execution_events": 24,
+            "first_read": 13,
+            "gates": 13,
+            "scratch": 4,
+            "trials": 128
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 15,
+              "CX": 12
+            },
+            "depth": 22,
+            "execution_events": 39,
+            "first_read": 17,
+            "gates": 27,
+            "scratch": 5,
+            "trials": 128
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 8,
+              "CX": 13
+            },
+            "depth": 16,
+            "execution_events": 34,
+            "first_read": 13,
+            "gates": 21,
+            "scratch": 6,
+            "trials": 128
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 22,
+              "CX": 15
+            },
+            "depth": 20,
+            "execution_events": 52,
+            "first_read": 23,
+            "gates": 37,
+            "scratch": 8,
+            "trials": 128
+          }
+        },
+        "truth": "f33f0000a6c00000",
+        "width": 6
+      },
+      "q12": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 80,
+          "anf_terms": 5,
+          "best_nodes": 4,
+          "best_order": [
+            4,
+            2,
+            3,
+            0,
+            1
+          ],
+          "first_nodes": 5,
+          "orders": 120,
+          "retained_nodes_over_all_orders": 672,
+          "row_reads": 3840
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 12,
+              "CX": 1
+            },
+            "depth": 11,
+            "execution_events": 23,
+            "first_read": 12,
+            "gates": 13,
+            "scratch": 4,
+            "trials": 64
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 5,
+              "CX": 6
+            },
+            "depth": 12,
+            "execution_events": 20,
+            "first_read": 10,
+            "gates": 11,
+            "scratch": 3,
+            "trials": 64
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 6,
+              "CX": 9
+            },
+            "depth": 16,
+            "execution_events": 25,
+            "first_read": 10,
+            "gates": 15,
+            "scratch": 4,
+            "trials": 64
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 16,
+              "CX": 11
+            },
+            "depth": 24,
+            "execution_events": 37,
+            "first_read": 18,
+            "gates": 27,
+            "scratch": 4,
+            "trials": 64
+          }
+        },
+        "truth": "aaeaeaaa",
+        "width": 5
+      },
+      "q13": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 192,
+          "anf_terms": 13,
+          "best_nodes": 5,
+          "best_order": [
+            5,
+            0,
+            1,
+            3,
+            2,
+            4
+          ],
+          "first_nodes": 8,
+          "orders": 720,
+          "retained_nodes_over_all_orders": 6960,
+          "row_reads": 46080
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 23,
+              "CX": 2
+            },
+            "depth": 22,
+            "execution_events": 38,
+            "first_read": 24,
+            "gates": 25,
+            "scratch": 6,
+            "trials": 128
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 13,
+              "CX": 14
+            },
+            "depth": 24,
+            "execution_events": 38,
+            "first_read": 18,
+            "gates": 27,
+            "scratch": 4,
+            "trials": 128
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 10,
+              "CX": 17
+            },
+            "depth": 20,
+            "execution_events": 40,
+            "first_read": 16,
+            "gates": 27,
+            "scratch": 6,
+            "trials": 128
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 24,
+              "CX": 21
+            },
+            "depth": 40,
+            "execution_events": 59,
+            "first_read": 27,
+            "gates": 45,
+            "scratch": 7,
+            "trials": 128
+          }
+        },
+        "truth": "bbbbbbeebfeabfea",
+        "width": 6
+      },
+      "q14": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 80,
+          "anf_terms": 11,
+          "best_nodes": 4,
+          "best_order": [
+            1,
+            2,
+            4,
+            0,
+            3
+          ],
+          "first_nodes": 6,
+          "orders": 120,
+          "retained_nodes_over_all_orders": 764,
+          "row_reads": 3840
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 8,
+              "CX": 5
+            },
+            "depth": 13,
+            "execution_events": 20,
+            "first_read": 17,
+            "gates": 13,
+            "scratch": 1,
+            "trials": 64
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 3,
+              "CX": 14
+            },
+            "depth": 18,
+            "execution_events": 26,
+            "first_read": 13,
+            "gates": 17,
+            "scratch": 3,
+            "trials": 64
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 4,
+              "CX": 17
+            },
+            "depth": 20,
+            "execution_events": 31,
+            "first_read": 13,
+            "gates": 21,
+            "scratch": 4,
+            "trials": 64
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 6,
+              "CX": 20
+            },
+            "depth": 20,
+            "execution_events": 37,
+            "first_read": 18,
+            "gates": 26,
+            "scratch": 5,
+            "trials": 64
+          }
+        },
+        "truth": "ffa5ff96",
+        "width": 5
+      },
+      "q15": {
+        "bank": "predicate",
+        "compile": {
+          "anf_coefficient_xors": 80,
+          "anf_terms": 2,
+          "best_nodes": 0,
+          "best_order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "first_nodes": 0,
+          "orders": 120,
+          "retained_nodes_over_all_orders": 0,
+          "row_reads": 3840
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CX": 1,
+              "X": 1
+            },
+            "depth": 3,
+            "execution_events": 8,
+            "first_read": 8,
+            "gates": 2,
+            "scratch": 0,
+            "trials": 64
+          },
+          "best_order": {
+            "counts": {
+              "CX": 1,
+              "X": 1
+            },
+            "depth": 3,
+            "execution_events": 8,
+            "first_read": 8,
+            "gates": 2,
+            "scratch": 0,
+            "trials": 64
+          },
+          "ordered": {
+            "counts": {
+              "CX": 1,
+              "X": 1
+            },
+            "depth": 3,
+            "execution_events": 8,
+            "first_read": 8,
+            "gates": 2,
+            "scratch": 0,
+            "trials": 64
+          }
+        },
+        "truth": "ffff",
+        "width": 5
+      },
+      "q16": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 192,
+          "anf_terms": 6,
+          "best_nodes": 4,
+          "best_order": [
+            5,
+            2,
+            4,
+            0,
+            1,
+            3
+          ],
+          "first_nodes": 9,
+          "orders": 720,
+          "retained_nodes_over_all_orders": 6696,
+          "row_reads": 46080
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 10
+            },
+            "depth": 9,
+            "execution_events": 19,
+            "first_read": 13,
+            "gates": 10,
+            "scratch": 2,
+            "trials": 128
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 5,
+              "CX": 12
+            },
+            "depth": 18,
+            "execution_events": 27,
+            "first_read": 12,
+            "gates": 17,
+            "scratch": 3,
+            "trials": 128
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 6,
+              "CX": 17
+            },
+            "depth": 18,
+            "execution_events": 36,
+            "first_read": 14,
+            "gates": 23,
+            "scratch": 6,
+            "trials": 128
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 30,
+              "CX": 15
+            },
+            "depth": 30,
+            "execution_events": 60,
+            "first_read": 27,
+            "gates": 45,
+            "scratch": 8,
+            "trials": 128
+          }
+        },
+        "truth": "2288882282288228",
+        "width": 6
+      },
+      "q17": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 80,
+          "anf_terms": 6,
+          "best_nodes": 4,
+          "best_order": [
+            3,
+            4,
+            2,
+            0,
+            1
+          ],
+          "first_nodes": 5,
+          "orders": 120,
+          "retained_nodes_over_all_orders": 684,
+          "row_reads": 3840
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 8,
+              "CX": 2
+            },
+            "depth": 9,
+            "execution_events": 18,
+            "first_read": 12,
+            "gates": 10,
+            "scratch": 2,
+            "trials": 64
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 4,
+              "CX": 10
+            },
+            "depth": 15,
+            "execution_events": 23,
+            "first_read": 12,
+            "gates": 14,
+            "scratch": 3,
+            "trials": 64
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 4,
+              "CX": 13
+            },
+            "depth": 16,
+            "execution_events": 27,
+            "first_read": 11,
+            "gates": 17,
+            "scratch": 4,
+            "trials": 64
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 14,
+              "CX": 13
+            },
+            "depth": 24,
+            "execution_events": 37,
+            "first_read": 18,
+            "gates": 27,
+            "scratch": 4,
+            "trials": 64
+          }
+        },
+        "truth": "66565666",
+        "width": 5
+      },
+      "q18": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 448,
+          "anf_terms": 9,
+          "best_nodes": 6,
+          "best_order": [
+            2,
+            3,
+            1,
+            0,
+            5,
+            4,
+            6
+          ],
+          "first_nodes": 14,
+          "orders": 5040,
+          "retained_nodes_over_all_orders": 53328,
+          "row_reads": 645120
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 35
+            },
+            "depth": 21,
+            "execution_events": 56,
+            "first_read": 25,
+            "gates": 35,
+            "scratch": 13,
+            "trials": 256
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 12,
+              "CX": 7
+            },
+            "depth": 20,
+            "execution_events": 32,
+            "first_read": 14,
+            "gates": 19,
+            "scratch": 5,
+            "trials": 256
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 10,
+              "CX": 13
+            },
+            "depth": 22,
+            "execution_events": 37,
+            "first_read": 14,
+            "gates": 23,
+            "scratch": 6,
+            "trials": 256
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 40,
+              "CX": 17
+            },
+            "depth": 34,
+            "execution_events": 78,
+            "first_read": 33,
+            "gates": 57,
+            "scratch": 13,
+            "trials": 256
+          }
+        },
+        "truth": "ff005f00ff00a000ff007f00ff008000",
+        "width": 7
+      },
+      "q19": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 192,
+          "anf_terms": 13,
+          "best_nodes": 6,
+          "best_order": [
+            5,
+            2,
+            0,
+            1,
+            3,
+            4
+          ],
+          "first_nodes": 11,
+          "orders": 720,
+          "retained_nodes_over_all_orders": 7596,
+          "row_reads": 46080
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 15,
+              "CX": 4
+            },
+            "depth": 18,
+            "execution_events": 29,
+            "first_read": 20,
+            "gates": 19,
+            "scratch": 3,
+            "trials": 128
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 9,
+              "CX": 16
+            },
+            "depth": 22,
+            "execution_events": 37,
+            "first_read": 17,
+            "gates": 25,
+            "scratch": 5,
+            "trials": 128
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 6,
+              "CX": 21
+            },
+            "depth": 22,
+            "execution_events": 40,
+            "first_read": 16,
+            "gates": 27,
+            "scratch": 6,
+            "trials": 128
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 34,
+              "CX": 30
+            },
+            "depth": 41,
+            "execution_events": 81,
+            "first_read": 38,
+            "gates": 64,
+            "scratch": 10,
+            "trials": 128
+          }
+        },
+        "truth": "aefbaefbeabfbfea",
+        "width": 6
+      },
+      "q20": {
+        "bank": "predicate",
+        "compile": {
+          "anf_coefficient_xors": 80,
+          "anf_terms": 15,
+          "best_nodes": 8,
+          "best_order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "first_nodes": 8,
+          "orders": 120,
+          "retained_nodes_over_all_orders": 960,
+          "row_reads": 3840
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 35
+            },
+            "depth": 30,
+            "execution_events": 51,
+            "first_read": 28,
+            "gates": 35,
+            "scratch": 10,
+            "trials": 64
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 22,
+              "CX": 15
+            },
+            "depth": 20,
+            "execution_events": 50,
+            "first_read": 23,
+            "gates": 37,
+            "scratch": 7,
+            "trials": 64
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 22,
+              "CX": 15
+            },
+            "depth": 20,
+            "execution_events": 50,
+            "first_read": 23,
+            "gates": 37,
+            "scratch": 7,
+            "trials": 64
+          }
+        },
+        "truth": "fee8e880",
+        "width": 5
+      },
+      "q21": {
+        "bank": "predicate",
+        "compile": {
+          "anf_coefficient_xors": 80,
+          "anf_terms": 31,
+          "best_nodes": 4,
+          "best_order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "first_nodes": 4,
+          "orders": 120,
+          "retained_nodes_over_all_orders": 480,
+          "row_reads": 3840
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 48,
+              "CX": 5
+            },
+            "depth": 51,
+            "execution_events": 70,
+            "first_read": 45,
+            "gates": 53,
+            "scratch": 11,
+            "trials": 64
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 7,
+              "CX": 14
+            },
+            "depth": 22,
+            "execution_events": 30,
+            "first_read": 15,
+            "gates": 21,
+            "scratch": 3,
+            "trials": 64
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 7,
+              "CX": 14
+            },
+            "depth": 22,
+            "execution_events": 30,
+            "first_read": 15,
+            "gates": 21,
+            "scratch": 3,
+            "trials": 64
+          }
+        },
+        "truth": "fffffffe",
+        "width": 5
+      },
+      "q22": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 192,
+          "anf_terms": 22,
+          "best_nodes": 6,
+          "best_order": [
+            4,
+            5,
+            0,
+            3,
+            1,
+            2
+          ],
+          "first_nodes": 8,
+          "orders": 720,
+          "retained_nodes_over_all_orders": 6444,
+          "row_reads": 46080
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 28,
+              "CX": 6
+            },
+            "depth": 33,
+            "execution_events": 47,
+            "first_read": 32,
+            "gates": 34,
+            "scratch": 6,
+            "trials": 128
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 10,
+              "CX": 18
+            },
+            "depth": 27,
+            "execution_events": 40,
+            "first_read": 19,
+            "gates": 28,
+            "scratch": 5,
+            "trials": 128
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 6,
+              "CX": 25
+            },
+            "depth": 26,
+            "execution_events": 44,
+            "first_read": 18,
+            "gates": 31,
+            "scratch": 6,
+            "trials": 128
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 26,
+              "CX": 28
+            },
+            "depth": 36,
+            "execution_events": 68,
+            "first_read": 33,
+            "gates": 54,
+            "scratch": 7,
+            "trials": 128
+          }
+        },
+        "truth": "6555655556555556",
+        "width": 6
+      },
+      "q23": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 192,
+          "anf_terms": 29,
+          "best_nodes": 7,
+          "best_order": [
+            2,
+            1,
+            0,
+            3,
+            4,
+            5
+          ],
+          "first_nodes": 10,
+          "orders": 720,
+          "retained_nodes_over_all_orders": 8004,
+          "row_reads": 46080
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 49,
+              "CX": 2
+            },
+            "depth": 50,
+            "execution_events": 69,
+            "first_read": 44,
+            "gates": 51,
+            "scratch": 11,
+            "trials": 128
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 17,
+              "CX": 16
+            },
+            "depth": 24,
+            "execution_events": 46,
+            "first_read": 21,
+            "gates": 33,
+            "scratch": 6,
+            "trials": 128
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 8,
+              "CX": 21
+            },
+            "depth": 26,
+            "execution_events": 42,
+            "first_read": 17,
+            "gates": 29,
+            "scratch": 6,
+            "trials": 128
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 22,
+              "CX": 28
+            },
+            "depth": 28,
+            "execution_events": 66,
+            "first_read": 30,
+            "gates": 50,
+            "scratch": 9,
+            "trials": 128
+          }
+        },
+        "truth": "ff50ff55ff66ff60",
+        "width": 6
+      },
+      "q24": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 80,
+          "anf_terms": 5,
+          "best_nodes": 4,
+          "best_order": [
+            0,
+            1,
+            3,
+            2,
+            4
+          ],
+          "first_nodes": 5,
+          "orders": 120,
+          "retained_nodes_over_all_orders": 672,
+          "row_reads": 3840
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 14,
+              "CX": 1
+            },
+            "depth": 14,
+            "execution_events": 26,
+            "first_read": 13,
+            "gates": 15,
+            "scratch": 5,
+            "trials": 64
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 5,
+              "CX": 6
+            },
+            "depth": 12,
+            "execution_events": 20,
+            "first_read": 10,
+            "gates": 11,
+            "scratch": 3,
+            "trials": 64
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 6,
+              "CX": 9
+            },
+            "depth": 16,
+            "execution_events": 25,
+            "first_read": 10,
+            "gates": 15,
+            "scratch": 4,
+            "trials": 64
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 11,
+              "CX": 6
+            },
+            "depth": 14,
+            "execution_events": 27,
+            "first_read": 13,
+            "gates": 17,
+            "scratch": 4,
+            "trials": 64
+          }
+        },
+        "truth": "ffff4800",
+        "width": 5
+      },
+      "q25": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 192,
+          "anf_terms": 10,
+          "best_nodes": 8,
+          "best_order": [
+            2,
+            4,
+            5,
+            3,
+            0,
+            1
+          ],
+          "first_nodes": 12,
+          "orders": 720,
+          "retained_nodes_over_all_orders": 10128,
+          "row_reads": 46080
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 20
+            },
+            "depth": 19,
+            "execution_events": 32,
+            "first_read": 21,
+            "gates": 20,
+            "scratch": 5,
+            "trials": 128
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 20,
+              "CX": 21
+            },
+            "depth": 28,
+            "execution_events": 55,
+            "first_read": 25,
+            "gates": 41,
+            "scratch": 7,
+            "trials": 128
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 6,
+              "CX": 17
+            },
+            "depth": 16,
+            "execution_events": 36,
+            "first_read": 14,
+            "gates": 23,
+            "scratch": 6,
+            "trials": 128
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 30,
+              "CX": 19
+            },
+            "depth": 26,
+            "execution_events": 67,
+            "first_read": 29,
+            "gates": 49,
+            "scratch": 11,
+            "trials": 128
+          }
+        },
+        "truth": "600000a60aa66a0",
+        "width": 6
+      },
+      "q26": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 192,
+          "anf_terms": 9,
+          "best_nodes": 6,
+          "best_order": [
+            5,
+            1,
+            0,
+            4,
+            2,
+            3
+          ],
+          "first_nodes": 8,
+          "orders": 720,
+          "retained_nodes_over_all_orders": 6252,
+          "row_reads": 46080
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 27
+            },
+            "depth": 24,
+            "execution_events": 43,
+            "first_read": 21,
+            "gates": 27,
+            "scratch": 9,
+            "trials": 128
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 11,
+              "CX": 14
+            },
+            "depth": 20,
+            "execution_events": 37,
+            "first_read": 16,
+            "gates": 25,
+            "scratch": 5,
+            "trials": 128
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 10,
+              "CX": 13
+            },
+            "depth": 20,
+            "execution_events": 36,
+            "first_read": 14,
+            "gates": 23,
+            "scratch": 6,
+            "trials": 128
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 26,
+              "CX": 13
+            },
+            "depth": 28,
+            "execution_events": 53,
+            "first_read": 24,
+            "gates": 39,
+            "scratch": 7,
+            "trials": 128
+          }
+        },
+        "truth": "aaaa2888a8a82888",
+        "width": 6
+      },
+      "q27": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 80,
+          "anf_terms": 6,
+          "best_nodes": 4,
+          "best_order": [
+            0,
+            2,
+            3,
+            1,
+            4
+          ],
+          "first_nodes": 6,
+          "orders": 120,
+          "retained_nodes_over_all_orders": 684,
+          "row_reads": 3840
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 8,
+              "CX": 2
+            },
+            "depth": 9,
+            "execution_events": 18,
+            "first_read": 15,
+            "gates": 10,
+            "scratch": 2,
+            "trials": 64
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 4,
+              "CX": 10
+            },
+            "depth": 14,
+            "execution_events": 23,
+            "first_read": 12,
+            "gates": 14,
+            "scratch": 3,
+            "trials": 64
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 4,
+              "CX": 13
+            },
+            "depth": 16,
+            "execution_events": 27,
+            "first_read": 11,
+            "gates": 17,
+            "scratch": 4,
+            "trials": 64
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 12,
+              "CX": 14
+            },
+            "depth": 16,
+            "execution_events": 37,
+            "first_read": 19,
+            "gates": 26,
+            "scratch": 5,
+            "trials": 64
+          }
+        },
+        "truth": "b07f4f8",
+        "width": 5
+      },
+      "q28": {
+        "bank": "predicate",
+        "compile": {
+          "anf_coefficient_xors": 192,
+          "anf_terms": 6,
+          "best_nodes": 5,
+          "best_order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "first_nodes": 5,
+          "orders": 720,
+          "retained_nodes_over_all_orders": 3600,
+          "row_reads": 46080
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CX": 6
+            },
+            "depth": 7,
+            "execution_events": 13,
+            "first_read": 13,
+            "gates": 6,
+            "scratch": 0,
+            "trials": 128
+          },
+          "best_order": {
+            "counts": {
+              "CX": 18
+            },
+            "depth": 18,
+            "execution_events": 29,
+            "first_read": 15,
+            "gates": 18,
+            "scratch": 4,
+            "trials": 128
+          },
+          "ordered": {
+            "counts": {
+              "CX": 18
+            },
+            "depth": 18,
+            "execution_events": 29,
+            "first_read": 15,
+            "gates": 18,
+            "scratch": 4,
+            "trials": 128
+          }
+        },
+        "truth": "6996966996696996",
+        "width": 6
+      },
+      "q29": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 192,
+          "anf_terms": 10,
+          "best_nodes": 8,
+          "best_order": [
+            1,
+            2,
+            0,
+            3,
+            4,
+            5
+          ],
+          "first_nodes": 9,
+          "orders": 720,
+          "retained_nodes_over_all_orders": 10128,
+          "row_reads": 46080
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 18
+            },
+            "depth": 17,
+            "execution_events": 29,
+            "first_read": 18,
+            "gates": 18,
+            "scratch": 4,
+            "trials": 128
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 20,
+              "CX": 21
+            },
+            "depth": 26,
+            "execution_events": 55,
+            "first_read": 25,
+            "gates": 41,
+            "scratch": 7,
+            "trials": 128
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 6,
+              "CX": 17
+            },
+            "depth": 16,
+            "execution_events": 36,
+            "first_read": 14,
+            "gates": 23,
+            "scratch": 6,
+            "trials": 128
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 24,
+              "CX": 21
+            },
+            "depth": 32,
+            "execution_events": 60,
+            "first_read": 27,
+            "gates": 45,
+            "scratch": 8,
+            "trials": 128
+          }
+        },
+        "truth": "36390039360000",
+        "width": 6
+      },
+      "q30": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 448,
+          "anf_terms": 7,
+          "best_nodes": 6,
+          "best_order": [
+            6,
+            0,
+            1,
+            2,
+            5,
+            3,
+            4
+          ],
+          "first_nodes": 6,
+          "orders": 5040,
+          "retained_nodes_over_all_orders": 58080,
+          "row_reads": 645120
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 18,
+              "CX": 1
+            },
+            "depth": 14,
+            "execution_events": 33,
+            "first_read": 18,
+            "gates": 19,
+            "scratch": 6,
+            "trials": 256
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 10,
+              "CX": 8
+            },
+            "depth": 18,
+            "execution_events": 31,
+            "first_read": 16,
+            "gates": 18,
+            "scratch": 5,
+            "trials": 256
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 8,
+              "CX": 13
+            },
+            "depth": 16,
+            "execution_events": 35,
+            "first_read": 13,
+            "gates": 21,
+            "scratch": 6,
+            "trials": 256
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 14,
+              "CX": 15
+            },
+            "depth": 22,
+            "execution_events": 42,
+            "first_read": 19,
+            "gates": 29,
+            "scratch": 5,
+            "trials": 256
+          }
+        },
+        "truth": "966696669666aaaaaaaaaaaaaaaaaaaa",
+        "width": 7
+      },
+      "q31": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 192,
+          "anf_terms": 7,
+          "best_nodes": 6,
+          "best_order": [
+            5,
+            2,
+            4,
+            0,
+            1,
+            3
+          ],
+          "first_nodes": 7,
+          "orders": 720,
+          "retained_nodes_over_all_orders": 5688,
+          "row_reads": 46080
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 18,
+              "CX": 1
+            },
+            "depth": 15,
+            "execution_events": 32,
+            "first_read": 17,
+            "gates": 19,
+            "scratch": 6,
+            "trials": 128
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 10,
+              "CX": 10
+            },
+            "depth": 16,
+            "execution_events": 32,
+            "first_read": 17,
+            "gates": 20,
+            "scratch": 5,
+            "trials": 128
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 8,
+              "CX": 13
+            },
+            "depth": 18,
+            "execution_events": 34,
+            "first_read": 13,
+            "gates": 21,
+            "scratch": 6,
+            "trials": 128
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 22,
+              "CX": 17
+            },
+            "depth": 32,
+            "execution_events": 52,
+            "first_read": 24,
+            "gates": 39,
+            "scratch": 6,
+            "trials": 128
+          }
+        },
+        "truth": "aaaa56aa66aaaaaa",
+        "width": 6
+      },
+      "q32": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 192,
+          "anf_terms": 9,
+          "best_nodes": 6,
+          "best_order": [
+            5,
+            2,
+            1,
+            4,
+            0,
+            3
+          ],
+          "first_nodes": 7,
+          "orders": 720,
+          "retained_nodes_over_all_orders": 6252,
+          "row_reads": 46080
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 27
+            },
+            "depth": 20,
+            "execution_events": 43,
+            "first_read": 23,
+            "gates": 27,
+            "scratch": 9,
+            "trials": 128
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 11,
+              "CX": 14
+            },
+            "depth": 20,
+            "execution_events": 37,
+            "first_read": 16,
+            "gates": 25,
+            "scratch": 5,
+            "trials": 128
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 10,
+              "CX": 13
+            },
+            "depth": 20,
+            "execution_events": 36,
+            "first_read": 14,
+            "gates": 23,
+            "scratch": 6,
+            "trials": 128
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 22,
+              "CX": 11
+            },
+            "depth": 20,
+            "execution_events": 46,
+            "first_read": 22,
+            "gates": 33,
+            "scratch": 6,
+            "trials": 128
+          }
+        },
+        "truth": "aa28aa28aa888888",
+        "width": 6
+      },
+      "q33": {
+        "bank": "predicate",
+        "compile": {
+          "anf_coefficient_xors": 448,
+          "anf_terms": 7,
+          "best_nodes": 6,
+          "best_order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "first_nodes": 6,
+          "orders": 5040,
+          "retained_nodes_over_all_orders": 30240,
+          "row_reads": 645120
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CX": 7
+            },
+            "depth": 8,
+            "execution_events": 15,
+            "first_read": 15,
+            "gates": 7,
+            "scratch": 0,
+            "trials": 256
+          },
+          "best_order": {
+            "counts": {
+              "CX": 22
+            },
+            "depth": 22,
+            "execution_events": 35,
+            "first_read": 17,
+            "gates": 22,
+            "scratch": 5,
+            "trials": 256
+          },
+          "ordered": {
+            "counts": {
+              "CX": 22
+            },
+            "depth": 22,
+            "execution_events": 35,
+            "first_read": 17,
+            "gates": 22,
+            "scratch": 5,
+            "trials": 256
+          }
+        },
+        "truth": "96696996699696696996966996696996",
+        "width": 7
+      },
+      "q34": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 192,
+          "anf_terms": 16,
+          "best_nodes": 6,
+          "best_order": [
+            4,
+            5,
+            0,
+            3,
+            1,
+            2
+          ],
+          "first_nodes": 7,
+          "orders": 720,
+          "retained_nodes_over_all_orders": 5688,
+          "row_reads": 46080
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 26,
+              "CX": 4
+            },
+            "depth": 25,
+            "execution_events": 44,
+            "first_read": 27,
+            "gates": 30,
+            "scratch": 7,
+            "trials": 128
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 12,
+              "CX": 16
+            },
+            "depth": 25,
+            "execution_events": 40,
+            "first_read": 19,
+            "gates": 28,
+            "scratch": 5,
+            "trials": 128
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 8,
+              "CX": 21
+            },
+            "depth": 26,
+            "execution_events": 42,
+            "first_read": 17,
+            "gates": 29,
+            "scratch": 6,
+            "trials": 128
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 22,
+              "CX": 22
+            },
+            "depth": 30,
+            "execution_events": 57,
+            "first_read": 28,
+            "gates": 44,
+            "scratch": 6,
+            "trials": 128
+          }
+        },
+        "truth": "5565556555565656",
+        "width": 6
+      },
+      "q35": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 80,
+          "anf_terms": 11,
+          "best_nodes": 4,
+          "best_order": [
+            4,
+            2,
+            3,
+            0,
+            1
+          ],
+          "first_nodes": 6,
+          "orders": 120,
+          "retained_nodes_over_all_orders": 764,
+          "row_reads": 3840
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 8,
+              "CX": 5
+            },
+            "depth": 13,
+            "execution_events": 20,
+            "first_read": 17,
+            "gates": 13,
+            "scratch": 1,
+            "trials": 64
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 3,
+              "CX": 14
+            },
+            "depth": 18,
+            "execution_events": 26,
+            "first_read": 13,
+            "gates": 17,
+            "scratch": 3,
+            "trials": 64
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 4,
+              "CX": 17
+            },
+            "depth": 20,
+            "execution_events": 31,
+            "first_read": 13,
+            "gates": 21,
+            "scratch": 4,
+            "trials": 64
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 18,
+              "CX": 20
+            },
+            "depth": 29,
+            "execution_events": 49,
+            "first_read": 24,
+            "gates": 38,
+            "scratch": 5,
+            "trials": 64
+          }
+        },
+        "truth": "ebebebbe",
+        "width": 5
+      },
+      "q36": {
+        "bank": "predicate",
+        "compile": {
+          "anf_coefficient_xors": 192,
+          "anf_terms": 2,
+          "best_nodes": 0,
+          "best_order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "first_nodes": 0,
+          "orders": 720,
+          "retained_nodes_over_all_orders": 0,
+          "row_reads": 46080
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CX": 1,
+              "X": 1
+            },
+            "depth": 3,
+            "execution_events": 9,
+            "first_read": 9,
+            "gates": 2,
+            "scratch": 0,
+            "trials": 128
+          },
+          "best_order": {
+            "counts": {
+              "CX": 1,
+              "X": 1
+            },
+            "depth": 3,
+            "execution_events": 9,
+            "first_read": 9,
+            "gates": 2,
+            "scratch": 0,
+            "trials": 128
+          },
+          "ordered": {
+            "counts": {
+              "CX": 1,
+              "X": 1
+            },
+            "depth": 3,
+            "execution_events": 9,
+            "first_read": 9,
+            "gates": 2,
+            "scratch": 0,
+            "trials": 128
+          }
+        },
+        "truth": "ffffffff",
+        "width": 6
+      },
+      "q37": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 192,
+          "anf_terms": 13,
+          "best_nodes": 5,
+          "best_order": [
+            0,
+            5,
+            3,
+            4,
+            1,
+            2
+          ],
+          "first_nodes": 8,
+          "orders": 720,
+          "retained_nodes_over_all_orders": 6960,
+          "row_reads": 46080
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 25,
+              "CX": 2
+            },
+            "depth": 24,
+            "execution_events": 41,
+            "first_read": 25,
+            "gates": 27,
+            "scratch": 7,
+            "trials": 128
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 13,
+              "CX": 14
+            },
+            "depth": 22,
+            "execution_events": 38,
+            "first_read": 18,
+            "gates": 27,
+            "scratch": 4,
+            "trials": 128
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 10,
+              "CX": 17
+            },
+            "depth": 20,
+            "execution_events": 40,
+            "first_read": 16,
+            "gates": 27,
+            "scratch": 6,
+            "trials": 128
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 21,
+              "CX": 18
+            },
+            "depth": 32,
+            "execution_events": 53,
+            "first_read": 24,
+            "gates": 39,
+            "scratch": 7,
+            "trials": 128
+          }
+        },
+        "truth": "ffffffff05ff7288",
+        "width": 6
+      },
+      "q38": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 192,
+          "anf_terms": 22,
+          "best_nodes": 6,
+          "best_order": [
+            1,
+            2,
+            0,
+            5,
+            3,
+            4
+          ],
+          "first_nodes": 9,
+          "orders": 720,
+          "retained_nodes_over_all_orders": 6444,
+          "row_reads": 46080
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 26,
+              "CX": 6
+            },
+            "depth": 30,
+            "execution_events": 44,
+            "first_read": 31,
+            "gates": 32,
+            "scratch": 5,
+            "trials": 128
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 10,
+              "CX": 18
+            },
+            "depth": 26,
+            "execution_events": 40,
+            "first_read": 19,
+            "gates": 28,
+            "scratch": 5,
+            "trials": 128
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 6,
+              "CX": 25
+            },
+            "depth": 26,
+            "execution_events": 44,
+            "first_read": 18,
+            "gates": 31,
+            "scratch": 6,
+            "trials": 128
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 16,
+              "CX": 26
+            },
+            "depth": 30,
+            "execution_events": 57,
+            "first_read": 26,
+            "gates": 42,
+            "scratch": 8,
+            "trials": 128
+          }
+        },
+        "truth": "a0ff5f0041ffbe",
+        "width": 6
+      },
+      "q39": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 192,
+          "anf_terms": 6,
+          "best_nodes": 4,
+          "best_order": [
+            1,
+            0,
+            2,
+            4,
+            3,
+            5
+          ],
+          "first_nodes": 7,
+          "orders": 720,
+          "retained_nodes_over_all_orders": 6696,
+          "row_reads": 46080
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 10
+            },
+            "depth": 11,
+            "execution_events": 19,
+            "first_read": 13,
+            "gates": 10,
+            "scratch": 2,
+            "trials": 128
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 5,
+              "CX": 12
+            },
+            "depth": 18,
+            "execution_events": 27,
+            "first_read": 12,
+            "gates": 17,
+            "scratch": 3,
+            "trials": 128
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 6,
+              "CX": 17
+            },
+            "depth": 18,
+            "execution_events": 36,
+            "first_read": 14,
+            "gates": 23,
+            "scratch": 6,
+            "trials": 128
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 14,
+              "CX": 13
+            },
+            "depth": 24,
+            "execution_events": 40,
+            "first_read": 18,
+            "gates": 27,
+            "scratch": 6,
+            "trials": 128
+          }
+        },
+        "truth": "748b00008b740000",
+        "width": 6
+      },
+      "q40": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 80,
+          "anf_terms": 9,
+          "best_nodes": 4,
+          "best_order": [
+            0,
+            4,
+            3,
+            1,
+            2
+          ],
+          "first_nodes": 4,
+          "orders": 120,
+          "retained_nodes_over_all_orders": 724,
+          "row_reads": 3840
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 12,
+              "CX": 3
+            },
+            "depth": 14,
+            "execution_events": 24,
+            "first_read": 16,
+            "gates": 15,
+            "scratch": 3,
+            "trials": 64
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 5,
+              "CX": 10
+            },
+            "depth": 16,
+            "execution_events": 24,
+            "first_read": 12,
+            "gates": 15,
+            "scratch": 3,
+            "trials": 64
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 6,
+              "CX": 13
+            },
+            "depth": 18,
+            "execution_events": 29,
+            "first_read": 12,
+            "gates": 19,
+            "scratch": 4,
+            "trials": 64
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 9,
+              "CX": 12
+            },
+            "depth": 20,
+            "execution_events": 30,
+            "first_read": 15,
+            "gates": 21,
+            "scratch": 3,
+            "trials": 64
+          }
+        },
+        "truth": "ffff5666",
+        "width": 5
+      },
+      "q41": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 192,
+          "anf_terms": 5,
+          "best_nodes": 6,
+          "best_order": [
+            5,
+            4,
+            1,
+            2,
+            0,
+            3
+          ],
+          "first_nodes": 14,
+          "orders": 720,
+          "retained_nodes_over_all_orders": 7524,
+          "row_reads": 46080
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 13
+            },
+            "depth": 11,
+            "execution_events": 24,
+            "first_read": 16,
+            "gates": 13,
+            "scratch": 4,
+            "trials": 128
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 15,
+              "CX": 12
+            },
+            "depth": 22,
+            "execution_events": 39,
+            "first_read": 17,
+            "gates": 27,
+            "scratch": 5,
+            "trials": 128
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 8,
+              "CX": 13
+            },
+            "depth": 18,
+            "execution_events": 34,
+            "first_read": 13,
+            "gates": 21,
+            "scratch": 6,
+            "trials": 128
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 48,
+              "CX": 25
+            },
+            "depth": 40,
+            "execution_events": 93,
+            "first_read": 41,
+            "gates": 73,
+            "scratch": 13,
+            "trials": 128
+          }
+        },
+        "truth": "a2a8828808a82888",
+        "width": 6
+      },
+      "q42": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 448,
+          "anf_terms": 9,
+          "best_nodes": 6,
+          "best_order": [
+            5,
+            6,
+            4,
+            0,
+            1,
+            2,
+            3
+          ],
+          "first_nodes": 7,
+          "orders": 5040,
+          "retained_nodes_over_all_orders": 53328,
+          "row_reads": 645120
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 31
+            },
+            "depth": 22,
+            "execution_events": 50,
+            "first_read": 23,
+            "gates": 31,
+            "scratch": 11,
+            "trials": 256
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 12,
+              "CX": 7
+            },
+            "depth": 20,
+            "execution_events": 32,
+            "first_read": 14,
+            "gates": 19,
+            "scratch": 5,
+            "trials": 256
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 10,
+              "CX": 13
+            },
+            "depth": 22,
+            "execution_events": 37,
+            "first_read": 14,
+            "gates": 23,
+            "scratch": 6,
+            "trials": 256
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 24,
+              "CX": 11
+            },
+            "depth": 26,
+            "execution_events": 49,
+            "first_read": 22,
+            "gates": 35,
+            "scratch": 6,
+            "trials": 256
+          }
+        },
+        "truth": "8aa8a8a88aa8a8a88aa8a8a8a8a8a8a8",
+        "width": 7
+      },
+      "q43": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 192,
+          "anf_terms": 7,
+          "best_nodes": 6,
+          "best_order": [
+            5,
+            2,
+            0,
+            1,
+            3,
+            4
+          ],
+          "first_nodes": 7,
+          "orders": 720,
+          "retained_nodes_over_all_orders": 5688,
+          "row_reads": 46080
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 18,
+              "CX": 1
+            },
+            "depth": 14,
+            "execution_events": 32,
+            "first_read": 17,
+            "gates": 19,
+            "scratch": 6,
+            "trials": 128
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 10,
+              "CX": 10
+            },
+            "depth": 16,
+            "execution_events": 32,
+            "first_read": 17,
+            "gates": 20,
+            "scratch": 5,
+            "trials": 128
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 8,
+              "CX": 13
+            },
+            "depth": 18,
+            "execution_events": 34,
+            "first_read": 13,
+            "gates": 21,
+            "scratch": 6,
+            "trials": 128
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 18,
+              "CX": 17
+            },
+            "depth": 27,
+            "execution_events": 48,
+            "first_read": 23,
+            "gates": 35,
+            "scratch": 6,
+            "trials": 128
+          }
+        },
+        "truth": "96aa96aaa6aaaaaa",
+        "width": 6
+      },
+      "q44": {
+        "bank": "predicate",
+        "compile": {
+          "anf_coefficient_xors": 448,
+          "anf_terms": 64,
+          "best_nodes": 15,
+          "best_order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "first_nodes": 15,
+          "orders": 5040,
+          "retained_nodes_over_all_orders": 75600,
+          "row_reads": 645120
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 126
+            },
+            "depth": 109,
+            "execution_events": 165,
+            "first_read": 98,
+            "gates": 126,
+            "scratch": 31,
+            "trials": 256
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 44,
+              "CX": 45
+            },
+            "depth": 48,
+            "execution_events": 111,
+            "first_read": 49,
+            "gates": 89,
+            "scratch": 14,
+            "trials": 256
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 44,
+              "CX": 45
+            },
+            "depth": 48,
+            "execution_events": 111,
+            "first_read": 49,
+            "gates": 89,
+            "scratch": 14,
+            "trials": 256
+          }
+        },
+        "truth": "1000101160001011601161668",
+        "width": 7
+      },
+      "q45": {
+        "bank": "predicate",
+        "compile": {
+          "anf_coefficient_xors": 80,
+          "anf_terms": 5,
+          "best_nodes": 4,
+          "best_order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "first_nodes": 4,
+          "orders": 120,
+          "retained_nodes_over_all_orders": 480,
+          "row_reads": 3840
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CX": 5
+            },
+            "depth": 6,
+            "execution_events": 11,
+            "first_read": 11,
+            "gates": 5,
+            "scratch": 0,
+            "trials": 64
+          },
+          "best_order": {
+            "counts": {
+              "CX": 14
+            },
+            "depth": 14,
+            "execution_events": 23,
+            "first_read": 13,
+            "gates": 14,
+            "scratch": 3,
+            "trials": 64
+          },
+          "ordered": {
+            "counts": {
+              "CX": 14
+            },
+            "depth": 14,
+            "execution_events": 23,
+            "first_read": 13,
+            "gates": 14,
+            "scratch": 3,
+            "trials": 64
+          }
+        },
+        "truth": "96696996",
+        "width": 5
+      },
+      "q46": {
+        "bank": "predicate",
+        "compile": {
+          "anf_coefficient_xors": 192,
+          "anf_terms": 63,
+          "best_nodes": 5,
+          "best_order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "first_nodes": 5,
+          "orders": 720,
+          "retained_nodes_over_all_orders": 3600,
+          "row_reads": 46080
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 109,
+              "CX": 6
+            },
+            "depth": 107,
+            "execution_events": 148,
+            "first_read": 92,
+            "gates": 115,
+            "scratch": 26,
+            "trials": 128
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 9,
+              "CX": 18
+            },
+            "depth": 28,
+            "execution_events": 38,
+            "first_read": 18,
+            "gates": 27,
+            "scratch": 4,
+            "trials": 128
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 9,
+              "CX": 18
+            },
+            "depth": 28,
+            "execution_events": 38,
+            "first_read": 18,
+            "gates": 27,
+            "scratch": 4,
+            "trials": 128
+          }
+        },
+        "truth": "fffffffffffffffe",
+        "width": 6
+      },
+      "q47": {
+        "bank": "predicate",
+        "compile": {
+          "anf_coefficient_xors": 448,
+          "anf_terms": 2,
+          "best_nodes": 0,
+          "best_order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "first_nodes": 0,
+          "orders": 5040,
+          "retained_nodes_over_all_orders": 0,
+          "row_reads": 645120
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CX": 1,
+              "X": 1
+            },
+            "depth": 3,
+            "execution_events": 10,
+            "first_read": 10,
+            "gates": 2,
+            "scratch": 0,
+            "trials": 256
+          },
+          "best_order": {
+            "counts": {
+              "CX": 1,
+              "X": 1
+            },
+            "depth": 3,
+            "execution_events": 10,
+            "first_read": 10,
+            "gates": 2,
+            "scratch": 0,
+            "trials": 256
+          },
+          "ordered": {
+            "counts": {
+              "CX": 1,
+              "X": 1
+            },
+            "depth": 3,
+            "execution_events": 10,
+            "first_read": 10,
+            "gates": 2,
+            "scratch": 0,
+            "trials": 256
+          }
+        },
+        "truth": "ffffffffffffffff",
+        "width": 7
+      },
+      "q48": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 192,
+          "anf_terms": 29,
+          "best_nodes": 7,
+          "best_order": [
+            5,
+            1,
+            0,
+            2,
+            3,
+            4
+          ],
+          "first_nodes": 8,
+          "orders": 720,
+          "retained_nodes_over_all_orders": 8004,
+          "row_reads": 46080
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 57,
+              "CX": 2
+            },
+            "depth": 52,
+            "execution_events": 81,
+            "first_read": 47,
+            "gates": 59,
+            "scratch": 15,
+            "trials": 128
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 17,
+              "CX": 16
+            },
+            "depth": 24,
+            "execution_events": 46,
+            "first_read": 21,
+            "gates": 33,
+            "scratch": 6,
+            "trials": 128
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 8,
+              "CX": 21
+            },
+            "depth": 26,
+            "execution_events": 42,
+            "first_read": 17,
+            "gates": 29,
+            "scratch": 6,
+            "trials": 128
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 26,
+              "CX": 24
+            },
+            "depth": 32,
+            "execution_events": 64,
+            "first_read": 30,
+            "gates": 50,
+            "scratch": 7,
+            "trials": 128
+          }
+        },
+        "truth": "bbaabbbbbebebeaa",
+        "width": 6
+      },
+      "q49": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 80,
+          "anf_terms": 5,
+          "best_nodes": 4,
+          "best_order": [
+            1,
+            4,
+            3,
+            0,
+            2
+          ],
+          "first_nodes": 6,
+          "orders": 120,
+          "retained_nodes_over_all_orders": 720,
+          "row_reads": 3840
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 12,
+              "CX": 1
+            },
+            "depth": 10,
+            "execution_events": 23,
+            "first_read": 12,
+            "gates": 13,
+            "scratch": 4,
+            "trials": 64
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 5,
+              "CX": 6
+            },
+            "depth": 12,
+            "execution_events": 20,
+            "first_read": 10,
+            "gates": 11,
+            "scratch": 3,
+            "trials": 64
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 6,
+              "CX": 9
+            },
+            "depth": 16,
+            "execution_events": 25,
+            "first_read": 10,
+            "gates": 15,
+            "scratch": 4,
+            "trials": 64
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 14,
+              "CX": 13
+            },
+            "depth": 18,
+            "execution_events": 38,
+            "first_read": 18,
+            "gates": 27,
+            "scratch": 5,
+            "trials": 64
+          }
+        },
+        "truth": "ff28ff88",
+        "width": 5
+      },
+      "q50": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 80,
+          "anf_terms": 5,
+          "best_nodes": 4,
+          "best_order": [
+            4,
+            0,
+            3,
+            1,
+            2
+          ],
+          "first_nodes": 5,
+          "orders": 120,
+          "retained_nodes_over_all_orders": 720,
+          "row_reads": 3840
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 10,
+              "CX": 1
+            },
+            "depth": 10,
+            "execution_events": 20,
+            "first_read": 11,
+            "gates": 11,
+            "scratch": 3,
+            "trials": 64
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 5,
+              "CX": 6
+            },
+            "depth": 12,
+            "execution_events": 20,
+            "first_read": 10,
+            "gates": 11,
+            "scratch": 3,
+            "trials": 64
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 6,
+              "CX": 9
+            },
+            "depth": 16,
+            "execution_events": 25,
+            "first_read": 10,
+            "gates": 15,
+            "scratch": 4,
+            "trials": 64
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 14,
+              "CX": 13
+            },
+            "depth": 20,
+            "execution_events": 37,
+            "first_read": 18,
+            "gates": 27,
+            "scratch": 4,
+            "trials": 64
+          }
+        },
+        "truth": "beeeaaaa",
+        "width": 5
+      },
+      "q51": {
+        "bank": "predicate",
+        "compile": {
+          "anf_coefficient_xors": 192,
+          "anf_terms": 15,
+          "best_nodes": 11,
+          "best_order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "first_nodes": 11,
+          "orders": 720,
+          "retained_nodes_over_all_orders": 7920,
+          "row_reads": 46080
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 47
+            },
+            "depth": 32,
+            "execution_events": 70,
+            "first_read": 34,
+            "gates": 47,
+            "scratch": 16,
+            "trials": 128
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 32,
+              "CX": 19
+            },
+            "depth": 22,
+            "execution_events": 68,
+            "first_read": 30,
+            "gates": 51,
+            "scratch": 10,
+            "trials": 128
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 32,
+              "CX": 19
+            },
+            "depth": 22,
+            "execution_events": 68,
+            "first_read": 30,
+            "gates": 51,
+            "scratch": 10,
+            "trials": 128
+          }
+        },
+        "truth": "fee8e880e8808000",
+        "width": 6
+      },
+      "q52": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 192,
+          "anf_terms": 13,
+          "best_nodes": 6,
+          "best_order": [
+            5,
+            0,
+            1,
+            3,
+            2,
+            4
+          ],
+          "first_nodes": 13,
+          "orders": 720,
+          "retained_nodes_over_all_orders": 7596,
+          "row_reads": 46080
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 15,
+              "CX": 4
+            },
+            "depth": 17,
+            "execution_events": 29,
+            "first_read": 26,
+            "gates": 19,
+            "scratch": 3,
+            "trials": 128
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 9,
+              "CX": 16
+            },
+            "depth": 22,
+            "execution_events": 37,
+            "first_read": 17,
+            "gates": 25,
+            "scratch": 5,
+            "trials": 128
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 6,
+              "CX": 21
+            },
+            "depth": 22,
+            "execution_events": 40,
+            "first_read": 16,
+            "gates": 27,
+            "scratch": 6,
+            "trials": 128
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 40,
+              "CX": 38
+            },
+            "depth": 48,
+            "execution_events": 97,
+            "first_read": 44,
+            "gates": 78,
+            "scratch": 12,
+            "trials": 128
+          }
+        },
+        "truth": "aaeeebafffbbbefa",
+        "width": 6
+      },
+      "q53": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 192,
+          "anf_terms": 11,
+          "best_nodes": 6,
+          "best_order": [
+            0,
+            4,
+            3,
+            1,
+            2,
+            5
+          ],
+          "first_nodes": 8,
+          "orders": 720,
+          "retained_nodes_over_all_orders": 6876,
+          "row_reads": 46080
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 29
+            },
+            "depth": 25,
+            "execution_events": 45,
+            "first_read": 23,
+            "gates": 29,
+            "scratch": 9,
+            "trials": 128
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 16,
+              "CX": 13
+            },
+            "depth": 24,
+            "execution_events": 41,
+            "first_read": 19,
+            "gates": 29,
+            "scratch": 5,
+            "trials": 128
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 10,
+              "CX": 13
+            },
+            "depth": 18,
+            "execution_events": 36,
+            "first_read": 14,
+            "gates": 23,
+            "scratch": 6,
+            "trials": 128
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 22,
+              "CX": 19
+            },
+            "depth": 30,
+            "execution_events": 55,
+            "first_read": 25,
+            "gates": 41,
+            "scratch": 7,
+            "trials": 128
+          }
+        },
+        "truth": "eefcfeccaa00aa00",
+        "width": 6
+      },
+      "q54": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 80,
+          "anf_terms": 11,
+          "best_nodes": 4,
+          "best_order": [
+            2,
+            3,
+            4,
+            0,
+            1
+          ],
+          "first_nodes": 5,
+          "orders": 120,
+          "retained_nodes_over_all_orders": 808,
+          "row_reads": 3840
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 23,
+              "CX": 2
+            },
+            "depth": 26,
+            "execution_events": 38,
+            "first_read": 21,
+            "gates": 25,
+            "scratch": 7,
+            "trials": 64
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 8,
+              "CX": 11
+            },
+            "depth": 20,
+            "execution_events": 28,
+            "first_read": 14,
+            "gates": 19,
+            "scratch": 3,
+            "trials": 64
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 6,
+              "CX": 13
+            },
+            "depth": 14,
+            "execution_events": 29,
+            "first_read": 12,
+            "gates": 19,
+            "scratch": 4,
+            "trials": 64
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 12,
+              "CX": 10
+            },
+            "depth": 21,
+            "execution_events": 32,
+            "first_read": 16,
+            "gates": 22,
+            "scratch": 4,
+            "trials": 64
+          }
+        },
+        "truth": "a8ffffa8",
+        "width": 5
+      },
+      "q55": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 448,
+          "anf_terms": 12,
+          "best_nodes": 6,
+          "best_order": [
+            6,
+            4,
+            5,
+            3,
+            0,
+            1,
+            2
+          ],
+          "first_nodes": 7,
+          "orders": 5040,
+          "retained_nodes_over_all_orders": 58860,
+          "row_reads": 645120
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 16,
+              "CX": 4
+            },
+            "depth": 17,
+            "execution_events": 32,
+            "first_read": 22,
+            "gates": 20,
+            "scratch": 4,
+            "trials": 256
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 10,
+              "CX": 16
+            },
+            "depth": 26,
+            "execution_events": 39,
+            "first_read": 18,
+            "gates": 26,
+            "scratch": 5,
+            "trials": 256
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 8,
+              "CX": 21
+            },
+            "depth": 18,
+            "execution_events": 43,
+            "first_read": 17,
+            "gates": 29,
+            "scratch": 6,
+            "trials": 256
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 18,
+              "CX": 21
+            },
+            "depth": 34,
+            "execution_events": 53,
+            "first_read": 24,
+            "gates": 39,
+            "scratch": 6,
+            "trials": 256
+          }
+        },
+        "truth": "414141be414141be414141be41be41be",
+        "width": 7
+      },
+      "q56": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 192,
+          "anf_terms": 8,
+          "best_nodes": 8,
+          "best_order": [
+            1,
+            0,
+            5,
+            2,
+            3,
+            4
+          ],
+          "first_nodes": 11,
+          "orders": 720,
+          "retained_nodes_over_all_orders": 8004,
+          "row_reads": 46080
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 20
+            },
+            "depth": 16,
+            "execution_events": 33,
+            "first_read": 18,
+            "gates": 20,
+            "scratch": 6,
+            "trials": 128
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 19,
+              "CX": 14
+            },
+            "depth": 24,
+            "execution_events": 47,
+            "first_read": 20,
+            "gates": 33,
+            "scratch": 7,
+            "trials": 128
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 8,
+              "CX": 13
+            },
+            "depth": 18,
+            "execution_events": 34,
+            "first_read": 13,
+            "gates": 21,
+            "scratch": 6,
+            "trials": 128
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 26,
+              "CX": 17
+            },
+            "depth": 26,
+            "execution_events": 60,
+            "first_read": 26,
+            "gates": 43,
+            "scratch": 10,
+            "trials": 128
+          }
+        },
+        "truth": "75ff0000ea600000",
+        "width": 6
+      },
+      "q57": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 448,
+          "anf_terms": 13,
+          "best_nodes": 6,
+          "best_order": [
+            5,
+            0,
+            1,
+            2,
+            4,
+            3,
+            6
+          ],
+          "first_nodes": 12,
+          "orders": 5040,
+          "retained_nodes_over_all_orders": 61548,
+          "row_reads": 645120
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 33
+            },
+            "depth": 24,
+            "execution_events": 51,
+            "first_read": 31,
+            "gates": 33,
+            "scratch": 10,
+            "trials": 256
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 8,
+              "CX": 13
+            },
+            "depth": 22,
+            "execution_events": 34,
+            "first_read": 15,
+            "gates": 21,
+            "scratch": 5,
+            "trials": 256
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 8,
+              "CX": 17
+            },
+            "depth": 22,
+            "execution_events": 39,
+            "first_read": 15,
+            "gates": 25,
+            "scratch": 6,
+            "trials": 256
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 35,
+              "CX": 30
+            },
+            "depth": 42,
+            "execution_events": 84,
+            "first_read": 36,
+            "gates": 65,
+            "scratch": 11,
+            "trials": 256
+          }
+        },
+        "truth": "ccccefdfffffdcec0000000000000000",
+        "width": 7
+      },
+      "q58": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 192,
+          "anf_terms": 8,
+          "best_nodes": 8,
+          "best_order": [
+            5,
+            4,
+            0,
+            3,
+            1,
+            2
+          ],
+          "first_nodes": 8,
+          "orders": 720,
+          "retained_nodes_over_all_orders": 8004,
+          "row_reads": 46080
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 26
+            },
+            "depth": 17,
+            "execution_events": 42,
+            "first_read": 20,
+            "gates": 26,
+            "scratch": 9,
+            "trials": 128
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 19,
+              "CX": 14
+            },
+            "depth": 24,
+            "execution_events": 47,
+            "first_read": 20,
+            "gates": 33,
+            "scratch": 7,
+            "trials": 128
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 8,
+              "CX": 13
+            },
+            "depth": 16,
+            "execution_events": 34,
+            "first_read": 13,
+            "gates": 21,
+            "scratch": 6,
+            "trials": 128
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 26,
+              "CX": 13
+            },
+            "depth": 24,
+            "execution_events": 53,
+            "first_read": 24,
+            "gates": 39,
+            "scratch": 7,
+            "trials": 128
+          }
+        },
+        "truth": "2828aa28aa888888",
+        "width": 6
+      },
+      "q59": {
+        "bank": "constructed",
+        "compile": {
+          "anf_coefficient_xors": 448,
+          "anf_terms": 12,
+          "best_nodes": 6,
+          "best_order": [
+            2,
+            3,
+            6,
+            5,
+            0,
+            1,
+            4
+          ],
+          "first_nodes": 9,
+          "orders": 5040,
+          "retained_nodes_over_all_orders": 58860,
+          "row_reads": 645120
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 16,
+              "CX": 4
+            },
+            "depth": 17,
+            "execution_events": 32,
+            "first_read": 22,
+            "gates": 20,
+            "scratch": 4,
+            "trials": 256
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 10,
+              "CX": 16
+            },
+            "depth": 26,
+            "execution_events": 39,
+            "first_read": 18,
+            "gates": 26,
+            "scratch": 5,
+            "trials": 256
+          },
+          "dictionary": {
+            "counts": {
+              "CCX": 8,
+              "CX": 21
+            },
+            "depth": 18,
+            "execution_events": 43,
+            "first_read": 17,
+            "gates": 29,
+            "scratch": 6,
+            "trials": 256
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 20,
+              "CX": 31
+            },
+            "depth": 34,
+            "execution_events": 67,
+            "first_read": 30,
+            "gates": 51,
+            "scratch": 8,
+            "trials": 256
+          }
+        },
+        "truth": "303a9560303a9560303a95633339966",
+        "width": 7
+      },
+      "selector_5": {
+        "bank": "fresh",
+        "compile": {
+          "anf_coefficient_xors": 80,
+          "anf_terms": 8,
+          "best_nodes": 3,
+          "best_order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "first_nodes": 3,
+          "orders": 120,
+          "retained_nodes_over_all_orders": 768,
+          "row_reads": 3840
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 9,
+              "CX": 1
+            },
+            "depth": 10,
+            "execution_events": 17,
+            "first_read": 14,
+            "gates": 10,
+            "scratch": 1,
+            "trials": 64
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 8,
+              "CX": 5
+            },
+            "depth": 11,
+            "execution_events": 21,
+            "first_read": 11,
+            "gates": 13,
+            "scratch": 2,
+            "trials": 64
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 8,
+              "CX": 5
+            },
+            "depth": 11,
+            "execution_events": 21,
+            "first_read": 11,
+            "gates": 13,
+            "scratch": 2,
+            "trials": 64
+          }
+        },
+        "truth": "aaccf0",
+        "width": 5
+      },
+      "selector_6": {
+        "bank": "fresh",
+        "compile": {
+          "anf_coefficient_xors": 192,
+          "anf_terms": 9,
+          "best_nodes": 3,
+          "best_order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "first_nodes": 3,
+          "orders": 720,
+          "retained_nodes_over_all_orders": 6864,
+          "row_reads": 46080
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 10,
+              "CX": 1
+            },
+            "depth": 11,
+            "execution_events": 19,
+            "first_read": 16,
+            "gates": 11,
+            "scratch": 1,
+            "trials": 128
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 10,
+              "CX": 5
+            },
+            "depth": 12,
+            "execution_events": 24,
+            "first_read": 12,
+            "gates": 15,
+            "scratch": 2,
+            "trials": 128
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 10,
+              "CX": 5
+            },
+            "depth": 12,
+            "execution_events": 24,
+            "first_read": 12,
+            "gates": 15,
+            "scratch": 2,
+            "trials": 128
+          }
+        },
+        "truth": "aaaaccccf0f0ff00",
+        "width": 6
+      },
+      "selector_7": {
+        "bank": "fresh",
+        "compile": {
+          "anf_coefficient_xors": 448,
+          "anf_terms": 10,
+          "best_nodes": 4,
+          "best_order": [
+            6,
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "first_nodes": 7,
+          "orders": 5040,
+          "retained_nodes_over_all_orders": 61056,
+          "row_reads": 645120
+        },
+        "methods": {
+          "anf": {
+            "counts": {
+              "CCX": 10,
+              "CX": 2
+            },
+            "depth": 12,
+            "execution_events": 21,
+            "first_read": 18,
+            "gates": 12,
+            "scratch": 1,
+            "trials": 256
+          },
+          "best_order": {
+            "counts": {
+              "CCX": 12,
+              "CX": 8
+            },
+            "depth": 14,
+            "execution_events": 31,
+            "first_read": 16,
+            "gates": 20,
+            "scratch": 3,
+            "trials": 256
+          },
+          "ordered": {
+            "counts": {
+              "CCX": 10,
+              "CX": 21
+            },
+            "depth": 22,
+            "execution_events": 45,
+            "first_read": 20,
+            "gates": 31,
+            "scratch": 6,
+            "trials": 256
+          }
+        },
+        "truth": "666666665a5a5a5a55aa55aa5555aaaa",
+        "width": 7
+      }
+    },
+    "new_dictionary_candidates": {
+      "5": 12960,
+      "6": 29393280,
+      "7": 13063680
+    },
+    "orders": 118560,
+    "physical_trials": 37504
+  },
+  "stage": "M16"
+}
