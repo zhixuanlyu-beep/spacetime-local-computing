@@ -1,0 +1,74 @@
+{
+  "stage": "M18",
+  "version": 1,
+  "scope": "Finite extension of the M11 uniform transcription. This is an experiment on instrumented causal cuts, not a theorem about the full paper.",
+  "geometry": {
+    "radii": [
+      20,
+      24
+    ],
+    "base": "M11 Fig. 4 alternating black orientations and particles at -5 and -3. One optional g chain on interval [1,2]. Background is a ring with black indices -r through r, closing edge toward +r. Also reverse only the closing edge as a distant control.",
+    "foreground": [
+      -2,
+      -1,
+      0,
+      1
+    ],
+    "cell_states": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "gray": [
+      [],
+      [
+        0,
+        2,
+        2
+      ]
+    ],
+    "max_gray_edges": 16,
+    "short_background_test": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "controls": {
+    "armed": "At the input cut a right-moving particle at x=0 toggles the two blue d edges (-2 -> 0, 1 -> 0). Toggle again using the first port when connected. Require the b path -2 -> -1 -> 0 <- 1 at either edit, preserve all particle states.",
+    "readout": "Two successive local returns at 0 per packet. Each actual firing at -2 updates clock path A, each at +1 updates B. No update counts are supplied to the rule.",
+    "settings": [
+      [
+        0,
+        true
+      ],
+      [
+        2,
+        true
+      ],
+      [
+        0,
+        false
+      ],
+      [
+        2,
+        false
+      ]
+    ],
+    "input": "M10 eigen clock and unmarked output. First analyzer phase in quarter turns, second fixed to zero.",
+    "inverse": "Each packet retains a separate bounded firing counter per position. Reverse locally eligible events with nonzero debt, undo the output-controlled switch then the original particle-controlled switch. No forward log supplied."
+  },
+  "audits": {
+    "scans": "Full foreground times both gray choices times controls at the first radius. Compare left-first and right-first demand orders on background representatives. Verify reverse, explicit edges and terminal cut equality.",
+    "domain": "Demand minimal prerequisites along b and d, including the long-edge reload. Use the measured event multiset as an offline audit only, then enumerate all orders to the first two central returns for representative active and inactive backgrounds and both gray choices.",
+    "seam": "Compare both radii and both seam directions on representative inputs. Retain failures at short radii, without padding them into the positive counts.",
+    "interference": "Four phases, zero and eigen clocks, equal/unequal, additional two returns with exchanged clocks, marked and unmarked controls. Consult the exact amplitude output, no postselection.",
+    "max_cuts": 100000,
+    "precision": 1e-12
+  },
+  "decision": "Report the matched phase intervention, cut wire and same-input comparisons. Do not assert general closure, a matter-derived geometry law, clock-free preparation, or gravitational dynamics."
+}
