@@ -1,0 +1,5378 @@
+{
+  "format": 1,
+  "protocol": "bb919e2678b943730e2dbe95592187b176cd761c68aaadc5387465101a79e8ec",
+  "raw_sha256": {
+    "M17-deployments.json.gz": "2e8fbafa7b2daf61eba1efb13303acdd3374e2a9799ee91a1ea2478943bda446"
+  },
+  "result": {
+    "compilation": {
+      "bindings": [
+        [
+          5,
+          "a8ffffa8",
+          0,
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        [
+          5,
+          "beeeaaaa",
+          1,
+          [
+            1,
+            2,
+            3,
+            0,
+            4
+          ]
+        ],
+        [
+          6,
+          "20202a822882288",
+          3,
+          [
+            2,
+            4,
+            0,
+            3,
+            1,
+            5
+          ]
+        ],
+        [
+          6,
+          "600000a60aa66a0",
+          4,
+          [
+            0,
+            3,
+            4,
+            5,
+            2,
+            1
+          ]
+        ],
+        [
+          6,
+          "808a2082a808080",
+          6,
+          [
+            1,
+            3,
+            0,
+            2,
+            4,
+            5
+          ]
+        ],
+        [
+          6,
+          "2288882282288228",
+          7,
+          [
+            1,
+            2,
+            4,
+            0,
+            3,
+            5
+          ]
+        ],
+        [
+          6,
+          "2828aa28aa888888",
+          8,
+          [
+            0,
+            3,
+            4,
+            1,
+            2,
+            5
+          ]
+        ],
+        [
+          6,
+          "5565556555565656",
+          2,
+          [
+            5,
+            4,
+            2,
+            1,
+            0,
+            3
+          ]
+        ],
+        [
+          6,
+          "6555655556555556",
+          5,
+          [
+            5,
+            4,
+            1,
+            0,
+            3,
+            2
+          ]
+        ],
+        [
+          6,
+          "a2a2a2082a802a80",
+          9,
+          [
+            4,
+            2,
+            1,
+            0,
+            3,
+            5
+          ]
+        ],
+        [
+          6,
+          "a8a802a80aa0a0a0",
+          9,
+          [
+            2,
+            3,
+            4,
+            0,
+            1,
+            5
+          ]
+        ],
+        [
+          6,
+          "a8a802a822888888",
+          9,
+          [
+            2,
+            4,
+            3,
+            0,
+            1,
+            5
+          ]
+        ],
+        [
+          6,
+          "aa28aa28aa888888",
+          10,
+          [
+            3,
+            0,
+            4,
+            1,
+            2,
+            5
+          ]
+        ],
+        [
+          6,
+          "aa880a2828288888",
+          9,
+          [
+            3,
+            4,
+            2,
+            0,
+            1,
+            5
+          ]
+        ],
+        [
+          6,
+          "aaa022282828a0a0",
+          9,
+          [
+            4,
+            3,
+            2,
+            0,
+            1,
+            5
+          ]
+        ],
+        [
+          6,
+          "aaaa56aa66aaaaaa",
+          11,
+          [
+            2,
+            4,
+            3,
+            0,
+            1,
+            5
+          ]
+        ],
+        [
+          6,
+          "aaaaaeaaeaaaaaaa",
+          12,
+          [
+            0,
+            1,
+            3,
+            2,
+            4,
+            5
+          ]
+        ],
+        [
+          6,
+          "aaaafeaaeeaaaaaa",
+          14,
+          [
+            1,
+            0,
+            3,
+            4,
+            2,
+            5
+          ]
+        ],
+        [
+          6,
+          "aeaeaeaaeaaaeaaa",
+          14,
+          [
+            3,
+            0,
+            1,
+            2,
+            4,
+            5
+          ]
+        ],
+        [
+          6,
+          "aefbaefbeabfbfea",
+          16,
+          [
+            2,
+            3,
+            0,
+            1,
+            4,
+            5
+          ]
+        ],
+        [
+          6,
+          "bbaabbbbbebebeaa",
+          13,
+          [
+            4,
+            0,
+            3,
+            1,
+            2,
+            5
+          ]
+        ],
+        [
+          6,
+          "bbbbbbeebfeabfea",
+          15,
+          [
+            4,
+            0,
+            2,
+            1,
+            3,
+            5
+          ]
+        ],
+        [
+          6,
+          "c8c804c80cc0c0c0",
+          9,
+          [
+            2,
+            3,
+            5,
+            0,
+            1,
+            4
+          ]
+        ],
+        [
+          6,
+          "c8c804c844888888",
+          9,
+          [
+            2,
+            5,
+            3,
+            0,
+            1,
+            4
+          ]
+        ],
+        [
+          6,
+          "cc880c4848488888",
+          9,
+          [
+            3,
+            5,
+            2,
+            0,
+            1,
+            4
+          ]
+        ],
+        [
+          6,
+          "ccc044484848c0c0",
+          9,
+          [
+            5,
+            3,
+            2,
+            0,
+            1,
+            4
+          ]
+        ],
+        [
+          6,
+          "e0e010e030c0c0c0",
+          9,
+          [
+            2,
+            4,
+            5,
+            0,
+            1,
+            3
+          ]
+        ],
+        [
+          6,
+          "e0e010e050a0a0a0",
+          9,
+          [
+            2,
+            5,
+            4,
+            0,
+            1,
+            3
+          ]
+        ],
+        [
+          6,
+          "f0a030606060a0a0",
+          9,
+          [
+            4,
+            5,
+            2,
+            0,
+            1,
+            3
+          ]
+        ],
+        [
+          6,
+          "f0c050606060c0c0",
+          9,
+          [
+            5,
+            4,
+            2,
+            0,
+            1,
+            3
+          ]
+        ],
+        [
+          6,
+          "fefefeaaeeaaeeaa",
+          18,
+          [
+            1,
+            3,
+            2,
+            4,
+            0,
+            5
+          ]
+        ],
+        [
+          6,
+          "ffffaa08aa80aa80",
+          17,
+          [
+            3,
+            4,
+            2,
+            0,
+            1,
+            5
+          ]
+        ],
+        [
+          7,
+          "414141be414141be414141be41be41be",
+          19,
+          [
+            6,
+            3,
+            2,
+            0,
+            1,
+            4,
+            5
+          ]
+        ],
+        [
+          7,
+          "8aa88aa88a8a8aa88a8a8aa88aa88aa8",
+          21,
+          [
+            4,
+            3,
+            2,
+            0,
+            1,
+            5,
+            6
+          ]
+        ],
+        [
+          7,
+          "8aa8a8a88aa8a8a88aa8a8a8a8a8a8a8",
+          22,
+          [
+            2,
+            3,
+            4,
+            0,
+            1,
+            5,
+            6
+          ]
+        ],
+        [
+          7,
+          "966696669666aaaaaaaaaaaaaaaaaaaa",
+          20,
+          [
+            0,
+            1,
+            2,
+            5,
+            6,
+            3,
+            4
+          ]
+        ]
+      ],
+      "classes": [
+        {
+          "class": 0,
+          "orders": 120,
+          "portfolio": "best_order",
+          "term": {
+            "keys": [
+              4,
+              3
+            ],
+            "leaves": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "shape": 0,
+            "width": 5
+          },
+          "trial": {
+            "anf": {
+              "counts": {
+                "CCX": 23,
+                "CX": 2
+              },
+              "depth": 26,
+              "execution_events": 38,
+              "first_read": 21,
+              "gates": 25,
+              "scratch": 7,
+              "trials": 64
+            },
+            "best_order": {
+              "counts": {
+                "CCX": 8,
+                "CX": 11
+              },
+              "depth": 20,
+              "execution_events": 28,
+              "first_read": 14,
+              "gates": 19,
+              "scratch": 3,
+              "trials": 64
+            },
+            "dictionary": {
+              "counts": {
+                "CCX": 6,
+                "CX": 13
+              },
+              "depth": 14,
+              "execution_events": 29,
+              "first_read": 12,
+              "gates": 19,
+              "scratch": 4,
+              "trials": 64
+            }
+          },
+          "truth": "a8ffffa8",
+          "width": 5
+        },
+        {
+          "class": 1,
+          "orders": 120,
+          "portfolio": "anf",
+          "term": {
+            "keys": [
+              5,
+              1
+            ],
+            "leaves": [
+              3,
+              0,
+              1,
+              2,
+              4
+            ],
+            "shape": 1,
+            "width": 5
+          },
+          "trial": {
+            "anf": {
+              "counts": {
+                "CCX": 10,
+                "CX": 1
+              },
+              "depth": 9,
+              "execution_events": 20,
+              "first_read": 11,
+              "gates": 11,
+              "scratch": 3,
+              "trials": 64
+            },
+            "best_order": {
+              "counts": {
+                "CCX": 5,
+                "CX": 6
+              },
+              "depth": 12,
+              "execution_events": 20,
+              "first_read": 10,
+              "gates": 11,
+              "scratch": 3,
+              "trials": 64
+            },
+            "dictionary": {
+              "counts": {
+                "CCX": 6,
+                "CX": 9
+              },
+              "depth": 16,
+              "execution_events": 25,
+              "first_read": 10,
+              "gates": 15,
+              "scratch": 4,
+              "trials": 64
+            }
+          },
+          "truth": "aeeaeaea",
+          "width": 5
+        },
+        {
+          "class": 2,
+          "orders": 720,
+          "portfolio": "best_order",
+          "term": {
+            "keys": [
+              4,
+              3,
+              2
+            ],
+            "leaves": [
+              1,
+              4,
+              5,
+              3,
+              4,
+              2,
+              0
+            ],
+            "shape": 4,
+            "width": 6
+          },
+          "trial": {
+            "anf": {
+              "counts": {
+                "CCX": 26,
+                "CX": 4
+              },
+              "depth": 27,
+              "execution_events": 44,
+              "first_read": 29,
+              "gates": 30,
+              "scratch": 7,
+              "trials": 128
+            },
+            "best_order": {
+              "counts": {
+                "CCX": 12,
+                "CX": 16
+              },
+              "depth": 24,
+              "execution_events": 40,
+              "first_read": 19,
+              "gates": 28,
+              "scratch": 5,
+              "trials": 128
+            },
+            "dictionary": {
+              "counts": {
+                "CCX": 8,
+                "CX": 21
+              },
+              "depth": 26,
+              "execution_events": 42,
+              "first_read": 17,
+              "gates": 29,
+              "scratch": 6,
+              "trials": 128
+            }
+          },
+          "truth": "199fffffe66",
+          "width": 6
+        },
+        {
+          "class": 3,
+          "orders": 720,
+          "portfolio": "anf",
+          "term": {
+            "keys": [
+              1,
+              1,
+              0
+            ],
+            "leaves": [
+              2,
+              3,
+              1,
+              2,
+              4,
+              0,
+              5
+            ],
+            "shape": 8,
+            "width": 6
+          },
+          "trial": {
+            "anf": {
+              "counts": {
+                "CCX": 18
+              },
+              "depth": 13,
+              "execution_events": 31,
+              "first_read": 17,
+              "gates": 18,
+              "scratch": 6,
+              "trials": 128
+            },
+            "best_order": {
+              "counts": {
+                "CCX": 11,
+                "CX": 18
+              },
+              "depth": 22,
+              "execution_events": 41,
+              "first_read": 18,
+              "gates": 29,
+              "scratch": 5,
+              "trials": 128
+            },
+            "dictionary": {
+              "counts": {
+                "CCX": 10,
+                "CX": 13
+              },
+              "depth": 16,
+              "execution_events": 36,
+              "first_read": 14,
+              "gates": 23,
+              "scratch": 6,
+              "trials": 128
+            }
+          },
+          "truth": "aaa22aa2800",
+          "width": 6
+        },
+        {
+          "class": 4,
+          "orders": 720,
+          "portfolio": "anf",
+          "term": {
+            "keys": [
+              3,
+              5,
+              0
+            ],
+            "leaves": [
+              0,
+              4,
+              5,
+              1,
+              2,
+              4,
+              3
+            ],
+            "shape": 3,
+            "width": 6
+          },
+          "trial": {
+            "anf": {
+              "counts": {
+                "CCX": 20
+              },
+              "depth": 16,
+              "execution_events": 32,
+              "first_read": 19,
+              "gates": 20,
+              "scratch": 5,
+              "trials": 128
+            },
+            "best_order": {
+              "counts": {
+                "CCX": 20,
+                "CX": 21
+              },
+              "depth": 26,
+              "execution_events": 55,
+              "first_read": 25,
+              "gates": 41,
+              "scratch": 7,
+              "trials": 128
+            },
+            "dictionary": {
+              "counts": {
+                "CCX": 6,
+                "CX": 17
+              },
+              "depth": 16,
+              "execution_events": 36,
+              "first_read": 14,
+              "gates": 23,
+              "scratch": 6,
+              "trials": 128
+            }
+          },
+          "truth": "18903cf02460",
+          "width": 6
+        },
+        {
+          "class": 5,
+          "orders": 720,
+          "portfolio": "best_order",
+          "term": {
+            "keys": [
+              2,
+              3,
+              2
+            ],
+            "leaves": [
+              1,
+              3,
+              4,
+              2,
+              3,
+              5,
+              0
+            ],
+            "shape": 4,
+            "width": 6
+          },
+          "trial": {
+            "anf": {
+              "counts": {
+                "CCX": 26,
+                "CX": 6
+              },
+              "depth": 27,
+              "execution_events": 44,
+              "first_read": 33,
+              "gates": 32,
+              "scratch": 5,
+              "trials": 128
+            },
+            "best_order": {
+              "counts": {
+                "CCX": 10,
+                "CX": 18
+              },
+              "depth": 26,
+              "execution_events": 40,
+              "first_read": 19,
+              "gates": 28,
+              "scratch": 5,
+              "trials": 128
+            },
+            "dictionary": {
+              "counts": {
+                "CCX": 6,
+                "CX": 25
+              },
+              "depth": 26,
+              "execution_events": 44,
+              "first_read": 18,
+              "gates": 31,
+              "scratch": 6,
+              "trials": 128
+            }
+          },
+          "truth": "8281ffff7d7e",
+          "width": 6
+        },
+        {
+          "class": 6,
+          "orders": 720,
+          "portfolio": "anf",
+          "term": {
+            "keys": [
+              0,
+              0,
+              0
+            ],
+            "leaves": [
+              0,
+              2,
+              3,
+              1,
+              2,
+              4,
+              5
+            ],
+            "shape": 8,
+            "width": 6
+          },
+          "trial": {
+            "anf": {
+              "counts": {
+                "CCX": 12
+              },
+              "depth": 9,
+              "execution_events": 23,
+              "first_read": 14,
+              "gates": 12,
+              "scratch": 4,
+              "trials": 128
+            },
+            "best_order": {
+              "counts": {
+                "CCX": 11,
+                "CX": 12
+              },
+              "depth": 18,
+              "execution_events": 35,
+              "first_read": 15,
+              "gates": 23,
+              "scratch": 5,
+              "trials": 128
+            },
+            "dictionary": {
+              "counts": {
+                "CCX": 6,
+                "CX": 13
+              },
+              "depth": 14,
+              "execution_events": 32,
+              "first_read": 12,
+              "gates": 19,
+              "scratch": 6,
+              "trials": 128
+            }
+          },
+          "truth": "2888a0a0882800",
+          "width": 6
+        },
+        {
+          "class": 7,
+          "orders": 720,
+          "portfolio": "anf",
+          "term": {
+            "keys": [
+              2,
+              5,
+              0
+            ],
+            "leaves": [
+              1,
+              0,
+              3,
+              3,
+              4,
+              2,
+              5
+            ],
+            "shape": 4,
+            "width": 6
+          },
+          "trial": {
+            "anf": {
+              "counts": {
+                "CCX": 10
+              },
+              "depth": 10,
+              "execution_events": 19,
+              "first_read": 13,
+              "gates": 10,
+              "scratch": 2,
+              "trials": 128
+            },
+            "best_order": {
+              "counts": {
+                "CCX": 5,
+                "CX": 12
+              },
+              "depth": 18,
+              "execution_events": 27,
+              "first_read": 12,
+              "gates": 17,
+              "scratch": 3,
+              "trials": 128
+            },
+            "dictionary": {
+              "counts": {
+                "CCX": 6,
+                "CX": 17
+              },
+              "depth": 18,
+              "execution_events": 36,
+              "first_read": 14,
+              "gates": 23,
+              "scratch": 6,
+              "trials": 128
+            }
+          },
+          "truth": "8a2a208a80202a8",
+          "width": 6
+        },
+        {
+          "class": 8,
+          "orders": 720,
+          "portfolio": "dictionary",
+          "term": {
+            "keys": [
+              0,
+              5,
+              4
+            ],
+            "leaves": [
+              0,
+              3,
+              4,
+              0,
+              1,
+              2,
+              5
+            ],
+            "shape": 8,
+            "width": 6
+          },
+          "trial": {
+            "anf": {
+              "counts": {
+                "CCX": 28
+              },
+              "depth": 22,
+              "execution_events": 45,
+              "first_read": 21,
+              "gates": 28,
+              "scratch": 10,
+              "trials": 128
+            },
+            "best_order": {
+              "counts": {
+                "CCX": 19,
+                "CX": 14
+              },
+              "depth": 24,
+              "execution_events": 47,
+              "first_read": 20,
+              "gates": 33,
+              "scratch": 7,
+              "trials": 128
+            },
+            "dictionary": {
+              "counts": {
+                "CCX": 8,
+                "CX": 13
+              },
+              "depth": 16,
+              "execution_events": 34,
+              "first_read": 13,
+              "gates": 21,
+              "scratch": 6,
+              "trials": 128
+            }
+          },
+          "truth": "8aaaa08aa80aa80",
+          "width": 6
+        },
+        {
+          "class": 9,
+          "orders": 720,
+          "portfolio": "anf",
+          "term": {
+            "keys": [
+              0,
+              1,
+              0
+            ],
+            "leaves": [
+              3,
+              4,
+              0,
+              2,
+              3,
+              1,
+              5
+            ],
+            "shape": 8,
+            "width": 6
+          },
+          "trial": {
+            "anf": {
+              "counts": {
+                "CCX": 15
+              },
+              "depth": 11,
+              "execution_events": 27,
+              "first_read": 13,
+              "gates": 15,
+              "scratch": 5,
+              "trials": 128
+            },
+            "best_order": {
+              "counts": {
+                "CCX": 15,
+                "CX": 12
+              },
+              "depth": 22,
+              "execution_events": 39,
+              "first_read": 17,
+              "gates": 27,
+              "scratch": 5,
+              "trials": 128
+            },
+            "dictionary": {
+              "counts": {
+                "CCX": 8,
+                "CX": 13
+              },
+              "depth": 16,
+              "execution_events": 34,
+              "first_read": 13,
+              "gates": 21,
+              "scratch": 6,
+              "trials": 128
+            }
+          },
+          "truth": "82828828aaaaa000",
+          "width": 6
+        },
+        {
+          "class": 10,
+          "orders": 720,
+          "portfolio": "dictionary",
+          "term": {
+            "keys": [
+              4,
+              5,
+              4
+            ],
+            "leaves": [
+              1,
+              3,
+              4,
+              0,
+              1,
+              2,
+              5
+            ],
+            "shape": 8,
+            "width": 6
+          },
+          "trial": {
+            "anf": {
+              "counts": {
+                "CCX": 33
+              },
+              "depth": 25,
+              "execution_events": 52,
+              "first_read": 24,
+              "gates": 33,
+              "scratch": 12,
+              "trials": 128
+            },
+            "best_order": {
+              "counts": {
+                "CCX": 11,
+                "CX": 14
+              },
+              "depth": 20,
+              "execution_events": 37,
+              "first_read": 16,
+              "gates": 25,
+              "scratch": 5,
+              "trials": 128
+            },
+            "dictionary": {
+              "counts": {
+                "CCX": 10,
+                "CX": 13
+              },
+              "depth": 20,
+              "execution_events": 36,
+              "first_read": 14,
+              "gates": 23,
+              "scratch": 6,
+              "trials": 128
+            }
+          },
+          "truth": "88aaaa80aa88aa80",
+          "width": 6
+        },
+        {
+          "class": 11,
+          "orders": 720,
+          "portfolio": "anf",
+          "term": {
+            "keys": [
+              1,
+              0,
+              5
+            ],
+            "leaves": [
+              0,
+              3,
+              4,
+              2,
+              3,
+              1,
+              5
+            ],
+            "shape": 4,
+            "width": 6
+          },
+          "trial": {
+            "anf": {
+              "counts": {
+                "CCX": 16,
+                "CX": 1
+              },
+              "depth": 15,
+              "execution_events": 29,
+              "first_read": 16,
+              "gates": 17,
+              "scratch": 5,
+              "trials": 128
+            },
+            "best_order": {
+              "counts": {
+                "CCX": 10,
+                "CX": 10
+              },
+              "depth": 16,
+              "execution_events": 32,
+              "first_read": 17,
+              "gates": 20,
+              "scratch": 5,
+              "trials": 128
+            },
+            "dictionary": {
+              "counts": {
+                "CCX": 8,
+                "CX": 13
+              },
+              "depth": 18,
+              "execution_events": 34,
+              "first_read": 13,
+              "gates": 21,
+              "scratch": 6,
+              "trials": 128
+            }
+          },
+          "truth": "96969aaaaaaaaaaa",
+          "width": 6
+        },
+        {
+          "class": 12,
+          "orders": 720,
+          "portfolio": "best_order",
+          "term": {
+            "keys": [
+              0,
+              0,
+              1
+            ],
+            "leaves": [
+              3,
+              0,
+              1,
+              0,
+              2,
+              4,
+              5
+            ],
+            "shape": 4,
+            "width": 6
+          },
+          "trial": {
+            "anf": {
+              "counts": {
+                "CCX": 30,
+                "CX": 1
+              },
+              "depth": 23,
+              "execution_events": 49,
+              "first_read": 23,
+              "gates": 31,
+              "scratch": 11,
+              "trials": 128
+            },
+            "best_order": {
+              "counts": {
+                "CCX": 13,
+                "CX": 8
+              },
+              "depth": 18,
+              "execution_events": 33,
+              "first_read": 15,
+              "gates": 21,
+              "scratch": 5,
+              "trials": 128
+            },
+            "dictionary": {
+              "counts": {
+                "CCX": 8,
+                "CX": 13
+              },
+              "depth": 18,
+              "execution_events": 34,
+              "first_read": 13,
+              "gates": 21,
+              "scratch": 6,
+              "trials": 128
+            }
+          },
+          "truth": "aaaaaaeaeaaaaaaa",
+          "width": 6
+        },
+        {
+          "class": 13,
+          "orders": 720,
+          "portfolio": "dictionary",
+          "term": {
+            "keys": [
+              2,
+              3,
+              1
+            ],
+            "leaves": [
+              1,
+              2,
+              0,
+              1,
+              3,
+              4,
+              5
+            ],
+            "shape": 8,
+            "width": 6
+          },
+          "trial": {
+            "anf": {
+              "counts": {
+                "CCX": 55,
+                "CX": 2
+              },
+              "depth": 51,
+              "execution_events": 78,
+              "first_read": 46,
+              "gates": 57,
+              "scratch": 14,
+              "trials": 128
+            },
+            "best_order": {
+              "counts": {
+                "CCX": 17,
+                "CX": 16
+              },
+              "depth": 24,
+              "execution_events": 46,
+              "first_read": 21,
+              "gates": 33,
+              "scratch": 6,
+              "trials": 128
+            },
+            "dictionary": {
+              "counts": {
+                "CCX": 8,
+                "CX": 21
+              },
+              "depth": 26,
+              "execution_events": 42,
+              "first_read": 17,
+              "gates": 29,
+              "scratch": 6,
+              "trials": 128
+            }
+          },
+          "truth": "aaaaaafeefeffeaa",
+          "width": 6
+        },
+        {
+          "class": 14,
+          "orders": 720,
+          "portfolio": "best_order",
+          "term": {
+            "keys": [
+              1,
+              0,
+              1
+            ],
+            "leaves": [
+              4,
+              0,
+              1,
+              1,
+              2,
+              3,
+              5
+            ],
+            "shape": 4,
+            "width": 6
+          },
+          "trial": {
+            "anf": {
+              "counts": {
+                "CCX": 38,
+                "CX": 1
+              },
+              "depth": 33,
+              "execution_events": 59,
+              "first_read": 29,
+              "gates": 39,
+              "scratch": 13,
+              "trials": 128
+            },
+            "best_order": {
+              "counts": {
+                "CCX": 11,
+                "CX": 10
+              },
+              "depth": 18,
+              "execution_events": 33,
+              "first_read": 15,
+              "gates": 21,
+              "scratch": 5,
+              "trials": 128
+            },
+            "dictionary": {
+              "counts": {
+                "CCX": 10,
+                "CX": 13
+              },
+              "depth": 20,
+              "execution_events": 36,
+              "first_read": 14,
+              "gates": 23,
+              "scratch": 6,
+              "trials": 128
+            }
+          },
+          "truth": "aaaaeaeaeeeaaaaa",
+          "width": 6
+        },
+        {
+          "class": 15,
+          "orders": 720,
+          "portfolio": "anf",
+          "term": {
+            "keys": [
+              1,
+              4,
+              3
+            ],
+            "leaves": [
+              1,
+              3,
+              2,
+              1,
+              4,
+              0,
+              5
+            ],
+            "shape": 8,
+            "width": 6
+          },
+          "trial": {
+            "anf": {
+              "counts": {
+                "CCX": 23,
+                "CX": 2
+              },
+              "depth": 19,
+              "execution_events": 38,
+              "first_read": 24,
+              "gates": 25,
+              "scratch": 6,
+              "trials": 128
+            },
+            "best_order": {
+              "counts": {
+                "CCX": 13,
+                "CX": 14
+              },
+              "depth": 22,
+              "execution_events": 38,
+              "first_read": 18,
+              "gates": 27,
+              "scratch": 4,
+              "trials": 128
+            },
+            "dictionary": {
+              "counts": {
+                "CCX": 10,
+                "CX": 17
+              },
+              "depth": 20,
+              "execution_events": 40,
+              "first_read": 16,
+              "gates": 27,
+              "scratch": 6,
+              "trials": 128
+            }
+          },
+          "truth": "aaafbbeefffaffaa",
+          "width": 6
+        },
+        {
+          "class": 16,
+          "orders": 720,
+          "portfolio": "anf",
+          "term": {
+            "keys": [
+              0,
+              2,
+              3
+            ],
+            "leaves": [
+              0,
+              2,
+              3,
+              1,
+              2,
+              4,
+              5
+            ],
+            "shape": 4,
+            "width": 6
+          },
+          "trial": {
+            "anf": {
+              "counts": {
+                "CCX": 15,
+                "CX": 4
+              },
+              "depth": 15,
+              "execution_events": 29,
+              "first_read": 29,
+              "gates": 19,
+              "scratch": 3,
+              "trials": 128
+            },
+            "best_order": {
+              "counts": {
+                "CCX": 9,
+                "CX": 16
+              },
+              "depth": 22,
+              "execution_events": 37,
+              "first_read": 17,
+              "gates": 25,
+              "scratch": 5,
+              "trials": 128
+            },
+            "dictionary": {
+              "counts": {
+                "CCX": 6,
+                "CX": 21
+              },
+              "depth": 24,
+              "execution_events": 40,
+              "first_read": 16,
+              "gates": 27,
+              "scratch": 6,
+              "trials": 128
+            }
+          },
+          "truth": "aaebeeafffbebbfa",
+          "width": 6
+        },
+        {
+          "class": 17,
+          "orders": 720,
+          "portfolio": "dictionary",
+          "term": {
+            "keys": [
+              0,
+              4,
+              1
+            ],
+            "leaves": [
+              3,
+              4,
+              2,
+              0,
+              3,
+              1,
+              5
+            ],
+            "shape": 1,
+            "width": 6
+          },
+          "trial": {
+            "anf": {
+              "counts": {
+                "CCX": 37
+              },
+              "depth": 28,
+              "execution_events": 57,
+              "first_read": 27,
+              "gates": 37,
+              "scratch": 13,
+              "trials": 128
+            },
+            "best_order": {
+              "counts": {
+                "CCX": 18,
+                "CX": 11
+              },
+              "depth": 26,
+              "execution_events": 41,
+              "first_read": 19,
+              "gates": 29,
+              "scratch": 5,
+              "trials": 128
+            },
+            "dictionary": {
+              "counts": {
+                "CCX": 10,
+                "CX": 13
+              },
+              "depth": 18,
+              "execution_events": 36,
+              "first_read": 14,
+              "gates": 23,
+              "scratch": 6,
+              "trials": 128
+            }
+          },
+          "truth": "eacaeac0eae0eac0",
+          "width": 6
+        },
+        {
+          "class": 18,
+          "orders": 720,
+          "portfolio": "best_order",
+          "term": {
+            "keys": [
+              1,
+              1,
+              1
+            ],
+            "leaves": [
+              0,
+              4,
+              2,
+              1,
+              4,
+              3,
+              5
+            ],
+            "shape": 8,
+            "width": 6
+          },
+          "trial": {
+            "anf": {
+              "counts": {
+                "CCX": 54,
+                "CX": 1
+              },
+              "depth": 46,
+              "execution_events": 80,
+              "first_read": 40,
+              "gates": 55,
+              "scratch": 18,
+              "trials": 128
+            },
+            "best_order": {
+              "counts": {
+                "CCX": 15,
+                "CX": 10
+              },
+              "depth": 20,
+              "execution_events": 37,
+              "first_read": 17,
+              "gates": 25,
+              "scratch": 5,
+              "trials": 128
+            },
+            "dictionary": {
+              "counts": {
+                "CCX": 12,
+                "CX": 13
+              },
+              "depth": 20,
+              "execution_events": 38,
+              "first_read": 15,
+              "gates": 25,
+              "scratch": 6,
+              "trials": 128
+            }
+          },
+          "truth": "feeefaeafeaafaaa",
+          "width": 6
+        },
+        {
+          "class": 19,
+          "orders": 5040,
+          "portfolio": "anf",
+          "term": {
+            "keys": [
+              4,
+              3,
+              2
+            ],
+            "leaves": [
+              1,
+              3,
+              4,
+              2,
+              5,
+              6,
+              0
+            ],
+            "shape": 3,
+            "width": 7
+          },
+          "trial": {
+            "anf": {
+              "counts": {
+                "CCX": 14,
+                "CX": 4
+              },
+              "depth": 13,
+              "execution_events": 29,
+              "first_read": 29,
+              "gates": 18,
+              "scratch": 3,
+              "trials": 256
+            },
+            "best_order": {
+              "counts": {
+                "CCX": 8,
+                "CX": 18
+              },
+              "depth": 26,
+              "execution_events": 39,
+              "first_read": 18,
+              "gates": 26,
+              "scratch": 5,
+              "trials": 256
+            },
+            "dictionary": {
+              "counts": {
+                "CCX": 8,
+                "CX": 21
+              },
+              "depth": 18,
+              "execution_events": 43,
+              "first_read": 17,
+              "gates": 29,
+              "scratch": 6,
+              "trials": 256
+            }
+          },
+          "truth": "fffff9999999999966666",
+          "width": 7
+        },
+        {
+          "class": 20,
+          "orders": 5040,
+          "portfolio": "best_order",
+          "term": {
+            "keys": [
+              5,
+              4,
+              5
+            ],
+            "leaves": [
+              0,
+              1,
+              2,
+              5,
+              6,
+              3,
+              4
+            ],
+            "shape": 4,
+            "width": 7
+          },
+          "trial": {
+            "anf": {
+              "counts": {
+                "CCX": 18,
+                "CX": 1
+              },
+              "depth": 14,
+              "execution_events": 33,
+              "first_read": 18,
+              "gates": 19,
+              "scratch": 6,
+              "trials": 256
+            },
+            "best_order": {
+              "counts": {
+                "CCX": 10,
+                "CX": 8
+              },
+              "depth": 18,
+              "execution_events": 31,
+              "first_read": 16,
+              "gates": 18,
+              "scratch": 5,
+              "trials": 256
+            },
+            "dictionary": {
+              "counts": {
+                "CCX": 8,
+                "CX": 13
+              },
+              "depth": 16,
+              "execution_events": 35,
+              "first_read": 13,
+              "gates": 21,
+              "scratch": 6,
+              "trials": 256
+            }
+          },
+          "truth": "877887788778f0f0f0f0f0f0f0f0f0f0",
+          "width": 7
+        },
+        {
+          "class": 21,
+          "orders": 5040,
+          "portfolio": "best_order",
+          "term": {
+            "keys": [
+              0,
+              2,
+              4
+            ],
+            "leaves": [
+              5,
+              1,
+              3,
+              4,
+              2,
+              0,
+              6
+            ],
+            "shape": 5,
+            "width": 7
+          },
+          "trial": {
+            "anf": {
+              "counts": {
+                "CCX": 35
+              },
+              "depth": 32,
+              "execution_events": 54,
+              "first_read": 27,
+              "gates": 35,
+              "scratch": 11,
+              "trials": 256
+            },
+            "best_order": {
+              "counts": {
+                "CCX": 8,
+                "CX": 13
+              },
+              "depth": 22,
+              "execution_events": 34,
+              "first_read": 15,
+              "gates": 21,
+              "scratch": 5,
+              "trials": 256
+            },
+            "dictionary": {
+              "counts": {
+                "CCX": 8,
+                "CX": 17
+              },
+              "depth": 22,
+              "execution_events": 39,
+              "first_read": 15,
+              "gates": 25,
+              "scratch": 6,
+              "trials": 256
+            }
+          },
+          "truth": "88888888a88aaaaaaaaaaaaa8aa88888",
+          "width": 7
+        },
+        {
+          "class": 22,
+          "orders": 5040,
+          "portfolio": "best_order",
+          "term": {
+            "keys": [
+              4,
+              5,
+              4
+            ],
+            "leaves": [
+              5,
+              0,
+              3,
+              4,
+              1,
+              2,
+              6
+            ],
+            "shape": 5,
+            "width": 7
+          },
+          "trial": {
+            "anf": {
+              "counts": {
+                "CCX": 25
+              },
+              "depth": 22,
+              "execution_events": 41,
+              "first_read": 20,
+              "gates": 25,
+              "scratch": 8,
+              "trials": 256
+            },
+            "best_order": {
+              "counts": {
+                "CCX": 10,
+                "CX": 9
+              },
+              "depth": 20,
+              "execution_events": 32,
+              "first_read": 14,
+              "gates": 19,
+              "scratch": 5,
+              "trials": 256
+            },
+            "dictionary": {
+              "counts": {
+                "CCX": 10,
+                "CX": 13
+              },
+              "depth": 22,
+              "execution_events": 37,
+              "first_read": 14,
+              "gates": 23,
+              "scratch": 6,
+              "trials": 256
+            }
+          },
+          "truth": "888aaaa8aaaa8888aaaa8888aaaa8888",
+          "width": 7
+        }
+      ],
+      "description_gates": {
+        "fused": 541,
+        "parts": 54,
+        "portfolio": 461
+      },
+      "dictionary_candidates": {
+        "5": 12960,
+        "6": 29393280,
+        "7": 13063680
+      },
+      "permutations": 42000,
+      "segmented_trials": 3328,
+      "tables": 36
+    },
+    "families": {
+      "mixed": {
+        "classes": 12,
+        "entries": 12
+      },
+      "new": {
+        "classes": 6,
+        "entries": 6
+      },
+      "one": {
+        "classes": 1,
+        "entries": 1
+      },
+      "renamed": {
+        "classes": 1,
+        "entries": 12
+      },
+      "shared": {
+        "classes": 6,
+        "entries": 8
+      }
+    },
+    "series": [
+      {
+        "budget": 31,
+        "family": "one",
+        "jobs": 16,
+        "methods": {
+          "fused": {
+            "calls": 16,
+            "cold_work": 4032,
+            "hits": [
+              15,
+              15,
+              15,
+              15,
+              15
+            ],
+            "mean": 1082.0,
+            "no_build_price": [
+              879,
+              879,
+              879,
+              879,
+              879
+            ],
+            "peak_gates": 21,
+            "static_keep": [
+              9
+            ],
+            "static_work": 1019,
+            "work": [
+              1082,
+              1082,
+              1082,
+              1082,
+              1082
+            ]
+          },
+          "parts": {
+            "calls": 80,
+            "cold_work": 8160,
+            "hits": [
+              78,
+              47,
+              78,
+              78,
+              47
+            ],
+            "mean": 3675.2,
+            "no_build_price": [
+              2460,
+              2303,
+              2460,
+              2460,
+              2303
+            ],
+            "peak_gates": 16,
+            "static_keep": [
+              0,
+              1
+            ],
+            "static_work": 2226,
+            "work": [
+              2622,
+              5255,
+              2622,
+              2622,
+              5255
+            ]
+          },
+          "portfolio": {
+            "calls": 16,
+            "cold_work": 3424,
+            "hits": [
+              15,
+              15,
+              15,
+              15,
+              15
+            ],
+            "mean": 939.0,
+            "no_build_price": [
+              767,
+              767,
+              767,
+              767,
+              767
+            ],
+            "peak_gates": 15,
+            "static_keep": [
+              9
+            ],
+            "static_work": 876,
+            "work": [
+              939,
+              939,
+              939,
+              939,
+              939
+            ]
+          }
+        },
+        "parts_savings": [
+          -1683,
+          -4316,
+          -1683,
+          -1683,
+          -4316
+        ],
+        "strict_parts_win": false,
+        "strict_whole_win": true
+      },
+      {
+        "budget": 62,
+        "family": "one",
+        "jobs": 16,
+        "methods": {
+          "fused": {
+            "calls": 16,
+            "cold_work": 4032,
+            "hits": [
+              15,
+              15,
+              15,
+              15,
+              15
+            ],
+            "mean": 1082.0,
+            "no_build_price": [
+              879,
+              879,
+              879,
+              879,
+              879
+            ],
+            "peak_gates": 21,
+            "static_keep": [
+              9
+            ],
+            "static_work": 1019,
+            "work": [
+              1082,
+              1082,
+              1082,
+              1082,
+              1082
+            ]
+          },
+          "parts": {
+            "calls": 80,
+            "cold_work": 8160,
+            "hits": [
+              78,
+              78,
+              47,
+              47,
+              78
+            ],
+            "mean": 3675.2,
+            "no_build_price": [
+              2460,
+              2460,
+              2303,
+              2303,
+              2460
+            ],
+            "peak_gates": 16,
+            "static_keep": [
+              0,
+              1
+            ],
+            "static_work": 2226,
+            "work": [
+              2622,
+              2622,
+              5255,
+              5255,
+              2622
+            ]
+          },
+          "portfolio": {
+            "calls": 16,
+            "cold_work": 3424,
+            "hits": [
+              15,
+              15,
+              15,
+              15,
+              15
+            ],
+            "mean": 939.0,
+            "no_build_price": [
+              767,
+              767,
+              767,
+              767,
+              767
+            ],
+            "peak_gates": 15,
+            "static_keep": [
+              9
+            ],
+            "static_work": 876,
+            "work": [
+              939,
+              939,
+              939,
+              939,
+              939
+            ]
+          }
+        },
+        "parts_savings": [
+          -1683,
+          -1683,
+          -4316,
+          -4316,
+          -1683
+        ],
+        "strict_parts_win": false,
+        "strict_whole_win": true
+      },
+      {
+        "budget": 124,
+        "family": "one",
+        "jobs": 16,
+        "methods": {
+          "fused": {
+            "calls": 16,
+            "cold_work": 4032,
+            "hits": [
+              15,
+              15,
+              15,
+              15,
+              15
+            ],
+            "mean": 1082.0,
+            "no_build_price": [
+              879,
+              879,
+              879,
+              879,
+              879
+            ],
+            "peak_gates": 21,
+            "static_keep": [
+              9
+            ],
+            "static_work": 1019,
+            "work": [
+              1082,
+              1082,
+              1082,
+              1082,
+              1082
+            ]
+          },
+          "parts": {
+            "calls": 80,
+            "cold_work": 8160,
+            "hits": [
+              78,
+              78,
+              78,
+              78,
+              78
+            ],
+            "mean": 2622.0,
+            "no_build_price": [
+              2460,
+              2460,
+              2460,
+              2460,
+              2460
+            ],
+            "peak_gates": 16,
+            "static_keep": [
+              0,
+              1
+            ],
+            "static_work": 2226,
+            "work": [
+              2622,
+              2622,
+              2622,
+              2622,
+              2622
+            ]
+          },
+          "portfolio": {
+            "calls": 16,
+            "cold_work": 3424,
+            "hits": [
+              15,
+              15,
+              15,
+              15,
+              15
+            ],
+            "mean": 939.0,
+            "no_build_price": [
+              767,
+              767,
+              767,
+              767,
+              767
+            ],
+            "peak_gates": 15,
+            "static_keep": [
+              9
+            ],
+            "static_work": 876,
+            "work": [
+              939,
+              939,
+              939,
+              939,
+              939
+            ]
+          }
+        },
+        "parts_savings": [
+          -1683,
+          -1683,
+          -1683,
+          -1683,
+          -1683
+        ],
+        "strict_parts_win": false,
+        "strict_whole_win": true
+      },
+      {
+        "budget": 31,
+        "family": "one",
+        "jobs": 256,
+        "methods": {
+          "fused": {
+            "calls": 256,
+            "cold_work": 64512,
+            "hits": [
+              252,
+              252,
+              252,
+              252,
+              252
+            ],
+            "mean": 15696.0,
+            "no_build_price": [
+              14072,
+              14072,
+              14072,
+              14072,
+              14072
+            ],
+            "peak_gates": 21,
+            "static_keep": [
+              9
+            ],
+            "static_work": 13259,
+            "work": [
+              15696,
+              15696,
+              15696,
+              15696,
+              15696
+            ]
+          },
+          "parts": {
+            "calls": 1280,
+            "cold_work": 130560,
+            "hits": [
+              1260,
+              655,
+              1260,
+              1260,
+              655
+            ],
+            "mean": 60694.8,
+            "no_build_price": [
+              39336,
+              36843,
+              39336,
+              39336,
+              36843
+            ],
+            "peak_gates": 16,
+            "static_keep": [
+              0,
+              1
+            ],
+            "static_work": 33186,
+            "work": [
+              42504,
+              87981,
+              42504,
+              42504,
+              87981
+            ]
+          },
+          "portfolio": {
+            "calls": 256,
+            "cold_work": 54784,
+            "hits": [
+              252,
+              252,
+              252,
+              252,
+              252
+            ],
+            "mean": 13656.0,
+            "no_build_price": [
+              12280,
+              12280,
+              12280,
+              12280,
+              12280
+            ],
+            "peak_gates": 15,
+            "static_keep": [
+              9
+            ],
+            "static_work": 11436,
+            "work": [
+              13656,
+              13656,
+              13656,
+              13656,
+              13656
+            ]
+          }
+        },
+        "parts_savings": [
+          -28848,
+          -74325,
+          -28848,
+          -28848,
+          -74325
+        ],
+        "strict_parts_win": false,
+        "strict_whole_win": true
+      },
+      {
+        "budget": 62,
+        "family": "one",
+        "jobs": 256,
+        "methods": {
+          "fused": {
+            "calls": 256,
+            "cold_work": 64512,
+            "hits": [
+              252,
+              252,
+              252,
+              252,
+              252
+            ],
+            "mean": 15696.0,
+            "no_build_price": [
+              14072,
+              14072,
+              14072,
+              14072,
+              14072
+            ],
+            "peak_gates": 21,
+            "static_keep": [
+              9
+            ],
+            "static_work": 13259,
+            "work": [
+              15696,
+              15696,
+              15696,
+              15696,
+              15696
+            ]
+          },
+          "parts": {
+            "calls": 1280,
+            "cold_work": 130560,
+            "hits": [
+              1260,
+              1260,
+              655,
+              655,
+              1260
+            ],
+            "mean": 60694.8,
+            "no_build_price": [
+              39336,
+              39336,
+              36843,
+              36843,
+              39336
+            ],
+            "peak_gates": 16,
+            "static_keep": [
+              0,
+              1
+            ],
+            "static_work": 33186,
+            "work": [
+              42504,
+              42504,
+              87981,
+              87981,
+              42504
+            ]
+          },
+          "portfolio": {
+            "calls": 256,
+            "cold_work": 54784,
+            "hits": [
+              252,
+              252,
+              252,
+              252,
+              252
+            ],
+            "mean": 13656.0,
+            "no_build_price": [
+              12280,
+              12280,
+              12280,
+              12280,
+              12280
+            ],
+            "peak_gates": 15,
+            "static_keep": [
+              9
+            ],
+            "static_work": 11436,
+            "work": [
+              13656,
+              13656,
+              13656,
+              13656,
+              13656
+            ]
+          }
+        },
+        "parts_savings": [
+          -28848,
+          -28848,
+          -74325,
+          -74325,
+          -28848
+        ],
+        "strict_parts_win": false,
+        "strict_whole_win": true
+      },
+      {
+        "budget": 124,
+        "family": "one",
+        "jobs": 256,
+        "methods": {
+          "fused": {
+            "calls": 256,
+            "cold_work": 64512,
+            "hits": [
+              252,
+              252,
+              252,
+              252,
+              252
+            ],
+            "mean": 15696.0,
+            "no_build_price": [
+              14072,
+              14072,
+              14072,
+              14072,
+              14072
+            ],
+            "peak_gates": 21,
+            "static_keep": [
+              9
+            ],
+            "static_work": 13259,
+            "work": [
+              15696,
+              15696,
+              15696,
+              15696,
+              15696
+            ]
+          },
+          "parts": {
+            "calls": 1280,
+            "cold_work": 130560,
+            "hits": [
+              1260,
+              1260,
+              1260,
+              1260,
+              1260
+            ],
+            "mean": 42504.0,
+            "no_build_price": [
+              39336,
+              39336,
+              39336,
+              39336,
+              39336
+            ],
+            "peak_gates": 16,
+            "static_keep": [
+              0,
+              1
+            ],
+            "static_work": 33186,
+            "work": [
+              42504,
+              42504,
+              42504,
+              42504,
+              42504
+            ]
+          },
+          "portfolio": {
+            "calls": 256,
+            "cold_work": 54784,
+            "hits": [
+              252,
+              252,
+              252,
+              252,
+              252
+            ],
+            "mean": 13656.0,
+            "no_build_price": [
+              12280,
+              12280,
+              12280,
+              12280,
+              12280
+            ],
+            "peak_gates": 15,
+            "static_keep": [
+              9
+            ],
+            "static_work": 11436,
+            "work": [
+              13656,
+              13656,
+              13656,
+              13656,
+              13656
+            ]
+          }
+        },
+        "parts_savings": [
+          -28848,
+          -28848,
+          -28848,
+          -28848,
+          -28848
+        ],
+        "strict_parts_win": false,
+        "strict_whole_win": true
+      },
+      {
+        "budget": 31,
+        "family": "renamed",
+        "jobs": 16,
+        "methods": {
+          "fused": {
+            "calls": 16,
+            "cold_work": 4032,
+            "hits": [
+              15,
+              15,
+              15,
+              15,
+              15
+            ],
+            "mean": 1082.0,
+            "no_build_price": [
+              879,
+              879,
+              879,
+              879,
+              879
+            ],
+            "peak_gates": 21,
+            "static_keep": [
+              9
+            ],
+            "static_work": 1019,
+            "work": [
+              1082,
+              1082,
+              1082,
+              1082,
+              1082
+            ]
+          },
+          "parts": {
+            "calls": 80,
+            "cold_work": 8160,
+            "hits": [
+              78,
+              47,
+              78,
+              78,
+              47
+            ],
+            "mean": 3675.2,
+            "no_build_price": [
+              2460,
+              2303,
+              2460,
+              2460,
+              2303
+            ],
+            "peak_gates": 16,
+            "static_keep": [
+              0,
+              1
+            ],
+            "static_work": 2226,
+            "work": [
+              2622,
+              5255,
+              2622,
+              2622,
+              5255
+            ]
+          },
+          "portfolio": {
+            "calls": 16,
+            "cold_work": 3424,
+            "hits": [
+              15,
+              15,
+              15,
+              15,
+              15
+            ],
+            "mean": 939.0,
+            "no_build_price": [
+              767,
+              767,
+              767,
+              767,
+              767
+            ],
+            "peak_gates": 15,
+            "static_keep": [
+              9
+            ],
+            "static_work": 876,
+            "work": [
+              939,
+              939,
+              939,
+              939,
+              939
+            ]
+          }
+        },
+        "parts_savings": [
+          -1683,
+          -4316,
+          -1683,
+          -1683,
+          -4316
+        ],
+        "strict_parts_win": false,
+        "strict_whole_win": true
+      },
+      {
+        "budget": 62,
+        "family": "renamed",
+        "jobs": 16,
+        "methods": {
+          "fused": {
+            "calls": 16,
+            "cold_work": 4032,
+            "hits": [
+              15,
+              15,
+              15,
+              15,
+              15
+            ],
+            "mean": 1082.0,
+            "no_build_price": [
+              879,
+              879,
+              879,
+              879,
+              879
+            ],
+            "peak_gates": 21,
+            "static_keep": [
+              9
+            ],
+            "static_work": 1019,
+            "work": [
+              1082,
+              1082,
+              1082,
+              1082,
+              1082
+            ]
+          },
+          "parts": {
+            "calls": 80,
+            "cold_work": 8160,
+            "hits": [
+              78,
+              78,
+              47,
+              47,
+              78
+            ],
+            "mean": 3675.2,
+            "no_build_price": [
+              2460,
+              2460,
+              2303,
+              2303,
+              2460
+            ],
+            "peak_gates": 16,
+            "static_keep": [
+              0,
+              1
+            ],
+            "static_work": 2226,
+            "work": [
+              2622,
+              2622,
+              5255,
+              5255,
+              2622
+            ]
+          },
+          "portfolio": {
+            "calls": 16,
+            "cold_work": 3424,
+            "hits": [
+              15,
+              15,
+              15,
+              15,
+              15
+            ],
+            "mean": 939.0,
+            "no_build_price": [
+              767,
+              767,
+              767,
+              767,
+              767
+            ],
+            "peak_gates": 15,
+            "static_keep": [
+              9
+            ],
+            "static_work": 876,
+            "work": [
+              939,
+              939,
+              939,
+              939,
+              939
+            ]
+          }
+        },
+        "parts_savings": [
+          -1683,
+          -1683,
+          -4316,
+          -4316,
+          -1683
+        ],
+        "strict_parts_win": false,
+        "strict_whole_win": true
+      },
+      {
+        "budget": 124,
+        "family": "renamed",
+        "jobs": 16,
+        "methods": {
+          "fused": {
+            "calls": 16,
+            "cold_work": 4032,
+            "hits": [
+              15,
+              15,
+              15,
+              15,
+              15
+            ],
+            "mean": 1082.0,
+            "no_build_price": [
+              879,
+              879,
+              879,
+              879,
+              879
+            ],
+            "peak_gates": 21,
+            "static_keep": [
+              9
+            ],
+            "static_work": 1019,
+            "work": [
+              1082,
+              1082,
+              1082,
+              1082,
+              1082
+            ]
+          },
+          "parts": {
+            "calls": 80,
+            "cold_work": 8160,
+            "hits": [
+              78,
+              78,
+              78,
+              78,
+              78
+            ],
+            "mean": 2622.0,
+            "no_build_price": [
+              2460,
+              2460,
+              2460,
+              2460,
+              2460
+            ],
+            "peak_gates": 16,
+            "static_keep": [
+              0,
+              1
+            ],
+            "static_work": 2226,
+            "work": [
+              2622,
+              2622,
+              2622,
+              2622,
+              2622
+            ]
+          },
+          "portfolio": {
+            "calls": 16,
+            "cold_work": 3424,
+            "hits": [
+              15,
+              15,
+              15,
+              15,
+              15
+            ],
+            "mean": 939.0,
+            "no_build_price": [
+              767,
+              767,
+              767,
+              767,
+              767
+            ],
+            "peak_gates": 15,
+            "static_keep": [
+              9
+            ],
+            "static_work": 876,
+            "work": [
+              939,
+              939,
+              939,
+              939,
+              939
+            ]
+          }
+        },
+        "parts_savings": [
+          -1683,
+          -1683,
+          -1683,
+          -1683,
+          -1683
+        ],
+        "strict_parts_win": false,
+        "strict_whole_win": true
+      },
+      {
+        "budget": 31,
+        "family": "renamed",
+        "jobs": 256,
+        "methods": {
+          "fused": {
+            "calls": 256,
+            "cold_work": 64512,
+            "hits": [
+              252,
+              252,
+              252,
+              252,
+              252
+            ],
+            "mean": 15696.0,
+            "no_build_price": [
+              14072,
+              14072,
+              14072,
+              14072,
+              14072
+            ],
+            "peak_gates": 21,
+            "static_keep": [
+              9
+            ],
+            "static_work": 13259,
+            "work": [
+              15696,
+              15696,
+              15696,
+              15696,
+              15696
+            ]
+          },
+          "parts": {
+            "calls": 1280,
+            "cold_work": 130560,
+            "hits": [
+              1260,
+              655,
+              1260,
+              1260,
+              655
+            ],
+            "mean": 60694.8,
+            "no_build_price": [
+              39336,
+              36843,
+              39336,
+              39336,
+              36843
+            ],
+            "peak_gates": 16,
+            "static_keep": [
+              0,
+              1
+            ],
+            "static_work": 33186,
+            "work": [
+              42504,
+              87981,
+              42504,
+              42504,
+              87981
+            ]
+          },
+          "portfolio": {
+            "calls": 256,
+            "cold_work": 54784,
+            "hits": [
+              252,
+              252,
+              252,
+              252,
+              252
+            ],
+            "mean": 13656.0,
+            "no_build_price": [
+              12280,
+              12280,
+              12280,
+              12280,
+              12280
+            ],
+            "peak_gates": 15,
+            "static_keep": [
+              9
+            ],
+            "static_work": 11436,
+            "work": [
+              13656,
+              13656,
+              13656,
+              13656,
+              13656
+            ]
+          }
+        },
+        "parts_savings": [
+          -28848,
+          -74325,
+          -28848,
+          -28848,
+          -74325
+        ],
+        "strict_parts_win": false,
+        "strict_whole_win": true
+      },
+      {
+        "budget": 62,
+        "family": "renamed",
+        "jobs": 256,
+        "methods": {
+          "fused": {
+            "calls": 256,
+            "cold_work": 64512,
+            "hits": [
+              252,
+              252,
+              252,
+              252,
+              252
+            ],
+            "mean": 15696.0,
+            "no_build_price": [
+              14072,
+              14072,
+              14072,
+              14072,
+              14072
+            ],
+            "peak_gates": 21,
+            "static_keep": [
+              9
+            ],
+            "static_work": 13259,
+            "work": [
+              15696,
+              15696,
+              15696,
+              15696,
+              15696
+            ]
+          },
+          "parts": {
+            "calls": 1280,
+            "cold_work": 130560,
+            "hits": [
+              1260,
+              1260,
+              655,
+              655,
+              1260
+            ],
+            "mean": 60694.8,
+            "no_build_price": [
+              39336,
+              39336,
+              36843,
+              36843,
+              39336
+            ],
+            "peak_gates": 16,
+            "static_keep": [
+              0,
+              1
+            ],
+            "static_work": 33186,
+            "work": [
+              42504,
+              42504,
+              87981,
+              87981,
+              42504
+            ]
+          },
+          "portfolio": {
+            "calls": 256,
+            "cold_work": 54784,
+            "hits": [
+              252,
+              252,
+              252,
+              252,
+              252
+            ],
+            "mean": 13656.0,
+            "no_build_price": [
+              12280,
+              12280,
+              12280,
+              12280,
+              12280
+            ],
+            "peak_gates": 15,
+            "static_keep": [
+              9
+            ],
+            "static_work": 11436,
+            "work": [
+              13656,
+              13656,
+              13656,
+              13656,
+              13656
+            ]
+          }
+        },
+        "parts_savings": [
+          -28848,
+          -28848,
+          -74325,
+          -74325,
+          -28848
+        ],
+        "strict_parts_win": false,
+        "strict_whole_win": true
+      },
+      {
+        "budget": 124,
+        "family": "renamed",
+        "jobs": 256,
+        "methods": {
+          "fused": {
+            "calls": 256,
+            "cold_work": 64512,
+            "hits": [
+              252,
+              252,
+              252,
+              252,
+              252
+            ],
+            "mean": 15696.0,
+            "no_build_price": [
+              14072,
+              14072,
+              14072,
+              14072,
+              14072
+            ],
+            "peak_gates": 21,
+            "static_keep": [
+              9
+            ],
+            "static_work": 13259,
+            "work": [
+              15696,
+              15696,
+              15696,
+              15696,
+              15696
+            ]
+          },
+          "parts": {
+            "calls": 1280,
+            "cold_work": 130560,
+            "hits": [
+              1260,
+              1260,
+              1260,
+              1260,
+              1260
+            ],
+            "mean": 42504.0,
+            "no_build_price": [
+              39336,
+              39336,
+              39336,
+              39336,
+              39336
+            ],
+            "peak_gates": 16,
+            "static_keep": [
+              0,
+              1
+            ],
+            "static_work": 33186,
+            "work": [
+              42504,
+              42504,
+              42504,
+              42504,
+              42504
+            ]
+          },
+          "portfolio": {
+            "calls": 256,
+            "cold_work": 54784,
+            "hits": [
+              252,
+              252,
+              252,
+              252,
+              252
+            ],
+            "mean": 13656.0,
+            "no_build_price": [
+              12280,
+              12280,
+              12280,
+              12280,
+              12280
+            ],
+            "peak_gates": 15,
+            "static_keep": [
+              9
+            ],
+            "static_work": 11436,
+            "work": [
+              13656,
+              13656,
+              13656,
+              13656,
+              13656
+            ]
+          }
+        },
+        "parts_savings": [
+          -28848,
+          -28848,
+          -28848,
+          -28848,
+          -28848
+        ],
+        "strict_parts_win": false,
+        "strict_whole_win": true
+      },
+      {
+        "budget": 31,
+        "family": "shared",
+        "jobs": 16,
+        "methods": {
+          "fused": {
+            "calls": 16,
+            "cold_work": 4192,
+            "hits": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "mean": 4102.0,
+            "no_build_price": [
+              895,
+              895,
+              895,
+              895,
+              895
+            ],
+            "peak_gates": 44,
+            "static_keep": [
+              14
+            ],
+            "static_work": 3561,
+            "work": [
+              4102,
+              4102,
+              4102,
+              4102,
+              4102
+            ]
+          },
+          "parts": {
+            "calls": 80,
+            "cold_work": 8320,
+            "hits": [
+              78,
+              39,
+              78,
+              78,
+              39
+            ],
+            "mean": 3972.0,
+            "no_build_price": [
+              2464,
+              2319,
+              2464,
+              2464,
+              2319
+            ],
+            "peak_gates": 16,
+            "static_keep": [
+              0,
+              1
+            ],
+            "static_work": 2242,
+            "work": [
+              2626,
+              5991,
+              2626,
+              2626,
+              5991
+            ]
+          },
+          "portfolio": {
+            "calls": 16,
+            "cold_work": 3832,
+            "hits": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "mean": 3785.0,
+            "no_build_price": [
+              823,
+              823,
+              823,
+              823,
+              823
+            ],
+            "peak_gates": 37,
+            "static_keep": [
+              6,
+              9
+            ],
+            "static_work": 3222,
+            "work": [
+              3785,
+              3785,
+              3785,
+              3785,
+              3785
+            ]
+          }
+        },
+        "parts_savings": [
+          1159,
+          -2206,
+          1159,
+          1159,
+          -2206
+        ],
+        "strict_parts_win": false,
+        "strict_whole_win": false
+      },
+      {
+        "budget": 62,
+        "family": "shared",
+        "jobs": 16,
+        "methods": {
+          "fused": {
+            "calls": 16,
+            "cold_work": 4192,
+            "hits": [
+              4,
+              4,
+              4,
+              4,
+              2
+            ],
+            "mean": 3601.6,
+            "no_build_price": [
+              922,
+              922,
+              922,
+              922,
+              924
+            ],
+            "peak_gates": 65,
+            "static_keep": [
+              9,
+              14
+            ],
+            "static_work": 2968,
+            "work": [
+              3520,
+              3520,
+              3520,
+              3520,
+              3928
+            ]
+          },
+          "parts": {
+            "calls": 80,
+            "cold_work": 8320,
+            "hits": [
+              78,
+              78,
+              39,
+              39,
+              78
+            ],
+            "mean": 3972.0,
+            "no_build_price": [
+              2464,
+              2464,
+              2319,
+              2319,
+              2464
+            ],
+            "peak_gates": 16,
+            "static_keep": [
+              0,
+              1
+            ],
+            "static_work": 2242,
+            "work": [
+              2626,
+              2626,
+              5991,
+              5991,
+              2626
+            ]
+          },
+          "portfolio": {
+            "calls": 16,
+            "cold_work": 3832,
+            "hits": [
+              4,
+              4,
+              4,
+              4,
+              2
+            ],
+            "mean": 3357.6,
+            "no_build_price": [
+              850,
+              850,
+              850,
+              850,
+              852
+            ],
+            "peak_gates": 58,
+            "static_keep": [
+              9,
+              14,
+              18
+            ],
+            "static_work": 2520,
+            "work": [
+              3296,
+              3296,
+              3296,
+              3296,
+              3604
+            ]
+          }
+        },
+        "parts_savings": [
+          670,
+          670,
+          -2695,
+          -2695,
+          978
+        ],
+        "strict_parts_win": false,
+        "strict_whole_win": false
+      },
+      {
+        "budget": 124,
+        "family": "shared",
+        "jobs": 16,
+        "methods": {
+          "fused": {
+            "calls": 16,
+            "cold_work": 4192,
+            "hits": [
+              6,
+              8,
+              8,
+              5,
+              8
+            ],
+            "mean": 2907.6,
+            "no_build_price": [
+              970,
+              976,
+              966,
+              939,
+              976
+            ],
+            "peak_gates": 111,
+            "static_keep": [
+              3,
+              9,
+              12,
+              14,
+              18
+            ],
+            "static_work": 2353,
+            "work": [
+              3144,
+              2708,
+              2680,
+              3298,
+              2708
+            ]
+          },
+          "parts": {
+            "calls": 80,
+            "cold_work": 8320,
+            "hits": [
+              78,
+              78,
+              78,
+              78,
+              78
+            ],
+            "mean": 2626.0,
+            "no_build_price": [
+              2464,
+              2464,
+              2464,
+              2464,
+              2464
+            ],
+            "peak_gates": 16,
+            "static_keep": [
+              0,
+              1
+            ],
+            "static_work": 2242,
+            "work": [
+              2626,
+              2626,
+              2626,
+              2626,
+              2626
+            ]
+          },
+          "portfolio": {
+            "calls": 16,
+            "cold_work": 3832,
+            "hits": [
+              6,
+              8,
+              8,
+              5,
+              8
+            ],
+            "mean": 2713.4,
+            "no_build_price": [
+              898,
+              904,
+              894,
+              867,
+              904
+            ],
+            "peak_gates": 94,
+            "static_keep": [
+              3,
+              6,
+              9,
+              12,
+              14,
+              18
+            ],
+            "static_work": 2014,
+            "work": [
+              2932,
+              2522,
+              2520,
+              3071,
+              2522
+            ]
+          }
+        },
+        "parts_savings": [
+          306,
+          -104,
+          -106,
+          445,
+          -104
+        ],
+        "strict_parts_win": false,
+        "strict_whole_win": false
+      },
+      {
+        "budget": 31,
+        "family": "shared",
+        "jobs": 256,
+        "methods": {
+          "fused": {
+            "calls": 256,
+            "cold_work": 67072,
+            "hits": [
+              31,
+              31,
+              31,
+              31,
+              31
+            ],
+            "mean": 62872.0,
+            "no_build_price": [
+              14335,
+              14335,
+              14335,
+              14335,
+              14335
+            ],
+            "peak_gates": 44,
+            "static_keep": [
+              14
+            ],
+            "static_work": 53661,
+            "work": [
+              62872,
+              62872,
+              62872,
+              62872,
+              62872
+            ]
+          },
+          "parts": {
+            "calls": 1280,
+            "cold_work": 133120,
+            "hits": [
+              1260,
+              632,
+              1260,
+              1260,
+              632
+            ],
+            "mean": 61850.8,
+            "no_build_price": [
+              39568,
+              37099,
+              39568,
+              39568,
+              37099
+            ],
+            "peak_gates": 16,
+            "static_keep": [
+              0,
+              1
+            ],
+            "static_work": 33442,
+            "work": [
+              42808,
+              90415,
+              42808,
+              42808,
+              90415
+            ]
+          },
+          "portfolio": {
+            "calls": 256,
+            "cold_work": 61312,
+            "hits": [
+              31,
+              31,
+              31,
+              31,
+              31
+            ],
+            "mean": 58445.0,
+            "no_build_price": [
+              13183,
+              13183,
+              13183,
+              13183,
+              13183
+            ],
+            "peak_gates": 37,
+            "static_keep": [
+              6,
+              9
+            ],
+            "static_work": 46842,
+            "work": [
+              58445,
+              58445,
+              58445,
+              58445,
+              58445
+            ]
+          }
+        },
+        "parts_savings": [
+          15637,
+          -31970,
+          15637,
+          15637,
+          -31970
+        ],
+        "strict_parts_win": false,
+        "strict_whole_win": false
+      },
+      {
+        "budget": 62,
+        "family": "shared",
+        "jobs": 256,
+        "methods": {
+          "fused": {
+            "calls": 256,
+            "cold_work": 67072,
+            "hits": [
+              94,
+              94,
+              94,
+              94,
+              62
+            ],
+            "mean": 52049.0,
+            "no_build_price": [
+              14838,
+              14840,
+              14840,
+              14835,
+              14844
+            ],
+            "peak_gates": 67,
+            "static_keep": [
+              9,
+              14
+            ],
+            "static_work": 41128,
+            "work": [
+              50789,
+              50791,
+              50791,
+              50786,
+              57088
+            ]
+          },
+          "parts": {
+            "calls": 1280,
+            "cold_work": 133120,
+            "hits": [
+              1260,
+              1260,
+              632,
+              632,
+              1260
+            ],
+            "mean": 61850.8,
+            "no_build_price": [
+              39568,
+              39568,
+              37099,
+              37099,
+              39568
+            ],
+            "peak_gates": 16,
+            "static_keep": [
+              0,
+              1
+            ],
+            "static_work": 33442,
+            "work": [
+              42808,
+              42808,
+              90415,
+              90415,
+              42808
+            ]
+          },
+          "portfolio": {
+            "calls": 256,
+            "cold_work": 61312,
+            "hits": [
+              94,
+              94,
+              94,
+              94,
+              62
+            ],
+            "mean": 49116.2,
+            "no_build_price": [
+              13686,
+              13688,
+              13688,
+              13683,
+              13692
+            ],
+            "peak_gates": 58,
+            "static_keep": [
+              9,
+              14,
+              18
+            ],
+            "static_work": 31020,
+            "work": [
+              48284,
+              48286,
+              48286,
+              48281,
+              52444
+            ]
+          }
+        },
+        "parts_savings": [
+          5476,
+          5478,
+          -42129,
+          -42134,
+          9636
+        ],
+        "strict_parts_win": false,
+        "strict_whole_win": false
+      },
+      {
+        "budget": 124,
+        "family": "shared",
+        "jobs": 256,
+        "methods": {
+          "fused": {
+            "calls": 256,
+            "cold_work": 67072,
+            "hits": [
+              156,
+              188,
+              188,
+              125,
+              188
+            ],
+            "mean": 35472.0,
+            "no_build_price": [
+              15843,
+              15847,
+              15835,
+              15332,
+              15844
+            ],
+            "peak_gates": 111,
+            "static_keep": [
+              3,
+              9,
+              12,
+              14,
+              18
+            ],
+            "static_work": 21343,
+            "work": [
+              38650,
+              31803,
+              31233,
+              43874,
+              31800
+            ]
+          },
+          "parts": {
+            "calls": 1280,
+            "cold_work": 133120,
+            "hits": [
+              1260,
+              1260,
+              1260,
+              1260,
+              1260
+            ],
+            "mean": 42808.0,
+            "no_build_price": [
+              39568,
+              39568,
+              39568,
+              39568,
+              39568
+            ],
+            "peak_gates": 16,
+            "static_keep": [
+              0,
+              1
+            ],
+            "static_work": 33442,
+            "work": [
+              42808,
+              42808,
+              42808,
+              42808,
+              42808
+            ]
+          },
+          "portfolio": {
+            "calls": 256,
+            "cold_work": 61312,
+            "hits": [
+              156,
+              188,
+              188,
+              125,
+              188
+            ],
+            "mean": 33611.8,
+            "no_build_price": [
+              14691,
+              14695,
+              14683,
+              14180,
+              14692
+            ],
+            "peak_gates": 94,
+            "static_keep": [
+              3,
+              6,
+              9,
+              12,
+              14,
+              18
+            ],
+            "static_work": 14614,
+            "work": [
+              36517,
+              30011,
+              30247,
+              41276,
+              30008
+            ]
+          }
+        },
+        "parts_savings": [
+          -6291,
+          -12797,
+          -12561,
+          -1532,
+          -12800
+        ],
+        "strict_parts_win": false,
+        "strict_whole_win": true
+      },
+      {
+        "budget": 31,
+        "family": "mixed",
+        "jobs": 16,
+        "methods": {
+          "fused": {
+            "calls": 16,
+            "cold_work": 4530,
+            "hits": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "mean": 4391.0,
+            "no_build_price": [
+              948,
+              948,
+              948,
+              948,
+              948
+            ],
+            "peak_gates": 56,
+            "static_keep": [
+              15
+            ],
+            "static_work": 4313,
+            "work": [
+              4391,
+              4391,
+              4391,
+              4391,
+              4391
+            ]
+          },
+          "parts": {
+            "calls": 80,
+            "cold_work": 8840,
+            "hits": [
+              27,
+              32,
+              32,
+              31,
+              31
+            ],
+            "mean": 6965.2,
+            "no_build_price": [
+              2538,
+              2548,
+              2548,
+              2546,
+              2546
+            ],
+            "peak_gates": 29,
+            "static_keep": [
+              0,
+              2,
+              4
+            ],
+            "static_work": 5176,
+            "work": [
+              7342,
+              6752,
+              6752,
+              6990,
+              6990
+            ]
+          },
+          "portfolio": {
+            "calls": 16,
+            "cold_work": 4040,
+            "hits": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "mean": 3932.0,
+            "no_build_price": [
+              859,
+              859,
+              859,
+              859,
+              859
+            ],
+            "peak_gates": 50,
+            "static_keep": [
+              7,
+              21
+            ],
+            "static_work": 3767,
+            "work": [
+              3932,
+              3932,
+              3932,
+              3932,
+              3932
+            ]
+          }
+        },
+        "parts_savings": [
+          -3410,
+          -2820,
+          -2820,
+          -3058,
+          -3058
+        ],
+        "strict_parts_win": false,
+        "strict_whole_win": true
+      },
+      {
+        "budget": 62,
+        "family": "mixed",
+        "jobs": 16,
+        "methods": {
+          "fused": {
+            "calls": 16,
+            "cold_work": 4530,
+            "hits": [
+              1,
+              2,
+              2,
+              1,
+              2
+            ],
+            "mean": 4295.8,
+            "no_build_price": [
+              971,
+              977,
+              977,
+              971,
+              977
+            ],
+            "peak_gates": 83,
+            "static_keep": [
+              15,
+              21
+            ],
+            "static_work": 4095,
+            "work": [
+              4414,
+              4217,
+              4217,
+              4414,
+              4217
+            ]
+          },
+          "parts": {
+            "calls": 80,
+            "cold_work": 8840,
+            "hits": [
+              64,
+              64,
+              64,
+              64,
+              64
+            ],
+            "mean": 4325.0,
+            "no_build_price": [
+              2985,
+              2965,
+              2965,
+              2965,
+              2985
+            ],
+            "peak_gates": 54,
+            "static_keep": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "static_work": 2996,
+            "work": [
+              4229,
+              4389,
+              4389,
+              4389,
+              4229
+            ]
+          },
+          "portfolio": {
+            "calls": 16,
+            "cold_work": 4040,
+            "hits": [
+              1,
+              2,
+              2,
+              1,
+              2
+            ],
+            "mean": 3855.4,
+            "no_build_price": [
+              882,
+              888,
+              888,
+              882,
+              888
+            ],
+            "peak_gates": 69,
+            "static_keep": [
+              9,
+              15,
+              21
+            ],
+            "static_work": 3468,
+            "work": [
+              3955,
+              3789,
+              3789,
+              3955,
+              3789
+            ]
+          }
+        },
+        "parts_savings": [
+          -274,
+          -600,
+          -600,
+          -434,
+          -440
+        ],
+        "strict_parts_win": false,
+        "strict_whole_win": true
+      },
+      {
+        "budget": 124,
+        "family": "mixed",
+        "jobs": 16,
+        "methods": {
+          "fused": {
+            "calls": 16,
+            "cold_work": 4530,
+            "hits": [
+              2,
+              2,
+              3,
+              2,
+              3
+            ],
+            "mean": 4141.0,
+            "no_build_price": [
+              1015,
+              1015,
+              1025,
+              1015,
+              1025
+            ],
+            "peak_gates": 133,
+            "static_keep": [
+              7,
+              9,
+              15,
+              21
+            ],
+            "static_work": 3711,
+            "work": [
+              4209,
+              4255,
+              4016,
+              4209,
+              4016
+            ]
+          },
+          "parts": {
+            "calls": 80,
+            "cold_work": 8840,
+            "hits": [
+              74,
+              74,
+              74,
+              74,
+              74
+            ],
+            "mean": 3636.0,
+            "no_build_price": [
+              3112,
+              3112,
+              3112,
+              3112,
+              3112
+            ],
+            "peak_gates": 54,
+            "static_keep": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "static_work": 2996,
+            "work": [
+              3636,
+              3636,
+              3636,
+              3636,
+              3636
+            ]
+          },
+          "portfolio": {
+            "calls": 16,
+            "cold_work": 4040,
+            "hits": [
+              2,
+              2,
+              3,
+              2,
+              3
+            ],
+            "mean": 3691.0,
+            "no_build_price": [
+              926,
+              926,
+              936,
+              926,
+              936
+            ],
+            "peak_gates": 118,
+            "static_keep": [
+              7,
+              9,
+              15,
+              21
+            ],
+            "static_work": 3366,
+            "work": [
+              3738,
+              3827,
+              3576,
+              3738,
+              3576
+            ]
+          }
+        },
+        "parts_savings": [
+          102,
+          191,
+          -60,
+          102,
+          -60
+        ],
+        "strict_parts_win": false,
+        "strict_whole_win": false
+      },
+      {
+        "budget": 31,
+        "family": "mixed",
+        "jobs": 256,
+        "methods": {
+          "fused": {
+            "calls": 256,
+            "cold_work": 72930,
+            "hits": [
+              21,
+              21,
+              21,
+              21,
+              21
+            ],
+            "mean": 69551.0,
+            "no_build_price": [
+              15228,
+              15228,
+              15228,
+              15228,
+              15228
+            ],
+            "peak_gates": 56,
+            "static_keep": [
+              5
+            ],
+            "static_work": 68062,
+            "work": [
+              69551,
+              69551,
+              69551,
+              69551,
+              69551
+            ]
+          },
+          "parts": {
+            "calls": 1280,
+            "cold_work": 142040,
+            "hits": [
+              405,
+              423,
+              475,
+              490,
+              441
+            ],
+            "mean": 114122.0,
+            "no_build_price": [
+              40878,
+              40884,
+              40880,
+              40876,
+              40894
+            ],
+            "peak_gates": 31,
+            "static_keep": [
+              0,
+              2,
+              4
+            ],
+            "static_work": 80296,
+            "work": [
+              117898,
+              114774,
+              110492,
+              111196,
+              116250
+            ]
+          },
+          "portfolio": {
+            "calls": 256,
+            "cold_work": 66160,
+            "hits": [
+              21,
+              21,
+              21,
+              21,
+              21
+            ],
+            "mean": 63432.0,
+            "no_build_price": [
+              13979,
+              13979,
+              13979,
+              13979,
+              13979
+            ],
+            "peak_gates": 50,
+            "static_keep": [
+              7,
+              21
+            ],
+            "static_work": 60187,
+            "work": [
+              63432,
+              63432,
+              63432,
+              63432,
+              63432
+            ]
+          }
+        },
+        "parts_savings": [
+          -54466,
+          -51342,
+          -47060,
+          -47764,
+          -52818
+        ],
+        "strict_parts_win": false,
+        "strict_whole_win": true
+      },
+      {
+        "budget": 62,
+        "family": "mixed",
+        "jobs": 256,
+        "methods": {
+          "fused": {
+            "calls": 256,
+            "cold_work": 72930,
+            "hits": [
+              41,
+              42,
+              42,
+              41,
+              42
+            ],
+            "mean": 65571.8,
+            "no_build_price": [
+              15731,
+              15737,
+              15737,
+              15731,
+              15737
+            ],
+            "peak_gates": 83,
+            "static_keep": [
+              5,
+              15
+            ],
+            "static_work": 63089,
+            "work": [
+              65234,
+              65797,
+              65797,
+              65234,
+              65797
+            ]
+          },
+          "parts": {
+            "calls": 1280,
+            "cold_work": 142040,
+            "hits": [
+              1070,
+              1110,
+              1059,
+              1059,
+              1055
+            ],
+            "mean": 66454.6,
+            "no_build_price": [
+              48398,
+              48354,
+              48362,
+              48362,
+              48409
+            ],
+            "peak_gates": 54,
+            "static_keep": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "static_work": 40156,
+            "work": [
+              65178,
+              64882,
+              67140,
+              67140,
+              67933
+            ]
+          },
+          "portfolio": {
+            "calls": 256,
+            "cold_work": 66160,
+            "hits": [
+              41,
+              42,
+              42,
+              41,
+              42
+            ],
+            "mean": 60219.4,
+            "no_build_price": [
+              14482,
+              14488,
+              14488,
+              14482,
+              14488
+            ],
+            "peak_gates": 69,
+            "static_keep": [
+              7,
+              9,
+              11,
+              16
+            ],
+            "static_work": 53710,
+            "work": [
+              60055,
+              60329,
+              60329,
+              60055,
+              60329
+            ]
+          }
+        },
+        "parts_savings": [
+          -5123,
+          -4553,
+          -6811,
+          -7085,
+          -7604
+        ],
+        "strict_parts_win": false,
+        "strict_whole_win": true
+      },
+      {
+        "budget": 124,
+        "family": "mixed",
+        "jobs": 256,
+        "methods": {
+          "fused": {
+            "calls": 256,
+            "cold_work": 72930,
+            "hits": [
+              82,
+              82,
+              83,
+              82,
+              83
+            ],
+            "mean": 56513.0,
+            "no_build_price": [
+              16735,
+              16735,
+              16745,
+              16735,
+              16745
+            ],
+            "peak_gates": 133,
+            "static_keep": [
+              9,
+              15,
+              16,
+              21,
+              22
+            ],
+            "static_work": 50760,
+            "work": [
+              56589,
+              56995,
+              56196,
+              56589,
+              56196
+            ]
+          },
+          "parts": {
+            "calls": 1280,
+            "cold_work": 142040,
+            "hits": [
+              1258,
+              1258,
+              1258,
+              1258,
+              1258
+            ],
+            "mean": 54281.0,
+            "no_build_price": [
+              50893,
+              50893,
+              50893,
+              50893,
+              50893
+            ],
+            "peak_gates": 54,
+            "static_keep": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "static_work": 40156,
+            "work": [
+              54281,
+              54281,
+              54281,
+              54281,
+              54281
+            ]
+          },
+          "portfolio": {
+            "calls": 256,
+            "cold_work": 66160,
+            "hits": [
+              82,
+              82,
+              83,
+              82,
+              83
+            ],
+            "mean": 51151.0,
+            "no_build_price": [
+              15486,
+              15486,
+              15496,
+              15486,
+              15496
+            ],
+            "peak_gates": 118,
+            "static_keep": [
+              7,
+              9,
+              10,
+              11,
+              16,
+              21,
+              22
+            ],
+            "static_work": 41935,
+            "work": [
+              51158,
+              51847,
+              50796,
+              51158,
+              50796
+            ]
+          }
+        },
+        "parts_savings": [
+          -3123,
+          -2434,
+          -3485,
+          -3123,
+          -3485
+        ],
+        "strict_parts_win": false,
+        "strict_whole_win": true
+      },
+      {
+        "budget": 31,
+        "family": "new",
+        "jobs": 16,
+        "methods": {
+          "fused": {
+            "calls": 16,
+            "cold_work": 4020,
+            "hits": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "mean": 3673.0,
+            "no_build_price": [
+              875,
+              875,
+              875,
+              875,
+              875
+            ],
+            "peak_gates": 52,
+            "static_keep": [
+              17
+            ],
+            "static_work": 3610,
+            "work": [
+              3673,
+              3673,
+              3673,
+              3673,
+              3673
+            ]
+          },
+          "parts": {
+            "calls": 70,
+            "cold_work": 7548,
+            "hits": [
+              13,
+              27,
+              27,
+              27,
+              27
+            ],
+            "mean": 6069.6,
+            "no_build_price": [
+              2202,
+              2204,
+              2204,
+              2204,
+              2204
+            ],
+            "peak_gates": 27,
+            "static_keep": [
+              3,
+              4,
+              5
+            ],
+            "static_work": 3578,
+            "work": [
+              7076,
+              5818,
+              5818,
+              5818,
+              5818
+            ]
+          },
+          "portfolio": {
+            "calls": 16,
+            "cold_work": 3688,
+            "hits": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "mean": 3341.0,
+            "no_build_price": [
+              806,
+              806,
+              806,
+              806,
+              806
+            ],
+            "peak_gates": 43,
+            "static_keep": [
+              1,
+              4
+            ],
+            "static_work": 3052,
+            "work": [
+              3341,
+              3341,
+              3341,
+              3341,
+              3341
+            ]
+          }
+        },
+        "parts_savings": [
+          -3735,
+          -2477,
+          -2477,
+          -2477,
+          -2477
+        ],
+        "strict_parts_win": false,
+        "strict_whole_win": true
+      },
+      {
+        "budget": 62,
+        "family": "new",
+        "jobs": 16,
+        "methods": {
+          "fused": {
+            "calls": 16,
+            "cold_work": 4020,
+            "hits": [
+              4,
+              4,
+              4,
+              4,
+              3
+            ],
+            "mean": 3327.2,
+            "no_build_price": [
+              904,
+              902,
+              904,
+              904,
+              898
+            ],
+            "peak_gates": 75,
+            "static_keep": [
+              1,
+              4,
+              17
+            ],
+            "static_work": 2920,
+            "work": [
+              3276,
+              3288,
+              3276,
+              3276,
+              3520
+            ]
+          },
+          "parts": {
+            "calls": 70,
+            "cold_work": 7548,
+            "hits": [
+              44,
+              63,
+              59,
+              59,
+              63
+            ],
+            "mean": 3603.4,
+            "no_build_price": [
+              2561,
+              2595,
+              2553,
+              2553,
+              2595
+            ],
+            "peak_gates": 54,
+            "static_keep": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "static_work": 2662,
+            "work": [
+              4525,
+              3219,
+              3527,
+              3527,
+              3219
+            ]
+          },
+          "portfolio": {
+            "calls": 16,
+            "cold_work": 3688,
+            "hits": [
+              4,
+              4,
+              4,
+              4,
+              3
+            ],
+            "mean": 2998.2,
+            "no_build_price": [
+              835,
+              833,
+              835,
+              835,
+              829
+            ],
+            "peak_gates": 62,
+            "static_keep": [
+              4,
+              17,
+              20
+            ],
+            "static_work": 2504,
+            "work": [
+              2936,
+              2996,
+              2936,
+              2936,
+              3187
+            ]
+          }
+        },
+        "parts_savings": [
+          -1589,
+          -223,
+          -591,
+          -591,
+          -32
+        ],
+        "strict_parts_win": false,
+        "strict_whole_win": true
+      },
+      {
+        "budget": 124,
+        "family": "new",
+        "jobs": 16,
+        "methods": {
+          "fused": {
+            "calls": 16,
+            "cold_work": 4020,
+            "hits": [
+              5,
+              8,
+              6,
+              5,
+              5
+            ],
+            "mean": 2956.6,
+            "no_build_price": [
+              925,
+              956,
+              948,
+              927,
+              927
+            ],
+            "peak_gates": 115,
+            "static_keep": [
+              1,
+              4,
+              17,
+              19,
+              20
+            ],
+            "static_work": 2278,
+            "work": [
+              3035,
+              2620,
+              2882,
+              3123,
+              3123
+            ]
+          },
+          "parts": {
+            "calls": 70,
+            "cold_work": 7548,
+            "hits": [
+              64,
+              64,
+              64,
+              64,
+              64
+            ],
+            "mean": 3212.0,
+            "no_build_price": [
+              2688,
+              2688,
+              2688,
+              2688,
+              2688
+            ],
+            "peak_gates": 54,
+            "static_keep": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "static_work": 2662,
+            "work": [
+              3212,
+              3212,
+              3212,
+              3212,
+              3212
+            ]
+          },
+          "portfolio": {
+            "calls": 16,
+            "cold_work": 3688,
+            "hits": [
+              5,
+              8,
+              6,
+              5,
+              5
+            ],
+            "mean": 2662.8,
+            "no_build_price": [
+              856,
+              887,
+              879,
+              858,
+              858
+            ],
+            "peak_gates": 98,
+            "static_keep": [
+              0,
+              1,
+              4,
+              17,
+              19,
+              20
+            ],
+            "static_work": 1937,
+            "work": [
+              2769,
+              2366,
+              2615,
+              2782,
+              2782
+            ]
+          }
+        },
+        "parts_savings": [
+          -443,
+          -846,
+          -597,
+          -430,
+          -430
+        ],
+        "strict_parts_win": false,
+        "strict_whole_win": true
+      },
+      {
+        "budget": 31,
+        "family": "new",
+        "jobs": 256,
+        "methods": {
+          "fused": {
+            "calls": 256,
+            "cold_work": 64820,
+            "hits": [
+              42,
+              42,
+              42,
+              42,
+              42
+            ],
+            "mean": 57073.0,
+            "no_build_price": [
+              14075,
+              14075,
+              14075,
+              14075,
+              14075
+            ],
+            "peak_gates": 52,
+            "static_keep": [
+              19
+            ],
+            "static_work": 54590,
+            "work": [
+              57073,
+              57073,
+              57073,
+              57073,
+              57073
+            ]
+          },
+          "parts": {
+            "calls": 1110,
+            "cold_work": 120988,
+            "hits": [
+              302,
+              440,
+              461,
+              466,
+              440
+            ],
+            "mean": 94352.4,
+            "no_build_price": [
+              35152,
+              35140,
+              35134,
+              35132,
+              35140
+            ],
+            "peak_gates": 29,
+            "static_keep": [
+              3,
+              4,
+              5
+            ],
+            "static_work": 52218,
+            "work": [
+              105912,
+              91896,
+              91196,
+              90862,
+              91896
+            ]
+          },
+          "portfolio": {
+            "calls": 256,
+            "cold_work": 58888,
+            "hits": [
+              42,
+              42,
+              42,
+              42,
+              42
+            ],
+            "mean": 51141.0,
+            "no_build_price": [
+              12886,
+              12886,
+              12886,
+              12886,
+              12886
+            ],
+            "peak_gates": 43,
+            "static_keep": [
+              1,
+              4
+            ],
+            "static_work": 45292,
+            "work": [
+              51141,
+              51141,
+              51141,
+              51141,
+              51141
+            ]
+          }
+        },
+        "parts_savings": [
+          -54771,
+          -40755,
+          -40055,
+          -39721,
+          -40755
+        ],
+        "strict_parts_win": false,
+        "strict_whole_win": true
+      },
+      {
+        "budget": 62,
+        "family": "new",
+        "jobs": 256,
+        "methods": {
+          "fused": {
+            "calls": 256,
+            "cold_work": 64820,
+            "hits": [
+              84,
+              84,
+              84,
+              84,
+              83
+            ],
+            "mean": 49039.2,
+            "no_build_price": [
+              14584,
+              14582,
+              14584,
+              14584,
+              14578
+            ],
+            "peak_gates": 75,
+            "static_keep": [
+              1,
+              4,
+              17
+            ],
+            "static_work": 41400,
+            "work": [
+              48636,
+              48928,
+              48636,
+              48636,
+              50360
+            ]
+          },
+          "parts": {
+            "calls": 1110,
+            "cold_work": 120988,
+            "hits": [
+              799,
+              1037,
+              985,
+              985,
+              1048
+            ],
+            "mean": 53916.6,
+            "no_build_price": [
+              41675,
+              41701,
+              41683,
+              41683,
+              41691
+            ],
+            "peak_gates": 54,
+            "static_keep": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "static_work": 34582,
+            "work": [
+              65335,
+              49759,
+              52815,
+              52815,
+              48859
+            ]
+          },
+          "portfolio": {
+            "calls": 256,
+            "cold_work": 58888,
+            "hits": [
+              84,
+              84,
+              84,
+              84,
+              83
+            ],
+            "mean": 43166.2,
+            "no_build_price": [
+              13395,
+              13393,
+              13395,
+              13395,
+              13389
+            ],
+            "peak_gates": 62,
+            "static_keep": [
+              4,
+              17,
+              20
+            ],
+            "static_work": 33704,
+            "work": [
+              42536,
+              43836,
+              42536,
+              42536,
+              44387
+            ]
+          }
+        },
+        "parts_savings": [
+          -22799,
+          -5923,
+          -10279,
+          -10279,
+          -4472
+        ],
+        "strict_parts_win": false,
+        "strict_whole_win": true
+      },
+      {
+        "budget": 124,
+        "family": "new",
+        "jobs": 256,
+        "methods": {
+          "fused": {
+            "calls": 256,
+            "cold_work": 64820,
+            "hits": [
+              125,
+              168,
+              166,
+              125,
+              125
+            ],
+            "mean": 37740.6,
+            "no_build_price": [
+              15085,
+              15596,
+              15588,
+              15087,
+              15087
+            ],
+            "peak_gates": 115,
+            "static_keep": [
+              0,
+              4,
+              17,
+              19,
+              20
+            ],
+            "static_work": 21518,
+            "work": [
+              38395,
+              34780,
+              31682,
+              41923,
+              41923
+            ]
+          },
+          "parts": {
+            "calls": 1110,
+            "cold_work": 120988,
+            "hits": [
+              1089,
+              1089,
+              1089,
+              1089,
+              1089
+            ],
+            "mean": 46932.0,
+            "no_build_price": [
+              43864,
+              43864,
+              43864,
+              43864,
+              43864
+            ],
+            "peak_gates": 54,
+            "static_keep": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "static_work": 34582,
+            "work": [
+              46932,
+              46932,
+              46932,
+              46932,
+              46932
+            ]
+          },
+          "portfolio": {
+            "calls": 256,
+            "cold_work": 58888,
+            "hits": [
+              125,
+              168,
+              166,
+              125,
+              125
+            ],
+            "mean": 33190.8,
+            "no_build_price": [
+              13896,
+              14407,
+              14399,
+              13898,
+              13898
+            ],
+            "peak_gates": 98,
+            "static_keep": [
+              0,
+              1,
+              4,
+              17,
+              19,
+              20
+            ],
+            "static_work": 14257,
+            "work": [
+              35329,
+              30486,
+              28575,
+              35782,
+              35782
+            ]
+          }
+        },
+        "parts_savings": [
+          -11603,
+          -16446,
+          -18357,
+          -11150,
+          -11150
+        ],
+        "strict_parts_win": false,
+        "strict_whole_win": true
+      }
+    ],
+    "totals": {
+      "executions": 570,
+      "pairs": 15,
+      "parts_wins": 0,
+      "tasks": 77520,
+      "whole_wins": 13
+    }
+  },
+  "stage": "M17"
+}
