@@ -8,7 +8,7 @@ from tempfile import NamedTemporaryFile
 
 from .protocol import PROTOCOL_ID, ROOT, protocol
 
-STAGES = ("M1", "M2")
+STAGES = ("M1", "M2", "M3")
 
 
 def canonical(obj):

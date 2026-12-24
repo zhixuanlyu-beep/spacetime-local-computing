@@ -1,0 +1,6426 @@
+{
+  "format": 1,
+  "protocol": "97d4c7c1652592539dab3565909c3a3be988e36770fb2c703b05801bf86b8b31",
+  "raw_sha256": {
+    "M3-traces.json.gz": "b6b43a06a276ce814eef6d6b1b36ee059feab52b6a8dd6699a50907db94aa716"
+  },
+  "result": {
+    "library_size": 34,
+    "programs": {
+      "full_adder": {
+        "blocks": [
+          [
+            "binary_06",
+            "e810728b2760ee0b8564fe7b28acc687d4699599dd04b14f643a2c2b9ecd01ae"
+          ],
+          [
+            "binary_06",
+            "e810728b2760ee0b8564fe7b28acc687d4699599dd04b14f643a2c2b9ecd01ae"
+          ],
+          [
+            "binary_08",
+            "03079f0f351e34796e94f072ff3f40f8bdd657118fd9216c5aa2954abc6ebe6b"
+          ],
+          [
+            "binary_08",
+            "03079f0f351e34796e94f072ff3f40f8bdd657118fd9216c5aa2954abc6ebe6b"
+          ],
+          [
+            "binary_14",
+            "a5bf51beba88f8060786874666336ff4a9894cefa265fa0898a491859215221c"
+          ],
+          [
+            "copy_A",
+            "3e9c410681d07f21eb0ebc6504f3d6bd7b6fc2c346426c64346ec2ae7f21aafd"
+          ],
+          [
+            "copy_A",
+            "3e9c410681d07f21eb0ebc6504f3d6bd7b6fc2c346426c64346ec2ae7f21aafd"
+          ]
+        ],
+        "cases": 32,
+        "depth": 15,
+        "max_explored_states": 48,
+        "max_orders": 1000,
+        "ops": [
+          [
+            "CX",
+            0,
+            3
+          ],
+          [
+            "CX",
+            1,
+            3
+          ],
+          [
+            "CX",
+            3,
+            4
+          ],
+          [
+            "CX",
+            2,
+            4
+          ],
+          [
+            "CCX",
+            0,
+            1,
+            5
+          ],
+          [
+            "CCX",
+            3,
+            2,
+            6
+          ],
+          [
+            "CX",
+            5,
+            7
+          ],
+          [
+            "CX",
+            6,
+            7
+          ],
+          [
+            "CCX",
+            5,
+            6,
+            7
+          ],
+          [
+            "CX",
+            4,
+            8
+          ],
+          [
+            "CX",
+            7,
+            9
+          ],
+          [
+            "CCX",
+            5,
+            6,
+            7
+          ],
+          [
+            "CX",
+            6,
+            7
+          ],
+          [
+            "CX",
+            5,
+            7
+          ],
+          [
+            "CCX",
+            3,
+            2,
+            6
+          ],
+          [
+            "CCX",
+            0,
+            1,
+            5
+          ],
+          [
+            "CX",
+            2,
+            4
+          ],
+          [
+            "CX",
+            3,
+            4
+          ],
+          [
+            "CX",
+            1,
+            3
+          ],
+          [
+            "CX",
+            0,
+            3
+          ]
+        ],
+        "output_ports": [
+          8,
+          9
+        ],
+        "width": 10
+      },
+      "pair_and": {
+        "blocks": [
+          [
+            "copy_A",
+            "3e9c410681d07f21eb0ebc6504f3d6bd7b6fc2c346426c64346ec2ae7f21aafd"
+          ],
+          [
+            "binary_08",
+            "03079f0f351e34796e94f072ff3f40f8bdd657118fd9216c5aa2954abc6ebe6b"
+          ],
+          [
+            "binary_08",
+            "03079f0f351e34796e94f072ff3f40f8bdd657118fd9216c5aa2954abc6ebe6b"
+          ],
+          [
+            "copy_A",
+            "3e9c410681d07f21eb0ebc6504f3d6bd7b6fc2c346426c64346ec2ae7f21aafd"
+          ],
+          [
+            "copy_A",
+            "3e9c410681d07f21eb0ebc6504f3d6bd7b6fc2c346426c64346ec2ae7f21aafd"
+          ]
+        ],
+        "cases": 32,
+        "depth": 5,
+        "max_explored_states": 18,
+        "max_orders": 20,
+        "ops": [
+          [
+            "CX",
+            0,
+            3
+          ],
+          [
+            "CCX",
+            0,
+            1,
+            4
+          ],
+          [
+            "CCX",
+            3,
+            2,
+            5
+          ],
+          [
+            "CX",
+            4,
+            6
+          ],
+          [
+            "CX",
+            5,
+            7
+          ],
+          [
+            "CCX",
+            3,
+            2,
+            5
+          ],
+          [
+            "CCX",
+            0,
+            1,
+            4
+          ],
+          [
+            "CX",
+            0,
+            3
+          ]
+        ],
+        "output_ports": [
+          6,
+          7
+        ],
+        "width": 8
+      },
+      "shared_and": {
+        "blocks": [
+          [
+            "copy_A",
+            "3e9c410681d07f21eb0ebc6504f3d6bd7b6fc2c346426c64346ec2ae7f21aafd"
+          ],
+          [
+            "binary_08",
+            "03079f0f351e34796e94f072ff3f40f8bdd657118fd9216c5aa2954abc6ebe6b"
+          ],
+          [
+            "binary_08",
+            "03079f0f351e34796e94f072ff3f40f8bdd657118fd9216c5aa2954abc6ebe6b"
+          ],
+          [
+            "binary_08",
+            "03079f0f351e34796e94f072ff3f40f8bdd657118fd9216c5aa2954abc6ebe6b"
+          ],
+          [
+            "unary_AB_2",
+            "c339b40bca967898d82495625d7370bcc262408d6501dc047eb2fc31dc597fc2"
+          ],
+          [
+            "copy_B",
+            "36d59db2c4d564faae98e9ad72215fa47bf4da3b096a71f9d7501416b87c04d6"
+          ],
+          [
+            "unary_BA_2",
+            "b2358adc0400989674d373da722c4b71620a1f100304b42a88036fe6e39b6343"
+          ],
+          [
+            "copy_A",
+            "3e9c410681d07f21eb0ebc6504f3d6bd7b6fc2c346426c64346ec2ae7f21aafd"
+          ]
+        ],
+        "cases": 16,
+        "depth": 13,
+        "max_explored_states": 162,
+        "max_orders": 93024,
+        "ops": [
+          [
+            "CX",
+            0,
+            3
+          ],
+          [
+            "CCX",
+            0,
+            1,
+            4
+          ],
+          [
+            "CCX",
+            3,
+            2,
+            5
+          ],
+          [
+            "CCX",
+            4,
+            5,
+            6
+          ],
+          [
+            "X",
+            7
+          ],
+          [
+            "CX",
+            6,
+            8
+          ],
+          [
+            "X",
+            9
+          ],
+          [
+            "CX",
+            8,
+            10
+          ],
+          [
+            "CX",
+            10,
+            11
+          ],
+          [
+            "CX",
+            11,
+            12
+          ],
+          [
+            "CX",
+            10,
+            11
+          ],
+          [
+            "CX",
+            8,
+            10
+          ],
+          [
+            "X",
+            9
+          ],
+          [
+            "CX",
+            6,
+            8
+          ],
+          [
+            "X",
+            7
+          ],
+          [
+            "CCX",
+            4,
+            5,
+            6
+          ],
+          [
+            "CCX",
+            3,
+            2,
+            5
+          ],
+          [
+            "CCX",
+            0,
+            1,
+            4
+          ],
+          [
+            "CX",
+            0,
+            3
+          ]
+        ],
+        "output_ports": [
+          12
+        ],
+        "width": 13
+      }
+    },
+    "source": "5fd49f4c53056be211812bbc29a78ac00ffafac2d76ee699f2b68dcff3566233",
+    "streams": [
+      {
+        "count": 1,
+        "outputs": [
+          [
+            0
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 13,
+          "clean_returns": 9,
+          "cursor_bits": 34,
+          "data_bits": 13,
+          "depth": 14,
+          "gate_events": 19,
+          "gate_sites": 19,
+          "graph_instances": 1,
+          "lane_count": 13,
+          "scratch_bits": 9
+        },
+        "strategy": "per_task",
+        "task": "shared_and",
+        "trace_id": "shared_and/1/fifo/per_task"
+      },
+      {
+        "count": 1,
+        "outputs": [
+          [
+            0
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 13,
+          "clean_returns": 9,
+          "cursor_bits": 34,
+          "data_bits": 13,
+          "depth": 14,
+          "gate_events": 19,
+          "gate_sites": 19,
+          "graph_instances": 1,
+          "lane_count": 13,
+          "scratch_bits": 9
+        },
+        "strategy": "library",
+        "task": "shared_and",
+        "trace_id": "shared_and/1/fifo/library"
+      },
+      {
+        "count": 1,
+        "outputs": [
+          [
+            0
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 13,
+          "clean_returns": 9,
+          "cursor_bits": 34,
+          "data_bits": 13,
+          "depth": 14,
+          "gate_events": 19,
+          "gate_sites": 19,
+          "graph_instances": 1,
+          "lane_count": 13,
+          "scratch_bits": 9
+        },
+        "strategy": "resident",
+        "task": "shared_and",
+        "trace_id": "shared_and/1/fifo/resident"
+      },
+      {
+        "count": 1,
+        "outputs": [
+          [
+            0
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 13,
+          "clean_returns": 9,
+          "cursor_bits": 34,
+          "data_bits": 13,
+          "depth": 14,
+          "gate_events": 19,
+          "gate_sites": 19,
+          "graph_instances": 1,
+          "lane_count": 13,
+          "scratch_bits": 9
+        },
+        "strategy": "per_task",
+        "task": "shared_and",
+        "trace_id": "shared_and/1/lifo/per_task"
+      },
+      {
+        "count": 1,
+        "outputs": [
+          [
+            0
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 13,
+          "clean_returns": 9,
+          "cursor_bits": 34,
+          "data_bits": 13,
+          "depth": 14,
+          "gate_events": 19,
+          "gate_sites": 19,
+          "graph_instances": 1,
+          "lane_count": 13,
+          "scratch_bits": 9
+        },
+        "strategy": "library",
+        "task": "shared_and",
+        "trace_id": "shared_and/1/lifo/library"
+      },
+      {
+        "count": 1,
+        "outputs": [
+          [
+            0
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 13,
+          "clean_returns": 9,
+          "cursor_bits": 34,
+          "data_bits": 13,
+          "depth": 14,
+          "gate_events": 19,
+          "gate_sites": 19,
+          "graph_instances": 1,
+          "lane_count": 13,
+          "scratch_bits": 9
+        },
+        "strategy": "resident",
+        "task": "shared_and",
+        "trace_id": "shared_and/1/lifo/resident"
+      },
+      {
+        "count": 1,
+        "outputs": [
+          [
+            0
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 13,
+          "clean_returns": 9,
+          "cursor_bits": 34,
+          "data_bits": 13,
+          "depth": 14,
+          "gate_events": 19,
+          "gate_sites": 19,
+          "graph_instances": 1,
+          "lane_count": 13,
+          "scratch_bits": 9
+        },
+        "strategy": "per_task",
+        "task": "shared_and",
+        "trace_id": "shared_and/1/seed17/per_task"
+      },
+      {
+        "count": 1,
+        "outputs": [
+          [
+            0
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 13,
+          "clean_returns": 9,
+          "cursor_bits": 34,
+          "data_bits": 13,
+          "depth": 14,
+          "gate_events": 19,
+          "gate_sites": 19,
+          "graph_instances": 1,
+          "lane_count": 13,
+          "scratch_bits": 9
+        },
+        "strategy": "library",
+        "task": "shared_and",
+        "trace_id": "shared_and/1/seed17/library"
+      },
+      {
+        "count": 1,
+        "outputs": [
+          [
+            0
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 13,
+          "clean_returns": 9,
+          "cursor_bits": 34,
+          "data_bits": 13,
+          "depth": 14,
+          "gate_events": 19,
+          "gate_sites": 19,
+          "graph_instances": 1,
+          "lane_count": 13,
+          "scratch_bits": 9
+        },
+        "strategy": "resident",
+        "task": "shared_and",
+        "trace_id": "shared_and/1/seed17/resident"
+      },
+      {
+        "count": 2,
+        "outputs": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 2,
+          "boundary_moves": 26,
+          "clean_returns": 18,
+          "cursor_bits": 68,
+          "data_bits": 26,
+          "depth": 14,
+          "gate_events": 38,
+          "gate_sites": 38,
+          "graph_instances": 2,
+          "lane_count": 26,
+          "scratch_bits": 18
+        },
+        "strategy": "per_task",
+        "task": "shared_and",
+        "trace_id": "shared_and/2/fifo/per_task"
+      },
+      {
+        "count": 2,
+        "outputs": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 26,
+          "clean_returns": 18,
+          "cursor_bits": 68,
+          "data_bits": 26,
+          "depth": 14,
+          "gate_events": 38,
+          "gate_sites": 38,
+          "graph_instances": 2,
+          "lane_count": 26,
+          "scratch_bits": 18
+        },
+        "strategy": "library",
+        "task": "shared_and",
+        "trace_id": "shared_and/2/fifo/library"
+      },
+      {
+        "count": 2,
+        "outputs": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 26,
+          "clean_returns": 18,
+          "cursor_bits": 47,
+          "data_bits": 17,
+          "depth": 28,
+          "gate_events": 38,
+          "gate_sites": 19,
+          "graph_instances": 1,
+          "lane_count": 13,
+          "scratch_bits": 9
+        },
+        "strategy": "resident",
+        "task": "shared_and",
+        "trace_id": "shared_and/2/fifo/resident"
+      },
+      {
+        "count": 2,
+        "outputs": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 2,
+          "boundary_moves": 26,
+          "clean_returns": 18,
+          "cursor_bits": 68,
+          "data_bits": 26,
+          "depth": 14,
+          "gate_events": 38,
+          "gate_sites": 38,
+          "graph_instances": 2,
+          "lane_count": 26,
+          "scratch_bits": 18
+        },
+        "strategy": "per_task",
+        "task": "shared_and",
+        "trace_id": "shared_and/2/lifo/per_task"
+      },
+      {
+        "count": 2,
+        "outputs": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 26,
+          "clean_returns": 18,
+          "cursor_bits": 68,
+          "data_bits": 26,
+          "depth": 14,
+          "gate_events": 38,
+          "gate_sites": 38,
+          "graph_instances": 2,
+          "lane_count": 26,
+          "scratch_bits": 18
+        },
+        "strategy": "library",
+        "task": "shared_and",
+        "trace_id": "shared_and/2/lifo/library"
+      },
+      {
+        "count": 2,
+        "outputs": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 26,
+          "clean_returns": 18,
+          "cursor_bits": 47,
+          "data_bits": 17,
+          "depth": 28,
+          "gate_events": 38,
+          "gate_sites": 19,
+          "graph_instances": 1,
+          "lane_count": 13,
+          "scratch_bits": 9
+        },
+        "strategy": "resident",
+        "task": "shared_and",
+        "trace_id": "shared_and/2/lifo/resident"
+      },
+      {
+        "count": 2,
+        "outputs": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 2,
+          "boundary_moves": 26,
+          "clean_returns": 18,
+          "cursor_bits": 68,
+          "data_bits": 26,
+          "depth": 14,
+          "gate_events": 38,
+          "gate_sites": 38,
+          "graph_instances": 2,
+          "lane_count": 26,
+          "scratch_bits": 18
+        },
+        "strategy": "per_task",
+        "task": "shared_and",
+        "trace_id": "shared_and/2/seed17/per_task"
+      },
+      {
+        "count": 2,
+        "outputs": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 26,
+          "clean_returns": 18,
+          "cursor_bits": 68,
+          "data_bits": 26,
+          "depth": 14,
+          "gate_events": 38,
+          "gate_sites": 38,
+          "graph_instances": 2,
+          "lane_count": 26,
+          "scratch_bits": 18
+        },
+        "strategy": "library",
+        "task": "shared_and",
+        "trace_id": "shared_and/2/seed17/library"
+      },
+      {
+        "count": 2,
+        "outputs": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 26,
+          "clean_returns": 18,
+          "cursor_bits": 47,
+          "data_bits": 17,
+          "depth": 28,
+          "gate_events": 38,
+          "gate_sites": 19,
+          "graph_instances": 1,
+          "lane_count": 13,
+          "scratch_bits": 9
+        },
+        "strategy": "resident",
+        "task": "shared_and",
+        "trace_id": "shared_and/2/seed17/resident"
+      },
+      {
+        "count": 4,
+        "outputs": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 4,
+          "boundary_moves": 52,
+          "clean_returns": 36,
+          "cursor_bits": 136,
+          "data_bits": 52,
+          "depth": 14,
+          "gate_events": 76,
+          "gate_sites": 76,
+          "graph_instances": 4,
+          "lane_count": 52,
+          "scratch_bits": 36
+        },
+        "strategy": "per_task",
+        "task": "shared_and",
+        "trace_id": "shared_and/4/fifo/per_task"
+      },
+      {
+        "count": 4,
+        "outputs": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 52,
+          "clean_returns": 36,
+          "cursor_bits": 136,
+          "data_bits": 52,
+          "depth": 14,
+          "gate_events": 76,
+          "gate_sites": 76,
+          "graph_instances": 4,
+          "lane_count": 52,
+          "scratch_bits": 36
+        },
+        "strategy": "library",
+        "task": "shared_and",
+        "trace_id": "shared_and/4/fifo/library"
+      },
+      {
+        "count": 4,
+        "outputs": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 52,
+          "clean_returns": 36,
+          "cursor_bits": 60,
+          "data_bits": 25,
+          "depth": 56,
+          "gate_events": 76,
+          "gate_sites": 19,
+          "graph_instances": 1,
+          "lane_count": 13,
+          "scratch_bits": 9
+        },
+        "strategy": "resident",
+        "task": "shared_and",
+        "trace_id": "shared_and/4/fifo/resident"
+      },
+      {
+        "count": 4,
+        "outputs": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 4,
+          "boundary_moves": 52,
+          "clean_returns": 36,
+          "cursor_bits": 136,
+          "data_bits": 52,
+          "depth": 14,
+          "gate_events": 76,
+          "gate_sites": 76,
+          "graph_instances": 4,
+          "lane_count": 52,
+          "scratch_bits": 36
+        },
+        "strategy": "per_task",
+        "task": "shared_and",
+        "trace_id": "shared_and/4/lifo/per_task"
+      },
+      {
+        "count": 4,
+        "outputs": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 52,
+          "clean_returns": 36,
+          "cursor_bits": 136,
+          "data_bits": 52,
+          "depth": 14,
+          "gate_events": 76,
+          "gate_sites": 76,
+          "graph_instances": 4,
+          "lane_count": 52,
+          "scratch_bits": 36
+        },
+        "strategy": "library",
+        "task": "shared_and",
+        "trace_id": "shared_and/4/lifo/library"
+      },
+      {
+        "count": 4,
+        "outputs": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 52,
+          "clean_returns": 36,
+          "cursor_bits": 60,
+          "data_bits": 25,
+          "depth": 56,
+          "gate_events": 76,
+          "gate_sites": 19,
+          "graph_instances": 1,
+          "lane_count": 13,
+          "scratch_bits": 9
+        },
+        "strategy": "resident",
+        "task": "shared_and",
+        "trace_id": "shared_and/4/lifo/resident"
+      },
+      {
+        "count": 4,
+        "outputs": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 4,
+          "boundary_moves": 52,
+          "clean_returns": 36,
+          "cursor_bits": 136,
+          "data_bits": 52,
+          "depth": 14,
+          "gate_events": 76,
+          "gate_sites": 76,
+          "graph_instances": 4,
+          "lane_count": 52,
+          "scratch_bits": 36
+        },
+        "strategy": "per_task",
+        "task": "shared_and",
+        "trace_id": "shared_and/4/seed17/per_task"
+      },
+      {
+        "count": 4,
+        "outputs": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 52,
+          "clean_returns": 36,
+          "cursor_bits": 136,
+          "data_bits": 52,
+          "depth": 14,
+          "gate_events": 76,
+          "gate_sites": 76,
+          "graph_instances": 4,
+          "lane_count": 52,
+          "scratch_bits": 36
+        },
+        "strategy": "library",
+        "task": "shared_and",
+        "trace_id": "shared_and/4/seed17/library"
+      },
+      {
+        "count": 4,
+        "outputs": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 52,
+          "clean_returns": 36,
+          "cursor_bits": 60,
+          "data_bits": 25,
+          "depth": 56,
+          "gate_events": 76,
+          "gate_sites": 19,
+          "graph_instances": 1,
+          "lane_count": 13,
+          "scratch_bits": 9
+        },
+        "strategy": "resident",
+        "task": "shared_and",
+        "trace_id": "shared_and/4/seed17/resident"
+      },
+      {
+        "count": 8,
+        "outputs": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 8,
+          "boundary_moves": 104,
+          "clean_returns": 72,
+          "cursor_bits": 272,
+          "data_bits": 104,
+          "depth": 14,
+          "gate_events": 152,
+          "gate_sites": 152,
+          "graph_instances": 8,
+          "lane_count": 104,
+          "scratch_bits": 72
+        },
+        "strategy": "per_task",
+        "task": "shared_and",
+        "trace_id": "shared_and/8/fifo/per_task"
+      },
+      {
+        "count": 8,
+        "outputs": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 104,
+          "clean_returns": 72,
+          "cursor_bits": 272,
+          "data_bits": 104,
+          "depth": 14,
+          "gate_events": 152,
+          "gate_sites": 152,
+          "graph_instances": 8,
+          "lane_count": 104,
+          "scratch_bits": 72
+        },
+        "strategy": "library",
+        "task": "shared_and",
+        "trace_id": "shared_and/8/fifo/library"
+      },
+      {
+        "count": 8,
+        "outputs": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 104,
+          "clean_returns": 72,
+          "cursor_bits": 73,
+          "data_bits": 41,
+          "depth": 112,
+          "gate_events": 152,
+          "gate_sites": 19,
+          "graph_instances": 1,
+          "lane_count": 13,
+          "scratch_bits": 9
+        },
+        "strategy": "resident",
+        "task": "shared_and",
+        "trace_id": "shared_and/8/fifo/resident"
+      },
+      {
+        "count": 8,
+        "outputs": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 8,
+          "boundary_moves": 104,
+          "clean_returns": 72,
+          "cursor_bits": 272,
+          "data_bits": 104,
+          "depth": 14,
+          "gate_events": 152,
+          "gate_sites": 152,
+          "graph_instances": 8,
+          "lane_count": 104,
+          "scratch_bits": 72
+        },
+        "strategy": "per_task",
+        "task": "shared_and",
+        "trace_id": "shared_and/8/lifo/per_task"
+      },
+      {
+        "count": 8,
+        "outputs": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 104,
+          "clean_returns": 72,
+          "cursor_bits": 272,
+          "data_bits": 104,
+          "depth": 14,
+          "gate_events": 152,
+          "gate_sites": 152,
+          "graph_instances": 8,
+          "lane_count": 104,
+          "scratch_bits": 72
+        },
+        "strategy": "library",
+        "task": "shared_and",
+        "trace_id": "shared_and/8/lifo/library"
+      },
+      {
+        "count": 8,
+        "outputs": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 104,
+          "clean_returns": 72,
+          "cursor_bits": 73,
+          "data_bits": 41,
+          "depth": 112,
+          "gate_events": 152,
+          "gate_sites": 19,
+          "graph_instances": 1,
+          "lane_count": 13,
+          "scratch_bits": 9
+        },
+        "strategy": "resident",
+        "task": "shared_and",
+        "trace_id": "shared_and/8/lifo/resident"
+      },
+      {
+        "count": 8,
+        "outputs": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 8,
+          "boundary_moves": 104,
+          "clean_returns": 72,
+          "cursor_bits": 272,
+          "data_bits": 104,
+          "depth": 14,
+          "gate_events": 152,
+          "gate_sites": 152,
+          "graph_instances": 8,
+          "lane_count": 104,
+          "scratch_bits": 72
+        },
+        "strategy": "per_task",
+        "task": "shared_and",
+        "trace_id": "shared_and/8/seed17/per_task"
+      },
+      {
+        "count": 8,
+        "outputs": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 104,
+          "clean_returns": 72,
+          "cursor_bits": 272,
+          "data_bits": 104,
+          "depth": 14,
+          "gate_events": 152,
+          "gate_sites": 152,
+          "graph_instances": 8,
+          "lane_count": 104,
+          "scratch_bits": 72
+        },
+        "strategy": "library",
+        "task": "shared_and",
+        "trace_id": "shared_and/8/seed17/library"
+      },
+      {
+        "count": 8,
+        "outputs": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 104,
+          "clean_returns": 72,
+          "cursor_bits": 73,
+          "data_bits": 41,
+          "depth": 112,
+          "gate_events": 152,
+          "gate_sites": 19,
+          "graph_instances": 1,
+          "lane_count": 13,
+          "scratch_bits": 9
+        },
+        "strategy": "resident",
+        "task": "shared_and",
+        "trace_id": "shared_and/8/seed17/resident"
+      },
+      {
+        "count": 16,
+        "outputs": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 16,
+          "boundary_moves": 208,
+          "clean_returns": 144,
+          "cursor_bits": 544,
+          "data_bits": 208,
+          "depth": 14,
+          "gate_events": 304,
+          "gate_sites": 304,
+          "graph_instances": 16,
+          "lane_count": 208,
+          "scratch_bits": 144
+        },
+        "strategy": "per_task",
+        "task": "shared_and",
+        "trace_id": "shared_and/16/fifo/per_task"
+      },
+      {
+        "count": 16,
+        "outputs": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 208,
+          "clean_returns": 144,
+          "cursor_bits": 544,
+          "data_bits": 208,
+          "depth": 14,
+          "gate_events": 304,
+          "gate_sites": 304,
+          "graph_instances": 16,
+          "lane_count": 208,
+          "scratch_bits": 144
+        },
+        "strategy": "library",
+        "task": "shared_and",
+        "trace_id": "shared_and/16/fifo/library"
+      },
+      {
+        "count": 16,
+        "outputs": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 208,
+          "clean_returns": 144,
+          "cursor_bits": 86,
+          "data_bits": 73,
+          "depth": 224,
+          "gate_events": 304,
+          "gate_sites": 19,
+          "graph_instances": 1,
+          "lane_count": 13,
+          "scratch_bits": 9
+        },
+        "strategy": "resident",
+        "task": "shared_and",
+        "trace_id": "shared_and/16/fifo/resident"
+      },
+      {
+        "count": 16,
+        "outputs": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 16,
+          "boundary_moves": 208,
+          "clean_returns": 144,
+          "cursor_bits": 544,
+          "data_bits": 208,
+          "depth": 14,
+          "gate_events": 304,
+          "gate_sites": 304,
+          "graph_instances": 16,
+          "lane_count": 208,
+          "scratch_bits": 144
+        },
+        "strategy": "per_task",
+        "task": "shared_and",
+        "trace_id": "shared_and/16/lifo/per_task"
+      },
+      {
+        "count": 16,
+        "outputs": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 208,
+          "clean_returns": 144,
+          "cursor_bits": 544,
+          "data_bits": 208,
+          "depth": 14,
+          "gate_events": 304,
+          "gate_sites": 304,
+          "graph_instances": 16,
+          "lane_count": 208,
+          "scratch_bits": 144
+        },
+        "strategy": "library",
+        "task": "shared_and",
+        "trace_id": "shared_and/16/lifo/library"
+      },
+      {
+        "count": 16,
+        "outputs": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 208,
+          "clean_returns": 144,
+          "cursor_bits": 86,
+          "data_bits": 73,
+          "depth": 224,
+          "gate_events": 304,
+          "gate_sites": 19,
+          "graph_instances": 1,
+          "lane_count": 13,
+          "scratch_bits": 9
+        },
+        "strategy": "resident",
+        "task": "shared_and",
+        "trace_id": "shared_and/16/lifo/resident"
+      },
+      {
+        "count": 16,
+        "outputs": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 16,
+          "boundary_moves": 208,
+          "clean_returns": 144,
+          "cursor_bits": 544,
+          "data_bits": 208,
+          "depth": 14,
+          "gate_events": 304,
+          "gate_sites": 304,
+          "graph_instances": 16,
+          "lane_count": 208,
+          "scratch_bits": 144
+        },
+        "strategy": "per_task",
+        "task": "shared_and",
+        "trace_id": "shared_and/16/seed17/per_task"
+      },
+      {
+        "count": 16,
+        "outputs": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 208,
+          "clean_returns": 144,
+          "cursor_bits": 544,
+          "data_bits": 208,
+          "depth": 14,
+          "gate_events": 304,
+          "gate_sites": 304,
+          "graph_instances": 16,
+          "lane_count": 208,
+          "scratch_bits": 144
+        },
+        "strategy": "library",
+        "task": "shared_and",
+        "trace_id": "shared_and/16/seed17/library"
+      },
+      {
+        "count": 16,
+        "outputs": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 208,
+          "clean_returns": 144,
+          "cursor_bits": 86,
+          "data_bits": 73,
+          "depth": 224,
+          "gate_events": 304,
+          "gate_sites": 19,
+          "graph_instances": 1,
+          "lane_count": 13,
+          "scratch_bits": 9
+        },
+        "strategy": "resident",
+        "task": "shared_and",
+        "trace_id": "shared_and/16/seed17/resident"
+      },
+      {
+        "count": 1,
+        "outputs": [
+          [
+            0,
+            0
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 8,
+          "clean_returns": 3,
+          "cursor_bits": 20,
+          "data_bits": 8,
+          "depth": 6,
+          "gate_events": 8,
+          "gate_sites": 8,
+          "graph_instances": 1,
+          "lane_count": 8,
+          "scratch_bits": 3
+        },
+        "strategy": "per_task",
+        "task": "pair_and",
+        "trace_id": "pair_and/1/fifo/per_task"
+      },
+      {
+        "count": 1,
+        "outputs": [
+          [
+            0,
+            0
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 8,
+          "clean_returns": 3,
+          "cursor_bits": 20,
+          "data_bits": 8,
+          "depth": 6,
+          "gate_events": 8,
+          "gate_sites": 8,
+          "graph_instances": 1,
+          "lane_count": 8,
+          "scratch_bits": 3
+        },
+        "strategy": "library",
+        "task": "pair_and",
+        "trace_id": "pair_and/1/fifo/library"
+      },
+      {
+        "count": 1,
+        "outputs": [
+          [
+            0,
+            0
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 8,
+          "clean_returns": 3,
+          "cursor_bits": 20,
+          "data_bits": 8,
+          "depth": 6,
+          "gate_events": 8,
+          "gate_sites": 8,
+          "graph_instances": 1,
+          "lane_count": 8,
+          "scratch_bits": 3
+        },
+        "strategy": "resident",
+        "task": "pair_and",
+        "trace_id": "pair_and/1/fifo/resident"
+      },
+      {
+        "count": 1,
+        "outputs": [
+          [
+            0,
+            0
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 8,
+          "clean_returns": 3,
+          "cursor_bits": 20,
+          "data_bits": 8,
+          "depth": 6,
+          "gate_events": 8,
+          "gate_sites": 8,
+          "graph_instances": 1,
+          "lane_count": 8,
+          "scratch_bits": 3
+        },
+        "strategy": "per_task",
+        "task": "pair_and",
+        "trace_id": "pair_and/1/lifo/per_task"
+      },
+      {
+        "count": 1,
+        "outputs": [
+          [
+            0,
+            0
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 8,
+          "clean_returns": 3,
+          "cursor_bits": 20,
+          "data_bits": 8,
+          "depth": 6,
+          "gate_events": 8,
+          "gate_sites": 8,
+          "graph_instances": 1,
+          "lane_count": 8,
+          "scratch_bits": 3
+        },
+        "strategy": "library",
+        "task": "pair_and",
+        "trace_id": "pair_and/1/lifo/library"
+      },
+      {
+        "count": 1,
+        "outputs": [
+          [
+            0,
+            0
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 8,
+          "clean_returns": 3,
+          "cursor_bits": 20,
+          "data_bits": 8,
+          "depth": 6,
+          "gate_events": 8,
+          "gate_sites": 8,
+          "graph_instances": 1,
+          "lane_count": 8,
+          "scratch_bits": 3
+        },
+        "strategy": "resident",
+        "task": "pair_and",
+        "trace_id": "pair_and/1/lifo/resident"
+      },
+      {
+        "count": 1,
+        "outputs": [
+          [
+            0,
+            0
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 8,
+          "clean_returns": 3,
+          "cursor_bits": 20,
+          "data_bits": 8,
+          "depth": 6,
+          "gate_events": 8,
+          "gate_sites": 8,
+          "graph_instances": 1,
+          "lane_count": 8,
+          "scratch_bits": 3
+        },
+        "strategy": "per_task",
+        "task": "pair_and",
+        "trace_id": "pair_and/1/seed17/per_task"
+      },
+      {
+        "count": 1,
+        "outputs": [
+          [
+            0,
+            0
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 8,
+          "clean_returns": 3,
+          "cursor_bits": 20,
+          "data_bits": 8,
+          "depth": 6,
+          "gate_events": 8,
+          "gate_sites": 8,
+          "graph_instances": 1,
+          "lane_count": 8,
+          "scratch_bits": 3
+        },
+        "strategy": "library",
+        "task": "pair_and",
+        "trace_id": "pair_and/1/seed17/library"
+      },
+      {
+        "count": 1,
+        "outputs": [
+          [
+            0,
+            0
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 8,
+          "clean_returns": 3,
+          "cursor_bits": 20,
+          "data_bits": 8,
+          "depth": 6,
+          "gate_events": 8,
+          "gate_sites": 8,
+          "graph_instances": 1,
+          "lane_count": 8,
+          "scratch_bits": 3
+        },
+        "strategy": "resident",
+        "task": "pair_and",
+        "trace_id": "pair_and/1/seed17/resident"
+      },
+      {
+        "count": 2,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 2,
+          "boundary_moves": 16,
+          "clean_returns": 6,
+          "cursor_bits": 40,
+          "data_bits": 16,
+          "depth": 6,
+          "gate_events": 16,
+          "gate_sites": 16,
+          "graph_instances": 2,
+          "lane_count": 16,
+          "scratch_bits": 6
+        },
+        "strategy": "per_task",
+        "task": "pair_and",
+        "trace_id": "pair_and/2/fifo/per_task"
+      },
+      {
+        "count": 2,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 16,
+          "clean_returns": 6,
+          "cursor_bits": 40,
+          "data_bits": 16,
+          "depth": 6,
+          "gate_events": 16,
+          "gate_sites": 16,
+          "graph_instances": 2,
+          "lane_count": 16,
+          "scratch_bits": 6
+        },
+        "strategy": "library",
+        "task": "pair_and",
+        "trace_id": "pair_and/2/fifo/library"
+      },
+      {
+        "count": 2,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 16,
+          "clean_returns": 6,
+          "cursor_bits": 28,
+          "data_bits": 13,
+          "depth": 12,
+          "gate_events": 16,
+          "gate_sites": 8,
+          "graph_instances": 1,
+          "lane_count": 8,
+          "scratch_bits": 3
+        },
+        "strategy": "resident",
+        "task": "pair_and",
+        "trace_id": "pair_and/2/fifo/resident"
+      },
+      {
+        "count": 2,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 2,
+          "boundary_moves": 16,
+          "clean_returns": 6,
+          "cursor_bits": 40,
+          "data_bits": 16,
+          "depth": 6,
+          "gate_events": 16,
+          "gate_sites": 16,
+          "graph_instances": 2,
+          "lane_count": 16,
+          "scratch_bits": 6
+        },
+        "strategy": "per_task",
+        "task": "pair_and",
+        "trace_id": "pair_and/2/lifo/per_task"
+      },
+      {
+        "count": 2,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 16,
+          "clean_returns": 6,
+          "cursor_bits": 40,
+          "data_bits": 16,
+          "depth": 6,
+          "gate_events": 16,
+          "gate_sites": 16,
+          "graph_instances": 2,
+          "lane_count": 16,
+          "scratch_bits": 6
+        },
+        "strategy": "library",
+        "task": "pair_and",
+        "trace_id": "pair_and/2/lifo/library"
+      },
+      {
+        "count": 2,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 16,
+          "clean_returns": 6,
+          "cursor_bits": 28,
+          "data_bits": 13,
+          "depth": 12,
+          "gate_events": 16,
+          "gate_sites": 8,
+          "graph_instances": 1,
+          "lane_count": 8,
+          "scratch_bits": 3
+        },
+        "strategy": "resident",
+        "task": "pair_and",
+        "trace_id": "pair_and/2/lifo/resident"
+      },
+      {
+        "count": 2,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 2,
+          "boundary_moves": 16,
+          "clean_returns": 6,
+          "cursor_bits": 40,
+          "data_bits": 16,
+          "depth": 6,
+          "gate_events": 16,
+          "gate_sites": 16,
+          "graph_instances": 2,
+          "lane_count": 16,
+          "scratch_bits": 6
+        },
+        "strategy": "per_task",
+        "task": "pair_and",
+        "trace_id": "pair_and/2/seed17/per_task"
+      },
+      {
+        "count": 2,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 16,
+          "clean_returns": 6,
+          "cursor_bits": 40,
+          "data_bits": 16,
+          "depth": 6,
+          "gate_events": 16,
+          "gate_sites": 16,
+          "graph_instances": 2,
+          "lane_count": 16,
+          "scratch_bits": 6
+        },
+        "strategy": "library",
+        "task": "pair_and",
+        "trace_id": "pair_and/2/seed17/library"
+      },
+      {
+        "count": 2,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 16,
+          "clean_returns": 6,
+          "cursor_bits": 28,
+          "data_bits": 13,
+          "depth": 12,
+          "gate_events": 16,
+          "gate_sites": 8,
+          "graph_instances": 1,
+          "lane_count": 8,
+          "scratch_bits": 3
+        },
+        "strategy": "resident",
+        "task": "pair_and",
+        "trace_id": "pair_and/2/seed17/resident"
+      },
+      {
+        "count": 4,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 4,
+          "boundary_moves": 32,
+          "clean_returns": 12,
+          "cursor_bits": 80,
+          "data_bits": 32,
+          "depth": 6,
+          "gate_events": 32,
+          "gate_sites": 32,
+          "graph_instances": 4,
+          "lane_count": 32,
+          "scratch_bits": 12
+        },
+        "strategy": "per_task",
+        "task": "pair_and",
+        "trace_id": "pair_and/4/fifo/per_task"
+      },
+      {
+        "count": 4,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 32,
+          "clean_returns": 12,
+          "cursor_bits": 80,
+          "data_bits": 32,
+          "depth": 6,
+          "gate_events": 32,
+          "gate_sites": 32,
+          "graph_instances": 4,
+          "lane_count": 32,
+          "scratch_bits": 12
+        },
+        "strategy": "library",
+        "task": "pair_and",
+        "trace_id": "pair_and/4/fifo/library"
+      },
+      {
+        "count": 4,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 32,
+          "clean_returns": 12,
+          "cursor_bits": 36,
+          "data_bits": 23,
+          "depth": 24,
+          "gate_events": 32,
+          "gate_sites": 8,
+          "graph_instances": 1,
+          "lane_count": 8,
+          "scratch_bits": 3
+        },
+        "strategy": "resident",
+        "task": "pair_and",
+        "trace_id": "pair_and/4/fifo/resident"
+      },
+      {
+        "count": 4,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 4,
+          "boundary_moves": 32,
+          "clean_returns": 12,
+          "cursor_bits": 80,
+          "data_bits": 32,
+          "depth": 6,
+          "gate_events": 32,
+          "gate_sites": 32,
+          "graph_instances": 4,
+          "lane_count": 32,
+          "scratch_bits": 12
+        },
+        "strategy": "per_task",
+        "task": "pair_and",
+        "trace_id": "pair_and/4/lifo/per_task"
+      },
+      {
+        "count": 4,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 32,
+          "clean_returns": 12,
+          "cursor_bits": 80,
+          "data_bits": 32,
+          "depth": 6,
+          "gate_events": 32,
+          "gate_sites": 32,
+          "graph_instances": 4,
+          "lane_count": 32,
+          "scratch_bits": 12
+        },
+        "strategy": "library",
+        "task": "pair_and",
+        "trace_id": "pair_and/4/lifo/library"
+      },
+      {
+        "count": 4,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 32,
+          "clean_returns": 12,
+          "cursor_bits": 36,
+          "data_bits": 23,
+          "depth": 24,
+          "gate_events": 32,
+          "gate_sites": 8,
+          "graph_instances": 1,
+          "lane_count": 8,
+          "scratch_bits": 3
+        },
+        "strategy": "resident",
+        "task": "pair_and",
+        "trace_id": "pair_and/4/lifo/resident"
+      },
+      {
+        "count": 4,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 4,
+          "boundary_moves": 32,
+          "clean_returns": 12,
+          "cursor_bits": 80,
+          "data_bits": 32,
+          "depth": 6,
+          "gate_events": 32,
+          "gate_sites": 32,
+          "graph_instances": 4,
+          "lane_count": 32,
+          "scratch_bits": 12
+        },
+        "strategy": "per_task",
+        "task": "pair_and",
+        "trace_id": "pair_and/4/seed17/per_task"
+      },
+      {
+        "count": 4,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 32,
+          "clean_returns": 12,
+          "cursor_bits": 80,
+          "data_bits": 32,
+          "depth": 6,
+          "gate_events": 32,
+          "gate_sites": 32,
+          "graph_instances": 4,
+          "lane_count": 32,
+          "scratch_bits": 12
+        },
+        "strategy": "library",
+        "task": "pair_and",
+        "trace_id": "pair_and/4/seed17/library"
+      },
+      {
+        "count": 4,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 32,
+          "clean_returns": 12,
+          "cursor_bits": 36,
+          "data_bits": 23,
+          "depth": 24,
+          "gate_events": 32,
+          "gate_sites": 8,
+          "graph_instances": 1,
+          "lane_count": 8,
+          "scratch_bits": 3
+        },
+        "strategy": "resident",
+        "task": "pair_and",
+        "trace_id": "pair_and/4/seed17/resident"
+      },
+      {
+        "count": 8,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 8,
+          "boundary_moves": 64,
+          "clean_returns": 24,
+          "cursor_bits": 160,
+          "data_bits": 64,
+          "depth": 6,
+          "gate_events": 64,
+          "gate_sites": 64,
+          "graph_instances": 8,
+          "lane_count": 64,
+          "scratch_bits": 24
+        },
+        "strategy": "per_task",
+        "task": "pair_and",
+        "trace_id": "pair_and/8/fifo/per_task"
+      },
+      {
+        "count": 8,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 64,
+          "clean_returns": 24,
+          "cursor_bits": 160,
+          "data_bits": 64,
+          "depth": 6,
+          "gate_events": 64,
+          "gate_sites": 64,
+          "graph_instances": 8,
+          "lane_count": 64,
+          "scratch_bits": 24
+        },
+        "strategy": "library",
+        "task": "pair_and",
+        "trace_id": "pair_and/8/fifo/library"
+      },
+      {
+        "count": 8,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 64,
+          "clean_returns": 24,
+          "cursor_bits": 44,
+          "data_bits": 43,
+          "depth": 48,
+          "gate_events": 64,
+          "gate_sites": 8,
+          "graph_instances": 1,
+          "lane_count": 8,
+          "scratch_bits": 3
+        },
+        "strategy": "resident",
+        "task": "pair_and",
+        "trace_id": "pair_and/8/fifo/resident"
+      },
+      {
+        "count": 8,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 8,
+          "boundary_moves": 64,
+          "clean_returns": 24,
+          "cursor_bits": 160,
+          "data_bits": 64,
+          "depth": 6,
+          "gate_events": 64,
+          "gate_sites": 64,
+          "graph_instances": 8,
+          "lane_count": 64,
+          "scratch_bits": 24
+        },
+        "strategy": "per_task",
+        "task": "pair_and",
+        "trace_id": "pair_and/8/lifo/per_task"
+      },
+      {
+        "count": 8,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 64,
+          "clean_returns": 24,
+          "cursor_bits": 160,
+          "data_bits": 64,
+          "depth": 6,
+          "gate_events": 64,
+          "gate_sites": 64,
+          "graph_instances": 8,
+          "lane_count": 64,
+          "scratch_bits": 24
+        },
+        "strategy": "library",
+        "task": "pair_and",
+        "trace_id": "pair_and/8/lifo/library"
+      },
+      {
+        "count": 8,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 64,
+          "clean_returns": 24,
+          "cursor_bits": 44,
+          "data_bits": 43,
+          "depth": 48,
+          "gate_events": 64,
+          "gate_sites": 8,
+          "graph_instances": 1,
+          "lane_count": 8,
+          "scratch_bits": 3
+        },
+        "strategy": "resident",
+        "task": "pair_and",
+        "trace_id": "pair_and/8/lifo/resident"
+      },
+      {
+        "count": 8,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 8,
+          "boundary_moves": 64,
+          "clean_returns": 24,
+          "cursor_bits": 160,
+          "data_bits": 64,
+          "depth": 6,
+          "gate_events": 64,
+          "gate_sites": 64,
+          "graph_instances": 8,
+          "lane_count": 64,
+          "scratch_bits": 24
+        },
+        "strategy": "per_task",
+        "task": "pair_and",
+        "trace_id": "pair_and/8/seed17/per_task"
+      },
+      {
+        "count": 8,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 64,
+          "clean_returns": 24,
+          "cursor_bits": 160,
+          "data_bits": 64,
+          "depth": 6,
+          "gate_events": 64,
+          "gate_sites": 64,
+          "graph_instances": 8,
+          "lane_count": 64,
+          "scratch_bits": 24
+        },
+        "strategy": "library",
+        "task": "pair_and",
+        "trace_id": "pair_and/8/seed17/library"
+      },
+      {
+        "count": 8,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 64,
+          "clean_returns": 24,
+          "cursor_bits": 44,
+          "data_bits": 43,
+          "depth": 48,
+          "gate_events": 64,
+          "gate_sites": 8,
+          "graph_instances": 1,
+          "lane_count": 8,
+          "scratch_bits": 3
+        },
+        "strategy": "resident",
+        "task": "pair_and",
+        "trace_id": "pair_and/8/seed17/resident"
+      },
+      {
+        "count": 16,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 16,
+          "boundary_moves": 128,
+          "clean_returns": 48,
+          "cursor_bits": 320,
+          "data_bits": 128,
+          "depth": 6,
+          "gate_events": 128,
+          "gate_sites": 128,
+          "graph_instances": 16,
+          "lane_count": 128,
+          "scratch_bits": 48
+        },
+        "strategy": "per_task",
+        "task": "pair_and",
+        "trace_id": "pair_and/16/fifo/per_task"
+      },
+      {
+        "count": 16,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 128,
+          "clean_returns": 48,
+          "cursor_bits": 320,
+          "data_bits": 128,
+          "depth": 6,
+          "gate_events": 128,
+          "gate_sites": 128,
+          "graph_instances": 16,
+          "lane_count": 128,
+          "scratch_bits": 48
+        },
+        "strategy": "library",
+        "task": "pair_and",
+        "trace_id": "pair_and/16/fifo/library"
+      },
+      {
+        "count": 16,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 128,
+          "clean_returns": 48,
+          "cursor_bits": 52,
+          "data_bits": 83,
+          "depth": 96,
+          "gate_events": 128,
+          "gate_sites": 8,
+          "graph_instances": 1,
+          "lane_count": 8,
+          "scratch_bits": 3
+        },
+        "strategy": "resident",
+        "task": "pair_and",
+        "trace_id": "pair_and/16/fifo/resident"
+      },
+      {
+        "count": 16,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 16,
+          "boundary_moves": 128,
+          "clean_returns": 48,
+          "cursor_bits": 320,
+          "data_bits": 128,
+          "depth": 6,
+          "gate_events": 128,
+          "gate_sites": 128,
+          "graph_instances": 16,
+          "lane_count": 128,
+          "scratch_bits": 48
+        },
+        "strategy": "per_task",
+        "task": "pair_and",
+        "trace_id": "pair_and/16/lifo/per_task"
+      },
+      {
+        "count": 16,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 128,
+          "clean_returns": 48,
+          "cursor_bits": 320,
+          "data_bits": 128,
+          "depth": 6,
+          "gate_events": 128,
+          "gate_sites": 128,
+          "graph_instances": 16,
+          "lane_count": 128,
+          "scratch_bits": 48
+        },
+        "strategy": "library",
+        "task": "pair_and",
+        "trace_id": "pair_and/16/lifo/library"
+      },
+      {
+        "count": 16,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 128,
+          "clean_returns": 48,
+          "cursor_bits": 52,
+          "data_bits": 83,
+          "depth": 96,
+          "gate_events": 128,
+          "gate_sites": 8,
+          "graph_instances": 1,
+          "lane_count": 8,
+          "scratch_bits": 3
+        },
+        "strategy": "resident",
+        "task": "pair_and",
+        "trace_id": "pair_and/16/lifo/resident"
+      },
+      {
+        "count": 16,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 16,
+          "boundary_moves": 128,
+          "clean_returns": 48,
+          "cursor_bits": 320,
+          "data_bits": 128,
+          "depth": 6,
+          "gate_events": 128,
+          "gate_sites": 128,
+          "graph_instances": 16,
+          "lane_count": 128,
+          "scratch_bits": 48
+        },
+        "strategy": "per_task",
+        "task": "pair_and",
+        "trace_id": "pair_and/16/seed17/per_task"
+      },
+      {
+        "count": 16,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 128,
+          "clean_returns": 48,
+          "cursor_bits": 320,
+          "data_bits": 128,
+          "depth": 6,
+          "gate_events": 128,
+          "gate_sites": 128,
+          "graph_instances": 16,
+          "lane_count": 128,
+          "scratch_bits": 48
+        },
+        "strategy": "library",
+        "task": "pair_and",
+        "trace_id": "pair_and/16/seed17/library"
+      },
+      {
+        "count": 16,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 128,
+          "clean_returns": 48,
+          "cursor_bits": 52,
+          "data_bits": 83,
+          "depth": 96,
+          "gate_events": 128,
+          "gate_sites": 8,
+          "graph_instances": 1,
+          "lane_count": 8,
+          "scratch_bits": 3
+        },
+        "strategy": "resident",
+        "task": "pair_and",
+        "trace_id": "pair_and/16/seed17/resident"
+      },
+      {
+        "count": 1,
+        "outputs": [
+          [
+            0,
+            0
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 10,
+          "clean_returns": 5,
+          "cursor_bits": 30,
+          "data_bits": 10,
+          "depth": 16,
+          "gate_events": 20,
+          "gate_sites": 20,
+          "graph_instances": 1,
+          "lane_count": 10,
+          "scratch_bits": 5
+        },
+        "strategy": "per_task",
+        "task": "full_adder",
+        "trace_id": "full_adder/1/fifo/per_task"
+      },
+      {
+        "count": 1,
+        "outputs": [
+          [
+            0,
+            0
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 10,
+          "clean_returns": 5,
+          "cursor_bits": 30,
+          "data_bits": 10,
+          "depth": 16,
+          "gate_events": 20,
+          "gate_sites": 20,
+          "graph_instances": 1,
+          "lane_count": 10,
+          "scratch_bits": 5
+        },
+        "strategy": "library",
+        "task": "full_adder",
+        "trace_id": "full_adder/1/fifo/library"
+      },
+      {
+        "count": 1,
+        "outputs": [
+          [
+            0,
+            0
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 10,
+          "clean_returns": 5,
+          "cursor_bits": 30,
+          "data_bits": 10,
+          "depth": 16,
+          "gate_events": 20,
+          "gate_sites": 20,
+          "graph_instances": 1,
+          "lane_count": 10,
+          "scratch_bits": 5
+        },
+        "strategy": "resident",
+        "task": "full_adder",
+        "trace_id": "full_adder/1/fifo/resident"
+      },
+      {
+        "count": 1,
+        "outputs": [
+          [
+            0,
+            0
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 10,
+          "clean_returns": 5,
+          "cursor_bits": 30,
+          "data_bits": 10,
+          "depth": 16,
+          "gate_events": 20,
+          "gate_sites": 20,
+          "graph_instances": 1,
+          "lane_count": 10,
+          "scratch_bits": 5
+        },
+        "strategy": "per_task",
+        "task": "full_adder",
+        "trace_id": "full_adder/1/lifo/per_task"
+      },
+      {
+        "count": 1,
+        "outputs": [
+          [
+            0,
+            0
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 10,
+          "clean_returns": 5,
+          "cursor_bits": 30,
+          "data_bits": 10,
+          "depth": 16,
+          "gate_events": 20,
+          "gate_sites": 20,
+          "graph_instances": 1,
+          "lane_count": 10,
+          "scratch_bits": 5
+        },
+        "strategy": "library",
+        "task": "full_adder",
+        "trace_id": "full_adder/1/lifo/library"
+      },
+      {
+        "count": 1,
+        "outputs": [
+          [
+            0,
+            0
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 10,
+          "clean_returns": 5,
+          "cursor_bits": 30,
+          "data_bits": 10,
+          "depth": 16,
+          "gate_events": 20,
+          "gate_sites": 20,
+          "graph_instances": 1,
+          "lane_count": 10,
+          "scratch_bits": 5
+        },
+        "strategy": "resident",
+        "task": "full_adder",
+        "trace_id": "full_adder/1/lifo/resident"
+      },
+      {
+        "count": 1,
+        "outputs": [
+          [
+            0,
+            0
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 10,
+          "clean_returns": 5,
+          "cursor_bits": 30,
+          "data_bits": 10,
+          "depth": 16,
+          "gate_events": 20,
+          "gate_sites": 20,
+          "graph_instances": 1,
+          "lane_count": 10,
+          "scratch_bits": 5
+        },
+        "strategy": "per_task",
+        "task": "full_adder",
+        "trace_id": "full_adder/1/seed17/per_task"
+      },
+      {
+        "count": 1,
+        "outputs": [
+          [
+            0,
+            0
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 10,
+          "clean_returns": 5,
+          "cursor_bits": 30,
+          "data_bits": 10,
+          "depth": 16,
+          "gate_events": 20,
+          "gate_sites": 20,
+          "graph_instances": 1,
+          "lane_count": 10,
+          "scratch_bits": 5
+        },
+        "strategy": "library",
+        "task": "full_adder",
+        "trace_id": "full_adder/1/seed17/library"
+      },
+      {
+        "count": 1,
+        "outputs": [
+          [
+            0,
+            0
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 10,
+          "clean_returns": 5,
+          "cursor_bits": 30,
+          "data_bits": 10,
+          "depth": 16,
+          "gate_events": 20,
+          "gate_sites": 20,
+          "graph_instances": 1,
+          "lane_count": 10,
+          "scratch_bits": 5
+        },
+        "strategy": "resident",
+        "task": "full_adder",
+        "trace_id": "full_adder/1/seed17/resident"
+      },
+      {
+        "count": 2,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 2,
+          "boundary_moves": 20,
+          "clean_returns": 10,
+          "cursor_bits": 60,
+          "data_bits": 20,
+          "depth": 16,
+          "gate_events": 40,
+          "gate_sites": 40,
+          "graph_instances": 2,
+          "lane_count": 20,
+          "scratch_bits": 10
+        },
+        "strategy": "per_task",
+        "task": "full_adder",
+        "trace_id": "full_adder/2/fifo/per_task"
+      },
+      {
+        "count": 2,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 20,
+          "clean_returns": 10,
+          "cursor_bits": 60,
+          "data_bits": 20,
+          "depth": 16,
+          "gate_events": 40,
+          "gate_sites": 40,
+          "graph_instances": 2,
+          "lane_count": 20,
+          "scratch_bits": 10
+        },
+        "strategy": "library",
+        "task": "full_adder",
+        "trace_id": "full_adder/2/fifo/library"
+      },
+      {
+        "count": 2,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 20,
+          "clean_returns": 10,
+          "cursor_bits": 40,
+          "data_bits": 15,
+          "depth": 32,
+          "gate_events": 40,
+          "gate_sites": 20,
+          "graph_instances": 1,
+          "lane_count": 10,
+          "scratch_bits": 5
+        },
+        "strategy": "resident",
+        "task": "full_adder",
+        "trace_id": "full_adder/2/fifo/resident"
+      },
+      {
+        "count": 2,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 2,
+          "boundary_moves": 20,
+          "clean_returns": 10,
+          "cursor_bits": 60,
+          "data_bits": 20,
+          "depth": 16,
+          "gate_events": 40,
+          "gate_sites": 40,
+          "graph_instances": 2,
+          "lane_count": 20,
+          "scratch_bits": 10
+        },
+        "strategy": "per_task",
+        "task": "full_adder",
+        "trace_id": "full_adder/2/lifo/per_task"
+      },
+      {
+        "count": 2,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 20,
+          "clean_returns": 10,
+          "cursor_bits": 60,
+          "data_bits": 20,
+          "depth": 16,
+          "gate_events": 40,
+          "gate_sites": 40,
+          "graph_instances": 2,
+          "lane_count": 20,
+          "scratch_bits": 10
+        },
+        "strategy": "library",
+        "task": "full_adder",
+        "trace_id": "full_adder/2/lifo/library"
+      },
+      {
+        "count": 2,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 20,
+          "clean_returns": 10,
+          "cursor_bits": 40,
+          "data_bits": 15,
+          "depth": 32,
+          "gate_events": 40,
+          "gate_sites": 20,
+          "graph_instances": 1,
+          "lane_count": 10,
+          "scratch_bits": 5
+        },
+        "strategy": "resident",
+        "task": "full_adder",
+        "trace_id": "full_adder/2/lifo/resident"
+      },
+      {
+        "count": 2,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 2,
+          "boundary_moves": 20,
+          "clean_returns": 10,
+          "cursor_bits": 60,
+          "data_bits": 20,
+          "depth": 16,
+          "gate_events": 40,
+          "gate_sites": 40,
+          "graph_instances": 2,
+          "lane_count": 20,
+          "scratch_bits": 10
+        },
+        "strategy": "per_task",
+        "task": "full_adder",
+        "trace_id": "full_adder/2/seed17/per_task"
+      },
+      {
+        "count": 2,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 20,
+          "clean_returns": 10,
+          "cursor_bits": 60,
+          "data_bits": 20,
+          "depth": 16,
+          "gate_events": 40,
+          "gate_sites": 40,
+          "graph_instances": 2,
+          "lane_count": 20,
+          "scratch_bits": 10
+        },
+        "strategy": "library",
+        "task": "full_adder",
+        "trace_id": "full_adder/2/seed17/library"
+      },
+      {
+        "count": 2,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 20,
+          "clean_returns": 10,
+          "cursor_bits": 40,
+          "data_bits": 15,
+          "depth": 32,
+          "gate_events": 40,
+          "gate_sites": 20,
+          "graph_instances": 1,
+          "lane_count": 10,
+          "scratch_bits": 5
+        },
+        "strategy": "resident",
+        "task": "full_adder",
+        "trace_id": "full_adder/2/seed17/resident"
+      },
+      {
+        "count": 4,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 4,
+          "boundary_moves": 40,
+          "clean_returns": 20,
+          "cursor_bits": 120,
+          "data_bits": 40,
+          "depth": 16,
+          "gate_events": 80,
+          "gate_sites": 80,
+          "graph_instances": 4,
+          "lane_count": 40,
+          "scratch_bits": 20
+        },
+        "strategy": "per_task",
+        "task": "full_adder",
+        "trace_id": "full_adder/4/fifo/per_task"
+      },
+      {
+        "count": 4,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 40,
+          "clean_returns": 20,
+          "cursor_bits": 120,
+          "data_bits": 40,
+          "depth": 16,
+          "gate_events": 80,
+          "gate_sites": 80,
+          "graph_instances": 4,
+          "lane_count": 40,
+          "scratch_bits": 20
+        },
+        "strategy": "library",
+        "task": "full_adder",
+        "trace_id": "full_adder/4/fifo/library"
+      },
+      {
+        "count": 4,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 40,
+          "clean_returns": 20,
+          "cursor_bits": 50,
+          "data_bits": 25,
+          "depth": 64,
+          "gate_events": 80,
+          "gate_sites": 20,
+          "graph_instances": 1,
+          "lane_count": 10,
+          "scratch_bits": 5
+        },
+        "strategy": "resident",
+        "task": "full_adder",
+        "trace_id": "full_adder/4/fifo/resident"
+      },
+      {
+        "count": 4,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 4,
+          "boundary_moves": 40,
+          "clean_returns": 20,
+          "cursor_bits": 120,
+          "data_bits": 40,
+          "depth": 16,
+          "gate_events": 80,
+          "gate_sites": 80,
+          "graph_instances": 4,
+          "lane_count": 40,
+          "scratch_bits": 20
+        },
+        "strategy": "per_task",
+        "task": "full_adder",
+        "trace_id": "full_adder/4/lifo/per_task"
+      },
+      {
+        "count": 4,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 40,
+          "clean_returns": 20,
+          "cursor_bits": 120,
+          "data_bits": 40,
+          "depth": 16,
+          "gate_events": 80,
+          "gate_sites": 80,
+          "graph_instances": 4,
+          "lane_count": 40,
+          "scratch_bits": 20
+        },
+        "strategy": "library",
+        "task": "full_adder",
+        "trace_id": "full_adder/4/lifo/library"
+      },
+      {
+        "count": 4,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 40,
+          "clean_returns": 20,
+          "cursor_bits": 50,
+          "data_bits": 25,
+          "depth": 64,
+          "gate_events": 80,
+          "gate_sites": 20,
+          "graph_instances": 1,
+          "lane_count": 10,
+          "scratch_bits": 5
+        },
+        "strategy": "resident",
+        "task": "full_adder",
+        "trace_id": "full_adder/4/lifo/resident"
+      },
+      {
+        "count": 4,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 4,
+          "boundary_moves": 40,
+          "clean_returns": 20,
+          "cursor_bits": 120,
+          "data_bits": 40,
+          "depth": 16,
+          "gate_events": 80,
+          "gate_sites": 80,
+          "graph_instances": 4,
+          "lane_count": 40,
+          "scratch_bits": 20
+        },
+        "strategy": "per_task",
+        "task": "full_adder",
+        "trace_id": "full_adder/4/seed17/per_task"
+      },
+      {
+        "count": 4,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 40,
+          "clean_returns": 20,
+          "cursor_bits": 120,
+          "data_bits": 40,
+          "depth": 16,
+          "gate_events": 80,
+          "gate_sites": 80,
+          "graph_instances": 4,
+          "lane_count": 40,
+          "scratch_bits": 20
+        },
+        "strategy": "library",
+        "task": "full_adder",
+        "trace_id": "full_adder/4/seed17/library"
+      },
+      {
+        "count": 4,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 40,
+          "clean_returns": 20,
+          "cursor_bits": 50,
+          "data_bits": 25,
+          "depth": 64,
+          "gate_events": 80,
+          "gate_sites": 20,
+          "graph_instances": 1,
+          "lane_count": 10,
+          "scratch_bits": 5
+        },
+        "strategy": "resident",
+        "task": "full_adder",
+        "trace_id": "full_adder/4/seed17/resident"
+      },
+      {
+        "count": 8,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 8,
+          "boundary_moves": 80,
+          "clean_returns": 40,
+          "cursor_bits": 240,
+          "data_bits": 80,
+          "depth": 16,
+          "gate_events": 160,
+          "gate_sites": 160,
+          "graph_instances": 8,
+          "lane_count": 80,
+          "scratch_bits": 40
+        },
+        "strategy": "per_task",
+        "task": "full_adder",
+        "trace_id": "full_adder/8/fifo/per_task"
+      },
+      {
+        "count": 8,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 80,
+          "clean_returns": 40,
+          "cursor_bits": 240,
+          "data_bits": 80,
+          "depth": 16,
+          "gate_events": 160,
+          "gate_sites": 160,
+          "graph_instances": 8,
+          "lane_count": 80,
+          "scratch_bits": 40
+        },
+        "strategy": "library",
+        "task": "full_adder",
+        "trace_id": "full_adder/8/fifo/library"
+      },
+      {
+        "count": 8,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 80,
+          "clean_returns": 40,
+          "cursor_bits": 60,
+          "data_bits": 45,
+          "depth": 128,
+          "gate_events": 160,
+          "gate_sites": 20,
+          "graph_instances": 1,
+          "lane_count": 10,
+          "scratch_bits": 5
+        },
+        "strategy": "resident",
+        "task": "full_adder",
+        "trace_id": "full_adder/8/fifo/resident"
+      },
+      {
+        "count": 8,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 8,
+          "boundary_moves": 80,
+          "clean_returns": 40,
+          "cursor_bits": 240,
+          "data_bits": 80,
+          "depth": 16,
+          "gate_events": 160,
+          "gate_sites": 160,
+          "graph_instances": 8,
+          "lane_count": 80,
+          "scratch_bits": 40
+        },
+        "strategy": "per_task",
+        "task": "full_adder",
+        "trace_id": "full_adder/8/lifo/per_task"
+      },
+      {
+        "count": 8,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 80,
+          "clean_returns": 40,
+          "cursor_bits": 240,
+          "data_bits": 80,
+          "depth": 16,
+          "gate_events": 160,
+          "gate_sites": 160,
+          "graph_instances": 8,
+          "lane_count": 80,
+          "scratch_bits": 40
+        },
+        "strategy": "library",
+        "task": "full_adder",
+        "trace_id": "full_adder/8/lifo/library"
+      },
+      {
+        "count": 8,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 80,
+          "clean_returns": 40,
+          "cursor_bits": 60,
+          "data_bits": 45,
+          "depth": 128,
+          "gate_events": 160,
+          "gate_sites": 20,
+          "graph_instances": 1,
+          "lane_count": 10,
+          "scratch_bits": 5
+        },
+        "strategy": "resident",
+        "task": "full_adder",
+        "trace_id": "full_adder/8/lifo/resident"
+      },
+      {
+        "count": 8,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 8,
+          "boundary_moves": 80,
+          "clean_returns": 40,
+          "cursor_bits": 240,
+          "data_bits": 80,
+          "depth": 16,
+          "gate_events": 160,
+          "gate_sites": 160,
+          "graph_instances": 8,
+          "lane_count": 80,
+          "scratch_bits": 40
+        },
+        "strategy": "per_task",
+        "task": "full_adder",
+        "trace_id": "full_adder/8/seed17/per_task"
+      },
+      {
+        "count": 8,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 80,
+          "clean_returns": 40,
+          "cursor_bits": 240,
+          "data_bits": 80,
+          "depth": 16,
+          "gate_events": 160,
+          "gate_sites": 160,
+          "graph_instances": 8,
+          "lane_count": 80,
+          "scratch_bits": 40
+        },
+        "strategy": "library",
+        "task": "full_adder",
+        "trace_id": "full_adder/8/seed17/library"
+      },
+      {
+        "count": 8,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 80,
+          "clean_returns": 40,
+          "cursor_bits": 60,
+          "data_bits": 45,
+          "depth": 128,
+          "gate_events": 160,
+          "gate_sites": 20,
+          "graph_instances": 1,
+          "lane_count": 10,
+          "scratch_bits": 5
+        },
+        "strategy": "resident",
+        "task": "full_adder",
+        "trace_id": "full_adder/8/seed17/resident"
+      },
+      {
+        "count": 16,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 16,
+          "boundary_moves": 160,
+          "clean_returns": 80,
+          "cursor_bits": 480,
+          "data_bits": 160,
+          "depth": 16,
+          "gate_events": 320,
+          "gate_sites": 320,
+          "graph_instances": 16,
+          "lane_count": 160,
+          "scratch_bits": 80
+        },
+        "strategy": "per_task",
+        "task": "full_adder",
+        "trace_id": "full_adder/16/fifo/per_task"
+      },
+      {
+        "count": 16,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 160,
+          "clean_returns": 80,
+          "cursor_bits": 480,
+          "data_bits": 160,
+          "depth": 16,
+          "gate_events": 320,
+          "gate_sites": 320,
+          "graph_instances": 16,
+          "lane_count": 160,
+          "scratch_bits": 80
+        },
+        "strategy": "library",
+        "task": "full_adder",
+        "trace_id": "full_adder/16/fifo/library"
+      },
+      {
+        "count": 16,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "policy": "fifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 160,
+          "clean_returns": 80,
+          "cursor_bits": 70,
+          "data_bits": 85,
+          "depth": 256,
+          "gate_events": 320,
+          "gate_sites": 20,
+          "graph_instances": 1,
+          "lane_count": 10,
+          "scratch_bits": 5
+        },
+        "strategy": "resident",
+        "task": "full_adder",
+        "trace_id": "full_adder/16/fifo/resident"
+      },
+      {
+        "count": 16,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 16,
+          "boundary_moves": 160,
+          "clean_returns": 80,
+          "cursor_bits": 480,
+          "data_bits": 160,
+          "depth": 16,
+          "gate_events": 320,
+          "gate_sites": 320,
+          "graph_instances": 16,
+          "lane_count": 160,
+          "scratch_bits": 80
+        },
+        "strategy": "per_task",
+        "task": "full_adder",
+        "trace_id": "full_adder/16/lifo/per_task"
+      },
+      {
+        "count": 16,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 160,
+          "clean_returns": 80,
+          "cursor_bits": 480,
+          "data_bits": 160,
+          "depth": 16,
+          "gate_events": 320,
+          "gate_sites": 320,
+          "graph_instances": 16,
+          "lane_count": 160,
+          "scratch_bits": 80
+        },
+        "strategy": "library",
+        "task": "full_adder",
+        "trace_id": "full_adder/16/lifo/library"
+      },
+      {
+        "count": 16,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "policy": "lifo",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 160,
+          "clean_returns": 80,
+          "cursor_bits": 70,
+          "data_bits": 85,
+          "depth": 256,
+          "gate_events": 320,
+          "gate_sites": 20,
+          "graph_instances": 1,
+          "lane_count": 10,
+          "scratch_bits": 5
+        },
+        "strategy": "resident",
+        "task": "full_adder",
+        "trace_id": "full_adder/16/lifo/resident"
+      },
+      {
+        "count": 16,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 16,
+          "boundary_moves": 160,
+          "clean_returns": 80,
+          "cursor_bits": 480,
+          "data_bits": 160,
+          "depth": 16,
+          "gate_events": 320,
+          "gate_sites": 320,
+          "graph_instances": 16,
+          "lane_count": 160,
+          "scratch_bits": 80
+        },
+        "strategy": "per_task",
+        "task": "full_adder",
+        "trace_id": "full_adder/16/seed17/per_task"
+      },
+      {
+        "count": 16,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 160,
+          "clean_returns": 80,
+          "cursor_bits": 480,
+          "data_bits": 160,
+          "depth": 16,
+          "gate_events": 320,
+          "gate_sites": 320,
+          "graph_instances": 16,
+          "lane_count": 160,
+          "scratch_bits": 80
+        },
+        "strategy": "library",
+        "task": "full_adder",
+        "trace_id": "full_adder/16/seed17/library"
+      },
+      {
+        "count": 16,
+        "outputs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "policy": "seed17",
+        "resources": {
+          "assemblies": 1,
+          "boundary_moves": 160,
+          "clean_returns": 80,
+          "cursor_bits": 70,
+          "data_bits": 85,
+          "depth": 256,
+          "gate_events": 320,
+          "gate_sites": 20,
+          "graph_instances": 1,
+          "lane_count": 10,
+          "scratch_bits": 5
+        },
+        "strategy": "resident",
+        "task": "full_adder",
+        "trace_id": "full_adder/16/seed17/resident"
+      }
+    ]
+  },
+  "stage": "M3"
+}
