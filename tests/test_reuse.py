@@ -65,3 +65,9 @@ class Reuse(TestCase):
             machine.replay(start, [(1, 0)])
         with self.assertRaises(ValueError):
             machine.replay(start, [])
+        wrong = replace(start, cursor=(False,) + start.cursor[1:])
+        for fn in (lambda: machine.run(start, "fifo", limit=True),
+                   lambda: machine.run(start, "fifo", inverse=0),
+                   lambda: machine.run(wrong, "fifo")):
+            with self.assertRaises(ValueError):
+                fn()

@@ -60,6 +60,7 @@ class Geometry(TestCase):
             r.run(initial, "fifo", limit=1)
         for f in (lambda: paths_for(0, 2), lambda: Router((("a", "a"), ("b",))),
                   lambda: r.step(initial, "pack"), lambda: r.step(initial, "release", True),
+                  lambda: r.run(initial, "fifo", 1), lambda: r.run(initial, "fifo", limit=-1),
                   lambda: unpack(Packet(1, SPLIT), 1), lambda: unpack(Packet(1, ()), 2)):
             with self.assertRaises(ValueError):
                 f()

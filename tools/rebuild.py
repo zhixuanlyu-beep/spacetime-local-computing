@@ -1,0 +1,44 @@
+"""Rebuild the first edition in isolation using only code, protocol and IC extract."""
+import gzip
+import json
+import os
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+from tempfile import TemporaryDirectory
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def payload(path):
+    if path.suffix == ".gz":
+        return gzip.decompress(path.read_bytes())
+    if path.suffix == ".json":
+        return json.dumps(json.loads(path.read_bytes()), sort_keys=True, allow_nan=False)
+    return path.read_bytes()
+
+
+def main():
+    with TemporaryDirectory(prefix="stlocal-rebuild-", dir=ROOT) as directory:
+        clean = Path(directory)
+        for folder in ("stlocal", "experiments"):
+            shutil.copytree(ROOT / folder, clean / folder, ignore=shutil.ignore_patterns("__pycache__"))
+        (clean / "docs").mkdir()
+        env = os.environ.copy()
+        env.pop("PYTHONPATH", None)
+        env["PYTHONDONTWRITEBYTECODE"] = "1"
+        subprocess.run([sys.executable, "-m", "stlocal", "run"], env=env, cwd=clean, check=True)
+        produced = {p.name for p in (clean / "results").iterdir()}
+        archived = {p.name for p in (ROOT / "results").iterdir() if not p.name.startswith(".")}
+        if produced != archived:
+            raise ValueError(f"result inventory differs: {sorted(produced ^ archived)}")
+        files = [Path("results") / name for name in sorted(produced)] + [Path("docs/report.html")]
+        for file in files:
+            if payload(clean / file) != payload(ROOT / file):
+                raise ValueError(f"rebuild differs: {file}")
+        print(f"Isolated regeneration matches all {len(files)} files.")
+
+
+if __name__ == "__main__":
+    main()

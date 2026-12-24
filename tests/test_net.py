@@ -58,7 +58,9 @@ class Reversibility(unittest.TestCase):
                    lambda: net.replay(c, (0,)), lambda: net.run(c, "magic"),
                    lambda: net.explore(c, Cut((0,) * 4, net.ends)),
                    lambda: check({"status": True}, {"status": 1}),
-                   lambda: parse('{"a":2,"a":3}'), lambda: parse("[NaN]")):
+                   lambda: parse('{"a":2,"a":3}'), lambda: parse("[NaN]"),
+                   lambda: parse("[1.0e400]"), lambda: net.observe(c, ([],)),
+                   lambda: net.observe(Cut(c.bits, (0, 1, 0, 0)), (0,))):
             with self.assertRaises(ValueError):
                 op()
 
@@ -67,6 +69,8 @@ class Reversibility(unittest.TestCase):
         c = net.load((1, 0))
         self.assertEqual(net.run(c, limit=0).readable, 0)
         self.assertEqual(net.explore(c, c)["orders"], 1)
+        with self.assertRaises(ValueError):
+            net.run(c, backward=0)
         net = example()
         c = net.load((0,) * 4)
         with self.assertRaises(Cutoff):

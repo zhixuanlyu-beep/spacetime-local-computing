@@ -64,8 +64,10 @@ class Net:
         check_bits(bits, self.width)
         return Cut(bits, (0,) * self.width)
 
-    def validate(self, cut):
+    def validate(self, cut, backward=False):
         """Offline check that a supplied cut is a down-set of the event graph."""
+        if type(backward) is not bool:
+            raise ValueError("direction must be boolean")
         check_bits(cut.bits, self.width)
         positions = cut.edges
         if (type(positions) is not tuple or len(positions) != self.width
@@ -77,15 +79,13 @@ class Net:
                 raise ValueError("cut splits an event")
 
     def _enabled(self, edges, event, backward):
-        if type(backward) is not bool:
-            raise ValueError("direction must be boolean")
         for w, s in zip(self.gates[event].ports, self.slots[event]):
             if edges[w] != s + backward:
                 return False
         return True
 
     def enabled(self, cut, backward=False):
-        self.validate(cut)
+        self.validate(cut, backward)
         return tuple(i for i in range(len(self.gates))
                      if self._enabled(cut.edges, i, backward))
 
@@ -101,25 +101,27 @@ class Net:
 
     def step(self, cut, event, backward=False):
         """A checked public step. The global cut check is an audit outside the rule."""
-        self.validate(cut)
+        self.validate(cut, backward)
         bits, edges = list(cut.bits), list(cut.edges)
         self._fire(bits, edges, event, backward)
         return Cut(tuple(bits), tuple(edges))
 
     def observe(self, cut, outputs):
         """Read a named set of output ports only when all are locally final."""
+        self.validate(cut)
         self._outputs(outputs)
         if any(cut.edges[w] != self.ends[w] for w in outputs):
             return None
         return tuple(cut.bits[w] for w in outputs)
 
     def _outputs(self, outputs):
-        if (type(outputs) is not tuple or len(set(outputs)) != len(outputs)
-                or any(type(w) is not int or not 0 <= w < self.width for w in outputs)):
+        if (type(outputs) is not tuple
+                or any(type(w) is not int or not 0 <= w < self.width for w in outputs)
+                or len(set(outputs)) != len(outputs)):
             raise ValueError("bad output boundary")
 
     def run(self, cut, policy="fifo", *, backward=False, outputs=None, limit=LIMIT["events"]):
-        self.validate(cut)
+        self.validate(cut, backward)
         if policy not in _DEFAULT["schedules"] or type(limit) is not int or limit < 0:
             raise ValueError("bad scheduler or budget")
         if outputs is None:
@@ -160,7 +162,7 @@ class Net:
         return Execution(Cut(tuple(bits), tuple(edges)), tuple(order), first)
 
     def replay(self, initial, order, backward=False):
-        self.validate(initial)
+        self.validate(initial, backward)
         bits, edges = list(initial.bits), list(initial.edges)
         for event in order:
             self._fire(bits, edges, event, backward)

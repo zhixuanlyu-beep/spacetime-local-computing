@@ -3,12 +3,13 @@ import gzip
 from hashlib import sha256
 import json
 from importlib import import_module
+from math import isfinite
 from pathlib import Path
 from tempfile import NamedTemporaryFile
 
 from .protocol import PROTOCOL_ID, ROOT, protocol
 
-STAGES = ("M1", "M2", "M3", "M4", "M5", "M6", "M7")
+STAGES = ("M1", "M2", "M3", "M4", "M5", "M6", "M7", "M8")
 
 
 def canonical(obj):
@@ -28,7 +29,13 @@ def parse(raw):
     def invalid(value):
         raise ValueError(f"non-finite number: {value}")
 
-    return json.loads(raw, object_pairs_hook=strict, parse_constant=invalid)
+    def finite(value):
+        result = float(value)
+        if not isfinite(result):
+            invalid(value)
+        return result
+
+    return json.loads(raw, object_pairs_hook=strict, parse_constant=invalid, parse_float=finite)
 
 
 def check(actual, expected):
@@ -55,6 +62,12 @@ def path_for(stage):
     return ROOT / "results" / f"{stage}.json"
 
 
+def publications(stage, document):
+    """Derived reading copies belong to the same verification as their measurements."""
+    render = getattr(import_module(f"stlocal.{stage.lower()}"), "render", None)
+    return render(document) if render else {}
+
+
 def _replace(path, data):
     with NamedTemporaryFile(dir=path.parent, suffix=".tmp", delete=False) as out:
         tmp = Path(out.name)
@@ -74,8 +87,11 @@ def write(stage):
     data = (json.dumps(document, allow_nan=False, ensure_ascii=False,
                        sort_keys=True, indent=2) + "\n").encode()
     check(parse(data), document)
+    derived = publications(stage, document)
     for name, raw in files.items():
         _replace(path.parent / name, gzip.compress(raw, mtime=0))
+    for target, content in derived.items():
+        _replace(target, content)
     _replace(path, data)
     return path
 
@@ -89,3 +105,6 @@ def verify(stage, path=None):
         with gzip.open(path.parent / name) as stream:
             if stream.read(len(raw) + 1) != raw:
                 raise ValueError(f"incorrect evidence bytes: {name}")
+    for target, content in publications(stage, expected).items():
+        if target.read_bytes() != content:
+            raise ValueError(f"outdated publication: {target.name}")

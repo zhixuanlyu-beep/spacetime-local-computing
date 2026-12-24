@@ -1,0 +1,77 @@
+# 复现指南
+
+## 1　固定版本
+
+在有 Git 和 Python 3.11 或 3.12 的环境执行。也可下载 [M8 源码压缩包](https://github.com/zhixuanlyu-beep/spacetime-local-computing/archive/refs/tags/M8.zip)，解压后从创建虚拟环境开始。
+
+```sh
+git clone --branch M8 --depth 1 https://github.com/zhixuanlyu-beep/spacetime-local-computing.git
+cd spacetime-local-computing
+python -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m unittest discover -s tests -v
+python -m stlocal verify
+```
+
+Windows PowerShell 可用 `.venv\Scripts\Activate.ps1` 激活。安装阶段需能取得 [固定依赖](../requirements.txt)。标准验证既不读取 Git 历史，也不访问网络。M0 的协议在每次构建前校验，M1 至 M8 逐一重算。发现不一致会抛出异常并以非零返回码退出。
+
+## 2　分开重放各层
+
+| 想复核的内容 | 命令 |
+|---|---|
+| 六事件图的全部顺序 | `python -m stlocal verify M1` |
+| 一条拒绝证据、一个通过的候选 | `python -m stlocal.probe binary_08 0` 和 `python -m stlocal.probe binary_08 10` |
+| 发现、复用、IC 配对和规则搜索 | `python -m stlocal verify M2 M3 M4 M5` |
+| 路由、干涉、逐层汇总 | `python -m stlocal verify M6 M7 M8` |
+| 只检查汇总引用与离线报告 | `python -m stlocal verify M8` |
+| 重建所有实验结果和页面 | `python -m stlocal run` |
+| 隔离重建并比较，不覆盖当前结果 | `python tools/rebuild.py` |
+
+`verify` 是只读操作。`run` 会改写指定结果，建议在独立副本运行。M3、M4、M5 读取冻结的 M2，M7 需要 M6 的路由轨迹。M8 读取 M1 至 M7 的既有归档并重新计算汇总。单独核对 M8 不会重跑前七个实验。需要从空的 `results` 重建时，按默认顺序运行全部阶段。
+
+[隔离重建脚本](../tools/rebuild.py) 创建临时目录，只带入 `stlocal` 和 `experiments`。脚本从没有结果的状态运行整个流程，逐项比较 8 份 JSON、6 份解压证据和离线页面。Python 3.12 的 CI 额外执行此检查。
+
+## 3　复核 IC 原始档案
+
+本仓库附 [精简测量表](../experiments/ic-summary.json)。它由三个已公布的 Git 文件生成。若要复核抽取过程，运行下列命令之一。完整读入时建议至少 1 GB 可用内存。
+
+```sh
+python -m stlocal.baseline --fetch
+python -m stlocal.baseline --directory /path/to/archives
+```
+
+第一条只读指定提交中的三个文件。第二条使用已经下载的同名文件。文件名、来源、比较边界见 [IC 对照说明](COMPARISON.md)。成功时打印精简表的规范 JSON 摘要 `474dfadcfd7563a7681ba5694fcfb1ba6def89203a1c1cd18a2f3b21b4bd35d7`。该过程验证测量、资源恒等式和结果，未执行上游 IC 引擎。
+
+## 4　数据格式
+
+[检查点清单](../experiments/checkpoints.json) 记录 M0 至 M7 各标签的提交及摘要。M0 对协议原始字节计算摘要，M1 至 M7 对规范 JSON 计算。规范 JSON 采用 UTF-8、键排序、紧凑分隔符、有限数字，不接受重复键。每份 JSON 中的 `raw_sha256` 针对解压后的字节，不依赖 gzip 时间戳或压缩库版本。验证还会比较重算的原始字节和归档。
+
+| 原始文件 | 索引或内容 |
+|---|---|
+| [M2-probes.bin.gz](../results/M2-probes.bin.gz) | 各任务 `offset` 和 `count` 定位一字节一候选。零表示相容，正值是首个失败探针的一基编号 |
+| [M3-traces.json.gz](../results/M3-traces.json.gz) | 单次迁移及连续任务的位、游标事件、逆序选择与读出时点 |
+| [M4-orders.json.gz](../results/M4-orders.json.gz) | 因子链按长度、变换、调度保存实际门顺序 |
+| [M5-probes.bin.gz](../results/M5-probes.bin.gz) | 交换对偏移后按二元掩码和候选编号排列，拒绝码同 M2 |
+| [M6-routes.json.gz](../results/M6-routes.json.gz) | 每个布线和载荷的正反轨迹、站点、钟读数与包内连线 |
+| [M7-ticks.json.gz](../results/M7-ticks.json.gz) | 真实轨迹中的钟事件顺序与可见度 |
+
+例如，直接读出两次汇合的 2、1 布线的首个 FIFO 样本。
+
+```python
+import gzip
+import json
+
+with gzip.open("results/M6-routes.json.gz", "rt", encoding="utf-8") as f:
+    case = json.load(f)["2-1/2"][0]
+print(case["proof"]["orders"])              # 9
+print(case["runs"]["fifo"]["ticks"])        # [4, 2]
+```
+
+摘要用于防止把不同版本的结果混在一起。需要检查代码来源时，请独立核对 Git 提交和阶段标签。
+
+## 5　离线交互版
+
+下载 [docs/report.html](report.html) 后直接用浏览器打开。所有测量数据嵌在文件中，不加载远程资源。链接只有在主动点击时才导航。模板在 [stlocal/report.template.html](../stlocal/report.template.html)。`python -m stlocal run M8` 重新生成页面，`python -m stlocal verify M8` 检查页面是否与模板及数据一致。
+
+另有可选的[浏览器测试](../tools/check_report.py)。在装有 Playwright 和本地 Chromium 的独立开发环境执行 `python tools/check_report.py --browser /path/to/chromium`。已安装 Playwright 自带浏览器时可以省略 `--browser`。检查过程在离线上下文载入页面内容，覆盖 15 种部署、36 个任务、19 个干涉条件及 6 种宽度。它不属于核心依赖或默认 CI。

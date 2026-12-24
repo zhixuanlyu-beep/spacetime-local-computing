@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>一张图能用多少次？ · 可逆局域计算实验报告</title>
+<style>
+:root {
+  color-scheme:light dark;
+  --paper:#faf9f4; --ink:#182c35; --muted:#475d62; --line:#cbd4d2; --faint:#e9eeea;
+  --cool:#00665c; --warm:#9f4027; --tint:#dbece3; --light:#ffffff;
+  --mono:ui-monospace,Consolas,"Liberation Mono",monospace;
+  --serif:Georgia,"Songti SC","Noto Serif CJK SC",serif;
+  --sans:system-ui,-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+}
+@media(prefers-color-scheme:dark) {
+  :root {--paper:#142228;--ink:#eff2ef;--muted:#b9c8c9;--line:#405258;--faint:#23383d;
+    --cool:#7adcc9;--warm:#ffa78d;--tint:#234641;--light:#1a2c33}
+}
+* {box-sizing:border-box}
+body {margin:0 auto;max-width:1140px;padding:0 clamp(16px,5vw,64px);background:var(--paper);
+  color:var(--ink);font:16px/1.75 var(--sans);font-variant-numeric:tabular-nums;
+  overflow-wrap:anywhere}
+header,nav,.line,.choice,footer {display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px}
+header,footer {justify-content:space-between;font:600 13px/1.5 var(--mono);padding:23px 0}
+header {border-bottom:2px solid var(--ink)}
+nav {padding:20px 0 0;gap:10px 28px}
+a {color:var(--cool);text-underline-offset:4px}
+a:hover {text-decoration-thickness:2px}
+nav a {font-weight:600;font-size:14px}
+main {display:block}
+p,figure,h1,h2,h3,dl {margin:0}
+h1,h2 {font-family:var(--serif);font-weight:700;line-height:1.32;text-wrap:balance}
+h1 {font-size:clamp(34px,5vw,62px);letter-spacing:-.042em;margin:12px 0 18px}
+h2 {font-size:clamp(26px,3.2vw,36px);margin:6px 0 14px}
+h3 {font-size:19px;margin:28px 0 8px}
+.intro {padding:clamp(28px,5vw,60px) 0 32px}
+.lead {font-size:clamp(17px,2vw,20px);max-width:43em}
+.section {border-top:1px solid var(--ink);padding:32px 0 44px;scroll-margin-top:8px}
+.n,.tag {color:var(--cool);font:600 13px/1.65 var(--mono);letter-spacing:.065em}
+.tag {color:var(--muted)}
+.n span {color:var(--muted);letter-spacing:normal;font-weight:400;margin-left:15px}
+.desc {color:var(--muted);max-width:52em}
+.story {display:grid;grid-template-columns:minmax(220px, .9fr) minmax(0,1.5fr);gap:25px 44px;
+  align-items:start;margin-top:23px}
+.story>* {min-width:0}
+.choice {align-items:flex-end;gap:14px}
+label {font-size:14px;color:var(--muted);display:block;max-width:100%}
+select {display:block;border:1px solid var(--muted);border-radius:4px;max-width:100%;min-height:44px;
+  margin:4px 0 0;background:var(--light);color:var(--ink);font:500 16px var(--sans);
+  padding:6px 24px 6px 10px}
+select.wide {width:100%;padding-right:4px}
+:focus-visible {outline:3px solid var(--warm);outline-offset:4px}
+.find {margin-top:22px;padding:14px 16px;line-height:1.75;background:var(--tint);color:var(--ink)}
+.small,figcaption {font-size:14px;line-height:1.65;color:var(--muted);margin-top:12px}
+table {border-collapse:collapse;width:100%;font-size:15px}
+caption {text-align:left;color:var(--muted);font-size:13px;padding-bottom:6px}
+th,td {text-align:right;line-height:1.45;padding:10px 7px;border-bottom:1px solid var(--line)}
+td {font-family:var(--mono);font-size:16px}
+th:first-child,td:first-child {text-align:left;font-family:var(--sans);padding-left:0}
+td:last-child,th:last-child {padding-right:0}
+tbody th {font-weight:500}
+thead th {font-weight:600;border-bottom:1px solid var(--muted)}
+.em {color:var(--cool);font-weight:700}
+.neg {color:var(--warm);font-weight:700}
+.tracks {display:grid;gap:16px;margin-top:2px}
+.track {height:9px;margin-top:6px;background:var(--faint)}
+.track>div {background:var(--cool);height:100%}
+.track .base {background:var(--muted)}
+.track .limited {background:var(--warm)}
+.line {justify-content:space-between;gap:6px 12px}
+.line strong {font-family:var(--mono);font-size:18px}
+.pane {padding:18px 20px;border:1px solid var(--line);background:var(--light)}
+.sample {padding-top:16px;display:grid;grid-template-columns:auto 1fr;gap:8px 14px;font-size:15px}
+dd,dt {margin:0}
+dt {color:var(--muted)}
+dd {font-family:var(--mono)}
+.details {margin:22px 0 0}
+details>summary {cursor:pointer;color:var(--cool)}
+code,output {font-family:var(--mono);color:var(--cool)}
+.wave {margin-top:18px;width:100%;display:block;overflow:visible}
+.wave text {font:13px var(--mono);fill:var(--muted)}
+.grid {stroke:var(--line);stroke-width:1;fill:none}
+#trace {stroke:var(--cool);stroke-width:2.6;fill:none}
+.point {fill:var(--paper);stroke:var(--cool);stroke-width:2.1}
+#guide {stroke:var(--warm);stroke-width:1.5;stroke-dasharray:4 4}
+#needle {fill:var(--warm)}
+input[type=range] {display:block;width:100%;margin:0;height:42px;accent-color:var(--cool)}
+.reading {display:grid;grid-template-columns:1fr 1fr;gap:12px 8px;margin-top:15px}
+.reading dd {font-size:clamp(22px,3vw,30px);line-height:1.45;font-weight:600;color:var(--cool)}
+.reading dt {font-size:14px}
+footer {border-top:2px solid var(--ink);font-family:var(--sans);margin-bottom:15px}
+#sources {display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;padding:0;font:14px var(--mono)}
+@media(max-width:790px) {
+  .story {grid-template-columns:minmax(0,1fr);gap:18px}
+  .choice label {flex:1 1 122px}
+  select {width:100%}
+}
+@media(max-width:470px) {
+  body {font-size:15px}
+  .intro,.section {padding:24px 0 28px}
+  nav {gap:12px 18px}
+  header,footer {padding:15px 0}
+  table,td {font-size:13px}
+  td,th {padding:9px 3px}
+  .pane {padding:14px}
+  .choice {gap:10px}
+  select {padding-right:4px}
+  .line strong {font-size:16px}
+  .n span {display:block;margin:2px 0}
+}
+@media print {
+  body {max-width:none;font-size:12px;padding:0}
+  nav,input[type=range] {display:none}
+  table,figure,.pane {break-inside:avoid}
+  .section {padding:22px 0}
+  * {print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<header><span>SPACETIME LOCAL COMPUTING</span><a href="https://github.com/zhixuanlyu-beep/spacetime-local-computing/tree/M8">GitHub ↗</a></header>
+<noscript>交互读数需要 JavaScript。也可直接阅读仓库中的 REPORT.md。</noscript>
+<main>
+<div class="intro">
+  <div class="tag">实验报告　/　M0 – M8　·　有限可逆端口图</div>
+  <h1>一张图能用多少次？</h1>
+  <p class="lead">同一组局部门可以接连处理 16 份输入，并把工作位恢复到初态。节省的门位伴随着更长的因果路径。把任务换成局部钟，连线还会改变可见的干涉条纹。</p>
+  <nav aria-label="实验导航"><a href="#reuse">01　复用</a><a href="#discover">02　发现</a><a href="#transfer">03　迁移</a><a href="#clock">04　干涉</a></nav>
+</div>
+
+<section class="section" id="reuse">
+  <div class="n">01 / M3 <span>三种部署方式 · 三种合法调度</span></div>
+  <h2>把门留在原地，换一批输入</h2>
+  <p class="desc">逐次构造给每份输入组装一张图。共享描述只组装一次，仍然部署多张图。驻留方式让多份输入依次使用同一张图，工作位必须靠逆运算清理。</p>
+  <div class="story">
+    <div>
+      <div class="choice">
+        <label>组合任务<select id="task"><option value="full_adder">全加器</option><option value="shared_and">共享输入 AND</option><option value="pair_and">双输出 AND</option></select></label>
+        <label>输入份数<select id="count"><option>1</option><option>2</option><option>4</option><option>8</option><option selected>16</option></select></label>
+      </div>
+      <p class="find" id="saving" aria-live="polite"></p>
+      <p class="small" id="readout"></p>
+      <p class="small">多图按同时部署计费，因果深度包含逐线返回动作。数据位含全部输入、输出和工作位。门位衡量布置了多少个门，门事件衡量实际执行次数。</p>
+      <p class="small">查库按每次组装引用的组件计。额外复核包括一次逆向执行和两次独立重放，单列在正向工作之外。</p>
+    </div>
+    <div>
+      <table><caption>同一批输入的资源用量</caption>
+        <thead><tr><th scope="col">资源</th><th scope="col">逐次构造</th><th scope="col">共享描述</th><th class="em" scope="col">驻留</th></tr></thead>
+        <tbody id="cost"></tbody>
+      </table>
+      <p class="small">这里只比较模型内部成本。因果深度不代表机器耗时。按需在宿主机串行重建的峰值也未测量。</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="discover">
+  <div class="n">02 / M2 + M4 <span>16 个二元函数 · 16 个一元接口 · 2 种复制 · 2 种擦除</span></div>
+  <h2>给出要求，能找到什么结构？</h2>
+  <p class="desc">最多四条线、四个门。对所有输入及初始目标逐项检验。可逆图保留输入，把结果异或到目标。IC 档案使用另一套细胞和接线，按可见真值表配对。</p>
+  <div class="story">
+    <div>
+      <div class="tracks" id="coverage"></div>
+      <p class="small">按 IC 候选数封顶属于事后分析。它按每个接口的候选数截取固定顺序的前缀。两边单个候选的表达能力和验证成本不同。</p>
+    </div>
+    <div class="pane">
+      <label>逐项查看<select class="wide" id="contract"></select></label>
+      <dl class="sample" aria-live="polite">
+        <dt>可逆图</dt><dd id="localHits"></dd><dt>原 IC</dt><dd id="baseHits"></dd>
+        <dt>封顶后</dt><dd id="capHit"></dd><dt>选中程序</dt><dd id="gates"></dd>
+        <dt>随机取词</dt><dd id="uniform"></dd>
+        <dt>短词优先</dt><dd id="short"></dd>
+      </dl>
+      <p class="small" id="explain"></p>
+    </div>
+  </div>
+  <h3>同样的候选上限，顺序会改变结论吗？</h3>
+  <p class="desc" id="order"></p>
+  <details class="details"><summary>怎样读门序列和掩码</summary>
+    <p class="small">线号从 0 开始。X 翻转一位。CX、CCX 在前面一位或两位都为 1 时翻转末位。A 表示一位，B 表示标签 1 和一位数据。二元掩码从最低位起依次对应 00、01、10、11。一元掩码依次对应 0、1。空程序也可能满足恒零异或。无环境擦除要求不同输入得到相同的全零状态，这与单射性冲突。</p>
+  </details>
+</section>
+
+<section class="section" id="transfer">
+  <div class="n">03 / M4 + M5 <span>变换排序与新规则的留出检验</span></div>
+  <h2>哪些改进能带到下一项任务？</h2>
+  <h3>因子链的最优变换可以迁移</h3>
+  <p class="desc">同一条布尔链，分别直接展开或选择变量消去顺序和中间结果保留方式。在这两个长度上，双方各自的最优变换集合完全重合。</p>
+  <table class="details"><caption>每列从直接展开到该模型内的最小值</caption>
+    <thead><tr><th>链长</th><th>变换数</th><th>可逆门事件</th><th>IC 最坏 FIFO 交互</th><th>共同最优数</th></tr></thead>
+    <tbody id="chain"></tbody>
+  </table>
+  <p class="small">两列的计量单位不同。这里比较排序和并列集合。IC 数值来自固定版本的测量档案。</p>
+  <h3>训练省下的门，换任务后没有省下</h3>
+  <p class="desc" id="training"></p>
+  <table class="details"><caption>原规则、新规则与展开均按门计数，末列为单次程序的因果深度</caption>
+    <thead><tr><th>任务</th><th>原规则</th><th>新规则</th><th>新规则展开</th><th>深度变化</th></tr></thead>
+    <tbody id="rules"></tbody>
+  </table>
+  <p class="small">展开时直接使用 X 和 CCX 实现负控制，不做相邻抵消。留出任务在选定规则以后才执行。三项均通过真值检验，门数均增加，全加器的深度有所降低。</p>
+</section>
+
+<section class="section" id="clock">
+  <div class="n">04 / M6 + M7 <span>路径 × 四态钟 × 环境 · 16 维纯态</span></div>
+  <h2>钟走了几次，条纹还在吗？</h2>
+  <p class="desc">每个站点让本臂的钟前进一格，四步后回到原态。选择独立双路径的校准，或使用真实路由轨迹。移动相位，观察第一个输出端口。</p>
+  <div class="story">
+    <div>
+      <label>实验条件<select class="wide" id="experiment"></select></label>
+      <dl class="reading" aria-live="polite">
+        <div><dt>更新数 A ∶ B</dt><dd id="ticks"></dd></div>
+        <div><dt>可见度 V</dt><dd id="visibility"></dd></div>
+        <div><dt>路径纯度</dt><dd id="purity"></dd></div>
+        <div><dt>合法顺序数</dt><dd id="orders"></dd></div>
+      </dl>
+      <p class="find" id="diagnosis"></p>
+    </div>
+    <figure>
+      <div class="line"><strong>端口概率 p(φ)</strong><output id="prob" for="phase"></output></div>
+      <svg class="wave" id="wave" role="img" aria-label="第一个输出端口的概率随相位变化" height="222"></svg>
+      <label for="phase" class="line"><span>B 臂相位 φ</span><output id="angle" for="phase"></output></label>
+      <input type="range" id="phase" min="0" max="360" value="0" step="1">
+      <figcaption>空心圆为模型算出的四个相位点。实线按正弦与余弦分量重构，实心点为当前相位。每种调度单独核验，调度之间不叠加振幅。</figcaption>
+    </figure>
+  </div>
+  <p class="small">独立双路径的顺序数只计算开头的 4、2 次更新。附加操作按指定顺序执行。路由实验每次汇合都必须等两臂到达。四次汇合的载荷按循环采样，前两种汇合次数的载荷全枚举。</p>
+  <p class="small">拓扑是经典控制，量子振幅是模型输入。这里测量局部访问次数和约化态，不支持引力或宏观不可逆性的结论。</p>
+</section>
+
+<section class="section" id="evidence">
+  <div class="n">核对与复现</div>
+  <h2>每个数字都有对应的实验</h2>
+  <p class="desc">在项目根目录运行 <code>python -m stlocal verify</code>，可重新计算全部阶段并核对本报告。下面的链接指向本轮使用的提交。</p>
+  <ul id="sources"></ul>
+  <p class="small">研究动机来自 <a href="https://github.com/zhixuanlyu-beep/local-native-computing">Local Native Computing</a> 和 <a href="https://arxiv.org/abs/2510.03296">Space-time reversible graph rewriting</a>。本轮只实现有限端口图和有限汇合模型。</p>
+</section>
+</main>
+<footer><span>可逆局域计算　/　首轮实验</span><a href="https://github.com/zhixuanlyu-beep/spacetime-local-computing/blob/M8/PLAN.md">下一轮实验计划 ↗</a></footer>
+<script type="application/json" id="measurements">@@MEASUREMENTS@@</script>
+<script>
+"use strict";
+const el = id => document.getElementById(id);
+const put = (id, value) => { el(id).textContent = value; };
+const data = JSON.parse(el("measurements").textContent).result;
+const fmt = n => n.toLocaleString("zh-CN");
+const names = {shared_and:"共享输入 AND", pair_and:"双输出 AND", full_adder:"全加器"};
+function element(kind, target, content, cls) {
+  const node = document.createElement(kind);
+  target.append(node);
+  if (content !== undefined) node.textContent = content;
+  if (cls) node.className = cls;
+  return node;
+}
+function row(target, label, values, accent = -1, cls = "em") {
+  const tr = element("tr", el(target));
+  element("th", tr, label).scope = "row";
+  values.forEach((v,i) => element("td", tr, v, i === accent ? cls : ""));
+}
+function updateReuse() {
+  const n = Number(el("count").value);
+  const group = data.reuse.by_task[el("task").value][n];
+  const a = group.per_task, r = group.resident;
+  const units = {assemblies:"组装次数", component_lookups:"查库次数", graph_instances:"部署图数", gate_sites:"门位",
+    data_bits:"数据位", cursor_bits:"游标位", gate_events:"门事件",
+    boundary_moves:"边界移动", clean_returns:"工作位返回", depth:"因果深度",validation_events:"额外复核事件"};
+  el("cost").replaceChildren();
+  for (const [key, unit] of Object.entries(units)) {
+    row("cost",unit,[a, group.library, r].map(x => fmt(x[key])),2,
+        r[key] === a[key] ? "" : r[key] > a[key] ? "neg" : "em");
+  }
+  put("saving", n === 1 ? "一份输入只需一张图。三种部署方式的计费相同。" :
+    "驻留图少用 " + fmt(a.gate_sites - r.gate_sites) + " 个门位和 " +
+    fmt(a.data_bits - r.data_bits) + " 个数据位。门事件仍为 " + fmt(r.gate_events) +
+    " 次，因果深度从 " + a.depth + " 增至 " + r.depth + "。");
+  const timing = data.reuse.resident_readout[el("task").value][n].fifo;
+  put("readout", "FIFO 驻留运行在第 " + timing.first + " 次局部事件读出首份结果，" +
+    "第 " + timing.last + " 次已能读出全部结果，第 " + timing.end + " 次完成所有返回。");
+}
+for (const id of ["task", "count"]) el(id).addEventListener("change", updateReuse);
+updateReuse();
+
+const tasks = data.discovery.tasks, c = data.discovery.coverage;
+const sensitivity = data.discovery.order_sensitivity;
+put("order","固定顺序找到 " + sensitivity.fixed_prefix + " 项。若从所有门序列等概率不放回抽取，期望覆盖 " +
+    sensitivity.uniform_expected.toFixed(2) + " 项。保留短程序优先、仅在同长度内打乱，期望覆盖 " +
+    sensitivity.short_first_expected.toFixed(2) +
+    " 项。两项期望均按完整枚举的成功个数计算。逐项查看中的概率也使用各自的候选上限。");
+const inventory = Object.keys(tasks);
+for (const [name, hits, attempts, cls] of [
+    ["原 IC 档案", c.ic, c.ic_assignments, "base"],
+    ["可逆图 · 按 IC 数量封顶", c.posthoc_ic_cap.covered.length, c.posthoc_ic_cap.examined, "limited"],
+    ["可逆图 · 完整枚举", c.here, c.here_assignments, ""]]) {
+  const wrap = element("div",el("coverage"));
+  const line = element("div",wrap,undefined,"line");
+  element("span",line,name);
+  element("strong",line,hits + " / " + inventory.length);
+  const rail = element("div",wrap,undefined,"track");
+  element("div",rail,undefined,cls).style.width = 100*hits/inventory.length + "%";
+  element("div",wrap,fmt(attempts) + " 次候选与任务配对","small");
+}
+const binary = ["恒零","NOR","¬a ∧ b","¬a","a ∧ ¬b","¬b","XOR","NAND","AND","XNOR","b","a → b","a","b → a","OR","恒一"];
+function label(name) {
+  const [family,kind,mask] = name.split("_");
+  if (family === "binary") return "二元 " + kind + "　" + binary[Number(kind)];
+  if (family === "unary") return "一元 " + kind[0] + " → " + kind[1] + "　" +
+    ["恒零","取反","恒等","恒一"][mask];
+  return (family === "copy" ? "经典复制 " : "无环境擦除 ") + kind;
+}
+for (const key of inventory) el("contract").add(new Option(label(key),key));
+el("contract").value = "binary_08";
+function updateTask() {
+  const id = el("contract").value, t = tasks[id];
+  put("localHits",fmt(t.compatible) + " / " + fmt(t.candidates) + " 个候选通过");
+  put("baseHits",fmt(t.ic_verified) + " / " + fmt(t.ic_candidates) + " 个候选通过");
+  put("capHit",t.within_cap ? "找到" : "未找到");
+  const chance = sensitivity.per_task[id];
+  const percent = v => v > 0.9999 && v < 1 ? "> 99.99%" : (100*v).toFixed(2) + "%";
+  put("uniform",percent(chance.uniform) + " 命中概率");
+  put("short",percent(chance.short_first) + " 命中概率");
+  const code = !t.word ? "无解" : t.word.map(([gate,...w]) => gate + "(" + w.join(",") + ")").join(" → ") || "空程序";
+  put("gates",code);
+  let info = "编号 " + t.rank + " 是按门数和固定顺序找到的首个实现。编号从 0 开始。";
+  if (t.rank === null) info = "将任意已知编码的两种值都映到全零会丢失信息。可逆转移需要环境保存原值。";
+  else if (!t.within_cap) info += "它位于截断位置之后。";
+  else if (id === "binary_08") info += "空程序通过前六个输入与目标组合，遇到 110 时应输出 111，实际仍为 110。";
+  put("explain",info);
+}
+el("contract").addEventListener("change",updateTask);
+updateTask();
+const arrow = (a,b) => a + " → " + b;
+for (const [n,o] of Object.entries(data.chains.sizes)) {
+  row("chain",n,[o.transforms, arrow(o.direct_gates,o.gate_min),
+      arrow(o.ic_direct,o.ic_fifo_min), o.best_indices.length],3);
+}
+const rules = data.rules;
+const bits = n => n.toString(2).padStart(3,"0");
+put("training","在 " + rules.tested + " 种三位交换中，有 " + rules.tied +
+    " 个并列胜者。选定 " + rules.pair.map(bits).join(" ↔ ") +
+    " 后，16 个二元函数的最短总门数从 " + rules.fixed_length_sum + " 降到 " +
+    rules.best_length_sum + "，按原门集直接展开则为 " + rules.expanded_no_fusion + "。");
+for (const [key,name] of Object.entries(names)) {
+  const t = rules.holdout[key];
+  row("rules", name, [t.fixed_gates, t.gates, t.expanded_no_fusion, arrow(t.fixed_depth,t.depth)], 1, "neg");
+}
+
+const clock = data.clock;
+const descriptions = {
+  equal:["等长对照","补齐到相同计数，两个钟态相同。"],
+  unequal:["钟态可区分","钟停在 0 和 2。即使环境没有标记，单看路径也看不到条纹。"],
+  eigen:["本征态","两臂只相差一个负号。条纹平移半周期，可见度仍为 100%。"],
+  catch_up:["追加两次与四次","两个钟都走到第六步，未留下其他路径记录，条纹恢复。"],
+  marked:["补齐后保留标记","钟态相同，但环境还能区分路径。只读路径时，条纹消失。"],
+  unmarked:["补齐后撤销标记","再执行一次受控翻转，环境的路径记录被可逆撤销，条纹恢复。"],
+  partial:["部分重叠","初钟由 0 和 2 叠加。两臂内部态重叠的一半反映为 50% 的可见度。"]
+};
+const choose = el("experiment");
+const calibration = element("optgroup",choose);
+calibration.label = "校准 · 独立双路径";
+for (const [key,d] of Object.entries(descriptions)) calibration.append(new Option("校准 · " + d[0],key));
+const route = element("optgroup",choose);
+route.label = "路由 · 每臂的站点数";
+for (const key of Object.keys(clock.layouts)) {
+  const [arm, times] = key.split("/");
+  route.append(new Option("路由 " + arm.replace("-"," ∶ ") + " · " + times + " 次汇合",key));
+}
+choose.value = "eigen";
+const svg = el("wave");
+const NS = "http://www.w3.org/2000/svg";
+function shape(tag, attrs, text) {
+  const node = document.createElementNS(NS,tag);
+  for (const [k,v] of Object.entries(attrs)) node.setAttribute(k,String(v));
+  if (text !== undefined) node.textContent = text;
+  svg.append(node);
+  return node;
+}
+let prob, xx, yy;
+function move() {
+  const phase = Number(el("phase").value), p = prob(phase);
+  put("angle",phase + "°");
+  put("prob",p.toFixed(3));
+  for (const name of ["x1","x2"]) el("guide").setAttribute(name,xx(phase));
+  el("needle").setAttribute("cx",xx(phase));
+  el("needle").setAttribute("cy",yy(p));
+}
+function draw() {
+  const key = choose.value, via = clock.layouts[key], record = via || clock.calibration[key];
+  const result = record.measurement, p = result.probabilities;
+  const ticks = via ? via.ticks : ["A","B"].map(t => record.sample_events.split(t).length-1);
+  put("ticks",ticks.join(" ∶ "));
+  put("visibility",Math.round(100 * result.visibility) + "%");
+  put("purity",String(result.path_purity));
+  put("orders",fmt(via ? via.proof_per_case.orders : clock.independent_orders));
+  let note;
+  if (via) {
+    note = ticks[0] === ticks[1] ? "两臂经过相同数量的站点，钟态重合。" :
+      (result.visibility === 1 ? "计数相差四步，四态钟回到同一读数，条纹重现。" :
+        "两臂停在不同的钟态。两条路径的记录可以区分。");
+    note += "本组核验 " + via.checked_traces + " 条路由轨迹。";
+  } else note = descriptions[key][1];
+  put("diagnosis",note);
+  const cos = (p[0]-p[2])/2, sin = (p[1]-p[3])/2;
+  prob = x => 0.5 + cos*Math.cos(x*Math.PI/180) + sin*Math.sin(x*Math.PI/180);
+  const w = svg.getBoundingClientRect().width, h = Number(svg.getAttribute("height"));
+  xx = d => 33 + d*(w-55)/360;
+  yy = value => 12 + (1-value)*(h-46);
+  svg.replaceChildren();
+  for (const y of [0,.5,1]) {
+    shape("path",{d:"M" + xx(0) + " " + yy(y) + "H" + xx(360),class:"grid"});
+    shape("text",{x:24,y:yy(y)+4,"text-anchor":"end"},y);
+  }
+  for (const d of [0,90,180,270,360]) {
+    shape("text",{x:xx(d),y:h-8,"text-anchor":"middle"},d+"°");
+  }
+  const line = Array.from({length:361},(_,i) => (i ? "L" : "M") + xx(i) + " " + yy(prob(i)));
+  shape("path",{id:"trace",d:line.join(" ")});
+  p.forEach((value,i) => shape("circle",{cx:xx(i*90),cy:yy(value),r:5,class:"point"}));
+  shape("line",{id:"guide",y1:yy(0),y2:yy(1)});
+  shape("circle",{id:"needle",r:4});
+  move();
+}
+choose.addEventListener("change",draw);
+el("phase").addEventListener("input",move);
+new ResizeObserver(draw).observe(svg);
+draw();
+
+for (const [stage,x] of Object.entries(data.checkpoints)) {
+  const link = element("a",element("li",el("sources")),stage + " · " + x.commit.slice(0,7));
+  link.href = "https://github.com/zhixuanlyu-beep/spacetime-local-computing/commit/" + x.commit;
+}
+</script>
+</body>
+</html>

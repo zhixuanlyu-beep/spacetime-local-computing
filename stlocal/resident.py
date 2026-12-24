@@ -87,15 +87,18 @@ class Resident:
         return lanes
 
     def _check_source(self, state, inverse):
+        if type(inverse) is not bool:
+            raise ValueError("direction must be boolean")
         check_bits(state.data, self.size)
         check = self.ends if inverse else (0,) * self.program.width
-        if state.cursor != check:
+        if (type(state.cursor) is not tuple or state.cursor != check
+                or any(type(x) is not int for x in state.cursor)):
             raise ValueError("expected complete endpoint")
 
     def run(self, state, policy, inverse=False, *, limit=LIMIT["events"]):
         self._check_source(state, inverse)
-        if policy not in ("fifo", "lifo", "seed17"):
-            raise ValueError("invalid policy")
+        if policy not in ("fifo", "lifo", "seed17") or type(limit) is not int or limit < 0:
+            raise ValueError("invalid policy or event budget")
         pos, data = list(state.cursor), list(state.data)
         queue, pending, trace = deque(), set(), []
         clean = []

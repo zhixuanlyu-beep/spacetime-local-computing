@@ -1,14 +1,33 @@
-# Spacetime Local Computing
+# Spacetime Local Computing · 可逆局域计算
 
-**能否从可观察的要求出发，发现能在异步网络中执行、还原并复用的局部结构？**
+**如果只给出输入、允许的观察和资源上限，能找到可以保存、组合和反复执行的局部结构吗？**
 
-本项目将这个问题拆为三个可被反例推翻的实验。第一，有限可逆规则能覆盖哪些布尔接口。第二，换任务或连续装入新数据时，哪些结构可继续使用，代价是多少。第三，连线能否改变一只钟经历的局部事件数，进而改变干涉读数。
+首轮在有限可逆端口图上找到了 34 个组件，组成三个新任务。全加器连续处理 16 份输入时，一张驻留图只布置 20 个门，16 张并列图需要 320 个。两种方式都执行 320 次门事件。驻留图的因果深度更高。
 
-原始动机来自 [Local Native Computing](https://github.com/zhixuanlyu-beep/local-native-computing) 和 Arrighi、Costes、Maignan 的 [Space-time reversible graph rewriting](https://arxiv.org/abs/2510.03296)。实验模型只覆盖有限情形。原论文第六节的任意长灰链、量子拓扑和引力涌现均超出首轮证据范围。
+**建议保留可逆图与 IC 两条实验线。** 可逆图适合逐步回退、检查隐藏信息和计算复用成本。当前证据不足以认定它在相同预算下总体优于 IC。换规则在训练时减少了门数，三个留出组合的门数却都增加了。
+
+[首轮研究报告](REPORT.md) · [下载离线交互报告](https://github.com/zhixuanlyu-beep/spacetime-local-computing/raw/refs/tags/M8/docs/report.html) · [证据台账](docs/CLAIM_LEDGER.md) · [后续计划](PLAN.md) · [持续集成](https://github.com/zhixuanlyu-beep/spacetime-local-computing/actions/workflows/audit.yml)
+
+## 从原项目延续什么
+
+沿用 [Local Native Computing 的研究路线](https://github.com/zhixuanlyu-beep/local-native-computing/blob/168f4f2db34e620d4eb74e74ee66a5b9043aa253/docs/RESEARCH_FRAMEWORK.md)，先声明观测，再限制局部材料，执行、读出并保存有证据的结构。首轮聚焦**发现与复用**。原项目的完整编译器和程序激活协议没有迁移。
+
+| 研究问题 | 可运行的实验 | 主要边界 |
+|---|---|---|
+| 哪个输出已经稳定 | [M1 局部令牌与因果切面](stlocal/net.py) | 固定有限接线，正反两向检查 |
+| 给出真值表能找到什么 | [M2 枚举与反例](stlocal/search.py) | 最多四条线、四个门 |
+| 换输入或任务后能留下什么 | [M3 组件与驻留复用](docs/REUSE.md) | 组合接线由人指定，输入预装 |
+| 与 IC 的结果有多一致 | [M4 可见接口与因子链](docs/COMPARISON.md) | 固定档案，计费单位不同 |
+| 换一条规则能降低成本吗 | [M5 三位交换搜索](stlocal/m5.py) | 训练 16 个函数，留出三个组合 |
+| 连线如何影响局部钟 | [M6 路由与可逆缓冲](docs/ROUTING.md) | 每臂一或两个站点，最多四次汇合 |
+| 什么时候能看见条纹 | [M7 四态钟与环境](docs/INTERFERENCE.md) | 16 维幺正模型，拓扑作经典控制 |
+| 结论对搜索顺序是否敏感 | [M8 汇总与顺序分析](REPORT.md) | 标明事后分析，保留失败结果 |
+
+时空方向受 Arrighi、Costes、Maignan 的 [Space-time reversible graph rewriting](https://arxiv.org/abs/2510.03296) 启发。这里仅构造有限模型，未复现第六节的完整动力学。模型使用局部使能条件，调度顺序不充当物理时间。量子振幅、内部钟和分束器是给定结构，未导出引力。
 
 ## 运行
 
-使用 Python 3.11 或 3.12，在仓库根目录执行。
+Python 3.11 或 3.12。下载仓库后在根目录执行。安装依赖后，常规验证可离线运行。
 
 ```sh
 python -m venv .venv
@@ -18,11 +37,20 @@ python -m unittest discover -s tests -v
 python -m stlocal verify
 ```
 
-`python -m stlocal run M1` 在本地重新生成指定报告。`python -m stlocal verify M1` 从实验定义重新计算，并严格核对归档。省略阶段名会依次处理全部已实现的阶段。
+想看一个实际的发现过程，可以重放 AND 的空程序与首个通过的候选。
 
-## 阅读路径
+```sh
+python -m stlocal.probe binary_08 0
+python -m stlocal.probe binary_08 10
+```
 
-- [实验协议](docs/PROTOCOL.md) 记录模型边界、任务与比较方法。
-- [预登记清单](experiments/protocol.json) 固定搜索空间、案例和预算。
-- [证据台账](docs/CLAIM_LEDGER.md) 区分已复现结果、反例和待验证假设。
-- [实施及后续计划](PLAN.md) 跟踪每个里程碑。
+0 号候选在第七个探针失败。输入与目标为 `110`，应得 `111`，实际仍为 `110`。10 号候选使用一个 CCX，保留两个输入并按 AND 的结果翻转第三位。
+
+直接打开 [docs/report.html](docs/report.html) 的本地副本，可以切换输入数量、36 个任务、7 个干涉对照和 12 组路由。GitHub 的文件页只显示源码。
+
+## 复核证据
+
+- [M0 实验协议](docs/PROTOCOL.md) 和[冻结清单](experiments/protocol.json) 给出输入、预算与判定准则。
+- `python -m stlocal verify` 重新计算 M1 到 M8，核对 JSON、解压后的原始记录与离线报告。`python -m stlocal run` 会重建这些文件。
+- [复现指南](docs/REPLICATION.md) 说明如何从三份原始 IC 档案重建精简表、检查个别阶段及验证浏览器读数。
+- [M0 至 M8 标签](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags) 保留每一阶段的代码和证据。下一轮优先检验局部占据是否能可逆地改变接线。

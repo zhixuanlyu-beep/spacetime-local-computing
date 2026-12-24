@@ -98,6 +98,8 @@ class Router:
         return Snapshot(tuple(lanes))
 
     def enabled(self, s, backward=False):
+        if type(backward) is not bool:
+            raise ValueError("direction must be boolean")
         if s.buffers:
             return ("pack",) if backward else ("release",)
         if backward:
@@ -150,8 +152,8 @@ class Router:
         return Snapshot(tuple(updated))
 
     def run(self, start, policy, backward=False, limit=LIMIT["events"]):
-        if policy not in ("fifo", "lifo", "seed17"):
-            raise ValueError("unknown policy")
+        if policy not in ("fifo", "lifo", "seed17") or type(limit) is not int or limit < 0:
+            raise ValueError("invalid policy or event budget")
         rng = random.Random(17)
         s = start
         trace, pending = [], []

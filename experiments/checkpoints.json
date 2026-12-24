@@ -1,0 +1,34 @@
+{
+  "M0": {
+    "commit": "5d2a727d134a3dbb7dc58c2e37133ef917487a01",
+    "sha256": "97d4c7c1652592539dab3565909c3a3be988e36770fb2c703b05801bf86b8b31"
+  },
+  "M1": {
+    "commit": "14d76d1b7353635011636fb7629cff542bf89493",
+    "sha256": "195a279b5b415cf6f9f94b93671f207274ec10f89b31e0c394f1500f21c90b32"
+  },
+  "M2": {
+    "commit": "0ed87eedfa66e4011850c626fb6814f498ad5e39",
+    "sha256": "5fd49f4c53056be211812bbc29a78ac00ffafac2d76ee699f2b68dcff3566233"
+  },
+  "M3": {
+    "commit": "ee0d33b9b9a251afbc63c8c468c7f2737705defb",
+    "sha256": "e4f2b084ac7c62348f22ed19e42cc59ff293cb3ce49e78204f54db324264ec5b"
+  },
+  "M4": {
+    "commit": "a8495675cce8b6c89d7c6d59542702323b57522c",
+    "sha256": "82550dd1ff0b488d66688fa13b984d4b83ef80731c665d5881a5c2c4ef1a170a"
+  },
+  "M5": {
+    "commit": "282049ab1d6944c7a6f40d934b94b911d2cd6bb7",
+    "sha256": "5d6fe55714d2c7f13b877474e726942dbb218da39e6cc5312b03b61cd9548915"
+  },
+  "M6": {
+    "commit": "de5decb6be193dc7cf3a84eab11a408fed8d881b",
+    "sha256": "a18f758fd7520ed004bec1869004b4ee667db620a2385bf0f0a810b54499e944"
+  },
+  "M7": {
+    "commit": "49d69e6255e55a8cd42bc1b86507183fb88c8dae",
+    "sha256": "02fa28152532be773b8cb1e8304c11b6c20b4cd2b9d47e5842dddfa1ce87fa98"
+  }
+}
