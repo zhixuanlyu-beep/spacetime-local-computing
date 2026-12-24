@@ -1,0 +1,118 @@
+{
+  "stage": "M12",
+  "version": 1,
+  "registers": {
+    "path": 2,
+    "clock": 4,
+    "observer": 2,
+    "environment": 2
+  },
+  "links": {
+    "W": [
+      "path",
+      "observer"
+    ],
+    "U": [
+      "path",
+      "observer"
+    ],
+    "S": [
+      "observer",
+      "environment"
+    ],
+    "C": [
+      "observer",
+      "environment"
+    ]
+  },
+  "policies": {
+    "idle": "",
+    "write": "W",
+    "move": "WS",
+    "undo": "WU",
+    "return_and_undo": "WSSU",
+    "copy": "WC",
+    "copy_local_undo": "WCU",
+    "uncopy_and_undo": "WCCU",
+    "overbook": "WW"
+  },
+  "operations": {
+    "W": "write conditional rotation by theta on the meter when path=1",
+    "U": "its inverse",
+    "S": "swap memory and environment",
+    "C": "CNOT memory to environment"
+  },
+  "angles_pi": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "clocks": {
+    "equal": [
+      "zero",
+      4,
+      4
+    ],
+    "skew": [
+      "zero",
+      4,
+      2
+    ],
+    "eigen": [
+      "eigen",
+      4,
+      2
+    ],
+    "partial": [
+      "partial",
+      4,
+      2
+    ]
+  },
+  "capacity": [
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "tolerance": 1e-12,
+  "tests": [
+    "audit all 32 columns including blocked prefixes",
+    "path probabilities at 4 quadratures and partial traces after every action",
+    "conditional trace distance for memory, environment, clock, memory+environment and all hidden degrees",
+    "V^2+D_hidden^2=1 only for balanced paths with pure conditional hidden state",
+    "M7 independent reference for source readout",
+    "no sensor access to clock or environment control register",
+    "instrumented token occupancy and release, energy-independent logical event counts"
+  ],
+  "decision": "An observer with distinguishability zero need not imply recovered visibility. Require both forward clean controls and inverse recovery. Retain capacity refusals. No estimation of physical energy."
+}
