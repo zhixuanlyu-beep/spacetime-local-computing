@@ -1,0 +1,474 @@
+{
+  "format": 1,
+  "protocol": "e8926b0d69753b9cc864e41cd844122fb2cd952b47ab9998a223f4a82b398c66",
+  "raw_sha256": {
+    "M11-disks.json.gz": "d26251e2b09f36ddecc94b6f9cd4fd43ba3c823227e4a9e7bc3249a4775927a5"
+  },
+  "result": {
+    "excluded": {
+      "capacity": [
+        "Capacity",
+        "gray edge budget exceeded"
+      ],
+      "cycle": [
+        "ValueError",
+        "directed cycle"
+      ],
+      "dangling": [
+        "Boundary",
+        "incomplete vertex"
+      ],
+      "names": [
+        "Conflict",
+        "overlapping position fragments"
+      ],
+      "noncanonical": [
+        "ValueError",
+        "redundant gray subdivision"
+      ],
+      "unready": [
+        "Unready",
+        "not a black source"
+      ],
+      "wrong polarity": [
+        "Unready",
+        "opposite spanning dilation edge"
+      ]
+    },
+    "gray": {
+      "exceed_input_limit": 1044480,
+      "grid_sizes": {
+        "1": 4,
+        "2": 252,
+        "4": 3840,
+        "8": 1044480
+      },
+      "max_output_edges": 8,
+      "payloads": 64,
+      "products": 1048576
+    },
+    "posthoc_ring_closure": [
+      {
+        "cycle": 1,
+        "n": 5,
+        "recognized": 43,
+        "unmatched": 6,
+        "valid": 42,
+        "witnesses": [
+          {
+            "cycle_edges": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                0
+              ]
+            ],
+            "input": [
+              1,
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "kind": "1-span",
+            "output": [
+              1,
+              1,
+              1,
+              1,
+              -1,
+              1
+            ],
+            "x": 4
+          }
+        ]
+      },
+      {
+        "cycle": 1,
+        "n": 6,
+        "recognized": 111,
+        "unmatched": 8,
+        "valid": 90,
+        "witnesses": [
+          {
+            "cycle_edges": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "input": [
+              1,
+              1,
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "kind": "1-span",
+            "output": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              -1,
+              1
+            ],
+            "x": 5
+          }
+        ]
+      },
+      {
+        "cycle": 1,
+        "n": 7,
+        "recognized": 271,
+        "unmatched": 10,
+        "valid": 186,
+        "witnesses": [
+          {
+            "cycle_edges": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                5,
+                0
+              ]
+            ],
+            "input": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "kind": "1-span",
+            "output": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              -1,
+              1
+            ],
+            "x": 6
+          }
+        ]
+      },
+      {
+        "cycle": 1,
+        "n": 8,
+        "recognized": 639,
+        "unmatched": 12,
+        "valid": 378,
+        "witnesses": [
+          {
+            "cycle_edges": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                6,
+                0
+              ]
+            ],
+            "input": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "kind": "1-span",
+            "output": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              -1,
+              1
+            ],
+            "x": 7
+          }
+        ]
+      }
+    ],
+    "transcriptions": {
+      "literal": {
+        "cones": {
+          "1": {
+            "first": null,
+            "inverse_failures": 0,
+            "renaming_failures": 0,
+            "tested": 2032,
+            "transpose_failures": 0
+          },
+          "1-left": {
+            "first": null,
+            "inverse_failures": 0,
+            "renaming_failures": 0,
+            "tested": 2032,
+            "transpose_failures": 0
+          },
+          "1-span": {
+            "first": null,
+            "inverse_failures": 0,
+            "renaming_failures": 0,
+            "tested": 2032,
+            "transpose_failures": 0
+          },
+          "2": {
+            "first": null,
+            "inverse_failures": 0,
+            "renaming_failures": 0,
+            "tested": 12160,
+            "transpose_failures": 0
+          },
+          "3": {
+            "first": {
+              "chain": [],
+              "edge": -2,
+              "input": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "mask": 1,
+              "midpoint": 0,
+              "mirror": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "output": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "x": -2
+            },
+            "inverse_failures": 0,
+            "renaming_failures": 0,
+            "tested": 3040,
+            "transpose_failures": 1520
+          },
+          "4": {
+            "first": {
+              "chain": [],
+              "edge": -2,
+              "input": [
+                0,
+                0,
+                1,
+                0
+              ],
+              "mask": 2,
+              "midpoint": 0,
+              "mirror": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "output": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "x": -2
+            },
+            "inverse_failures": 0,
+            "renaming_failures": 0,
+            "tested": 3040,
+            "transpose_failures": 1520
+          }
+        },
+        "cuts": {
+          "cuts": 1309,
+          "diamonds": 7772,
+          "distance_two": 1504,
+          "schedules": 35392852992,
+          "transitions": 4985
+        },
+        "figure4": {
+          "black_left": [
+            -1
+          ],
+          "black_right": [
+            0
+          ],
+          "gray_left": {
+            "-1": [
+              1
+            ]
+          },
+          "gray_right": {
+            "0": [
+              1
+            ]
+          }
+        },
+        "transpose_failures": 3040,
+        "whole_ring_cases": 24336
+      },
+      "uniform": {
+        "cones": {
+          "1": {
+            "first": null,
+            "inverse_failures": 0,
+            "renaming_failures": 0,
+            "tested": 2032,
+            "transpose_failures": 0
+          },
+          "1-left": {
+            "first": null,
+            "inverse_failures": 0,
+            "renaming_failures": 0,
+            "tested": 2032,
+            "transpose_failures": 0
+          },
+          "1-span": {
+            "first": null,
+            "inverse_failures": 0,
+            "renaming_failures": 0,
+            "tested": 2032,
+            "transpose_failures": 0
+          },
+          "2": {
+            "first": null,
+            "inverse_failures": 0,
+            "renaming_failures": 0,
+            "tested": 12160,
+            "transpose_failures": 0
+          },
+          "3": {
+            "first": null,
+            "inverse_failures": 0,
+            "renaming_failures": 0,
+            "tested": 3040,
+            "transpose_failures": 0
+          },
+          "4": {
+            "first": null,
+            "inverse_failures": 0,
+            "renaming_failures": 0,
+            "tested": 3040,
+            "transpose_failures": 0
+          }
+        },
+        "cuts": {
+          "cuts": 1309,
+          "diamonds": 7772,
+          "distance_two": 1504,
+          "schedules": 35392852992,
+          "transitions": 4985
+        },
+        "figure4": {
+          "black_left": [
+            -1
+          ],
+          "black_right": [
+            0
+          ],
+          "gray_left": {
+            "-1": [
+              1
+            ]
+          },
+          "gray_right": {
+            "0": [
+              1
+            ]
+          }
+        },
+        "transpose_failures": 0,
+        "whole_ring_cases": 24336
+      }
+    }
+  },
+  "stage": "M11"
+}

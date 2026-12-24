@@ -1,6 +1,6 @@
 # Spacetime Local Computing · 可逆局域计算
 
-**第二轮进展**　[M9 搜索、迁移与占据换线](docs/M9.md) · [M10 端口反馈](docs/M10.md) · [阶段记录](docs/CLAIM_LEDGER.md) · [计划](PLAN.md)
+**第二轮进展**　[M9 搜索、迁移与占据换线](docs/M9.md) · [M10 端口反馈](docs/M10.md) · [M11 原文对照](docs/M11.md) · [阶段记录](docs/CLAIM_LEDGER.md) · [计划](PLAN.md)
 
 **如果只给出输入、允许的观察和资源上限，能找到可以保存、组合和反复执行的局部结构吗？**
 
