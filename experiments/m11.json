@@ -1,0 +1,123 @@
+{
+  "stage": "M11",
+  "version": 1,
+  "source": {
+    "version": "arXiv:2510.03296v1",
+    "url": "https://arxiv.org/pdf/2510.03296v1",
+    "pdf_sha256": "d8ab498ddf33017fb8bd0dc60212b3f4b0dc708126541623d689e4fdb8f558be",
+    "reference": "Definitions 1–3 and section 6, figures 3 and 4"
+  },
+  "conventions": {
+    "port_order": "(u.r,x.l,x.r,v.l) = (k,i,j,n)",
+    "ordinary": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "literal_k4": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "transpose": "reverse edges alone",
+    "models": [
+      "literal",
+      "uniform"
+    ],
+    "gray": "physical left-to-right. 2^n directed edges, 2^n-1 interior slots. Drop empty chains and coarsen even support.",
+    "naming": "right associated join of the old gray and w names in spatial order, split across the new list, then advance each one tag. Copied chains keep their names with new tags."
+  },
+  "ring": {
+    "first": -8,
+    "last": 6,
+    "bar": 0,
+    "window": [
+      -6,
+      4
+    ],
+    "fig4_source_black_right": [
+      -5,
+      -3
+    ],
+    "fig4_source_gray_left": {
+      "1": [
+        0,
+        1,
+        1
+      ]
+    },
+    "fig4_target_black_left": [
+      -1
+    ],
+    "fig4_target_black_right": [
+      0
+    ],
+    "fig4_target_gray_left": {
+      "-1": [
+        1
+      ]
+    },
+    "fig4_target_gray_right": {
+      "0": [
+        1
+      ]
+    },
+    "fronts": [
+      [
+        -8,
+        -6,
+        -4,
+        -2,
+        1,
+        3,
+        5
+      ],
+      [
+        -7,
+        -5,
+        -3,
+        -1,
+        2,
+        4
+      ],
+      [
+        -6,
+        -4,
+        -2
+      ],
+      [
+        -5,
+        -3,
+        0
+      ]
+    ]
+  },
+  "tests": {
+    "input_max_edges": 4,
+    "output_max_edges": 8,
+    "cell_states": 4,
+    "half_masks": 16,
+    "cones": [
+      "1",
+      "1-left",
+      "1-span",
+      "2",
+      "3",
+      "4"
+    ],
+    "cases": "exhaustive dyadic payload product independently from materialized whole-ring cases; all touched half-cell masks times at most one nonempty incident chain for each cone; full figure-4 cuts, renaming, reverse and pair diamonds",
+    "renaming": "distinct root permutation with position splits and integer time offsets",
+    "negative_controls": [
+      "names",
+      "dangling",
+      "capacity",
+      "unready",
+      "noncanonical",
+      "cycle",
+      "wrong polarity"
+    ]
+  },
+  "decision": "For each mode report true inverse and T A- T discrepancies separately. Report domain exclusions without inferring a theorem over arbitrary graphs. Retain witnesses."
+}
