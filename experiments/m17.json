@@ -1,0 +1,55 @@
+{
+  "stage": "M17",
+  "version": 1,
+  "question": "Can retaining discovered subgraphs beat retaining a whole fused graph at the same gate-site budget?",
+  "sources": "Anonymous M15 width and truth only. Canonicalize over all source permutations by the smallest (integer truth, permutation). Synthesize once per semantic class. Verify the binding on all inputs; job metadata are unavailable to the compiler.",
+  "families": {
+    "one": "q06 repeated",
+    "renamed": "First 12 distinct tables produced by permuting q06 in lexicographic port order",
+    "shared": "All eight choices of keys 0 and 1 at the three positions of the M14 fork in lexicographic order, using direct reference functions. Re-solve from observation alone.",
+    "mixed": "All distinct M15 held/ observations in sorted identifier order",
+    "new": "All M15 new/ observations in sorted identifier order"
+  },
+  "jobs": [
+    16,
+    256
+  ],
+  "data": "Cycle through each listed family, input and dirty target (37*i+13) mod 2^(width+1).",
+  "methods": {
+    "parts": "Postorder invocation of the M15 winner, then reverse the non-root prefix using subgraph calls.",
+    "fused": "Fuse that same winner into one fully cleaned circuit.",
+    "portfolio": "Choose a complete synthesized program by (gates,scratch,method) among M16 ANF, best_order and M15 fused, on canonical inputs."
+  },
+  "limits": {
+    "gate_budgets": [
+      31,
+      62,
+      124
+    ],
+    "cell_span": {
+      "parts": 11,
+      "fused": 31,
+      "portfolio": 31
+    },
+    "temporary_gate_sites": 31,
+    "period": 64,
+    "placements": [
+      null,
+      7,
+      17,
+      53,
+      89
+    ],
+    "alignment": "Direct banks. Bank count is min(catalog size, budget // cell span), address is index mod banks. Null placement uses identity. Others shuffle catalog indices with Random(seed). A hit reuses an actual installed M3 graph. No faults."
+  },
+  "controls": {
+    "cold": "Same immutable descriptions. Fresh installation on every request without bank.",
+    "oracle": "Best static subset by exact 0/1 knapsack knowing full request frequencies. One probe per request, rent per live graph per request, no reverse scan, no cell padding. Include the no-store option. Physically replay the chosen set and check the analytic prediction."
+  },
+  "audit": [
+    "M14 event tariff with full controller cleanup, one shared extra temporary address. Count prefix reexecution, calls, hits, peak gates, scratch, cursor bits, role metadata, binding, first and last reads and net work.",
+    "Exhaust all bindings, all input and dirty-target rows of each synthesized class, all workload outputs. Record compilation effort separately from deployment.",
+    "Compare identity placement plus the four preregistered placements; no selection by future data except costed oracle. Keep repeated and renamed controls separate from unseen task mixes."
+  ],
+  "decision": "At 256 jobs report each distinct family-budget result. A robust parts win requires strictly less closed work than both whole strategies at every paired placement with the same cap. Report losses, price exposure and hindsight packing separately."
+}
