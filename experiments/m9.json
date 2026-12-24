@@ -1,0 +1,269 @@
+{
+  "M4_sha256": "d7126ad5c29be44b9d9e9fbb141b761ec0499da88f3ba04a75d31f33fe3b37a9",
+  "discovery": {
+    "candidate_caps": {
+      "binary_00": 33,
+      "binary_01": 33,
+      "binary_02": 33,
+      "binary_03": 33,
+      "binary_04": 33,
+      "binary_05": 33,
+      "binary_06": 33,
+      "binary_07": 33,
+      "binary_08": 33,
+      "binary_09": 33,
+      "binary_10": 33,
+      "binary_11": 33,
+      "binary_12": 33,
+      "binary_13": 33,
+      "binary_14": 33,
+      "binary_15": 33,
+      "copy_A": 33,
+      "copy_B": 33,
+      "erase_A": 7,
+      "erase_B": 7,
+      "unary_AA_0": 484,
+      "unary_AA_1": 484,
+      "unary_AA_2": 484,
+      "unary_AA_3": 484,
+      "unary_AB_0": 484,
+      "unary_AB_1": 484,
+      "unary_AB_2": 484,
+      "unary_AB_3": 484,
+      "unary_BA_0": 484,
+      "unary_BA_1": 484,
+      "unary_BA_2": 484,
+      "unary_BA_3": 484,
+      "unary_BB_0": 484,
+      "unary_BB_1": 484,
+      "unary_BB_2": 484,
+      "unary_BB_3": 484
+    },
+    "orders": [
+      "fixed",
+      "uniform",
+      "short_first"
+    ],
+    "probe_caps": [
+      "candidate_cap * contract_size",
+      "candidate_cap"
+    ],
+    "repetitions": 128,
+    "seed": 90217,
+    "trace": "u32le rank and u8 first-failed-probe (zero means pass)"
+  },
+  "junction": {
+    "basis": 16,
+    "clock": [
+      "zero",
+      "eigen",
+      "partial"
+    ],
+    "initial": [
+      0,
+      1
+    ],
+    "limits": {
+      "states": 4096,
+      "transitions": 32768
+    },
+    "matrix": {
+      "coupled": [
+        2,
+        1
+      ],
+      "disconnected": [
+        2,
+        1
+      ],
+      "equal": [
+        1,
+        1
+      ],
+      "no_buffer": [
+        2,
+        1
+      ],
+      "reflected": [
+        1,
+        2
+      ]
+    },
+    "particle": [
+      0,
+      1
+    ],
+    "schedules": "all forward x all inverse",
+    "tolerance": 1e-12
+  },
+  "previous": "5c8046302fc9d986ea672f9fab64eff9a9865182",
+  "stage": "M9",
+  "transfer": {
+    "boundary": "all 14 sources once plus XOR into a supplied bit, no other outputs",
+    "coverage": "No optimum claimed for incomplete rows or outside the frozen sample",
+    "engines": [
+      "reversible",
+      "IC-S",
+      "IC-P"
+    ],
+    "ic_limit": {
+      "interactions": 2000000,
+      "live": 250000
+    },
+    "inputs": [
+      0,
+      254,
+      398,
+      1241,
+      1428,
+      1691,
+      1719,
+      1954,
+      2374,
+      2461,
+      2868,
+      3599,
+      3900,
+      4276,
+      4456,
+      4575,
+      4667,
+      4919,
+      4993,
+      5161,
+      5526,
+      5856,
+      5865,
+      6110,
+      6410,
+      6820,
+      7509,
+      7602,
+      7674,
+      7696,
+      7965,
+      7972,
+      8411,
+      8418,
+      8687,
+      8709,
+      8781,
+      8874,
+      9563,
+      9973,
+      10273,
+      10518,
+      10527,
+      10857,
+      11222,
+      11390,
+      11464,
+      11716,
+      11808,
+      11927,
+      12107,
+      12483,
+      12784,
+      13515,
+      13922,
+      14009,
+      14429,
+      14664,
+      14692,
+      14955,
+      15142,
+      15985,
+      16129,
+      16383
+    ],
+    "layouts": {
+      "chain": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "fork": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "lift": "common M4 minima, first flags per n=3 order, prepend variable 3 materialized",
+    "orders": 385,
+    "picks": [
+      {
+        "flags": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          3,
+          0,
+          2,
+          1
+        ],
+        "train_index": 9
+      },
+      {
+        "flags": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "train_index": 33
+      },
+      {
+        "flags": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "order": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "train_index": 45
+      }
+    ],
+    "reference": "uniform 3 distinct raw transforms without replacement",
+    "target_bits": [
+      0,
+      1
+    ],
+    "training_sizes": [
+      2,
+      3
+    ]
+  },
+  "version": 1
+}
