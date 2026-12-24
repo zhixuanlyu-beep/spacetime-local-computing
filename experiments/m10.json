@@ -1,0 +1,118 @@
+{
+  "stage": "M10",
+  "version": 1,
+  "role": "two consecutive packets through one evolving switch, no copy of its previous matching",
+  "junctions": "same two port matches and station rules as M9",
+  "inputs": {
+    "initial": [
+      0,
+      1
+    ],
+    "occupancy": [
+      0,
+      1
+    ],
+    "payloads": "all bits on both fresh station tapes",
+    "clock": "eigen",
+    "environment": 0,
+    "second_control": 0
+  },
+  "cases": {
+    "coupled": [
+      2,
+      1,
+      1,
+      "clear",
+      true
+    ],
+    "opposite": [
+      2,
+      1,
+      3,
+      "clear",
+      true
+    ],
+    "cut": [
+      2,
+      1,
+      1,
+      "clear",
+      false
+    ],
+    "cut_opposite": [
+      2,
+      1,
+      3,
+      "clear",
+      false
+    ],
+    "equal": [
+      1,
+      1,
+      1,
+      "clear",
+      true
+    ],
+    "equal_opposite": [
+      1,
+      1,
+      3,
+      "clear",
+      true
+    ],
+    "equal_aligned": [
+      1,
+      1,
+      0,
+      "clear",
+      true
+    ],
+    "marked": [
+      2,
+      1,
+      1,
+      "mark",
+      true
+    ],
+    "marked_opposite": [
+      2,
+      1,
+      3,
+      "mark",
+      true
+    ],
+    "erased": [
+      2,
+      1,
+      1,
+      "erase",
+      true
+    ],
+    "erased_opposite": [
+      2,
+      1,
+      3,
+      "erase",
+      true
+    ]
+  },
+  "case_fields": [
+    "L",
+    "R",
+    "analysis phase in quarter turns",
+    "path marking",
+    "wire connected"
+  ],
+  "single_port": "wire B toggles the next occupancy register; wire A leaves it unchanged",
+  "ambiguous": "retain both amplitudes, do not launch another classical packet; invert the prefix",
+  "precision": "exact Gaussian-integer numerators, normalized only for independent comparisons",
+  "compares": "flip first analyzer, hold the initial graph, both payloads, and input pulse fixed; repeat disconnected",
+  "stops": [
+    "changed result under legal schedules",
+    "state not recovered",
+    "effect survives cut",
+    "normalization or selection used as a switch"
+  ],
+  "schedules": "all orders at each meeting, forward and backward",
+  "independent_readout_tolerance": 1e-12
+}
