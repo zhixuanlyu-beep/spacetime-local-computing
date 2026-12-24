@@ -1,0 +1,393 @@
+{
+  "format": 1,
+  "protocol": "97d4c7c1652592539dab3565909c3a3be988e36770fb2c703b05801bf86b8b31",
+  "raw_sha256": {
+    "M7-ticks.json.gz": "01d59347e9534677887a2dcee39f9520fb044a70e565b217798938da5384603d"
+  },
+  "result": {
+    "calibration": {
+      "catch_up": {
+        "clock": "zero",
+        "measurement": {
+          "off_diagonal": [
+            0.5,
+            0.0
+          ],
+          "path_purity": 1.0,
+          "probabilities": [
+            1.0,
+            0.5,
+            0.0,
+            0.5
+          ],
+          "visibility": 1.0
+        },
+        "sample_events": "AAAABBAABBBB"
+      },
+      "eigen": {
+        "clock": "eigen",
+        "measurement": {
+          "off_diagonal": [
+            -0.5,
+            0.0
+          ],
+          "path_purity": 1.0,
+          "probabilities": [
+            0.0,
+            0.5,
+            1.0,
+            0.5
+          ],
+          "visibility": 1.0
+        },
+        "sample_events": "AAAABB"
+      },
+      "equal": {
+        "clock": "zero",
+        "measurement": {
+          "off_diagonal": [
+            0.5,
+            0.0
+          ],
+          "path_purity": 1.0,
+          "probabilities": [
+            1.0,
+            0.5,
+            0.0,
+            0.5
+          ],
+          "visibility": 1.0
+        },
+        "sample_events": "AAAABBBB"
+      },
+      "marked": {
+        "clock": "zero",
+        "measurement": {
+          "off_diagonal": [
+            0.0,
+            0.0
+          ],
+          "path_purity": 0.5,
+          "probabilities": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "visibility": 0.0
+        },
+        "sample_events": "AAAABBMAABBBB"
+      },
+      "partial": {
+        "clock": "partial",
+        "measurement": {
+          "off_diagonal": [
+            0.25,
+            0.0
+          ],
+          "path_purity": 0.625,
+          "probabilities": [
+            0.75,
+            0.5,
+            0.25,
+            0.5
+          ],
+          "visibility": 0.5
+        },
+        "sample_events": "AAAABB"
+      },
+      "unequal": {
+        "clock": "zero",
+        "measurement": {
+          "off_diagonal": [
+            0.0,
+            0.0
+          ],
+          "path_purity": 0.5,
+          "probabilities": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "visibility": 0.0
+        },
+        "sample_events": "AAAABB"
+      },
+      "unmarked": {
+        "clock": "zero",
+        "measurement": {
+          "off_diagonal": [
+            0.5,
+            0.0
+          ],
+          "path_purity": 1.0,
+          "probabilities": [
+            1.0,
+            0.5,
+            0.0,
+            0.5
+          ],
+          "visibility": 1.0
+        },
+        "sample_events": "AAAABBMAABBBBM"
+      }
+    },
+    "dimension": 16,
+    "inverse": {
+      "basis_round_trips": 7200,
+      "max_amplitude_error": 3.3306690738754696e-16,
+      "max_unitarity_error": 4.440892098500626e-16,
+      "mixers_included": true
+    },
+    "orders": [
+      "AAAABB",
+      "AAABAB",
+      "AAABBA",
+      "AABAAB",
+      "AABABA",
+      "AABBAA",
+      "ABAAAB",
+      "ABAABA",
+      "ABABAA",
+      "ABBAAA",
+      "BAAAAB",
+      "BAAABA",
+      "BAABAA",
+      "BABAAA",
+      "BBAAAA"
+    ],
+    "routed": {
+      "1-1/1": {
+        "checked_traces": 12,
+        "measurement": {
+          "off_diagonal": [
+            0.5,
+            0.0
+          ],
+          "path_purity": 1.0,
+          "probabilities": [
+            1.0,
+            0.5,
+            0.0,
+            0.5
+          ],
+          "visibility": 1.0
+        },
+        "operators_checked_on_first_payload": 2,
+        "sample_events": "AB"
+      },
+      "1-1/2": {
+        "checked_traces": 48,
+        "measurement": {
+          "off_diagonal": [
+            0.5,
+            0.0
+          ],
+          "path_purity": 1.0,
+          "probabilities": [
+            1.0,
+            0.5,
+            0.0,
+            0.5
+          ],
+          "visibility": 1.0
+        },
+        "operators_checked_on_first_payload": 4,
+        "sample_events": "ABAB"
+      },
+      "1-1/4": {
+        "checked_traces": 12,
+        "measurement": {
+          "off_diagonal": [
+            0.5,
+            0.0
+          ],
+          "path_purity": 1.0,
+          "probabilities": [
+            1.0,
+            0.5,
+            0.0,
+            0.5
+          ],
+          "visibility": 1.0
+        },
+        "operators_checked_on_first_payload": 16,
+        "sample_events": "ABABABAB"
+      },
+      "1-2/1": {
+        "checked_traces": 24,
+        "measurement": {
+          "off_diagonal": [
+            0.0,
+            0.0
+          ],
+          "path_purity": 0.5,
+          "probabilities": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "visibility": 0.0
+        },
+        "operators_checked_on_first_payload": 3,
+        "sample_events": "ABB"
+      },
+      "1-2/2": {
+        "checked_traces": 192,
+        "measurement": {
+          "off_diagonal": [
+            0.0,
+            0.0
+          ],
+          "path_purity": 0.5,
+          "probabilities": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "visibility": 0.0
+        },
+        "operators_checked_on_first_payload": 9,
+        "sample_events": "ABBABB"
+      },
+      "1-2/4": {
+        "checked_traces": 24,
+        "measurement": {
+          "off_diagonal": [
+            0.5,
+            0.0
+          ],
+          "path_purity": 1.0,
+          "probabilities": [
+            1.0,
+            0.5,
+            0.0,
+            0.5
+          ],
+          "visibility": 1.0
+        },
+        "operators_checked_on_first_payload": 81,
+        "sample_events": "ABBABBABBABB"
+      },
+      "2-1/1": {
+        "checked_traces": 24,
+        "measurement": {
+          "off_diagonal": [
+            0.0,
+            0.0
+          ],
+          "path_purity": 0.5,
+          "probabilities": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "visibility": 0.0
+        },
+        "operators_checked_on_first_payload": 3,
+        "sample_events": "ABA"
+      },
+      "2-1/2": {
+        "checked_traces": 192,
+        "measurement": {
+          "off_diagonal": [
+            0.0,
+            0.0
+          ],
+          "path_purity": 0.5,
+          "probabilities": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "visibility": 0.0
+        },
+        "operators_checked_on_first_payload": 9,
+        "sample_events": "ABAABA"
+      },
+      "2-1/4": {
+        "checked_traces": 24,
+        "measurement": {
+          "off_diagonal": [
+            0.5,
+            0.0
+          ],
+          "path_purity": 1.0,
+          "probabilities": [
+            1.0,
+            0.5,
+            0.0,
+            0.5
+          ],
+          "visibility": 1.0
+        },
+        "operators_checked_on_first_payload": 81,
+        "sample_events": "ABAABAABAABA"
+      },
+      "2-2/1": {
+        "checked_traces": 48,
+        "measurement": {
+          "off_diagonal": [
+            0.5,
+            0.0
+          ],
+          "path_purity": 1.0,
+          "probabilities": [
+            1.0,
+            0.5,
+            0.0,
+            0.5
+          ],
+          "visibility": 1.0
+        },
+        "operators_checked_on_first_payload": 6,
+        "sample_events": "ABAB"
+      },
+      "2-2/2": {
+        "checked_traces": 768,
+        "measurement": {
+          "off_diagonal": [
+            0.5,
+            0.0
+          ],
+          "path_purity": 1.0,
+          "probabilities": [
+            1.0,
+            0.5,
+            0.0,
+            0.5
+          ],
+          "visibility": 1.0
+        },
+        "operators_checked_on_first_payload": 36,
+        "sample_events": "ABABABAB"
+      },
+      "2-2/4": {
+        "checked_traces": 48,
+        "measurement": {
+          "off_diagonal": [
+            0.5,
+            0.0
+          ],
+          "path_purity": 1.0,
+          "probabilities": [
+            1.0,
+            0.5,
+            0.0,
+            0.5
+          ],
+          "visibility": 1.0
+        },
+        "operators_checked_on_first_payload": 1296,
+        "sample_events": "ABABABABABABABAB"
+      }
+    },
+    "tolerance": 1e-12
+  },
+  "stage": "M7"
+}
