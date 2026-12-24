@@ -1,0 +1,6592 @@
+{
+  "format": 1,
+  "protocol": "97d4c7c1652592539dab3565909c3a3be988e36770fb2c703b05801bf86b8b31",
+  "raw_sha256": {
+    "M2-probes.bin.gz": "beb5aa1824f5d8440cf5f7444d33fd8be50e8eaeecd49566c538b43b2981389c"
+  },
+  "result": {
+    "assignments": 3732060,
+    "catalog": {
+      "binary_00": {
+        "compatible": 349,
+        "count": 22621,
+        "offset": 2051,
+        "rejection": {
+          "actual": [
+            1,
+            1,
+            0
+          ],
+          "expected": [
+            1,
+            0,
+            0
+          ],
+          "input": [
+            1,
+            0,
+            0
+          ],
+          "probe": 5,
+          "rank": 4,
+          "word": [
+            [
+              "CX",
+              0,
+              1
+            ]
+          ]
+        },
+        "selected": {
+          "cases": [
+            {
+              "in": [
+                0,
+                0,
+                0
+              ],
+              "out": [
+                0,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 1,
+                "terminals": 1,
+                "transitions": 0
+              }
+            },
+            {
+              "in": [
+                0,
+                0,
+                1
+              ],
+              "out": [
+                0,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 1,
+                "terminals": 1,
+                "transitions": 0
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                0
+              ],
+              "out": [
+                0,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 1,
+                "terminals": 1,
+                "transitions": 0
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                1
+              ],
+              "out": [
+                0,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 1,
+                "terminals": 1,
+                "transitions": 0
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                0
+              ],
+              "out": [
+                1,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 1,
+                "terminals": 1,
+                "transitions": 0
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                1
+              ],
+              "out": [
+                1,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 1,
+                "terminals": 1,
+                "transitions": 0
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                0
+              ],
+              "out": [
+                1,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 1,
+                "terminals": 1,
+                "transitions": 0
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                1
+              ],
+              "out": [
+                1,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 1,
+                "terminals": 1,
+                "transitions": 0
+              }
+            }
+          ],
+          "fingerprint": "9b2a29020d55f52f7d1a15cd4cde3c928bf5bc040dc655eb4f46e4aebf7c217b",
+          "name": "binary_00",
+          "rank": 0,
+          "scope": "all-finite-elementary",
+          "width": 3,
+          "word": []
+        },
+        "weak": 8770,
+        "width": 3
+      },
+      "binary_01": {
+        "compatible": 28,
+        "count": 22621,
+        "offset": 24672,
+        "rejection": {
+          "actual": [
+            0,
+            1,
+            1
+          ],
+          "expected": [
+            0,
+            1,
+            0
+          ],
+          "input": [
+            0,
+            1,
+            0
+          ],
+          "probe": 3,
+          "rank": 3,
+          "word": [
+            [
+              "X",
+              2
+            ]
+          ]
+        },
+        "selected": {
+          "cases": [
+            {
+              "in": [
+                0,
+                0,
+                0
+              ],
+              "out": [
+                0,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 5,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                0,
+                0,
+                1
+              ],
+              "out": [
+                0,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 5,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                0
+              ],
+              "out": [
+                0,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 5,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                1
+              ],
+              "out": [
+                0,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 5,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                0
+              ],
+              "out": [
+                1,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 5,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                1
+              ],
+              "out": [
+                1,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 5,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                0
+              ],
+              "out": [
+                1,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 5,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                1
+              ],
+              "out": [
+                1,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 5,
+                "terminals": 1,
+                "transitions": 4
+              }
+            }
+          ],
+          "fingerprint": "aaed8802644945ea6aec35db5f527767d17707c217faab854cb6799b36975e08",
+          "name": "binary_01",
+          "rank": 2569,
+          "scope": "all-finite-elementary",
+          "width": 3,
+          "word": [
+            [
+              "X",
+              0
+            ],
+            [
+              "CX",
+              0,
+              2
+            ],
+            [
+              "CCX",
+              0,
+              1,
+              2
+            ],
+            [
+              "X",
+              0
+            ]
+          ]
+        },
+        "weak": 2837,
+        "width": 3
+      },
+      "binary_02": {
+        "compatible": 92,
+        "count": 22621,
+        "offset": 47293,
+        "rejection": {
+          "actual": [
+            0,
+            1,
+            0
+          ],
+          "expected": [
+            0,
+            1,
+            1
+          ],
+          "input": [
+            0,
+            1,
+            0
+          ],
+          "probe": 3,
+          "rank": 0,
+          "word": []
+        },
+        "selected": {
+          "cases": [
+            {
+              "in": [
+                0,
+                0,
+                0
+              ],
+              "out": [
+                0,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                0,
+                0,
+                1
+              ],
+              "out": [
+                0,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                0
+              ],
+              "out": [
+                0,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                1
+              ],
+              "out": [
+                0,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                0
+              ],
+              "out": [
+                1,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                1
+              ],
+              "out": [
+                1,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                0
+              ],
+              "out": [
+                1,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                1
+              ],
+              "out": [
+                1,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            }
+          ],
+          "fingerprint": "6b378210b77f04e72b15d2a1439e606c51e70f734eaaa2715bc59e3c4af840dc",
+          "name": "binary_02",
+          "rank": 94,
+          "scope": "all-finite-elementary",
+          "width": 3,
+          "word": [
+            [
+              "CX",
+              1,
+              2
+            ],
+            [
+              "CCX",
+              0,
+              1,
+              2
+            ]
+          ]
+        },
+        "weak": 8770,
+        "width": 3
+      },
+      "binary_03": {
+        "compatible": 101,
+        "count": 22621,
+        "offset": 69914,
+        "rejection": {
+          "actual": [
+            1,
+            0,
+            1
+          ],
+          "expected": [
+            1,
+            0,
+            0
+          ],
+          "input": [
+            1,
+            0,
+            0
+          ],
+          "probe": 5,
+          "rank": 3,
+          "word": [
+            [
+              "X",
+              2
+            ]
+          ]
+        },
+        "selected": {
+          "cases": [
+            {
+              "in": [
+                0,
+                0,
+                0
+              ],
+              "out": [
+                0,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                0,
+                0,
+                1
+              ],
+              "out": [
+                0,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                0
+              ],
+              "out": [
+                0,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                1
+              ],
+              "out": [
+                0,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                0
+              ],
+              "out": [
+                1,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                1
+              ],
+              "out": [
+                1,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                0
+              ],
+              "out": [
+                1,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                1
+              ],
+              "out": [
+                1,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            }
+          ],
+          "fingerprint": "a640dc9d61832bb314b7dcda612519fdef418f1ecf352a5b9f5d664d1fd096bf",
+          "name": "binary_03",
+          "rank": 41,
+          "scope": "all-finite-elementary",
+          "width": 3,
+          "word": [
+            [
+              "X",
+              2
+            ],
+            [
+              "CX",
+              0,
+              2
+            ]
+          ]
+        },
+        "weak": 2837,
+        "width": 3
+      },
+      "binary_04": {
+        "compatible": 92,
+        "count": 22621,
+        "offset": 92535,
+        "rejection": {
+          "actual": [
+            1,
+            0,
+            0
+          ],
+          "expected": [
+            1,
+            0,
+            1
+          ],
+          "input": [
+            1,
+            0,
+            0
+          ],
+          "probe": 5,
+          "rank": 0,
+          "word": []
+        },
+        "selected": {
+          "cases": [
+            {
+              "in": [
+                0,
+                0,
+                0
+              ],
+              "out": [
+                0,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                0,
+                0,
+                1
+              ],
+              "out": [
+                0,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                0
+              ],
+              "out": [
+                0,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                1
+              ],
+              "out": [
+                0,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                0
+              ],
+              "out": [
+                1,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                1
+              ],
+              "out": [
+                1,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                0
+              ],
+              "out": [
+                1,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                1
+              ],
+              "out": [
+                1,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            }
+          ],
+          "fingerprint": "c4094284ed078790fc92b87a7300a192ee64c897470d2267cf5bc9d566658572",
+          "name": "binary_04",
+          "rank": 70,
+          "scope": "all-finite-elementary",
+          "width": 3,
+          "word": [
+            [
+              "CX",
+              0,
+              2
+            ],
+            [
+              "CCX",
+              0,
+              1,
+              2
+            ]
+          ]
+        },
+        "weak": 8770,
+        "width": 3
+      },
+      "binary_05": {
+        "compatible": 101,
+        "count": 22621,
+        "offset": 115156,
+        "rejection": {
+          "actual": [
+            0,
+            1,
+            1
+          ],
+          "expected": [
+            0,
+            1,
+            0
+          ],
+          "input": [
+            0,
+            1,
+            0
+          ],
+          "probe": 3,
+          "rank": 3,
+          "word": [
+            [
+              "X",
+              2
+            ]
+          ]
+        },
+        "selected": {
+          "cases": [
+            {
+              "in": [
+                0,
+                0,
+                0
+              ],
+              "out": [
+                0,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                0,
+                0,
+                1
+              ],
+              "out": [
+                0,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                0
+              ],
+              "out": [
+                0,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                1
+              ],
+              "out": [
+                0,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                0
+              ],
+              "out": [
+                1,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                1
+              ],
+              "out": [
+                1,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                0
+              ],
+              "out": [
+                1,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                1
+              ],
+              "out": [
+                1,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            }
+          ],
+          "fingerprint": "b8985354453c1e8c825ad91ad8874490804f204df43fbcd056f0f6dd8aa3e3f9",
+          "name": "binary_05",
+          "rank": 43,
+          "scope": "all-finite-elementary",
+          "width": 3,
+          "word": [
+            [
+              "X",
+              2
+            ],
+            [
+              "CX",
+              1,
+              2
+            ]
+          ]
+        },
+        "weak": 2837,
+        "width": 3
+      },
+      "binary_06": {
+        "compatible": 92,
+        "count": 22621,
+        "offset": 137777,
+        "rejection": {
+          "actual": [
+            0,
+            1,
+            0
+          ],
+          "expected": [
+            0,
+            1,
+            1
+          ],
+          "input": [
+            0,
+            1,
+            0
+          ],
+          "probe": 3,
+          "rank": 0,
+          "word": []
+        },
+        "selected": {
+          "cases": [
+            {
+              "in": [
+                0,
+                0,
+                0
+              ],
+              "out": [
+                0,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                0,
+                0,
+                1
+              ],
+              "out": [
+                0,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                0
+              ],
+              "out": [
+                0,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                1
+              ],
+              "out": [
+                0,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                0
+              ],
+              "out": [
+                1,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                1
+              ],
+              "out": [
+                1,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                0
+              ],
+              "out": [
+                1,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                1
+              ],
+              "out": [
+                1,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            }
+          ],
+          "fingerprint": "e810728b2760ee0b8564fe7b28acc687d4699599dd04b14f643a2c2b9ecd01ae",
+          "name": "binary_06",
+          "rank": 67,
+          "scope": "all-finite-elementary",
+          "width": 3,
+          "word": [
+            [
+              "CX",
+              0,
+              2
+            ],
+            [
+              "CX",
+              1,
+              2
+            ]
+          ]
+        },
+        "weak": 8770,
+        "width": 3
+      },
+      "binary_07": {
+        "compatible": 90,
+        "count": 22621,
+        "offset": 160398,
+        "rejection": {
+          "actual": [
+            1,
+            1,
+            1
+          ],
+          "expected": [
+            1,
+            1,
+            0
+          ],
+          "input": [
+            1,
+            1,
+            0
+          ],
+          "probe": 7,
+          "rank": 3,
+          "word": [
+            [
+              "X",
+              2
+            ]
+          ]
+        },
+        "selected": {
+          "cases": [
+            {
+              "in": [
+                0,
+                0,
+                0
+              ],
+              "out": [
+                0,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                0,
+                0,
+                1
+              ],
+              "out": [
+                0,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                0
+              ],
+              "out": [
+                0,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                1
+              ],
+              "out": [
+                0,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                0
+              ],
+              "out": [
+                1,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                1
+              ],
+              "out": [
+                1,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                0
+              ],
+              "out": [
+                1,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                1
+              ],
+              "out": [
+                1,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            }
+          ],
+          "fingerprint": "5a64859a51fd2f873ab155b559ea6900fc18810ba4119846691930ab4bcd2714",
+          "name": "binary_07",
+          "rank": 46,
+          "scope": "all-finite-elementary",
+          "width": 3,
+          "word": [
+            [
+              "X",
+              2
+            ],
+            [
+              "CCX",
+              0,
+              1,
+              2
+            ]
+          ]
+        },
+        "weak": 2837,
+        "width": 3
+      },
+      "binary_08": {
+        "compatible": 43,
+        "count": 22621,
+        "offset": 183019,
+        "rejection": {
+          "actual": [
+            1,
+            1,
+            0
+          ],
+          "expected": [
+            1,
+            1,
+            1
+          ],
+          "input": [
+            1,
+            1,
+            0
+          ],
+          "probe": 7,
+          "rank": 0,
+          "word": []
+        },
+        "selected": {
+          "cases": [
+            {
+              "in": [
+                0,
+                0,
+                0
+              ],
+              "out": [
+                0,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                0,
+                0,
+                1
+              ],
+              "out": [
+                0,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                0
+              ],
+              "out": [
+                0,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                1
+              ],
+              "out": [
+                0,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                0
+              ],
+              "out": [
+                1,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                1
+              ],
+              "out": [
+                1,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                0
+              ],
+              "out": [
+                1,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                1
+              ],
+              "out": [
+                1,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            }
+          ],
+          "fingerprint": "03079f0f351e34796e94f072ff3f40f8bdd657118fd9216c5aa2954abc6ebe6b",
+          "name": "binary_08",
+          "rank": 10,
+          "scope": "all-finite-elementary",
+          "width": 3,
+          "word": [
+            [
+              "CCX",
+              0,
+              1,
+              2
+            ]
+          ]
+        },
+        "weak": 8770,
+        "width": 3
+      },
+      "binary_09": {
+        "compatible": 22,
+        "count": 22621,
+        "offset": 205640,
+        "rejection": {
+          "actual": [
+            0,
+            1,
+            1
+          ],
+          "expected": [
+            0,
+            1,
+            0
+          ],
+          "input": [
+            0,
+            1,
+            0
+          ],
+          "probe": 3,
+          "rank": 3,
+          "word": [
+            [
+              "X",
+              2
+            ]
+          ]
+        },
+        "selected": {
+          "cases": [
+            {
+              "in": [
+                0,
+                0,
+                0
+              ],
+              "out": [
+                0,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 3
+              }
+            },
+            {
+              "in": [
+                0,
+                0,
+                1
+              ],
+              "out": [
+                0,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 3
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                0
+              ],
+              "out": [
+                0,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 3
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                1
+              ],
+              "out": [
+                0,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 3
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                0
+              ],
+              "out": [
+                1,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 3
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                1
+              ],
+              "out": [
+                1,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 3
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                0
+              ],
+              "out": [
+                1,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 3
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                1
+              ],
+              "out": [
+                1,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 3
+              }
+            }
+          ],
+          "fingerprint": "8447643d2092b10460d8789ddbe646e06c1762bcbff96e778a492a2d983259ab",
+          "name": "binary_09",
+          "rank": 499,
+          "scope": "all-finite-elementary",
+          "width": 3,
+          "word": [
+            [
+              "X",
+              2
+            ],
+            [
+              "CX",
+              0,
+              2
+            ],
+            [
+              "CX",
+              1,
+              2
+            ]
+          ]
+        },
+        "weak": 2837,
+        "width": 3
+      },
+      "binary_10": {
+        "compatible": 51,
+        "count": 22621,
+        "offset": 228261,
+        "rejection": {
+          "actual": [
+            0,
+            1,
+            0
+          ],
+          "expected": [
+            0,
+            1,
+            1
+          ],
+          "input": [
+            0,
+            1,
+            0
+          ],
+          "probe": 3,
+          "rank": 0,
+          "word": []
+        },
+        "selected": {
+          "cases": [
+            {
+              "in": [
+                0,
+                0,
+                0
+              ],
+              "out": [
+                0,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                0,
+                0,
+                1
+              ],
+              "out": [
+                0,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                0
+              ],
+              "out": [
+                0,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                1
+              ],
+              "out": [
+                0,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                0
+              ],
+              "out": [
+                1,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                1
+              ],
+              "out": [
+                1,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                0
+              ],
+              "out": [
+                1,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                1
+              ],
+              "out": [
+                1,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            }
+          ],
+          "fingerprint": "c2ac7ee600b343c963835c5b7801747ff04657b293b8a9c43182d9ad13020648",
+          "name": "binary_10",
+          "rank": 7,
+          "scope": "all-finite-elementary",
+          "width": 3,
+          "word": [
+            [
+              "CX",
+              1,
+              2
+            ]
+          ]
+        },
+        "weak": 8770,
+        "width": 3
+      },
+      "binary_11": {
+        "compatible": 16,
+        "count": 22621,
+        "offset": 250882,
+        "rejection": {
+          "actual": [
+            1,
+            0,
+            1
+          ],
+          "expected": [
+            1,
+            0,
+            0
+          ],
+          "input": [
+            1,
+            0,
+            0
+          ],
+          "probe": 5,
+          "rank": 3,
+          "word": [
+            [
+              "X",
+              2
+            ]
+          ]
+        },
+        "selected": {
+          "cases": [
+            {
+              "in": [
+                0,
+                0,
+                0
+              ],
+              "out": [
+                0,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 3
+              }
+            },
+            {
+              "in": [
+                0,
+                0,
+                1
+              ],
+              "out": [
+                0,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 3
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                0
+              ],
+              "out": [
+                0,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 3
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                1
+              ],
+              "out": [
+                0,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 3
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                0
+              ],
+              "out": [
+                1,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 3
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                1
+              ],
+              "out": [
+                1,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 3
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                0
+              ],
+              "out": [
+                1,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 3
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                1
+              ],
+              "out": [
+                1,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 3
+              }
+            }
+          ],
+          "fingerprint": "88853a95c5f68e424d662ddbcdb0363eb58263df2fed39aa166775a8467e6b44",
+          "name": "binary_11",
+          "rank": 502,
+          "scope": "all-finite-elementary",
+          "width": 3,
+          "word": [
+            [
+              "X",
+              2
+            ],
+            [
+              "CX",
+              0,
+              2
+            ],
+            [
+              "CCX",
+              0,
+              1,
+              2
+            ]
+          ]
+        },
+        "weak": 2837,
+        "width": 3
+      },
+      "binary_12": {
+        "compatible": 51,
+        "count": 22621,
+        "offset": 273503,
+        "rejection": {
+          "actual": [
+            1,
+            0,
+            0
+          ],
+          "expected": [
+            1,
+            0,
+            1
+          ],
+          "input": [
+            1,
+            0,
+            0
+          ],
+          "probe": 5,
+          "rank": 0,
+          "word": []
+        },
+        "selected": {
+          "cases": [
+            {
+              "in": [
+                0,
+                0,
+                0
+              ],
+              "out": [
+                0,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                0,
+                0,
+                1
+              ],
+              "out": [
+                0,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                0
+              ],
+              "out": [
+                0,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                1
+              ],
+              "out": [
+                0,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                0
+              ],
+              "out": [
+                1,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                1
+              ],
+              "out": [
+                1,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                0
+              ],
+              "out": [
+                1,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                1
+              ],
+              "out": [
+                1,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            }
+          ],
+          "fingerprint": "8013009bb7cf52d0e3ebb8eb5d5515c542a7646d8a92f95d21d5f9b3e4e3e48e",
+          "name": "binary_12",
+          "rank": 5,
+          "scope": "all-finite-elementary",
+          "width": 3,
+          "word": [
+            [
+              "CX",
+              0,
+              2
+            ]
+          ]
+        },
+        "weak": 8770,
+        "width": 3
+      },
+      "binary_13": {
+        "compatible": 16,
+        "count": 22621,
+        "offset": 296124,
+        "rejection": {
+          "actual": [
+            0,
+            1,
+            1
+          ],
+          "expected": [
+            0,
+            1,
+            0
+          ],
+          "input": [
+            0,
+            1,
+            0
+          ],
+          "probe": 3,
+          "rank": 3,
+          "word": [
+            [
+              "X",
+              2
+            ]
+          ]
+        },
+        "selected": {
+          "cases": [
+            {
+              "in": [
+                0,
+                0,
+                0
+              ],
+              "out": [
+                0,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 3
+              }
+            },
+            {
+              "in": [
+                0,
+                0,
+                1
+              ],
+              "out": [
+                0,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 3
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                0
+              ],
+              "out": [
+                0,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 3
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                1
+              ],
+              "out": [
+                0,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 3
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                0
+              ],
+              "out": [
+                1,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 3
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                1
+              ],
+              "out": [
+                1,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 3
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                0
+              ],
+              "out": [
+                1,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 3
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                1
+              ],
+              "out": [
+                1,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 3
+              }
+            }
+          ],
+          "fingerprint": "19d14b92f4b78e0f9a97bea69fda19e773d5a4a58b53fdbf20f1b16112d2fb00",
+          "name": "binary_13",
+          "rank": 526,
+          "scope": "all-finite-elementary",
+          "width": 3,
+          "word": [
+            [
+              "X",
+              2
+            ],
+            [
+              "CX",
+              1,
+              2
+            ],
+            [
+              "CCX",
+              0,
+              1,
+              2
+            ]
+          ]
+        },
+        "weak": 2837,
+        "width": 3
+      },
+      "binary_14": {
+        "compatible": 18,
+        "count": 22621,
+        "offset": 318745,
+        "rejection": {
+          "actual": [
+            0,
+            1,
+            0
+          ],
+          "expected": [
+            0,
+            1,
+            1
+          ],
+          "input": [
+            0,
+            1,
+            0
+          ],
+          "probe": 3,
+          "rank": 0,
+          "word": []
+        },
+        "selected": {
+          "cases": [
+            {
+              "in": [
+                0,
+                0,
+                0
+              ],
+              "out": [
+                0,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 3
+              }
+            },
+            {
+              "in": [
+                0,
+                0,
+                1
+              ],
+              "out": [
+                0,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 3
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                0
+              ],
+              "out": [
+                0,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 3
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                1
+              ],
+              "out": [
+                0,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 3
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                0
+              ],
+              "out": [
+                1,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 3
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                1
+              ],
+              "out": [
+                1,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 3
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                0
+              ],
+              "out": [
+                1,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 3
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                1
+              ],
+              "out": [
+                1,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 3
+              }
+            }
+          ],
+          "fingerprint": "a5bf51beba88f8060786874666336ff4a9894cefa265fa0898a491859215221c",
+          "name": "binary_14",
+          "rank": 814,
+          "scope": "all-finite-elementary",
+          "width": 3,
+          "word": [
+            [
+              "CX",
+              0,
+              2
+            ],
+            [
+              "CX",
+              1,
+              2
+            ],
+            [
+              "CCX",
+              0,
+              1,
+              2
+            ]
+          ]
+        },
+        "weak": 8770,
+        "width": 3
+      },
+      "binary_15": {
+        "compatible": 51,
+        "count": 22621,
+        "offset": 341366,
+        "rejection": {
+          "actual": [
+            1,
+            1,
+            1
+          ],
+          "expected": [
+            1,
+            0,
+            1
+          ],
+          "input": [
+            1,
+            0,
+            0
+          ],
+          "probe": 5,
+          "rank": 40,
+          "word": [
+            [
+              "X",
+              2
+            ],
+            [
+              "CX",
+              0,
+              1
+            ]
+          ]
+        },
+        "selected": {
+          "cases": [
+            {
+              "in": [
+                0,
+                0,
+                0
+              ],
+              "out": [
+                0,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                0,
+                0,
+                1
+              ],
+              "out": [
+                0,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                0
+              ],
+              "out": [
+                0,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                1
+              ],
+              "out": [
+                0,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                0
+              ],
+              "out": [
+                1,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                1
+              ],
+              "out": [
+                1,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                0
+              ],
+              "out": [
+                1,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                1
+              ],
+              "out": [
+                1,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            }
+          ],
+          "fingerprint": "25f79465b5584c5e37eadbc599c654c92f14a224d225de758267e9941acd69fd",
+          "name": "binary_15",
+          "rank": 3,
+          "scope": "all-finite-elementary",
+          "width": 3,
+          "word": [
+            [
+              "X",
+              2
+            ]
+          ]
+        },
+        "weak": 2837,
+        "width": 3
+      },
+      "copy_A": {
+        "compatible": 13,
+        "count": 341,
+        "offset": 1369,
+        "rejection": {
+          "actual": [
+            1,
+            0
+          ],
+          "expected": [
+            1,
+            1
+          ],
+          "input": [
+            1,
+            0
+          ],
+          "probe": 3,
+          "rank": 0,
+          "word": []
+        },
+        "selected": {
+          "cases": [
+            {
+              "in": [
+                0,
+                0
+              ],
+              "out": [
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                0,
+                1
+              ],
+              "out": [
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                0
+              ],
+              "out": [
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                1
+              ],
+              "out": [
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            }
+          ],
+          "fingerprint": "3e9c410681d07f21eb0ebc6504f3d6bd7b6fc2c346426c64346ec2ae7f21aafd",
+          "name": "copy_A",
+          "rank": 3,
+          "scope": "all-finite-elementary",
+          "width": 2,
+          "word": [
+            [
+              "CX",
+              0,
+              1
+            ]
+          ]
+        },
+        "weak": 97,
+        "width": 2
+      },
+      "copy_B": {
+        "compatible": 1422,
+        "count": 637421,
+        "offset": 3094639,
+        "rejection": {
+          "actual": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "expected": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "input": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "probe": 5,
+          "rank": 3,
+          "word": [
+            [
+              "X",
+              2
+            ]
+          ]
+        },
+        "selected": {
+          "cases": [
+            {
+              "in": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "out": [
+                1,
+                0,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                0,
+                1
+              ],
+              "out": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                1,
+                0
+              ],
+              "out": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "out": [
+                1,
+                0,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                0,
+                0
+              ],
+              "out": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                0,
+                1
+              ],
+              "out": [
+                1,
+                1,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                1,
+                0
+              ],
+              "out": [
+                1,
+                1,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "out": [
+                1,
+                1,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            }
+          ],
+          "fingerprint": "36d59db2c4d564faae98e9ad72215fa47bf4da3b096a71f9d7501416b87c04d6",
+          "name": "copy_B",
+          "rank": 94,
+          "scope": "all-finite-elementary",
+          "width": 4,
+          "word": [
+            [
+              "X",
+              2
+            ],
+            [
+              "CX",
+              1,
+              3
+            ]
+          ]
+        },
+        "weak": 64516,
+        "width": 4
+      },
+      "erase_A": {
+        "compatible": 0,
+        "count": 5,
+        "offset": 0,
+        "rejection": {
+          "actual": [
+            1
+          ],
+          "expected": [
+            0
+          ],
+          "input": [
+            1
+          ],
+          "probe": 2,
+          "rank": 0,
+          "word": []
+        },
+        "selected": null,
+        "weak": 3,
+        "width": 1
+      },
+      "erase_B": {
+        "compatible": 0,
+        "count": 341,
+        "offset": 1710,
+        "rejection": {
+          "actual": [
+            0,
+            1
+          ],
+          "expected": [
+            0,
+            0
+          ],
+          "input": [
+            1,
+            1
+          ],
+          "probe": 2,
+          "rank": 1,
+          "word": [
+            [
+              "X",
+              0
+            ]
+          ]
+        },
+        "selected": null,
+        "weak": 80,
+        "width": 2
+      },
+      "unary_AA_0": {
+        "compatible": 39,
+        "count": 341,
+        "offset": 5,
+        "rejection": {
+          "actual": [
+            1,
+            1
+          ],
+          "expected": [
+            1,
+            0
+          ],
+          "input": [
+            1,
+            0
+          ],
+          "probe": 3,
+          "rank": 3,
+          "word": [
+            [
+              "CX",
+              0,
+              1
+            ]
+          ]
+        },
+        "selected": {
+          "cases": [
+            {
+              "in": [
+                0,
+                0
+              ],
+              "out": [
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 1,
+                "terminals": 1,
+                "transitions": 0
+              }
+            },
+            {
+              "in": [
+                0,
+                1
+              ],
+              "out": [
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 1,
+                "terminals": 1,
+                "transitions": 0
+              }
+            },
+            {
+              "in": [
+                1,
+                0
+              ],
+              "out": [
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 1,
+                "terminals": 1,
+                "transitions": 0
+              }
+            },
+            {
+              "in": [
+                1,
+                1
+              ],
+              "out": [
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 1,
+                "terminals": 1,
+                "transitions": 0
+              }
+            }
+          ],
+          "fingerprint": "7c87803aee555aa5a85f16a6531036ec6ec5c367a7ed11f8fd2e3defb3695f01",
+          "name": "unary_AA_0",
+          "rank": 0,
+          "scope": "all-finite-elementary",
+          "width": 2,
+          "word": []
+        },
+        "weak": 97,
+        "width": 2
+      },
+      "unary_AA_1": {
+        "compatible": 25,
+        "count": 341,
+        "offset": 346,
+        "rejection": {
+          "actual": [
+            1,
+            1
+          ],
+          "expected": [
+            1,
+            0
+          ],
+          "input": [
+            1,
+            0
+          ],
+          "probe": 3,
+          "rank": 2,
+          "word": [
+            [
+              "X",
+              1
+            ]
+          ]
+        },
+        "selected": {
+          "cases": [
+            {
+              "in": [
+                0,
+                0
+              ],
+              "out": [
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                0,
+                1
+              ],
+              "out": [
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                1,
+                0
+              ],
+              "out": [
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                1,
+                1
+              ],
+              "out": [
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            }
+          ],
+          "fingerprint": "4d9587ddd0fda4930bf8733387d24d0adfcedce4c9db7ae8768c9759e49a4065",
+          "name": "unary_AA_1",
+          "rank": 11,
+          "scope": "all-finite-elementary",
+          "width": 2,
+          "word": [
+            [
+              "X",
+              1
+            ],
+            [
+              "CX",
+              0,
+              1
+            ]
+          ]
+        },
+        "weak": 80,
+        "width": 2
+      },
+      "unary_AA_2": {
+        "compatible": 13,
+        "count": 341,
+        "offset": 687,
+        "rejection": {
+          "actual": [
+            1,
+            0
+          ],
+          "expected": [
+            1,
+            1
+          ],
+          "input": [
+            1,
+            0
+          ],
+          "probe": 3,
+          "rank": 0,
+          "word": []
+        },
+        "selected": {
+          "cases": [
+            {
+              "in": [
+                0,
+                0
+              ],
+              "out": [
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                0,
+                1
+              ],
+              "out": [
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                0
+              ],
+              "out": [
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                1
+              ],
+              "out": [
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            }
+          ],
+          "fingerprint": "152199cd49594ad7599158b724e5539a978f1432b1dbd7d15bc8f787ab6c3512",
+          "name": "unary_AA_2",
+          "rank": 3,
+          "scope": "all-finite-elementary",
+          "width": 2,
+          "word": [
+            [
+              "CX",
+              0,
+              1
+            ]
+          ]
+        },
+        "weak": 97,
+        "width": 2
+      },
+      "unary_AA_3": {
+        "compatible": 16,
+        "count": 341,
+        "offset": 1028,
+        "rejection": {
+          "actual": [
+            1,
+            0
+          ],
+          "expected": [
+            1,
+            1
+          ],
+          "input": [
+            1,
+            0
+          ],
+          "probe": 3,
+          "rank": 11,
+          "word": [
+            [
+              "X",
+              1
+            ],
+            [
+              "CX",
+              0,
+              1
+            ]
+          ]
+        },
+        "selected": {
+          "cases": [
+            {
+              "in": [
+                0,
+                0
+              ],
+              "out": [
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                0,
+                1
+              ],
+              "out": [
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                0
+              ],
+              "out": [
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                1
+              ],
+              "out": [
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            }
+          ],
+          "fingerprint": "225305d062d960208bc74ba1a7103b5e49b1517b47e8322120d10f1eb19194b5",
+          "name": "unary_AA_3",
+          "rank": 2,
+          "scope": "all-finite-elementary",
+          "width": 2,
+          "word": [
+            [
+              "X",
+              1
+            ]
+          ]
+        },
+        "weak": 80,
+        "width": 2
+      },
+      "unary_AB_0": {
+        "compatible": 51,
+        "count": 22621,
+        "offset": 363987,
+        "rejection": {
+          "actual": [
+            1,
+            0,
+            0
+          ],
+          "expected": [
+            1,
+            1,
+            0
+          ],
+          "input": [
+            1,
+            0,
+            0
+          ],
+          "probe": 5,
+          "rank": 28,
+          "word": [
+            [
+              "X",
+              1
+            ],
+            [
+              "CX",
+              0,
+              1
+            ]
+          ]
+        },
+        "selected": {
+          "cases": [
+            {
+              "in": [
+                0,
+                0,
+                0
+              ],
+              "out": [
+                0,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                0,
+                0,
+                1
+              ],
+              "out": [
+                0,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                0
+              ],
+              "out": [
+                0,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                1
+              ],
+              "out": [
+                0,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                0
+              ],
+              "out": [
+                1,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                1
+              ],
+              "out": [
+                1,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                0
+              ],
+              "out": [
+                1,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                1
+              ],
+              "out": [
+                1,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            }
+          ],
+          "fingerprint": "5fbbc150914cd3db41dc19c5b6b53fca603886484fed86bd7751f40c1bbac886",
+          "name": "unary_AB_0",
+          "rank": 2,
+          "scope": "all-finite-elementary",
+          "width": 3,
+          "word": [
+            [
+              "X",
+              1
+            ]
+          ]
+        },
+        "weak": 2837,
+        "width": 3
+      },
+      "unary_AB_1": {
+        "compatible": 20,
+        "count": 22621,
+        "offset": 386608,
+        "rejection": {
+          "actual": [
+            1,
+            1,
+            1
+          ],
+          "expected": [
+            1,
+            1,
+            0
+          ],
+          "input": [
+            1,
+            0,
+            0
+          ],
+          "probe": 5,
+          "rank": 27,
+          "word": [
+            [
+              "X",
+              1
+            ],
+            [
+              "X",
+              2
+            ]
+          ]
+        },
+        "selected": {
+          "cases": [
+            {
+              "in": [
+                0,
+                0,
+                0
+              ],
+              "out": [
+                0,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 3,
+                "states": 6,
+                "terminals": 1,
+                "transitions": 7
+              }
+            },
+            {
+              "in": [
+                0,
+                0,
+                1
+              ],
+              "out": [
+                0,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 3,
+                "states": 6,
+                "terminals": 1,
+                "transitions": 7
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                0
+              ],
+              "out": [
+                0,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 3,
+                "states": 6,
+                "terminals": 1,
+                "transitions": 7
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                1
+              ],
+              "out": [
+                0,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 3,
+                "states": 6,
+                "terminals": 1,
+                "transitions": 7
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                0
+              ],
+              "out": [
+                1,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 3,
+                "states": 6,
+                "terminals": 1,
+                "transitions": 7
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                1
+              ],
+              "out": [
+                1,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 3,
+                "states": 6,
+                "terminals": 1,
+                "transitions": 7
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                0
+              ],
+              "out": [
+                1,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 3,
+                "states": 6,
+                "terminals": 1,
+                "transitions": 7
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                1
+              ],
+              "out": [
+                1,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 3,
+                "states": 6,
+                "terminals": 1,
+                "transitions": 7
+              }
+            }
+          ],
+          "fingerprint": "2798c6b0fccda23da6fb1918b222732eda4a70395678b46fe274c40562bc0092",
+          "name": "unary_AB_1",
+          "rank": 329,
+          "scope": "all-finite-elementary",
+          "width": 3,
+          "word": [
+            [
+              "X",
+              1
+            ],
+            [
+              "X",
+              2
+            ],
+            [
+              "CX",
+              0,
+              2
+            ]
+          ]
+        },
+        "weak": 1444,
+        "width": 3
+      },
+      "unary_AB_2": {
+        "compatible": 95,
+        "count": 22621,
+        "offset": 409229,
+        "rejection": {
+          "actual": [
+            1,
+            1,
+            0
+          ],
+          "expected": [
+            1,
+            1,
+            1
+          ],
+          "input": [
+            1,
+            0,
+            0
+          ],
+          "probe": 5,
+          "rank": 2,
+          "word": [
+            [
+              "X",
+              1
+            ]
+          ]
+        },
+        "selected": {
+          "cases": [
+            {
+              "in": [
+                0,
+                0,
+                0
+              ],
+              "out": [
+                0,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                0,
+                0,
+                1
+              ],
+              "out": [
+                0,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                0
+              ],
+              "out": [
+                0,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                1
+              ],
+              "out": [
+                0,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                0
+              ],
+              "out": [
+                1,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                1
+              ],
+              "out": [
+                1,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                0
+              ],
+              "out": [
+                1,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                1
+              ],
+              "out": [
+                1,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            }
+          ],
+          "fingerprint": "c339b40bca967898d82495625d7370bcc262408d6501dc047eb2fc31dc597fc2",
+          "name": "unary_AB_2",
+          "rank": 29,
+          "scope": "all-finite-elementary",
+          "width": 3,
+          "word": [
+            [
+              "X",
+              1
+            ],
+            [
+              "CX",
+              0,
+              2
+            ]
+          ]
+        },
+        "weak": 2837,
+        "width": 3
+      },
+      "unary_AB_3": {
+        "compatible": 102,
+        "count": 22621,
+        "offset": 431850,
+        "rejection": {
+          "actual": [
+            0,
+            0,
+            0
+          ],
+          "expected": [
+            0,
+            0,
+            1
+          ],
+          "input": [
+            0,
+            1,
+            0
+          ],
+          "probe": 3,
+          "rank": 31,
+          "word": [
+            [
+              "X",
+              1
+            ],
+            [
+              "CX",
+              1,
+              2
+            ]
+          ]
+        },
+        "selected": {
+          "cases": [
+            {
+              "in": [
+                0,
+                0,
+                0
+              ],
+              "out": [
+                0,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                0,
+                0,
+                1
+              ],
+              "out": [
+                0,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                0
+              ],
+              "out": [
+                0,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                0,
+                1,
+                1
+              ],
+              "out": [
+                0,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                0
+              ],
+              "out": [
+                1,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                1
+              ],
+              "out": [
+                1,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                0
+              ],
+              "out": [
+                1,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                1
+              ],
+              "out": [
+                1,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            }
+          ],
+          "fingerprint": "e4cc547c8e0622fca1c3be308ca092b92e14fb75b5e32173db87b87b1207a3b2",
+          "name": "unary_AB_3",
+          "rank": 27,
+          "scope": "all-finite-elementary",
+          "width": 3,
+          "word": [
+            [
+              "X",
+              1
+            ],
+            [
+              "X",
+              2
+            ]
+          ]
+        },
+        "weak": 1444,
+        "width": 3
+      },
+      "unary_BA_0": {
+        "compatible": 879,
+        "count": 22621,
+        "offset": 454471,
+        "rejection": {
+          "actual": [
+            0,
+            1,
+            0
+          ],
+          "expected": [
+            1,
+            1,
+            0
+          ],
+          "input": [
+            1,
+            1,
+            0
+          ],
+          "probe": 3,
+          "rank": 6,
+          "word": [
+            [
+              "CX",
+              1,
+              0
+            ]
+          ]
+        },
+        "selected": {
+          "cases": [
+            {
+              "in": [
+                1,
+                0,
+                0
+              ],
+              "out": [
+                1,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 1,
+                "terminals": 1,
+                "transitions": 0
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                1
+              ],
+              "out": [
+                1,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 1,
+                "terminals": 1,
+                "transitions": 0
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                0
+              ],
+              "out": [
+                1,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 1,
+                "terminals": 1,
+                "transitions": 0
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                1
+              ],
+              "out": [
+                1,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 1,
+                "terminals": 1,
+                "transitions": 0
+              }
+            }
+          ],
+          "fingerprint": "d92eb3f682d236e57c981ac02fa25a47d3db90ff84e8cd352862e56912b170b1",
+          "name": "unary_BA_0",
+          "rank": 0,
+          "scope": "all-finite-elementary",
+          "width": 3,
+          "word": []
+        },
+        "weak": 5470,
+        "width": 3
+      },
+      "unary_BA_1": {
+        "compatible": 491,
+        "count": 22621,
+        "offset": 477092,
+        "rejection": {
+          "actual": [
+            1,
+            1,
+            1
+          ],
+          "expected": [
+            1,
+            1,
+            0
+          ],
+          "input": [
+            1,
+            1,
+            0
+          ],
+          "probe": 3,
+          "rank": 3,
+          "word": [
+            [
+              "X",
+              2
+            ]
+          ]
+        },
+        "selected": {
+          "cases": [
+            {
+              "in": [
+                1,
+                0,
+                0
+              ],
+              "out": [
+                1,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                1
+              ],
+              "out": [
+                1,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                0
+              ],
+              "out": [
+                1,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                1
+              ],
+              "out": [
+                1,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 3,
+                "terminals": 1,
+                "transitions": 2
+              }
+            }
+          ],
+          "fingerprint": "961a5772100d4f8b9e926a73767fe39bca5f821c934a586cfce232475d84528c",
+          "name": "unary_BA_1",
+          "rank": 43,
+          "scope": "all-finite-elementary",
+          "width": 3,
+          "word": [
+            [
+              "X",
+              2
+            ],
+            [
+              "CX",
+              1,
+              2
+            ]
+          ]
+        },
+        "weak": 3328,
+        "width": 3
+      },
+      "unary_BA_2": {
+        "compatible": 196,
+        "count": 22621,
+        "offset": 499713,
+        "rejection": {
+          "actual": [
+            1,
+            1,
+            0
+          ],
+          "expected": [
+            1,
+            1,
+            1
+          ],
+          "input": [
+            1,
+            1,
+            0
+          ],
+          "probe": 3,
+          "rank": 0,
+          "word": []
+        },
+        "selected": {
+          "cases": [
+            {
+              "in": [
+                1,
+                0,
+                0
+              ],
+              "out": [
+                1,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                1
+              ],
+              "out": [
+                1,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                0
+              ],
+              "out": [
+                1,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                1
+              ],
+              "out": [
+                1,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            }
+          ],
+          "fingerprint": "b2358adc0400989674d373da722c4b71620a1f100304b42a88036fe6e39b6343",
+          "name": "unary_BA_2",
+          "rank": 7,
+          "scope": "all-finite-elementary",
+          "width": 3,
+          "word": [
+            [
+              "CX",
+              1,
+              2
+            ]
+          ]
+        },
+        "weak": 5470,
+        "width": 3
+      },
+      "unary_BA_3": {
+        "compatible": 236,
+        "count": 22621,
+        "offset": 522334,
+        "rejection": {
+          "actual": [
+            0,
+            1,
+            1
+          ],
+          "expected": [
+            1,
+            1,
+            1
+          ],
+          "input": [
+            1,
+            1,
+            0
+          ],
+          "probe": 3,
+          "rank": 42,
+          "word": [
+            [
+              "X",
+              2
+            ],
+            [
+              "CX",
+              1,
+              0
+            ]
+          ]
+        },
+        "selected": {
+          "cases": [
+            {
+              "in": [
+                1,
+                0,
+                0
+              ],
+              "out": [
+                1,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                1
+              ],
+              "out": [
+                1,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                0
+              ],
+              "out": [
+                1,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                1
+              ],
+              "out": [
+                1,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            }
+          ],
+          "fingerprint": "90c25cdc6e236009430803999554d742371ee9688c35fef497ca3e88e0125332",
+          "name": "unary_BA_3",
+          "rank": 3,
+          "scope": "all-finite-elementary",
+          "width": 3,
+          "word": [
+            [
+              "X",
+              2
+            ]
+          ]
+        },
+        "weak": 3328,
+        "width": 3
+      },
+      "unary_BB_0": {
+        "compatible": 570,
+        "count": 637421,
+        "offset": 544955,
+        "rejection": {
+          "actual": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "expected": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "input": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "probe": 5,
+          "rank": 92,
+          "word": [
+            [
+              "X",
+              2
+            ],
+            [
+              "CX",
+              1,
+              0
+            ]
+          ]
+        },
+        "selected": {
+          "cases": [
+            {
+              "in": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "out": [
+                1,
+                0,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                0,
+                1
+              ],
+              "out": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                1,
+                0
+              ],
+              "out": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "out": [
+                1,
+                0,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                0,
+                0
+              ],
+              "out": [
+                1,
+                1,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                0,
+                1
+              ],
+              "out": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                1,
+                0
+              ],
+              "out": [
+                1,
+                1,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "out": [
+                1,
+                1,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 1,
+                "states": 2,
+                "terminals": 1,
+                "transitions": 1
+              }
+            }
+          ],
+          "fingerprint": "fb1618b9c145880d8da8892147209bd5c97cfca44d460bdcd2ac68eb6ed4ce3f",
+          "name": "unary_BB_0",
+          "rank": 3,
+          "scope": "all-finite-elementary",
+          "width": 4,
+          "word": [
+            [
+              "X",
+              2
+            ]
+          ]
+        },
+        "weak": 64516,
+        "width": 4
+      },
+      "unary_BB_1": {
+        "compatible": 230,
+        "count": 637421,
+        "offset": 1182376,
+        "rejection": {
+          "actual": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "expected": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "input": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "probe": 5,
+          "rank": 88,
+          "word": [
+            [
+              "X",
+              2
+            ],
+            [
+              "X",
+              3
+            ]
+          ]
+        },
+        "selected": {
+          "cases": [
+            {
+              "in": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "out": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 3,
+                "states": 6,
+                "terminals": 1,
+                "transitions": 7
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                0,
+                1
+              ],
+              "out": [
+                1,
+                0,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 3,
+                "states": 6,
+                "terminals": 1,
+                "transitions": 7
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                1,
+                0
+              ],
+              "out": [
+                1,
+                0,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 3,
+                "states": 6,
+                "terminals": 1,
+                "transitions": 7
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "out": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 3,
+                "states": 6,
+                "terminals": 1,
+                "transitions": 7
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                0,
+                0
+              ],
+              "out": [
+                1,
+                1,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 3,
+                "states": 6,
+                "terminals": 1,
+                "transitions": 7
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                0,
+                1
+              ],
+              "out": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 3,
+                "states": 6,
+                "terminals": 1,
+                "transitions": 7
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                1,
+                0
+              ],
+              "out": [
+                1,
+                1,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 3,
+                "states": 6,
+                "terminals": 1,
+                "transitions": 7
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "out": [
+                1,
+                1,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 3,
+                "states": 6,
+                "terminals": 1,
+                "transitions": 7
+              }
+            }
+          ],
+          "fingerprint": "f11005302835521329f2cdd6b901991f3c6f76ea825fa93d4226cc079f79edbd",
+          "name": "unary_BB_1",
+          "rank": 2474,
+          "scope": "all-finite-elementary",
+          "width": 4,
+          "word": [
+            [
+              "X",
+              2
+            ],
+            [
+              "X",
+              3
+            ],
+            [
+              "CX",
+              1,
+              3
+            ]
+          ]
+        },
+        "weak": 27904,
+        "width": 4
+      },
+      "unary_BB_2": {
+        "compatible": 1422,
+        "count": 637421,
+        "offset": 1819797,
+        "rejection": {
+          "actual": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "expected": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "input": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "probe": 5,
+          "rank": 3,
+          "word": [
+            [
+              "X",
+              2
+            ]
+          ]
+        },
+        "selected": {
+          "cases": [
+            {
+              "in": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "out": [
+                1,
+                0,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                0,
+                1
+              ],
+              "out": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                1,
+                0
+              ],
+              "out": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "out": [
+                1,
+                0,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                0,
+                0
+              ],
+              "out": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                0,
+                1
+              ],
+              "out": [
+                1,
+                1,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                1,
+                0
+              ],
+              "out": [
+                1,
+                1,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "out": [
+                1,
+                1,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            }
+          ],
+          "fingerprint": "07055ef89fe959b6a6290fa96987283087732729774d7879b74d555cc5550500",
+          "name": "unary_BB_2",
+          "rank": 94,
+          "scope": "all-finite-elementary",
+          "width": 4,
+          "word": [
+            [
+              "X",
+              2
+            ],
+            [
+              "CX",
+              1,
+              3
+            ]
+          ]
+        },
+        "weak": 64516,
+        "width": 4
+      },
+      "unary_BB_3": {
+        "compatible": 1532,
+        "count": 637421,
+        "offset": 2457218,
+        "rejection": {
+          "actual": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "expected": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "input": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "probe": 3,
+          "rank": 97,
+          "word": [
+            [
+              "X",
+              2
+            ],
+            [
+              "CX",
+              2,
+              3
+            ]
+          ]
+        },
+        "selected": {
+          "cases": [
+            {
+              "in": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "out": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                0,
+                1
+              ],
+              "out": [
+                1,
+                0,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                1,
+                0
+              ],
+              "out": [
+                1,
+                0,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "out": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                0,
+                0
+              ],
+              "out": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                0,
+                1
+              ],
+              "out": [
+                1,
+                1,
+                1,
+                0
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                1,
+                0
+              ],
+              "out": [
+                1,
+                1,
+                0,
+                1
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            },
+            {
+              "in": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "out": [
+                1,
+                1,
+                0,
+                0
+              ],
+              "reachability": {
+                "orders": 2,
+                "states": 4,
+                "terminals": 1,
+                "transitions": 4
+              }
+            }
+          ],
+          "fingerprint": "4c96b9bb1f4b34d8799fa87c000d570bb6c58de3435eb212a0e3f288472a1de9",
+          "name": "unary_BB_3",
+          "rank": 88,
+          "scope": "all-finite-elementary",
+          "width": 4,
+          "word": [
+            [
+              "X",
+              2
+            ],
+            [
+              "X",
+              3
+            ]
+          ]
+        },
+        "weak": 27904,
+        "width": 4
+      }
+    },
+    "covered": 34,
+    "inventory": {
+      "1": {
+        "alphabet": [
+          [
+            "X",
+            0
+          ]
+        ],
+        "candidates": 5,
+        "contracts": 1
+      },
+      "2": {
+        "alphabet": [
+          [
+            "X",
+            0
+          ],
+          [
+            "X",
+            1
+          ],
+          [
+            "CX",
+            0,
+            1
+          ],
+          [
+            "CX",
+            1,
+            0
+          ]
+        ],
+        "candidates": 341,
+        "contracts": 6
+      },
+      "3": {
+        "alphabet": [
+          [
+            "X",
+            0
+          ],
+          [
+            "X",
+            1
+          ],
+          [
+            "X",
+            2
+          ],
+          [
+            "CX",
+            0,
+            1
+          ],
+          [
+            "CX",
+            0,
+            2
+          ],
+          [
+            "CX",
+            1,
+            0
+          ],
+          [
+            "CX",
+            1,
+            2
+          ],
+          [
+            "CX",
+            2,
+            0
+          ],
+          [
+            "CX",
+            2,
+            1
+          ],
+          [
+            "CCX",
+            0,
+            1,
+            2
+          ],
+          [
+            "CCX",
+            0,
+            2,
+            1
+          ],
+          [
+            "CCX",
+            1,
+            2,
+            0
+          ]
+        ],
+        "candidates": 22621,
+        "contracts": 24
+      },
+      "4": {
+        "alphabet": [
+          [
+            "X",
+            0
+          ],
+          [
+            "X",
+            1
+          ],
+          [
+            "X",
+            2
+          ],
+          [
+            "X",
+            3
+          ],
+          [
+            "CX",
+            0,
+            1
+          ],
+          [
+            "CX",
+            0,
+            2
+          ],
+          [
+            "CX",
+            0,
+            3
+          ],
+          [
+            "CX",
+            1,
+            0
+          ],
+          [
+            "CX",
+            1,
+            2
+          ],
+          [
+            "CX",
+            1,
+            3
+          ],
+          [
+            "CX",
+            2,
+            0
+          ],
+          [
+            "CX",
+            2,
+            1
+          ],
+          [
+            "CX",
+            2,
+            3
+          ],
+          [
+            "CX",
+            3,
+            0
+          ],
+          [
+            "CX",
+            3,
+            1
+          ],
+          [
+            "CX",
+            3,
+            2
+          ],
+          [
+            "CCX",
+            0,
+            1,
+            2
+          ],
+          [
+            "CCX",
+            0,
+            1,
+            3
+          ],
+          [
+            "CCX",
+            0,
+            2,
+            1
+          ],
+          [
+            "CCX",
+            0,
+            2,
+            3
+          ],
+          [
+            "CCX",
+            0,
+            3,
+            1
+          ],
+          [
+            "CCX",
+            0,
+            3,
+            2
+          ],
+          [
+            "CCX",
+            1,
+            2,
+            0
+          ],
+          [
+            "CCX",
+            1,
+            2,
+            3
+          ],
+          [
+            "CCX",
+            1,
+            3,
+            0
+          ],
+          [
+            "CCX",
+            1,
+            3,
+            2
+          ],
+          [
+            "CCX",
+            2,
+            3,
+            0
+          ],
+          [
+            "CCX",
+            2,
+            3,
+            1
+          ]
+        ],
+        "candidates": 637421,
+        "contracts": 5
+      }
+    },
+    "transfers": {
+      "A": {
+        "cases": [
+          {
+            "after": [
+              0,
+              0
+            ],
+            "before": [
+              0,
+              0
+            ],
+            "clean_environment_in": true,
+            "proof": {
+              "orders": 1,
+              "states": 4,
+              "terminals": 1,
+              "transitions": 3
+            }
+          },
+          {
+            "after": [
+              1,
+              0
+            ],
+            "before": [
+              0,
+              1
+            ],
+            "clean_environment_in": false,
+            "proof": {
+              "orders": 1,
+              "states": 4,
+              "terminals": 1,
+              "transitions": 3
+            }
+          },
+          {
+            "after": [
+              0,
+              1
+            ],
+            "before": [
+              1,
+              0
+            ],
+            "clean_environment_in": true,
+            "proof": {
+              "orders": 1,
+              "states": 4,
+              "terminals": 1,
+              "transitions": 3
+            }
+          },
+          {
+            "after": [
+              1,
+              1
+            ],
+            "before": [
+              1,
+              1
+            ],
+            "clean_environment_in": false,
+            "proof": {
+              "orders": 1,
+              "states": 4,
+              "terminals": 1,
+              "transitions": 3
+            }
+          }
+        ],
+        "environment_bits": 1,
+        "events": 3
+      },
+      "B": {
+        "cases": [
+          {
+            "after": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "before": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "clean_environment_in": true,
+            "proof": {
+              "orders": 20,
+              "states": 16,
+              "terminals": 1,
+              "transitions": 24
+            }
+          },
+          {
+            "after": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "before": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "clean_environment_in": false,
+            "proof": {
+              "orders": 20,
+              "states": 16,
+              "terminals": 1,
+              "transitions": 24
+            }
+          },
+          {
+            "after": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "before": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "clean_environment_in": false,
+            "proof": {
+              "orders": 20,
+              "states": 16,
+              "terminals": 1,
+              "transitions": 24
+            }
+          },
+          {
+            "after": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "before": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "clean_environment_in": false,
+            "proof": {
+              "orders": 20,
+              "states": 16,
+              "terminals": 1,
+              "transitions": 24
+            }
+          },
+          {
+            "after": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "before": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "clean_environment_in": true,
+            "proof": {
+              "orders": 20,
+              "states": 16,
+              "terminals": 1,
+              "transitions": 24
+            }
+          },
+          {
+            "after": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "before": [
+              1,
+              1,
+              0,
+              1
+            ],
+            "clean_environment_in": false,
+            "proof": {
+              "orders": 20,
+              "states": 16,
+              "terminals": 1,
+              "transitions": 24
+            }
+          },
+          {
+            "after": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "before": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "clean_environment_in": false,
+            "proof": {
+              "orders": 20,
+              "states": 16,
+              "terminals": 1,
+              "transitions": 24
+            }
+          },
+          {
+            "after": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "before": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "clean_environment_in": false,
+            "proof": {
+              "orders": 20,
+              "states": 16,
+              "terminals": 1,
+              "transitions": 24
+            }
+          }
+        ],
+        "environment_bits": 2,
+        "events": 6
+      }
+    }
+  },
+  "stage": "M2"
+}

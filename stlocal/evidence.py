@@ -1,4 +1,6 @@
 """Deterministic report building and strict full reconstruction."""
+import gzip
+from hashlib import sha256
 import json
 from importlib import import_module
 from pathlib import Path
@@ -6,7 +8,7 @@ from tempfile import NamedTemporaryFile
 
 from .protocol import PROTOCOL_ID, ROOT, protocol
 
-STAGES = ("M1",)
+STAGES = ("M1", "M2")
 
 
 def canonical(obj):
@@ -39,29 +41,51 @@ def build(stage):
         raise ValueError("unknown stage")
     protocol()
     module = import_module(f"stlocal.{stage.lower()}")
-    return {"stage": stage, "protocol": PROTOCOL_ID, "format": 1, "result": module.report()}
+    if hasattr(module, "artifacts"):
+        result, files = module.artifacts()
+    else:
+        result, files = module.report(), {}
+    doc = {"stage": stage, "protocol": PROTOCOL_ID, "format": 1, "result": result}
+    if files:
+        doc["raw_sha256"] = {name: sha256(content).hexdigest() for name, content in files.items()}
+    return doc, files
 
 
 def path_for(stage):
     return ROOT / "results" / f"{stage}.json"
 
 
-def write(stage):
-    document = build(stage)
-    path = path_for(stage)
-    path.parent.mkdir(exist_ok=True)
+def _replace(path, data):
     with NamedTemporaryFile(dir=path.parent, suffix=".tmp", delete=False) as out:
         tmp = Path(out.name)
-        out.write((json.dumps(document, allow_nan=False, ensure_ascii=False,
-                              sort_keys=True, indent=2) + "\n").encode())
+        out.write(data)
     try:
-        check(parse(tmp.read_bytes()), document)
+        if tmp.read_bytes() != data:
+            raise OSError("write did not round-trip")
         tmp.replace(path)
     finally:
         tmp.unlink(missing_ok=True)
+
+
+def write(stage):
+    document, files = build(stage)
+    path = path_for(stage)
+    path.parent.mkdir(exist_ok=True)
+    data = (json.dumps(document, allow_nan=False, ensure_ascii=False,
+                       sort_keys=True, indent=2) + "\n").encode()
+    check(parse(data), document)
+    for name, raw in files.items():
+        _replace(path.parent / name, gzip.compress(raw, mtime=0))
+    _replace(path, data)
     return path
 
 
 def verify(stage, path=None):
-    actual = parse((path or path_for(stage)).read_bytes())
-    check(actual, build(stage))
+    path = path or path_for(stage)
+    actual = parse(path.read_bytes())
+    expected, files = build(stage)
+    check(actual, expected)
+    for name, raw in files.items():
+        with gzip.open(path.parent / name) as stream:
+            if stream.read(len(raw) + 1) != raw:
+                raise ValueError(f"incorrect evidence bytes: {name}")
