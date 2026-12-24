@@ -1,0 +1,7677 @@
+{
+  "format": 1,
+  "protocol": "97d4c7c1652592539dab3565909c3a3be988e36770fb2c703b05801bf86b8b31",
+  "raw_sha256": {
+    "M5-probes.bin.gz": "000024f1b8372c942ecd3d54c6db331530c138443e0007da2cbba16d6535b428"
+  },
+  "result": {
+    "assignments": 24299968,
+    "best_length_sum": 28,
+    "decision": {
+      "library": {
+        "binary_00": "9b2a29020d55f52f7d1a15cd4cde3c928bf5bc040dc655eb4f46e4aebf7c217b",
+        "binary_01": "f61d4f7c45b7c63672a3022f7711837c855a3172a091fc578d6a5e128949ab92",
+        "binary_02": "9e23889c4bc3dbb25022669e3c9698f1fc1bd52d417eedd0c41cf5fbbcdd060b",
+        "binary_03": "c5db675e82a8f955a899fdd58caf661e32e116fef8a873e300cca2f5724fbf92",
+        "binary_04": "a9d84905bcb37f609fef3a9b8ac982f5ec452421beaf670e8896c1637a595f3d",
+        "binary_05": "884a284529e24ca2652b259278b30fa4000b6b35ba41524f0668882e81935a51",
+        "binary_06": "ef66c84bcb5548072f09c132e64c09c09fa587fb27a48866cbbdf65afb4b8a43",
+        "binary_07": "9df601503bdc3f6cd60310896577683dc574d6d893657c53c97545802e08028d",
+        "binary_08": "c20dcf00270110d73a78a03c60c9cf5c9a34e36551c01e3b55d6b9fc6f82ce92",
+        "binary_09": "0de0eb3dcd2b9764da4aa1efe19987d170f7ad47d79730fba7e764d262bdaa33",
+        "binary_10": "c2ac7ee600b343c963835c5b7801747ff04657b293b8a9c43182d9ad13020648",
+        "binary_11": "72ee40f9a7e81f38e9fac7f06d4892c5b89eacd6ac365e1ef8007f729678a3a1",
+        "binary_12": "8013009bb7cf52d0e3ebb8eb5d5515c542a7646d8a92f95d21d5f9b3e4e3e48e",
+        "binary_13": "0a80b462f4378fbfb14152022d22dd883de578caa4ac5bfeb43e43a602587158",
+        "binary_14": "80cf8ea7b016174f0e7907abc8257b524e3ac1b6fec12f29126e5ce5ef0f4b21",
+        "binary_15": "25f79465b5584c5e37eadbc599c654c92f14a224d225de758267e9941acd69fd",
+        "copy_A": "3e9c410681d07f21eb0ebc6504f3d6bd7b6fc2c346426c64346ec2ae7f21aafd",
+        "copy_B": "36d59db2c4d564faae98e9ad72215fa47bf4da3b096a71f9d7501416b87c04d6",
+        "unary_AB_2": "c339b40bca967898d82495625d7370bcc262408d6501dc047eb2fc31dc597fc2",
+        "unary_BA_2": "b2358adc0400989674d373da722c4b71620a1f100304b42a88036fe6e39b6343"
+      },
+      "pair": [
+        1,
+        3
+      ]
+    },
+    "decision_sha256": "8e1dfa1ba891029409d142b31ac2ffe2f80b71f9e368e13342e267d6a2fcdb96",
+    "expanded_no_fusion": 44,
+    "fixed_length_sum": 32,
+    "holdout": {
+      "full_adder": {
+        "cases": 32,
+        "certificate": "2d2186e2418dadb6450c3042ec367c793ff9bca0d25f34d6ed5bf79743ec7637",
+        "depth": 13,
+        "expanded_no_fusion": 34,
+        "fixed_gates": 20,
+        "gates": 22,
+        "status": "passed",
+        "streams": [
+          {
+            "count": 16,
+            "outputs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "policy": "fifo",
+            "resources": {
+              "assemblies": 1,
+              "boundary_moves": 160,
+              "clean_returns": 80,
+              "cursor_bits": 70,
+              "data_bits": 85,
+              "depth": 224,
+              "gate_events": 352,
+              "gate_sites": 22,
+              "graph_instances": 1,
+              "lane_count": 10,
+              "scratch_bits": 5
+            },
+            "strategy": "resident",
+            "task": "full_adder"
+          },
+          {
+            "count": 16,
+            "outputs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "policy": "lifo",
+            "resources": {
+              "assemblies": 1,
+              "boundary_moves": 160,
+              "clean_returns": 80,
+              "cursor_bits": 70,
+              "data_bits": 85,
+              "depth": 224,
+              "gate_events": 352,
+              "gate_sites": 22,
+              "graph_instances": 1,
+              "lane_count": 10,
+              "scratch_bits": 5
+            },
+            "strategy": "resident",
+            "task": "full_adder"
+          },
+          {
+            "count": 16,
+            "outputs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "policy": "seed17",
+            "resources": {
+              "assemblies": 1,
+              "boundary_moves": 160,
+              "clean_returns": 80,
+              "cursor_bits": 70,
+              "data_bits": 85,
+              "depth": 224,
+              "gate_events": 352,
+              "gate_sites": 22,
+              "graph_instances": 1,
+              "lane_count": 10,
+              "scratch_bits": 5
+            },
+            "strategy": "resident",
+            "task": "full_adder"
+          }
+        ]
+      },
+      "pair_and": {
+        "cases": 32,
+        "certificate": "a789e7de778ef9751121f1da0284bb8253e1c7e9327681ca0baa4f8962d7a38f",
+        "depth": 7,
+        "expanded_no_fusion": 20,
+        "fixed_gates": 8,
+        "gates": 12,
+        "status": "passed",
+        "streams": [
+          {
+            "count": 16,
+            "outputs": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "policy": "fifo",
+            "resources": {
+              "assemblies": 1,
+              "boundary_moves": 128,
+              "clean_returns": 48,
+              "cursor_bits": 52,
+              "data_bits": 83,
+              "depth": 128,
+              "gate_events": 192,
+              "gate_sites": 12,
+              "graph_instances": 1,
+              "lane_count": 8,
+              "scratch_bits": 3
+            },
+            "strategy": "resident",
+            "task": "pair_and"
+          },
+          {
+            "count": 16,
+            "outputs": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "policy": "lifo",
+            "resources": {
+              "assemblies": 1,
+              "boundary_moves": 128,
+              "clean_returns": 48,
+              "cursor_bits": 52,
+              "data_bits": 83,
+              "depth": 128,
+              "gate_events": 192,
+              "gate_sites": 12,
+              "graph_instances": 1,
+              "lane_count": 8,
+              "scratch_bits": 3
+            },
+            "strategy": "resident",
+            "task": "pair_and"
+          },
+          {
+            "count": 16,
+            "outputs": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "policy": "seed17",
+            "resources": {
+              "assemblies": 1,
+              "boundary_moves": 128,
+              "clean_returns": 48,
+              "cursor_bits": 52,
+              "data_bits": 83,
+              "depth": 128,
+              "gate_events": 192,
+              "gate_sites": 12,
+              "graph_instances": 1,
+              "lane_count": 8,
+              "scratch_bits": 3
+            },
+            "strategy": "resident",
+            "task": "pair_and"
+          }
+        ]
+      },
+      "shared_and": {
+        "cases": 16,
+        "certificate": "ace7d216e3f63dde602dfd1dc5d2f3d7ca60823416290b8f3ea8d2b737574219",
+        "depth": 17,
+        "expanded_no_fusion": 37,
+        "fixed_gates": 19,
+        "gates": 25,
+        "status": "passed",
+        "streams": [
+          {
+            "count": 16,
+            "outputs": [
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                1
+              ]
+            ],
+            "policy": "fifo",
+            "resources": {
+              "assemblies": 1,
+              "boundary_moves": 208,
+              "clean_returns": 144,
+              "cursor_bits": 87,
+              "data_bits": 73,
+              "depth": 288,
+              "gate_events": 400,
+              "gate_sites": 25,
+              "graph_instances": 1,
+              "lane_count": 13,
+              "scratch_bits": 9
+            },
+            "strategy": "resident",
+            "task": "shared_and"
+          },
+          {
+            "count": 16,
+            "outputs": [
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                1
+              ]
+            ],
+            "policy": "lifo",
+            "resources": {
+              "assemblies": 1,
+              "boundary_moves": 208,
+              "clean_returns": 144,
+              "cursor_bits": 87,
+              "data_bits": 73,
+              "depth": 288,
+              "gate_events": 400,
+              "gate_sites": 25,
+              "graph_instances": 1,
+              "lane_count": 13,
+              "scratch_bits": 9
+            },
+            "strategy": "resident",
+            "task": "shared_and"
+          },
+          {
+            "count": 16,
+            "outputs": [
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                1
+              ]
+            ],
+            "policy": "seed17",
+            "resources": {
+              "assemblies": 1,
+              "boundary_moves": 208,
+              "clean_returns": 144,
+              "cursor_bits": 87,
+              "data_bits": 73,
+              "depth": 288,
+              "gate_events": 400,
+              "gate_sites": 25,
+              "graph_instances": 1,
+              "lane_count": 13,
+              "scratch_bits": 9
+            },
+            "strategy": "resident",
+            "task": "shared_and"
+          }
+        ]
+      }
+    },
+    "ties": [
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ]
+    ],
+    "training": [
+      {
+        "candidates": 54241,
+        "compatible": {
+          "binary_00": 1009,
+          "binary_01": 88,
+          "binary_02": 18,
+          "binary_03": 187,
+          "binary_04": 18,
+          "binary_05": 187,
+          "binary_06": 180,
+          "binary_07": 36,
+          "binary_08": 56,
+          "binary_09": 22,
+          "binary_10": 68,
+          "binary_11": 304,
+          "binary_12": 68,
+          "binary_13": 304,
+          "binary_14": 308,
+          "binary_15": 64
+        },
+        "coverage": 16,
+        "length_sum": 32,
+        "offset": 0,
+        "pair": [
+          0,
+          1
+        ],
+        "selected": {
+          "binary_00": {
+            "rank": 0,
+            "word": []
+          },
+          "binary_01": {
+            "rank": 10,
+            "word": [
+              [
+                "T",
+                0,
+                1,
+                2,
+                0,
+                1
+              ]
+            ]
+          },
+          "binary_02": {
+            "rank": 602,
+            "word": [
+              [
+                "X",
+                1
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                0,
+                1
+              ],
+              [
+                "X",
+                1
+              ]
+            ]
+          },
+          "binary_03": {
+            "rank": 50,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_04": {
+            "rank": 376,
+            "word": [
+              [
+                "X",
+                0
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                0,
+                1
+              ],
+              [
+                "X",
+                0
+              ]
+            ]
+          },
+          "binary_05": {
+            "rank": 52,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_06": {
+            "rank": 82,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_07": {
+            "rank": 1240,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                0,
+                1
+              ]
+            ]
+          },
+          "binary_08": {
+            "rank": 5645,
+            "word": [
+              [
+                "X",
+                0
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                0,
+                1
+              ],
+              [
+                "X",
+                0
+              ],
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_09": {
+            "rank": 757,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_10": {
+            "rank": 7,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_11": {
+            "rank": 115,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                0,
+                1
+              ]
+            ]
+          },
+          "binary_12": {
+            "rank": 5,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_13": {
+            "rank": 85,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                0,
+                1
+              ]
+            ]
+          },
+          "binary_14": {
+            "rank": 55,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                0,
+                1
+              ]
+            ]
+          },
+          "binary_15": {
+            "rank": 3,
+            "word": [
+              [
+                "X",
+                2
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "candidates": 54241,
+        "compatible": {
+          "binary_00": 1009,
+          "binary_01": 88,
+          "binary_02": 18,
+          "binary_03": 187,
+          "binary_04": 18,
+          "binary_05": 187,
+          "binary_06": 180,
+          "binary_07": 36,
+          "binary_08": 56,
+          "binary_09": 22,
+          "binary_10": 68,
+          "binary_11": 304,
+          "binary_12": 68,
+          "binary_13": 304,
+          "binary_14": 308,
+          "binary_15": 64
+        },
+        "coverage": 16,
+        "length_sum": 32,
+        "offset": 867856,
+        "pair": [
+          0,
+          2
+        ],
+        "selected": {
+          "binary_00": {
+            "rank": 0,
+            "word": []
+          },
+          "binary_01": {
+            "rank": 11,
+            "word": [
+              [
+                "T",
+                0,
+                2,
+                1,
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_02": {
+            "rank": 617,
+            "word": [
+              [
+                "X",
+                1
+              ],
+              [
+                "T",
+                0,
+                2,
+                1,
+                0,
+                2
+              ],
+              [
+                "X",
+                1
+              ]
+            ]
+          },
+          "binary_03": {
+            "rank": 50,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_04": {
+            "rank": 391,
+            "word": [
+              [
+                "X",
+                0
+              ],
+              [
+                "T",
+                0,
+                2,
+                1,
+                0,
+                2
+              ],
+              [
+                "X",
+                0
+              ]
+            ]
+          },
+          "binary_05": {
+            "rank": 52,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_06": {
+            "rank": 82,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_07": {
+            "rank": 1241,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ],
+              [
+                "T",
+                0,
+                2,
+                1,
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_08": {
+            "rank": 5870,
+            "word": [
+              [
+                "X",
+                0
+              ],
+              [
+                "T",
+                0,
+                2,
+                1,
+                0,
+                2
+              ],
+              [
+                "X",
+                0
+              ],
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_09": {
+            "rank": 757,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_10": {
+            "rank": 7,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_11": {
+            "rank": 116,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ],
+              [
+                "T",
+                0,
+                2,
+                1,
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_12": {
+            "rank": 5,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_13": {
+            "rank": 86,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "T",
+                0,
+                2,
+                1,
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_14": {
+            "rank": 56,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "T",
+                0,
+                2,
+                1,
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_15": {
+            "rank": 3,
+            "word": [
+              [
+                "X",
+                2
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "candidates": 54241,
+        "compatible": {
+          "binary_00": 937,
+          "binary_01": 4,
+          "binary_02": 0,
+          "binary_03": 171,
+          "binary_04": 0,
+          "binary_05": 171,
+          "binary_06": 164,
+          "binary_07": 0,
+          "binary_08": 0,
+          "binary_09": 22,
+          "binary_10": 64,
+          "binary_11": 8,
+          "binary_12": 64,
+          "binary_13": 8,
+          "binary_14": 8,
+          "binary_15": 60
+        },
+        "coverage": 12,
+        "length_sum": 27,
+        "offset": 1735712,
+        "pair": [
+          0,
+          3
+        ],
+        "selected": {
+          "binary_00": {
+            "rank": 0,
+            "word": []
+          },
+          "binary_01": {
+            "rank": 1988,
+            "word": [
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                1,
+                0,
+                2,
+                0,
+                3
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_03": {
+            "rank": 50,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_05": {
+            "rank": 52,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_06": {
+            "rank": 82,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_09": {
+            "rank": 757,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_10": {
+            "rank": 7,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_11": {
+            "rank": 25613,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ],
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                1,
+                0,
+                2,
+                0,
+                3
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_12": {
+            "rank": 5,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_13": {
+            "rank": 18863,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                1,
+                0,
+                2,
+                0,
+                3
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_14": {
+            "rank": 12113,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                1,
+                0,
+                2,
+                0,
+                3
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_15": {
+            "rank": 3,
+            "word": [
+              [
+                "X",
+                2
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "candidates": 54241,
+        "compatible": {
+          "binary_00": 1009,
+          "binary_01": 88,
+          "binary_02": 18,
+          "binary_03": 187,
+          "binary_04": 18,
+          "binary_05": 187,
+          "binary_06": 180,
+          "binary_07": 36,
+          "binary_08": 56,
+          "binary_09": 22,
+          "binary_10": 68,
+          "binary_11": 304,
+          "binary_12": 68,
+          "binary_13": 304,
+          "binary_14": 308,
+          "binary_15": 64
+        },
+        "coverage": 16,
+        "length_sum": 32,
+        "offset": 2603568,
+        "pair": [
+          0,
+          4
+        ],
+        "selected": {
+          "binary_00": {
+            "rank": 0,
+            "word": []
+          },
+          "binary_01": {
+            "rank": 14,
+            "word": [
+              [
+                "T",
+                2,
+                0,
+                1,
+                0,
+                4
+              ]
+            ]
+          },
+          "binary_02": {
+            "rank": 662,
+            "word": [
+              [
+                "X",
+                1
+              ],
+              [
+                "T",
+                2,
+                0,
+                1,
+                0,
+                4
+              ],
+              [
+                "X",
+                1
+              ]
+            ]
+          },
+          "binary_03": {
+            "rank": 50,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_04": {
+            "rank": 436,
+            "word": [
+              [
+                "X",
+                0
+              ],
+              [
+                "T",
+                2,
+                0,
+                1,
+                0,
+                4
+              ],
+              [
+                "X",
+                0
+              ]
+            ]
+          },
+          "binary_05": {
+            "rank": 52,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_06": {
+            "rank": 82,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_07": {
+            "rank": 1244,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ],
+              [
+                "T",
+                2,
+                0,
+                1,
+                0,
+                4
+              ]
+            ]
+          },
+          "binary_08": {
+            "rank": 6545,
+            "word": [
+              [
+                "X",
+                0
+              ],
+              [
+                "T",
+                2,
+                0,
+                1,
+                0,
+                4
+              ],
+              [
+                "X",
+                0
+              ],
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_09": {
+            "rank": 757,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_10": {
+            "rank": 7,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_11": {
+            "rank": 119,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ],
+              [
+                "T",
+                2,
+                0,
+                1,
+                0,
+                4
+              ]
+            ]
+          },
+          "binary_12": {
+            "rank": 5,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_13": {
+            "rank": 89,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "T",
+                2,
+                0,
+                1,
+                0,
+                4
+              ]
+            ]
+          },
+          "binary_14": {
+            "rank": 59,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "T",
+                2,
+                0,
+                1,
+                0,
+                4
+              ]
+            ]
+          },
+          "binary_15": {
+            "rank": 3,
+            "word": [
+              [
+                "X",
+                2
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "candidates": 54241,
+        "compatible": {
+          "binary_00": 937,
+          "binary_01": 4,
+          "binary_02": 0,
+          "binary_03": 171,
+          "binary_04": 0,
+          "binary_05": 171,
+          "binary_06": 164,
+          "binary_07": 0,
+          "binary_08": 0,
+          "binary_09": 22,
+          "binary_10": 64,
+          "binary_11": 8,
+          "binary_12": 64,
+          "binary_13": 8,
+          "binary_14": 8,
+          "binary_15": 60
+        },
+        "coverage": 12,
+        "length_sum": 27,
+        "offset": 3471424,
+        "pair": [
+          0,
+          5
+        ],
+        "selected": {
+          "binary_00": {
+            "rank": 0,
+            "word": []
+          },
+          "binary_01": {
+            "rank": 1958,
+            "word": [
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                0,
+                5
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_03": {
+            "rank": 50,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_05": {
+            "rank": 52,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_06": {
+            "rank": 82,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_09": {
+            "rank": 757,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_10": {
+            "rank": 7,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_11": {
+            "rank": 25583,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ],
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                0,
+                5
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_12": {
+            "rank": 5,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_13": {
+            "rank": 18833,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                0,
+                5
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_14": {
+            "rank": 12083,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                0,
+                5
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_15": {
+            "rank": 3,
+            "word": [
+              [
+                "X",
+                2
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "candidates": 54241,
+        "compatible": {
+          "binary_00": 937,
+          "binary_01": 4,
+          "binary_02": 0,
+          "binary_03": 171,
+          "binary_04": 0,
+          "binary_05": 171,
+          "binary_06": 164,
+          "binary_07": 0,
+          "binary_08": 0,
+          "binary_09": 22,
+          "binary_10": 64,
+          "binary_11": 8,
+          "binary_12": 64,
+          "binary_13": 8,
+          "binary_14": 8,
+          "binary_15": 60
+        },
+        "coverage": 12,
+        "length_sum": 27,
+        "offset": 4339280,
+        "pair": [
+          0,
+          6
+        ],
+        "selected": {
+          "binary_00": {
+            "rank": 0,
+            "word": []
+          },
+          "binary_01": {
+            "rank": 1973,
+            "word": [
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                0,
+                2,
+                1,
+                0,
+                6
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_03": {
+            "rank": 50,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_05": {
+            "rank": 52,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_06": {
+            "rank": 82,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_09": {
+            "rank": 757,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_10": {
+            "rank": 7,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_11": {
+            "rank": 25598,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ],
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                0,
+                2,
+                1,
+                0,
+                6
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_12": {
+            "rank": 5,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_13": {
+            "rank": 18848,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                0,
+                2,
+                1,
+                0,
+                6
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_14": {
+            "rank": 12098,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                0,
+                2,
+                1,
+                0,
+                6
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_15": {
+            "rank": 3,
+            "word": [
+              [
+                "X",
+                2
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "candidates": 54241,
+        "compatible": {
+          "binary_00": 2833,
+          "binary_01": 0,
+          "binary_02": 0,
+          "binary_03": 291,
+          "binary_04": 0,
+          "binary_05": 291,
+          "binary_06": 356,
+          "binary_07": 0,
+          "binary_08": 0,
+          "binary_09": 22,
+          "binary_10": 108,
+          "binary_11": 0,
+          "binary_12": 108,
+          "binary_13": 0,
+          "binary_14": 0,
+          "binary_15": 108
+        },
+        "coverage": 8,
+        "length_sum": 12,
+        "offset": 5207136,
+        "pair": [
+          0,
+          7
+        ],
+        "selected": {
+          "binary_00": {
+            "rank": 0,
+            "word": []
+          },
+          "binary_03": {
+            "rank": 50,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_05": {
+            "rank": 52,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_06": {
+            "rank": 82,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_09": {
+            "rank": 757,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_10": {
+            "rank": 7,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_12": {
+            "rank": 5,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_15": {
+            "rank": 3,
+            "word": [
+              [
+                "X",
+                2
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "candidates": 54241,
+        "compatible": {
+          "binary_00": 1129,
+          "binary_01": 0,
+          "binary_02": 2,
+          "binary_03": 171,
+          "binary_04": 2,
+          "binary_05": 171,
+          "binary_06": 156,
+          "binary_07": 0,
+          "binary_08": 8,
+          "binary_09": 22,
+          "binary_10": 64,
+          "binary_11": 4,
+          "binary_12": 64,
+          "binary_13": 4,
+          "binary_14": 8,
+          "binary_15": 60
+        },
+        "coverage": 14,
+        "length_sum": 34,
+        "offset": 6074992,
+        "pair": [
+          1,
+          2
+        ],
+        "selected": {
+          "binary_00": {
+            "rank": 0,
+            "word": []
+          },
+          "binary_02": {
+            "rank": 2184,
+            "word": [
+              [
+                "CX",
+                2,
+                1
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                1,
+                2
+              ],
+              [
+                "CX",
+                2,
+                1
+              ]
+            ]
+          },
+          "binary_03": {
+            "rank": 50,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_04": {
+            "rank": 1988,
+            "word": [
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                1,
+                0,
+                2,
+                1,
+                2
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_05": {
+            "rank": 52,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_06": {
+            "rank": 82,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_08": {
+            "rank": 18863,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                1,
+                0,
+                2,
+                1,
+                2
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_09": {
+            "rank": 757,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_10": {
+            "rank": 7,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_11": {
+            "rank": 12113,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                1,
+                0,
+                2,
+                1,
+                2
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_12": {
+            "rank": 5,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_13": {
+            "rank": 12309,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                2,
+                1
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                1,
+                2
+              ],
+              [
+                "CX",
+                2,
+                1
+              ]
+            ]
+          },
+          "binary_14": {
+            "rank": 19059,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                2,
+                1
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                1,
+                2
+              ],
+              [
+                "CX",
+                2,
+                1
+              ]
+            ]
+          },
+          "binary_15": {
+            "rank": 3,
+            "word": [
+              [
+                "X",
+                2
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "candidates": 54241,
+        "compatible": {
+          "binary_00": 631,
+          "binary_01": 18,
+          "binary_02": 63,
+          "binary_03": 155,
+          "binary_04": 63,
+          "binary_05": 155,
+          "binary_06": 238,
+          "binary_07": 32,
+          "binary_08": 248,
+          "binary_09": 32,
+          "binary_10": 79,
+          "binary_11": 154,
+          "binary_12": 79,
+          "binary_13": 154,
+          "binary_14": 252,
+          "binary_15": 66
+        },
+        "coverage": 16,
+        "length_sum": 28,
+        "offset": 6942848,
+        "pair": [
+          1,
+          3
+        ],
+        "selected": {
+          "binary_00": {
+            "rank": 0,
+            "word": []
+          },
+          "binary_01": {
+            "rank": 421,
+            "word": [
+              [
+                "X",
+                0
+              ],
+              [
+                "T",
+                1,
+                2,
+                0,
+                1,
+                3
+              ],
+              [
+                "X",
+                0
+              ]
+            ]
+          },
+          "binary_02": {
+            "rank": 11,
+            "word": [
+              [
+                "T",
+                0,
+                2,
+                1,
+                1,
+                3
+              ]
+            ]
+          },
+          "binary_03": {
+            "rank": 50,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_04": {
+            "rank": 13,
+            "word": [
+              [
+                "T",
+                1,
+                2,
+                0,
+                1,
+                3
+              ]
+            ]
+          },
+          "binary_05": {
+            "rank": 52,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_06": {
+            "rank": 82,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_07": {
+            "rank": 763,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "T",
+                1,
+                2,
+                0,
+                1,
+                3
+              ]
+            ]
+          },
+          "binary_08": {
+            "rank": 88,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "T",
+                1,
+                2,
+                0,
+                1,
+                3
+              ]
+            ]
+          },
+          "binary_09": {
+            "rank": 757,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_10": {
+            "rank": 7,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_11": {
+            "rank": 58,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "T",
+                1,
+                2,
+                0,
+                1,
+                3
+              ]
+            ]
+          },
+          "binary_12": {
+            "rank": 5,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_13": {
+            "rank": 56,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "T",
+                0,
+                2,
+                1,
+                1,
+                3
+              ]
+            ]
+          },
+          "binary_14": {
+            "rank": 86,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "T",
+                0,
+                2,
+                1,
+                1,
+                3
+              ]
+            ]
+          },
+          "binary_15": {
+            "rank": 3,
+            "word": [
+              [
+                "X",
+                2
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "candidates": 54241,
+        "compatible": {
+          "binary_00": 1129,
+          "binary_01": 0,
+          "binary_02": 2,
+          "binary_03": 171,
+          "binary_04": 2,
+          "binary_05": 171,
+          "binary_06": 156,
+          "binary_07": 0,
+          "binary_08": 8,
+          "binary_09": 22,
+          "binary_10": 64,
+          "binary_11": 4,
+          "binary_12": 64,
+          "binary_13": 4,
+          "binary_14": 8,
+          "binary_15": 60
+        },
+        "coverage": 14,
+        "length_sum": 34,
+        "offset": 7810704,
+        "pair": [
+          1,
+          4
+        ],
+        "selected": {
+          "binary_00": {
+            "rank": 0,
+            "word": []
+          },
+          "binary_02": {
+            "rank": 2214,
+            "word": [
+              [
+                "CX",
+                2,
+                1
+              ],
+              [
+                "T",
+                1,
+                0,
+                2,
+                1,
+                4
+              ],
+              [
+                "CX",
+                2,
+                1
+              ]
+            ]
+          },
+          "binary_03": {
+            "rank": 50,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_04": {
+            "rank": 1958,
+            "word": [
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                1,
+                4
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_05": {
+            "rank": 52,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_06": {
+            "rank": 82,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_08": {
+            "rank": 18833,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                1,
+                4
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_09": {
+            "rank": 757,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_10": {
+            "rank": 7,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_11": {
+            "rank": 12083,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                1,
+                4
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_12": {
+            "rank": 5,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_13": {
+            "rank": 12339,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                2,
+                1
+              ],
+              [
+                "T",
+                1,
+                0,
+                2,
+                1,
+                4
+              ],
+              [
+                "CX",
+                2,
+                1
+              ]
+            ]
+          },
+          "binary_14": {
+            "rank": 19089,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                2,
+                1
+              ],
+              [
+                "T",
+                1,
+                0,
+                2,
+                1,
+                4
+              ],
+              [
+                "CX",
+                2,
+                1
+              ]
+            ]
+          },
+          "binary_15": {
+            "rank": 3,
+            "word": [
+              [
+                "X",
+                2
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "candidates": 54241,
+        "compatible": {
+          "binary_00": 631,
+          "binary_01": 18,
+          "binary_02": 63,
+          "binary_03": 155,
+          "binary_04": 63,
+          "binary_05": 155,
+          "binary_06": 238,
+          "binary_07": 32,
+          "binary_08": 248,
+          "binary_09": 32,
+          "binary_10": 79,
+          "binary_11": 154,
+          "binary_12": 79,
+          "binary_13": 154,
+          "binary_14": 252,
+          "binary_15": 66
+        },
+        "coverage": 16,
+        "length_sum": 28,
+        "offset": 8678560,
+        "pair": [
+          1,
+          5
+        ],
+        "selected": {
+          "binary_00": {
+            "rank": 0,
+            "word": []
+          },
+          "binary_01": {
+            "rank": 451,
+            "word": [
+              [
+                "X",
+                0
+              ],
+              [
+                "T",
+                2,
+                1,
+                0,
+                1,
+                5
+              ],
+              [
+                "X",
+                0
+              ]
+            ]
+          },
+          "binary_02": {
+            "rank": 14,
+            "word": [
+              [
+                "T",
+                2,
+                0,
+                1,
+                1,
+                5
+              ]
+            ]
+          },
+          "binary_03": {
+            "rank": 50,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_04": {
+            "rank": 15,
+            "word": [
+              [
+                "T",
+                2,
+                1,
+                0,
+                1,
+                5
+              ]
+            ]
+          },
+          "binary_05": {
+            "rank": 52,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_06": {
+            "rank": 82,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_07": {
+            "rank": 765,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "T",
+                2,
+                1,
+                0,
+                1,
+                5
+              ]
+            ]
+          },
+          "binary_08": {
+            "rank": 90,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "T",
+                2,
+                1,
+                0,
+                1,
+                5
+              ]
+            ]
+          },
+          "binary_09": {
+            "rank": 757,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_10": {
+            "rank": 7,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_11": {
+            "rank": 60,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "T",
+                2,
+                1,
+                0,
+                1,
+                5
+              ]
+            ]
+          },
+          "binary_12": {
+            "rank": 5,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_13": {
+            "rank": 59,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "T",
+                2,
+                0,
+                1,
+                1,
+                5
+              ]
+            ]
+          },
+          "binary_14": {
+            "rank": 89,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "T",
+                2,
+                0,
+                1,
+                1,
+                5
+              ]
+            ]
+          },
+          "binary_15": {
+            "rank": 3,
+            "word": [
+              [
+                "X",
+                2
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "candidates": 54241,
+        "compatible": {
+          "binary_00": 1033,
+          "binary_01": 0,
+          "binary_02": 0,
+          "binary_03": 163,
+          "binary_04": 0,
+          "binary_05": 163,
+          "binary_06": 164,
+          "binary_07": 0,
+          "binary_08": 0,
+          "binary_09": 22,
+          "binary_10": 60,
+          "binary_11": 0,
+          "binary_12": 60,
+          "binary_13": 0,
+          "binary_14": 0,
+          "binary_15": 68
+        },
+        "coverage": 8,
+        "length_sum": 12,
+        "offset": 9546416,
+        "pair": [
+          1,
+          6
+        ],
+        "selected": {
+          "binary_00": {
+            "rank": 0,
+            "word": []
+          },
+          "binary_03": {
+            "rank": 50,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_05": {
+            "rank": 52,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_06": {
+            "rank": 82,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_09": {
+            "rank": 757,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_10": {
+            "rank": 7,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_12": {
+            "rank": 5,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_15": {
+            "rank": 3,
+            "word": [
+              [
+                "X",
+                2
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "candidates": 54241,
+        "compatible": {
+          "binary_00": 937,
+          "binary_01": 0,
+          "binary_02": 2,
+          "binary_03": 171,
+          "binary_04": 2,
+          "binary_05": 171,
+          "binary_06": 164,
+          "binary_07": 0,
+          "binary_08": 8,
+          "binary_09": 22,
+          "binary_10": 64,
+          "binary_11": 4,
+          "binary_12": 64,
+          "binary_13": 4,
+          "binary_14": 8,
+          "binary_15": 60
+        },
+        "coverage": 14,
+        "length_sum": 34,
+        "offset": 10414272,
+        "pair": [
+          1,
+          7
+        ],
+        "selected": {
+          "binary_00": {
+            "rank": 0,
+            "word": []
+          },
+          "binary_02": {
+            "rank": 1973,
+            "word": [
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                0,
+                2,
+                1,
+                1,
+                7
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_03": {
+            "rank": 50,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_04": {
+            "rank": 2229,
+            "word": [
+              [
+                "CX",
+                2,
+                1
+              ],
+              [
+                "T",
+                1,
+                2,
+                0,
+                1,
+                7
+              ],
+              [
+                "CX",
+                2,
+                1
+              ]
+            ]
+          },
+          "binary_05": {
+            "rank": 52,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_06": {
+            "rank": 82,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_08": {
+            "rank": 19104,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                2,
+                1
+              ],
+              [
+                "T",
+                1,
+                2,
+                0,
+                1,
+                7
+              ],
+              [
+                "CX",
+                2,
+                1
+              ]
+            ]
+          },
+          "binary_09": {
+            "rank": 757,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_10": {
+            "rank": 7,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_11": {
+            "rank": 12354,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                2,
+                1
+              ],
+              [
+                "T",
+                1,
+                2,
+                0,
+                1,
+                7
+              ],
+              [
+                "CX",
+                2,
+                1
+              ]
+            ]
+          },
+          "binary_12": {
+            "rank": 5,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_13": {
+            "rank": 12098,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                0,
+                2,
+                1,
+                1,
+                7
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_14": {
+            "rank": 18848,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                0,
+                2,
+                1,
+                1,
+                7
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_15": {
+            "rank": 3,
+            "word": [
+              [
+                "X",
+                2
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "candidates": 54241,
+        "compatible": {
+          "binary_00": 631,
+          "binary_01": 18,
+          "binary_02": 63,
+          "binary_03": 155,
+          "binary_04": 63,
+          "binary_05": 155,
+          "binary_06": 238,
+          "binary_07": 32,
+          "binary_08": 248,
+          "binary_09": 32,
+          "binary_10": 79,
+          "binary_11": 154,
+          "binary_12": 79,
+          "binary_13": 154,
+          "binary_14": 252,
+          "binary_15": 66
+        },
+        "coverage": 16,
+        "length_sum": 28,
+        "offset": 11282128,
+        "pair": [
+          2,
+          3
+        ],
+        "selected": {
+          "binary_00": {
+            "rank": 0,
+            "word": []
+          },
+          "binary_01": {
+            "rank": 406,
+            "word": [
+              [
+                "X",
+                0
+              ],
+              [
+                "T",
+                1,
+                0,
+                2,
+                2,
+                3
+              ],
+              [
+                "X",
+                0
+              ]
+            ]
+          },
+          "binary_02": {
+            "rank": 10,
+            "word": [
+              [
+                "T",
+                0,
+                1,
+                2,
+                2,
+                3
+              ]
+            ]
+          },
+          "binary_03": {
+            "rank": 50,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_04": {
+            "rank": 12,
+            "word": [
+              [
+                "T",
+                1,
+                0,
+                2,
+                2,
+                3
+              ]
+            ]
+          },
+          "binary_05": {
+            "rank": 52,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_06": {
+            "rank": 82,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_07": {
+            "rank": 762,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "T",
+                1,
+                0,
+                2,
+                2,
+                3
+              ]
+            ]
+          },
+          "binary_08": {
+            "rank": 87,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "T",
+                1,
+                0,
+                2,
+                2,
+                3
+              ]
+            ]
+          },
+          "binary_09": {
+            "rank": 757,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_10": {
+            "rank": 7,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_11": {
+            "rank": 57,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "T",
+                1,
+                0,
+                2,
+                2,
+                3
+              ]
+            ]
+          },
+          "binary_12": {
+            "rank": 5,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_13": {
+            "rank": 55,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                2,
+                3
+              ]
+            ]
+          },
+          "binary_14": {
+            "rank": 85,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                2,
+                3
+              ]
+            ]
+          },
+          "binary_15": {
+            "rank": 3,
+            "word": [
+              [
+                "X",
+                2
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "candidates": 54241,
+        "compatible": {
+          "binary_00": 1129,
+          "binary_01": 0,
+          "binary_02": 2,
+          "binary_03": 171,
+          "binary_04": 2,
+          "binary_05": 171,
+          "binary_06": 156,
+          "binary_07": 0,
+          "binary_08": 8,
+          "binary_09": 22,
+          "binary_10": 64,
+          "binary_11": 4,
+          "binary_12": 64,
+          "binary_13": 4,
+          "binary_14": 8,
+          "binary_15": 60
+        },
+        "coverage": 14,
+        "length_sum": 34,
+        "offset": 12149984,
+        "pair": [
+          2,
+          4
+        ],
+        "selected": {
+          "binary_00": {
+            "rank": 0,
+            "word": []
+          },
+          "binary_02": {
+            "rank": 2229,
+            "word": [
+              [
+                "CX",
+                2,
+                1
+              ],
+              [
+                "T",
+                1,
+                2,
+                0,
+                2,
+                4
+              ],
+              [
+                "CX",
+                2,
+                1
+              ]
+            ]
+          },
+          "binary_03": {
+            "rank": 50,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_04": {
+            "rank": 1973,
+            "word": [
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                0,
+                2,
+                1,
+                2,
+                4
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_05": {
+            "rank": 52,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_06": {
+            "rank": 82,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_08": {
+            "rank": 18848,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                0,
+                2,
+                1,
+                2,
+                4
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_09": {
+            "rank": 757,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_10": {
+            "rank": 7,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_11": {
+            "rank": 12098,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                0,
+                2,
+                1,
+                2,
+                4
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_12": {
+            "rank": 5,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_13": {
+            "rank": 12354,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                2,
+                1
+              ],
+              [
+                "T",
+                1,
+                2,
+                0,
+                2,
+                4
+              ],
+              [
+                "CX",
+                2,
+                1
+              ]
+            ]
+          },
+          "binary_14": {
+            "rank": 19104,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                2,
+                1
+              ],
+              [
+                "T",
+                1,
+                2,
+                0,
+                2,
+                4
+              ],
+              [
+                "CX",
+                2,
+                1
+              ]
+            ]
+          },
+          "binary_15": {
+            "rank": 3,
+            "word": [
+              [
+                "X",
+                2
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "candidates": 54241,
+        "compatible": {
+          "binary_00": 1033,
+          "binary_01": 0,
+          "binary_02": 0,
+          "binary_03": 163,
+          "binary_04": 0,
+          "binary_05": 163,
+          "binary_06": 164,
+          "binary_07": 0,
+          "binary_08": 0,
+          "binary_09": 22,
+          "binary_10": 60,
+          "binary_11": 0,
+          "binary_12": 60,
+          "binary_13": 0,
+          "binary_14": 0,
+          "binary_15": 68
+        },
+        "coverage": 8,
+        "length_sum": 12,
+        "offset": 13017840,
+        "pair": [
+          2,
+          5
+        ],
+        "selected": {
+          "binary_00": {
+            "rank": 0,
+            "word": []
+          },
+          "binary_03": {
+            "rank": 50,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_05": {
+            "rank": 52,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_06": {
+            "rank": 82,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_09": {
+            "rank": 757,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_10": {
+            "rank": 7,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_12": {
+            "rank": 5,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_15": {
+            "rank": 3,
+            "word": [
+              [
+                "X",
+                2
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "candidates": 54241,
+        "compatible": {
+          "binary_00": 631,
+          "binary_01": 18,
+          "binary_02": 63,
+          "binary_03": 155,
+          "binary_04": 63,
+          "binary_05": 155,
+          "binary_06": 238,
+          "binary_07": 32,
+          "binary_08": 248,
+          "binary_09": 32,
+          "binary_10": 79,
+          "binary_11": 154,
+          "binary_12": 79,
+          "binary_13": 154,
+          "binary_14": 252,
+          "binary_15": 66
+        },
+        "coverage": 16,
+        "length_sum": 28,
+        "offset": 13885696,
+        "pair": [
+          2,
+          6
+        ],
+        "selected": {
+          "binary_00": {
+            "rank": 0,
+            "word": []
+          },
+          "binary_01": {
+            "rank": 436,
+            "word": [
+              [
+                "X",
+                0
+              ],
+              [
+                "T",
+                2,
+                0,
+                1,
+                2,
+                6
+              ],
+              [
+                "X",
+                0
+              ]
+            ]
+          },
+          "binary_02": {
+            "rank": 15,
+            "word": [
+              [
+                "T",
+                2,
+                1,
+                0,
+                2,
+                6
+              ]
+            ]
+          },
+          "binary_03": {
+            "rank": 50,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_04": {
+            "rank": 14,
+            "word": [
+              [
+                "T",
+                2,
+                0,
+                1,
+                2,
+                6
+              ]
+            ]
+          },
+          "binary_05": {
+            "rank": 52,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_06": {
+            "rank": 82,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_07": {
+            "rank": 764,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "T",
+                2,
+                0,
+                1,
+                2,
+                6
+              ]
+            ]
+          },
+          "binary_08": {
+            "rank": 89,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "T",
+                2,
+                0,
+                1,
+                2,
+                6
+              ]
+            ]
+          },
+          "binary_09": {
+            "rank": 757,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_10": {
+            "rank": 7,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_11": {
+            "rank": 59,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "T",
+                2,
+                0,
+                1,
+                2,
+                6
+              ]
+            ]
+          },
+          "binary_12": {
+            "rank": 5,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_13": {
+            "rank": 60,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "T",
+                2,
+                1,
+                0,
+                2,
+                6
+              ]
+            ]
+          },
+          "binary_14": {
+            "rank": 90,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "T",
+                2,
+                1,
+                0,
+                2,
+                6
+              ]
+            ]
+          },
+          "binary_15": {
+            "rank": 3,
+            "word": [
+              [
+                "X",
+                2
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "candidates": 54241,
+        "compatible": {
+          "binary_00": 937,
+          "binary_01": 0,
+          "binary_02": 2,
+          "binary_03": 171,
+          "binary_04": 2,
+          "binary_05": 171,
+          "binary_06": 164,
+          "binary_07": 0,
+          "binary_08": 8,
+          "binary_09": 22,
+          "binary_10": 64,
+          "binary_11": 4,
+          "binary_12": 64,
+          "binary_13": 4,
+          "binary_14": 8,
+          "binary_15": 60
+        },
+        "coverage": 14,
+        "length_sum": 34,
+        "offset": 14753552,
+        "pair": [
+          2,
+          7
+        ],
+        "selected": {
+          "binary_00": {
+            "rank": 0,
+            "word": []
+          },
+          "binary_02": {
+            "rank": 1958,
+            "word": [
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                2,
+                7
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_03": {
+            "rank": 50,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_04": {
+            "rank": 2214,
+            "word": [
+              [
+                "CX",
+                2,
+                1
+              ],
+              [
+                "T",
+                1,
+                0,
+                2,
+                2,
+                7
+              ],
+              [
+                "CX",
+                2,
+                1
+              ]
+            ]
+          },
+          "binary_05": {
+            "rank": 52,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_06": {
+            "rank": 82,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_08": {
+            "rank": 19089,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                2,
+                1
+              ],
+              [
+                "T",
+                1,
+                0,
+                2,
+                2,
+                7
+              ],
+              [
+                "CX",
+                2,
+                1
+              ]
+            ]
+          },
+          "binary_09": {
+            "rank": 757,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_10": {
+            "rank": 7,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_11": {
+            "rank": 12339,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                2,
+                1
+              ],
+              [
+                "T",
+                1,
+                0,
+                2,
+                2,
+                7
+              ],
+              [
+                "CX",
+                2,
+                1
+              ]
+            ]
+          },
+          "binary_12": {
+            "rank": 5,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_13": {
+            "rank": 12083,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                2,
+                7
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_14": {
+            "rank": 18833,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                2,
+                7
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_15": {
+            "rank": 3,
+            "word": [
+              [
+                "X",
+                2
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "candidates": 54241,
+        "compatible": {
+          "binary_00": 1033,
+          "binary_01": 0,
+          "binary_02": 0,
+          "binary_03": 163,
+          "binary_04": 0,
+          "binary_05": 163,
+          "binary_06": 164,
+          "binary_07": 0,
+          "binary_08": 0,
+          "binary_09": 22,
+          "binary_10": 60,
+          "binary_11": 0,
+          "binary_12": 60,
+          "binary_13": 0,
+          "binary_14": 0,
+          "binary_15": 68
+        },
+        "coverage": 8,
+        "length_sum": 12,
+        "offset": 15621408,
+        "pair": [
+          3,
+          4
+        ],
+        "selected": {
+          "binary_00": {
+            "rank": 0,
+            "word": []
+          },
+          "binary_03": {
+            "rank": 50,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_05": {
+            "rank": 52,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_06": {
+            "rank": 82,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_09": {
+            "rank": 757,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_10": {
+            "rank": 7,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_12": {
+            "rank": 5,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_15": {
+            "rank": 3,
+            "word": [
+              [
+                "X",
+                2
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "candidates": 54241,
+        "compatible": {
+          "binary_00": 1129,
+          "binary_01": 0,
+          "binary_02": 8,
+          "binary_03": 171,
+          "binary_04": 8,
+          "binary_05": 171,
+          "binary_06": 156,
+          "binary_07": 8,
+          "binary_08": 4,
+          "binary_09": 22,
+          "binary_10": 64,
+          "binary_11": 0,
+          "binary_12": 64,
+          "binary_13": 0,
+          "binary_14": 0,
+          "binary_15": 60
+        },
+        "coverage": 12,
+        "length_sum": 27,
+        "offset": 16489264,
+        "pair": [
+          3,
+          5
+        ],
+        "selected": {
+          "binary_00": {
+            "rank": 0,
+            "word": []
+          },
+          "binary_02": {
+            "rank": 25598,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ],
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                0,
+                2,
+                1,
+                3,
+                5
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_03": {
+            "rank": 50,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_04": {
+            "rank": 18848,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                0,
+                2,
+                1,
+                3,
+                5
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_05": {
+            "rank": 52,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_06": {
+            "rank": 82,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_07": {
+            "rank": 12098,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                0,
+                2,
+                1,
+                3,
+                5
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_08": {
+            "rank": 1973,
+            "word": [
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                0,
+                2,
+                1,
+                3,
+                5
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_09": {
+            "rank": 757,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_10": {
+            "rank": 7,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_12": {
+            "rank": 5,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_15": {
+            "rank": 3,
+            "word": [
+              [
+                "X",
+                2
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "candidates": 54241,
+        "compatible": {
+          "binary_00": 1129,
+          "binary_01": 0,
+          "binary_02": 8,
+          "binary_03": 171,
+          "binary_04": 8,
+          "binary_05": 171,
+          "binary_06": 156,
+          "binary_07": 8,
+          "binary_08": 4,
+          "binary_09": 22,
+          "binary_10": 64,
+          "binary_11": 0,
+          "binary_12": 64,
+          "binary_13": 0,
+          "binary_14": 0,
+          "binary_15": 60
+        },
+        "coverage": 12,
+        "length_sum": 27,
+        "offset": 17357120,
+        "pair": [
+          3,
+          6
+        ],
+        "selected": {
+          "binary_00": {
+            "rank": 0,
+            "word": []
+          },
+          "binary_02": {
+            "rank": 25583,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ],
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                3,
+                6
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_03": {
+            "rank": 50,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_04": {
+            "rank": 18833,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                3,
+                6
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_05": {
+            "rank": 52,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_06": {
+            "rank": 82,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_07": {
+            "rank": 12083,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                3,
+                6
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_08": {
+            "rank": 1958,
+            "word": [
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                3,
+                6
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_09": {
+            "rank": 757,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_10": {
+            "rank": 7,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_12": {
+            "rank": 5,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_15": {
+            "rank": 3,
+            "word": [
+              [
+                "X",
+                2
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "candidates": 54241,
+        "compatible": {
+          "binary_00": 961,
+          "binary_01": 56,
+          "binary_02": 292,
+          "binary_03": 179,
+          "binary_04": 292,
+          "binary_05": 179,
+          "binary_06": 164,
+          "binary_07": 276,
+          "binary_08": 116,
+          "binary_09": 22,
+          "binary_10": 96,
+          "binary_11": 32,
+          "binary_12": 96,
+          "binary_13": 32,
+          "binary_14": 36,
+          "binary_15": 96
+        },
+        "coverage": 16,
+        "length_sum": 32,
+        "offset": 18224976,
+        "pair": [
+          3,
+          7
+        ],
+        "selected": {
+          "binary_00": {
+            "rank": 0,
+            "word": []
+          },
+          "binary_01": {
+            "rank": 4711,
+            "word": [
+              [
+                "X",
+                0
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "T",
+                2,
+                0,
+                1,
+                3,
+                7
+              ],
+              [
+                "X",
+                0
+              ]
+            ]
+          },
+          "binary_02": {
+            "rank": 119,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ],
+              [
+                "T",
+                2,
+                0,
+                1,
+                3,
+                7
+              ]
+            ]
+          },
+          "binary_03": {
+            "rank": 50,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_04": {
+            "rank": 89,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "T",
+                2,
+                0,
+                1,
+                3,
+                7
+              ]
+            ]
+          },
+          "binary_05": {
+            "rank": 52,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_06": {
+            "rank": 82,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_07": {
+            "rank": 59,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "T",
+                2,
+                0,
+                1,
+                3,
+                7
+              ]
+            ]
+          },
+          "binary_08": {
+            "rank": 14,
+            "word": [
+              [
+                "T",
+                2,
+                0,
+                1,
+                3,
+                7
+              ]
+            ]
+          },
+          "binary_09": {
+            "rank": 757,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_10": {
+            "rank": 7,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_11": {
+            "rank": 764,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "T",
+                2,
+                0,
+                1,
+                3,
+                7
+              ]
+            ]
+          },
+          "binary_12": {
+            "rank": 5,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_13": {
+            "rank": 794,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ],
+              [
+                "T",
+                2,
+                0,
+                1,
+                3,
+                7
+              ]
+            ]
+          },
+          "binary_14": {
+            "rank": 1244,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ],
+              [
+                "T",
+                2,
+                0,
+                1,
+                3,
+                7
+              ]
+            ]
+          },
+          "binary_15": {
+            "rank": 3,
+            "word": [
+              [
+                "X",
+                2
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "candidates": 54241,
+        "compatible": {
+          "binary_00": 631,
+          "binary_01": 18,
+          "binary_02": 63,
+          "binary_03": 155,
+          "binary_04": 63,
+          "binary_05": 155,
+          "binary_06": 238,
+          "binary_07": 32,
+          "binary_08": 248,
+          "binary_09": 32,
+          "binary_10": 79,
+          "binary_11": 154,
+          "binary_12": 79,
+          "binary_13": 154,
+          "binary_14": 252,
+          "binary_15": 66
+        },
+        "coverage": 16,
+        "length_sum": 28,
+        "offset": 19092832,
+        "pair": [
+          4,
+          5
+        ],
+        "selected": {
+          "binary_00": {
+            "rank": 0,
+            "word": []
+          },
+          "binary_01": {
+            "rank": 376,
+            "word": [
+              [
+                "X",
+                0
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                4,
+                5
+              ],
+              [
+                "X",
+                0
+              ]
+            ]
+          },
+          "binary_02": {
+            "rank": 12,
+            "word": [
+              [
+                "T",
+                1,
+                0,
+                2,
+                4,
+                5
+              ]
+            ]
+          },
+          "binary_03": {
+            "rank": 50,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_04": {
+            "rank": 10,
+            "word": [
+              [
+                "T",
+                0,
+                1,
+                2,
+                4,
+                5
+              ]
+            ]
+          },
+          "binary_05": {
+            "rank": 52,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_06": {
+            "rank": 82,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_07": {
+            "rank": 760,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                4,
+                5
+              ]
+            ]
+          },
+          "binary_08": {
+            "rank": 85,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                4,
+                5
+              ]
+            ]
+          },
+          "binary_09": {
+            "rank": 757,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_10": {
+            "rank": 7,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_11": {
+            "rank": 55,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                4,
+                5
+              ]
+            ]
+          },
+          "binary_12": {
+            "rank": 5,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_13": {
+            "rank": 57,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "T",
+                1,
+                0,
+                2,
+                4,
+                5
+              ]
+            ]
+          },
+          "binary_14": {
+            "rank": 87,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "T",
+                1,
+                0,
+                2,
+                4,
+                5
+              ]
+            ]
+          },
+          "binary_15": {
+            "rank": 3,
+            "word": [
+              [
+                "X",
+                2
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "candidates": 54241,
+        "compatible": {
+          "binary_00": 631,
+          "binary_01": 18,
+          "binary_02": 63,
+          "binary_03": 155,
+          "binary_04": 63,
+          "binary_05": 155,
+          "binary_06": 238,
+          "binary_07": 32,
+          "binary_08": 248,
+          "binary_09": 32,
+          "binary_10": 79,
+          "binary_11": 154,
+          "binary_12": 79,
+          "binary_13": 154,
+          "binary_14": 252,
+          "binary_15": 66
+        },
+        "coverage": 16,
+        "length_sum": 28,
+        "offset": 19960688,
+        "pair": [
+          4,
+          6
+        ],
+        "selected": {
+          "binary_00": {
+            "rank": 0,
+            "word": []
+          },
+          "binary_01": {
+            "rank": 391,
+            "word": [
+              [
+                "X",
+                0
+              ],
+              [
+                "T",
+                0,
+                2,
+                1,
+                4,
+                6
+              ],
+              [
+                "X",
+                0
+              ]
+            ]
+          },
+          "binary_02": {
+            "rank": 13,
+            "word": [
+              [
+                "T",
+                1,
+                2,
+                0,
+                4,
+                6
+              ]
+            ]
+          },
+          "binary_03": {
+            "rank": 50,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_04": {
+            "rank": 11,
+            "word": [
+              [
+                "T",
+                0,
+                2,
+                1,
+                4,
+                6
+              ]
+            ]
+          },
+          "binary_05": {
+            "rank": 52,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_06": {
+            "rank": 82,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_07": {
+            "rank": 761,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "T",
+                0,
+                2,
+                1,
+                4,
+                6
+              ]
+            ]
+          },
+          "binary_08": {
+            "rank": 86,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "T",
+                0,
+                2,
+                1,
+                4,
+                6
+              ]
+            ]
+          },
+          "binary_09": {
+            "rank": 757,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_10": {
+            "rank": 7,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_11": {
+            "rank": 56,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "T",
+                0,
+                2,
+                1,
+                4,
+                6
+              ]
+            ]
+          },
+          "binary_12": {
+            "rank": 5,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_13": {
+            "rank": 58,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "T",
+                1,
+                2,
+                0,
+                4,
+                6
+              ]
+            ]
+          },
+          "binary_14": {
+            "rank": 88,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "T",
+                1,
+                2,
+                0,
+                4,
+                6
+              ]
+            ]
+          },
+          "binary_15": {
+            "rank": 3,
+            "word": [
+              [
+                "X",
+                2
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "candidates": 54241,
+        "compatible": {
+          "binary_00": 937,
+          "binary_01": 0,
+          "binary_02": 2,
+          "binary_03": 171,
+          "binary_04": 2,
+          "binary_05": 171,
+          "binary_06": 164,
+          "binary_07": 0,
+          "binary_08": 8,
+          "binary_09": 22,
+          "binary_10": 64,
+          "binary_11": 4,
+          "binary_12": 64,
+          "binary_13": 4,
+          "binary_14": 8,
+          "binary_15": 60
+        },
+        "coverage": 14,
+        "length_sum": 34,
+        "offset": 20828544,
+        "pair": [
+          4,
+          7
+        ],
+        "selected": {
+          "binary_00": {
+            "rank": 0,
+            "word": []
+          },
+          "binary_02": {
+            "rank": 1988,
+            "word": [
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                1,
+                0,
+                2,
+                4,
+                7
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_03": {
+            "rank": 50,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_04": {
+            "rank": 2184,
+            "word": [
+              [
+                "CX",
+                2,
+                1
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                4,
+                7
+              ],
+              [
+                "CX",
+                2,
+                1
+              ]
+            ]
+          },
+          "binary_05": {
+            "rank": 52,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_06": {
+            "rank": 82,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_08": {
+            "rank": 19059,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                2,
+                1
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                4,
+                7
+              ],
+              [
+                "CX",
+                2,
+                1
+              ]
+            ]
+          },
+          "binary_09": {
+            "rank": 757,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_10": {
+            "rank": 7,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_11": {
+            "rank": 12309,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                2,
+                1
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                4,
+                7
+              ],
+              [
+                "CX",
+                2,
+                1
+              ]
+            ]
+          },
+          "binary_12": {
+            "rank": 5,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_13": {
+            "rank": 12113,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                1,
+                0,
+                2,
+                4,
+                7
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_14": {
+            "rank": 18863,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                1,
+                0,
+                2,
+                4,
+                7
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_15": {
+            "rank": 3,
+            "word": [
+              [
+                "X",
+                2
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "candidates": 54241,
+        "compatible": {
+          "binary_00": 1129,
+          "binary_01": 0,
+          "binary_02": 8,
+          "binary_03": 171,
+          "binary_04": 8,
+          "binary_05": 171,
+          "binary_06": 156,
+          "binary_07": 8,
+          "binary_08": 4,
+          "binary_09": 22,
+          "binary_10": 64,
+          "binary_11": 0,
+          "binary_12": 64,
+          "binary_13": 0,
+          "binary_14": 0,
+          "binary_15": 60
+        },
+        "coverage": 12,
+        "length_sum": 27,
+        "offset": 21696400,
+        "pair": [
+          5,
+          6
+        ],
+        "selected": {
+          "binary_00": {
+            "rank": 0,
+            "word": []
+          },
+          "binary_02": {
+            "rank": 25613,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ],
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                1,
+                0,
+                2,
+                5,
+                6
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_03": {
+            "rank": 50,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_04": {
+            "rank": 18863,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                1,
+                0,
+                2,
+                5,
+                6
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_05": {
+            "rank": 52,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_06": {
+            "rank": 82,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_07": {
+            "rank": 12113,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                1,
+                0,
+                2,
+                5,
+                6
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_08": {
+            "rank": 1988,
+            "word": [
+              [
+                "CX",
+                2,
+                0
+              ],
+              [
+                "T",
+                1,
+                0,
+                2,
+                5,
+                6
+              ],
+              [
+                "CX",
+                2,
+                0
+              ]
+            ]
+          },
+          "binary_09": {
+            "rank": 757,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_10": {
+            "rank": 7,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_12": {
+            "rank": 5,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_15": {
+            "rank": 3,
+            "word": [
+              [
+                "X",
+                2
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "candidates": 54241,
+        "compatible": {
+          "binary_00": 961,
+          "binary_01": 56,
+          "binary_02": 292,
+          "binary_03": 179,
+          "binary_04": 292,
+          "binary_05": 179,
+          "binary_06": 164,
+          "binary_07": 276,
+          "binary_08": 116,
+          "binary_09": 22,
+          "binary_10": 96,
+          "binary_11": 32,
+          "binary_12": 96,
+          "binary_13": 32,
+          "binary_14": 36,
+          "binary_15": 96
+        },
+        "coverage": 16,
+        "length_sum": 32,
+        "offset": 22564256,
+        "pair": [
+          5,
+          7
+        ],
+        "selected": {
+          "binary_00": {
+            "rank": 0,
+            "word": []
+          },
+          "binary_01": {
+            "rank": 4666,
+            "word": [
+              [
+                "X",
+                0
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "T",
+                0,
+                2,
+                1,
+                5,
+                7
+              ],
+              [
+                "X",
+                0
+              ]
+            ]
+          },
+          "binary_02": {
+            "rank": 116,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ],
+              [
+                "T",
+                0,
+                2,
+                1,
+                5,
+                7
+              ]
+            ]
+          },
+          "binary_03": {
+            "rank": 50,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_04": {
+            "rank": 86,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "T",
+                0,
+                2,
+                1,
+                5,
+                7
+              ]
+            ]
+          },
+          "binary_05": {
+            "rank": 52,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_06": {
+            "rank": 82,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_07": {
+            "rank": 56,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "T",
+                0,
+                2,
+                1,
+                5,
+                7
+              ]
+            ]
+          },
+          "binary_08": {
+            "rank": 11,
+            "word": [
+              [
+                "T",
+                0,
+                2,
+                1,
+                5,
+                7
+              ]
+            ]
+          },
+          "binary_09": {
+            "rank": 757,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_10": {
+            "rank": 7,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_11": {
+            "rank": 761,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "T",
+                0,
+                2,
+                1,
+                5,
+                7
+              ]
+            ]
+          },
+          "binary_12": {
+            "rank": 5,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_13": {
+            "rank": 791,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ],
+              [
+                "T",
+                0,
+                2,
+                1,
+                5,
+                7
+              ]
+            ]
+          },
+          "binary_14": {
+            "rank": 1241,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ],
+              [
+                "T",
+                0,
+                2,
+                1,
+                5,
+                7
+              ]
+            ]
+          },
+          "binary_15": {
+            "rank": 3,
+            "word": [
+              [
+                "X",
+                2
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "candidates": 54241,
+        "compatible": {
+          "binary_00": 961,
+          "binary_01": 56,
+          "binary_02": 292,
+          "binary_03": 179,
+          "binary_04": 292,
+          "binary_05": 179,
+          "binary_06": 164,
+          "binary_07": 276,
+          "binary_08": 116,
+          "binary_09": 22,
+          "binary_10": 96,
+          "binary_11": 32,
+          "binary_12": 96,
+          "binary_13": 32,
+          "binary_14": 36,
+          "binary_15": 96
+        },
+        "coverage": 16,
+        "length_sum": 32,
+        "offset": 23432112,
+        "pair": [
+          6,
+          7
+        ],
+        "selected": {
+          "binary_00": {
+            "rank": 0,
+            "word": []
+          },
+          "binary_01": {
+            "rank": 4651,
+            "word": [
+              [
+                "X",
+                0
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                6,
+                7
+              ],
+              [
+                "X",
+                0
+              ]
+            ]
+          },
+          "binary_02": {
+            "rank": 115,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                6,
+                7
+              ]
+            ]
+          },
+          "binary_03": {
+            "rank": 50,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_04": {
+            "rank": 85,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                6,
+                7
+              ]
+            ]
+          },
+          "binary_05": {
+            "rank": 52,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_06": {
+            "rank": 82,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_07": {
+            "rank": 55,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                6,
+                7
+              ]
+            ]
+          },
+          "binary_08": {
+            "rank": 10,
+            "word": [
+              [
+                "T",
+                0,
+                1,
+                2,
+                6,
+                7
+              ]
+            ]
+          },
+          "binary_09": {
+            "rank": 757,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_10": {
+            "rank": 7,
+            "word": [
+              [
+                "CX",
+                1,
+                2
+              ]
+            ]
+          },
+          "binary_11": {
+            "rank": 760,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                6,
+                7
+              ]
+            ]
+          },
+          "binary_12": {
+            "rank": 5,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ]
+            ]
+          },
+          "binary_13": {
+            "rank": 790,
+            "word": [
+              [
+                "X",
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                6,
+                7
+              ]
+            ]
+          },
+          "binary_14": {
+            "rank": 1240,
+            "word": [
+              [
+                "CX",
+                0,
+                2
+              ],
+              [
+                "CX",
+                1,
+                2
+              ],
+              [
+                "T",
+                0,
+                1,
+                2,
+                6,
+                7
+              ]
+            ]
+          },
+          "binary_15": {
+            "rank": 3,
+            "word": [
+              [
+                "X",
+                2
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "stage": "M5"
+}
