@@ -1,0 +1,5580 @@
+{
+  "format": 1,
+  "protocol": "97d4c7c1652592539dab3565909c3a3be988e36770fb2c703b05801bf86b8b31",
+  "raw_sha256": {
+    "M4-orders.json.gz": "c52014029db4b50b2294d4c1364d550747a18df6ee39bffad254c1e3dd84ef21"
+  },
+  "result": {
+    "chains": {
+      "2": {
+        "best_indices": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "bit_plane_cases": 1728,
+        "gate_min": 23,
+        "ic_best_indices": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "ic_fifo_min": 34,
+        "individual_cases": 384,
+        "individual_indices": [
+          0,
+          5
+        ],
+        "inputs": 64,
+        "ones": 39,
+        "paired_transforms": [
+          {
+            "bits": 14,
+            "depth": 21,
+            "flags": [],
+            "gates": 27,
+            "ic_peak_SP": [
+              65,
+              105
+            ],
+            "ic_worst_SP": [
+              54,
+              99
+            ],
+            "ops": [
+              4,
+              3
+            ],
+            "order": []
+          },
+          {
+            "bits": 14,
+            "depth": 15,
+            "flags": [
+              0,
+              0
+            ],
+            "gates": 27,
+            "ic_peak_SP": [
+              65,
+              105
+            ],
+            "ic_worst_SP": [
+              54,
+              99
+            ],
+            "ops": [
+              4,
+              3
+            ],
+            "order": [
+              0,
+              1
+            ]
+          },
+          {
+            "bits": 14,
+            "depth": 15,
+            "flags": [
+              0,
+              1
+            ],
+            "gates": 27,
+            "ic_peak_SP": [
+              65,
+              105
+            ],
+            "ic_worst_SP": [
+              54,
+              99
+            ],
+            "ops": [
+              4,
+              3
+            ],
+            "order": [
+              0,
+              1
+            ]
+          },
+          {
+            "bits": 14,
+            "depth": 15,
+            "flags": [
+              1,
+              0
+            ],
+            "gates": 27,
+            "ic_peak_SP": [
+              65,
+              105
+            ],
+            "ic_worst_SP": [
+              54,
+              99
+            ],
+            "ops": [
+              4,
+              3
+            ],
+            "order": [
+              0,
+              1
+            ]
+          },
+          {
+            "bits": 14,
+            "depth": 15,
+            "flags": [
+              1,
+              1
+            ],
+            "gates": 27,
+            "ic_peak_SP": [
+              65,
+              105
+            ],
+            "ic_worst_SP": [
+              54,
+              99
+            ],
+            "ops": [
+              4,
+              3
+            ],
+            "order": [
+              0,
+              1
+            ]
+          },
+          {
+            "bits": 12,
+            "depth": 15,
+            "flags": [
+              0,
+              0
+            ],
+            "gates": 23,
+            "ic_peak_SP": [
+              47,
+              79
+            ],
+            "ic_worst_SP": [
+              34,
+              63
+            ],
+            "ops": [
+              2,
+              3
+            ],
+            "order": [
+              1,
+              0
+            ]
+          },
+          {
+            "bits": 12,
+            "depth": 15,
+            "flags": [
+              0,
+              1
+            ],
+            "gates": 23,
+            "ic_peak_SP": [
+              47,
+              79
+            ],
+            "ic_worst_SP": [
+              34,
+              63
+            ],
+            "ops": [
+              2,
+              3
+            ],
+            "order": [
+              1,
+              0
+            ]
+          },
+          {
+            "bits": 12,
+            "depth": 15,
+            "flags": [
+              1,
+              0
+            ],
+            "gates": 23,
+            "ic_peak_SP": [
+              47,
+              79
+            ],
+            "ic_worst_SP": [
+              34,
+              63
+            ],
+            "ops": [
+              2,
+              3
+            ],
+            "order": [
+              1,
+              0
+            ]
+          },
+          {
+            "bits": 12,
+            "depth": 15,
+            "flags": [
+              1,
+              1
+            ],
+            "gates": 23,
+            "ic_peak_SP": [
+              47,
+              79
+            ],
+            "ic_worst_SP": [
+              34,
+              63
+            ],
+            "ops": [
+              2,
+              3
+            ],
+            "order": [
+              1,
+              0
+            ]
+          }
+        ],
+        "pairwise_ranking": {
+          "both_tie": 16,
+          "one_tie": 0,
+          "reversed": 0,
+          "same": 20
+        },
+        "size": 2
+      },
+      "3": {
+        "best_indices": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          45,
+          46,
+          47,
+          48
+        ],
+        "bit_plane_cases": 150528,
+        "gate_min": 43,
+        "ic_best_indices": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          45,
+          46,
+          47,
+          48
+        ],
+        "ic_fifo_min": 78,
+        "individual_cases": 6144,
+        "individual_indices": [
+          0,
+          9
+        ],
+        "inputs": 1024,
+        "ones": 519,
+        "paired_transforms": [
+          {
+            "bits": 34,
+            "depth": 47,
+            "flags": [],
+            "gates": 75,
+            "ic_peak_SP": [
+              203,
+              355
+            ],
+            "ic_worst_SP": [
+              198,
+              363
+            ],
+            "ops": [
+              16,
+              7
+            ],
+            "order": []
+          },
+          {
+            "bits": 30,
+            "depth": 25,
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "gates": 67,
+            "ic_peak_SP": [
+              155,
+              267
+            ],
+            "ic_worst_SP": [
+              158,
+              291
+            ],
+            "ops": [
+              12,
+              7
+            ],
+            "order": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "bits": 30,
+            "depth": 25,
+            "flags": [
+              0,
+              0,
+              1
+            ],
+            "gates": 67,
+            "ic_peak_SP": [
+              155,
+              267
+            ],
+            "ic_worst_SP": [
+              158,
+              291
+            ],
+            "ops": [
+              12,
+              7
+            ],
+            "order": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "bits": 30,
+            "depth": 25,
+            "flags": [
+              0,
+              1,
+              0
+            ],
+            "gates": 67,
+            "ic_peak_SP": [
+              155,
+              267
+            ],
+            "ic_worst_SP": [
+              158,
+              291
+            ],
+            "ops": [
+              12,
+              7
+            ],
+            "order": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "bits": 30,
+            "depth": 25,
+            "flags": [
+              0,
+              1,
+              1
+            ],
+            "gates": 67,
+            "ic_peak_SP": [
+              155,
+              267
+            ],
+            "ic_worst_SP": [
+              158,
+              291
+            ],
+            "ops": [
+              12,
+              7
+            ],
+            "order": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "bits": 24,
+            "depth": 23,
+            "flags": [
+              1,
+              0,
+              0
+            ],
+            "gates": 47,
+            "ic_peak_SP": [
+              107,
+              179
+            ],
+            "ic_worst_SP": [
+              98,
+              181
+            ],
+            "ops": [
+              8,
+              5
+            ],
+            "order": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "bits": 24,
+            "depth": 23,
+            "flags": [
+              1,
+              0,
+              1
+            ],
+            "gates": 47,
+            "ic_peak_SP": [
+              107,
+              179
+            ],
+            "ic_worst_SP": [
+              98,
+              181
+            ],
+            "ops": [
+              8,
+              5
+            ],
+            "order": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "bits": 24,
+            "depth": 23,
+            "flags": [
+              1,
+              1,
+              0
+            ],
+            "gates": 47,
+            "ic_peak_SP": [
+              107,
+              179
+            ],
+            "ic_worst_SP": [
+              98,
+              181
+            ],
+            "ops": [
+              8,
+              5
+            ],
+            "order": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "bits": 24,
+            "depth": 23,
+            "flags": [
+              1,
+              1,
+              1
+            ],
+            "gates": 47,
+            "ic_peak_SP": [
+              107,
+              179
+            ],
+            "ic_worst_SP": [
+              98,
+              181
+            ],
+            "ops": [
+              8,
+              5
+            ],
+            "order": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "bits": 22,
+            "depth": 17,
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "gates": 43,
+            "ic_peak_SP": [
+              95,
+              159
+            ],
+            "ic_worst_SP": [
+              78,
+              145
+            ],
+            "ops": [
+              6,
+              5
+            ],
+            "order": [
+              0,
+              2,
+              1
+            ]
+          },
+          {
+            "bits": 22,
+            "depth": 17,
+            "flags": [
+              0,
+              0,
+              1
+            ],
+            "gates": 43,
+            "ic_peak_SP": [
+              95,
+              159
+            ],
+            "ic_worst_SP": [
+              78,
+              145
+            ],
+            "ops": [
+              6,
+              5
+            ],
+            "order": [
+              0,
+              2,
+              1
+            ]
+          },
+          {
+            "bits": 22,
+            "depth": 17,
+            "flags": [
+              0,
+              1,
+              0
+            ],
+            "gates": 43,
+            "ic_peak_SP": [
+              95,
+              159
+            ],
+            "ic_worst_SP": [
+              78,
+              145
+            ],
+            "ops": [
+              6,
+              5
+            ],
+            "order": [
+              0,
+              2,
+              1
+            ]
+          },
+          {
+            "bits": 22,
+            "depth": 17,
+            "flags": [
+              0,
+              1,
+              1
+            ],
+            "gates": 43,
+            "ic_peak_SP": [
+              95,
+              159
+            ],
+            "ic_worst_SP": [
+              78,
+              145
+            ],
+            "ops": [
+              6,
+              5
+            ],
+            "order": [
+              0,
+              2,
+              1
+            ]
+          },
+          {
+            "bits": 22,
+            "depth": 17,
+            "flags": [
+              1,
+              0,
+              0
+            ],
+            "gates": 43,
+            "ic_peak_SP": [
+              95,
+              159
+            ],
+            "ic_worst_SP": [
+              78,
+              145
+            ],
+            "ops": [
+              6,
+              5
+            ],
+            "order": [
+              0,
+              2,
+              1
+            ]
+          },
+          {
+            "bits": 22,
+            "depth": 17,
+            "flags": [
+              1,
+              0,
+              1
+            ],
+            "gates": 43,
+            "ic_peak_SP": [
+              95,
+              159
+            ],
+            "ic_worst_SP": [
+              78,
+              145
+            ],
+            "ops": [
+              6,
+              5
+            ],
+            "order": [
+              0,
+              2,
+              1
+            ]
+          },
+          {
+            "bits": 22,
+            "depth": 17,
+            "flags": [
+              1,
+              1,
+              0
+            ],
+            "gates": 43,
+            "ic_peak_SP": [
+              95,
+              159
+            ],
+            "ic_worst_SP": [
+              78,
+              145
+            ],
+            "ops": [
+              6,
+              5
+            ],
+            "order": [
+              0,
+              2,
+              1
+            ]
+          },
+          {
+            "bits": 22,
+            "depth": 17,
+            "flags": [
+              1,
+              1,
+              1
+            ],
+            "gates": 43,
+            "ic_peak_SP": [
+              95,
+              159
+            ],
+            "ic_worst_SP": [
+              78,
+              145
+            ],
+            "ops": [
+              6,
+              5
+            ],
+            "order": [
+              0,
+              2,
+              1
+            ]
+          },
+          {
+            "bits": 30,
+            "depth": 23,
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "gates": 67,
+            "ic_peak_SP": [
+              161,
+              267
+            ],
+            "ic_worst_SP": [
+              158,
+              291
+            ],
+            "ops": [
+              12,
+              7
+            ],
+            "order": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "bits": 30,
+            "depth": 23,
+            "flags": [
+              0,
+              0,
+              1
+            ],
+            "gates": 67,
+            "ic_peak_SP": [
+              161,
+              267
+            ],
+            "ic_worst_SP": [
+              158,
+              291
+            ],
+            "ops": [
+              12,
+              7
+            ],
+            "order": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "bits": 30,
+            "depth": 23,
+            "flags": [
+              0,
+              1,
+              0
+            ],
+            "gates": 67,
+            "ic_peak_SP": [
+              161,
+              267
+            ],
+            "ic_worst_SP": [
+              158,
+              291
+            ],
+            "ops": [
+              12,
+              7
+            ],
+            "order": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "bits": 30,
+            "depth": 23,
+            "flags": [
+              0,
+              1,
+              1
+            ],
+            "gates": 67,
+            "ic_peak_SP": [
+              161,
+              267
+            ],
+            "ic_worst_SP": [
+              158,
+              291
+            ],
+            "ops": [
+              12,
+              7
+            ],
+            "order": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "bits": 30,
+            "depth": 23,
+            "flags": [
+              1,
+              0,
+              0
+            ],
+            "gates": 67,
+            "ic_peak_SP": [
+              161,
+              267
+            ],
+            "ic_worst_SP": [
+              158,
+              291
+            ],
+            "ops": [
+              12,
+              7
+            ],
+            "order": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "bits": 30,
+            "depth": 23,
+            "flags": [
+              1,
+              0,
+              1
+            ],
+            "gates": 67,
+            "ic_peak_SP": [
+              161,
+              267
+            ],
+            "ic_worst_SP": [
+              158,
+              291
+            ],
+            "ops": [
+              12,
+              7
+            ],
+            "order": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "bits": 30,
+            "depth": 23,
+            "flags": [
+              1,
+              1,
+              0
+            ],
+            "gates": 67,
+            "ic_peak_SP": [
+              161,
+              267
+            ],
+            "ic_worst_SP": [
+              158,
+              291
+            ],
+            "ops": [
+              12,
+              7
+            ],
+            "order": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "bits": 30,
+            "depth": 23,
+            "flags": [
+              1,
+              1,
+              1
+            ],
+            "gates": 67,
+            "ic_peak_SP": [
+              161,
+              267
+            ],
+            "ic_worst_SP": [
+              158,
+              291
+            ],
+            "ops": [
+              12,
+              7
+            ],
+            "order": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "bits": 28,
+            "depth": 23,
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "gates": 63,
+            "ic_peak_SP": [
+              139,
+              235
+            ],
+            "ic_worst_SP": [
+              138,
+              255
+            ],
+            "ops": [
+              10,
+              7
+            ],
+            "order": [
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "bits": 28,
+            "depth": 23,
+            "flags": [
+              0,
+              0,
+              1
+            ],
+            "gates": 63,
+            "ic_peak_SP": [
+              139,
+              235
+            ],
+            "ic_worst_SP": [
+              138,
+              255
+            ],
+            "ops": [
+              10,
+              7
+            ],
+            "order": [
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "bits": 28,
+            "depth": 23,
+            "flags": [
+              0,
+              1,
+              0
+            ],
+            "gates": 63,
+            "ic_peak_SP": [
+              139,
+              235
+            ],
+            "ic_worst_SP": [
+              138,
+              255
+            ],
+            "ops": [
+              10,
+              7
+            ],
+            "order": [
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "bits": 28,
+            "depth": 23,
+            "flags": [
+              0,
+              1,
+              1
+            ],
+            "gates": 63,
+            "ic_peak_SP": [
+              139,
+              235
+            ],
+            "ic_worst_SP": [
+              138,
+              255
+            ],
+            "ops": [
+              10,
+              7
+            ],
+            "order": [
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "bits": 28,
+            "depth": 23,
+            "flags": [
+              1,
+              0,
+              0
+            ],
+            "gates": 63,
+            "ic_peak_SP": [
+              139,
+              235
+            ],
+            "ic_worst_SP": [
+              138,
+              255
+            ],
+            "ops": [
+              10,
+              7
+            ],
+            "order": [
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "bits": 28,
+            "depth": 23,
+            "flags": [
+              1,
+              0,
+              1
+            ],
+            "gates": 63,
+            "ic_peak_SP": [
+              139,
+              235
+            ],
+            "ic_worst_SP": [
+              138,
+              255
+            ],
+            "ops": [
+              10,
+              7
+            ],
+            "order": [
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "bits": 28,
+            "depth": 23,
+            "flags": [
+              1,
+              1,
+              0
+            ],
+            "gates": 63,
+            "ic_peak_SP": [
+              139,
+              235
+            ],
+            "ic_worst_SP": [
+              138,
+              255
+            ],
+            "ops": [
+              10,
+              7
+            ],
+            "order": [
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "bits": 28,
+            "depth": 23,
+            "flags": [
+              1,
+              1,
+              1
+            ],
+            "gates": 63,
+            "ic_peak_SP": [
+              139,
+              235
+            ],
+            "ic_worst_SP": [
+              138,
+              255
+            ],
+            "ops": [
+              10,
+              7
+            ],
+            "order": [
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "bits": 22,
+            "depth": 17,
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "gates": 43,
+            "ic_peak_SP": [
+              95,
+              159
+            ],
+            "ic_worst_SP": [
+              78,
+              145
+            ],
+            "ops": [
+              6,
+              5
+            ],
+            "order": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "bits": 22,
+            "depth": 17,
+            "flags": [
+              0,
+              0,
+              1
+            ],
+            "gates": 43,
+            "ic_peak_SP": [
+              95,
+              159
+            ],
+            "ic_worst_SP": [
+              78,
+              145
+            ],
+            "ops": [
+              6,
+              5
+            ],
+            "order": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "bits": 22,
+            "depth": 17,
+            "flags": [
+              0,
+              1,
+              0
+            ],
+            "gates": 43,
+            "ic_peak_SP": [
+              95,
+              159
+            ],
+            "ic_worst_SP": [
+              78,
+              145
+            ],
+            "ops": [
+              6,
+              5
+            ],
+            "order": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "bits": 22,
+            "depth": 17,
+            "flags": [
+              0,
+              1,
+              1
+            ],
+            "gates": 43,
+            "ic_peak_SP": [
+              95,
+              159
+            ],
+            "ic_worst_SP": [
+              78,
+              145
+            ],
+            "ops": [
+              6,
+              5
+            ],
+            "order": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "bits": 22,
+            "depth": 17,
+            "flags": [
+              1,
+              0,
+              0
+            ],
+            "gates": 43,
+            "ic_peak_SP": [
+              95,
+              159
+            ],
+            "ic_worst_SP": [
+              78,
+              145
+            ],
+            "ops": [
+              6,
+              5
+            ],
+            "order": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "bits": 22,
+            "depth": 17,
+            "flags": [
+              1,
+              0,
+              1
+            ],
+            "gates": 43,
+            "ic_peak_SP": [
+              95,
+              159
+            ],
+            "ic_worst_SP": [
+              78,
+              145
+            ],
+            "ops": [
+              6,
+              5
+            ],
+            "order": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "bits": 22,
+            "depth": 17,
+            "flags": [
+              1,
+              1,
+              0
+            ],
+            "gates": 43,
+            "ic_peak_SP": [
+              95,
+              159
+            ],
+            "ic_worst_SP": [
+              78,
+              145
+            ],
+            "ops": [
+              6,
+              5
+            ],
+            "order": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "bits": 22,
+            "depth": 17,
+            "flags": [
+              1,
+              1,
+              1
+            ],
+            "gates": 43,
+            "ic_peak_SP": [
+              95,
+              159
+            ],
+            "ic_worst_SP": [
+              78,
+              145
+            ],
+            "ops": [
+              6,
+              5
+            ],
+            "order": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "bits": 24,
+            "depth": 27,
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "gates": 55,
+            "ic_peak_SP": [
+              103,
+              175
+            ],
+            "ic_worst_SP": [
+              98,
+              183
+            ],
+            "ops": [
+              6,
+              7
+            ],
+            "order": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "bits": 24,
+            "depth": 27,
+            "flags": [
+              0,
+              0,
+              1
+            ],
+            "gates": 55,
+            "ic_peak_SP": [
+              103,
+              175
+            ],
+            "ic_worst_SP": [
+              98,
+              183
+            ],
+            "ops": [
+              6,
+              7
+            ],
+            "order": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "bits": 24,
+            "depth": 27,
+            "flags": [
+              0,
+              1,
+              0
+            ],
+            "gates": 55,
+            "ic_peak_SP": [
+              103,
+              175
+            ],
+            "ic_worst_SP": [
+              98,
+              183
+            ],
+            "ops": [
+              6,
+              7
+            ],
+            "order": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "bits": 24,
+            "depth": 27,
+            "flags": [
+              0,
+              1,
+              1
+            ],
+            "gates": 55,
+            "ic_peak_SP": [
+              103,
+              175
+            ],
+            "ic_worst_SP": [
+              98,
+              183
+            ],
+            "ops": [
+              6,
+              7
+            ],
+            "order": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "bits": 22,
+            "depth": 23,
+            "flags": [
+              1,
+              0,
+              0
+            ],
+            "gates": 43,
+            "ic_peak_SP": [
+              91,
+              155
+            ],
+            "ic_worst_SP": [
+              78,
+              145
+            ],
+            "ops": [
+              6,
+              5
+            ],
+            "order": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "bits": 22,
+            "depth": 23,
+            "flags": [
+              1,
+              0,
+              1
+            ],
+            "gates": 43,
+            "ic_peak_SP": [
+              91,
+              155
+            ],
+            "ic_worst_SP": [
+              78,
+              145
+            ],
+            "ops": [
+              6,
+              5
+            ],
+            "order": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "bits": 22,
+            "depth": 23,
+            "flags": [
+              1,
+              1,
+              0
+            ],
+            "gates": 43,
+            "ic_peak_SP": [
+              91,
+              155
+            ],
+            "ic_worst_SP": [
+              78,
+              145
+            ],
+            "ops": [
+              6,
+              5
+            ],
+            "order": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "bits": 22,
+            "depth": 23,
+            "flags": [
+              1,
+              1,
+              1
+            ],
+            "gates": 43,
+            "ic_peak_SP": [
+              91,
+              155
+            ],
+            "ic_worst_SP": [
+              78,
+              145
+            ],
+            "ops": [
+              6,
+              5
+            ],
+            "order": [
+              2,
+              1,
+              0
+            ]
+          }
+        ],
+        "pairwise_ranking": {
+          "both_tie": 296,
+          "one_tie": 16,
+          "reversed": 0,
+          "same": 864
+        },
+        "size": 3
+      }
+    },
+    "coverage": {
+      "common": [
+        "binary_08",
+        "binary_10",
+        "binary_12",
+        "copy_A",
+        "copy_B",
+        "unary_AA_0",
+        "unary_AA_2",
+        "unary_AA_3",
+        "unary_AB_2",
+        "unary_BA_0",
+        "unary_BA_2",
+        "unary_BA_3",
+        "unary_BB_2"
+      ],
+      "here": 34,
+      "here_assignments": 3732060,
+      "here_only": [
+        "binary_00",
+        "binary_01",
+        "binary_02",
+        "binary_03",
+        "binary_04",
+        "binary_05",
+        "binary_06",
+        "binary_07",
+        "binary_09",
+        "binary_11",
+        "binary_13",
+        "binary_14",
+        "binary_15",
+        "unary_AA_1",
+        "unary_AB_0",
+        "unary_AB_1",
+        "unary_AB_3",
+        "unary_BA_1",
+        "unary_BB_0",
+        "unary_BB_1",
+        "unary_BB_3"
+      ],
+      "ic": 15,
+      "ic_assignments": 8352,
+      "ic_only": [
+        "erase_A",
+        "erase_B"
+      ],
+      "posthoc_ic_cap": {
+        "covered": [
+          "binary_00",
+          "binary_08",
+          "binary_10",
+          "binary_12",
+          "binary_15",
+          "copy_A",
+          "unary_AA_0",
+          "unary_AA_1",
+          "unary_AA_2",
+          "unary_AA_3",
+          "unary_AB_0",
+          "unary_AB_1",
+          "unary_AB_2",
+          "unary_AB_3",
+          "unary_BA_0",
+          "unary_BA_1",
+          "unary_BA_2",
+          "unary_BA_3",
+          "unary_BB_0",
+          "unary_BB_2",
+          "unary_BB_3"
+        ],
+        "examined": 7778,
+        "lost_ic_tasks": [
+          "copy_B",
+          "erase_A",
+          "erase_B"
+        ]
+      }
+    },
+    "ic_extract": "474dfadcfd7563a7681ba5694fcfb1ba6def89203a1c1cd18a2f3b21b4bd35d7",
+    "reuse_observations": [
+      {
+        "count": 1,
+        "depth": 2,
+        "ic_IWAP": [
+          29,
+          44,
+          101,
+          37
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "literal",
+        "policy": "fifo",
+        "resident": {
+          "boundary_moves": 3,
+          "cursor_bits": 6,
+          "data_bits": 3,
+          "gate_events": 1,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 1,
+        "depth": 2,
+        "ic_IWAP": [
+          29,
+          44,
+          101,
+          31
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "literal",
+        "policy": "lifo",
+        "resident": {
+          "boundary_moves": 3,
+          "cursor_bits": 6,
+          "data_bits": 3,
+          "gate_events": 1,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 1,
+        "depth": 2,
+        "ic_IWAP": [
+          29,
+          44,
+          101,
+          39
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "literal",
+        "policy": "seed17",
+        "resident": {
+          "boundary_moves": 3,
+          "cursor_bits": 6,
+          "data_bits": 3,
+          "gate_events": 1,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 1,
+        "depth": 2,
+        "ic_IWAP": [
+          29,
+          64,
+          141,
+          45
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "native_fanout",
+        "policy": "fifo",
+        "resident": {
+          "boundary_moves": 3,
+          "cursor_bits": 6,
+          "data_bits": 3,
+          "gate_events": 1,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 1,
+        "depth": 2,
+        "ic_IWAP": [
+          29,
+          64,
+          141,
+          35
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "native_fanout",
+        "policy": "lifo",
+        "resident": {
+          "boundary_moves": 3,
+          "cursor_bits": 6,
+          "data_bits": 3,
+          "gate_events": 1,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 1,
+        "depth": 2,
+        "ic_IWAP": [
+          29,
+          64,
+          141,
+          43
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "native_fanout",
+        "policy": "seed17",
+        "resident": {
+          "boundary_moves": 3,
+          "cursor_bits": 6,
+          "data_bits": 3,
+          "gate_events": 1,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 1,
+        "depth": 2,
+        "ic_IWAP": [
+          29,
+          64,
+          141,
+          43
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "retained_chain",
+        "policy": "fifo",
+        "resident": {
+          "boundary_moves": 3,
+          "cursor_bits": 6,
+          "data_bits": 3,
+          "gate_events": 1,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 1,
+        "depth": 2,
+        "ic_IWAP": [
+          29,
+          64,
+          141,
+          35
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "retained_chain",
+        "policy": "lifo",
+        "resident": {
+          "boundary_moves": 3,
+          "cursor_bits": 6,
+          "data_bits": 3,
+          "gate_events": 1,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 1,
+        "depth": 2,
+        "ic_IWAP": [
+          29,
+          64,
+          141,
+          39
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "retained_chain",
+        "policy": "seed17",
+        "resident": {
+          "boundary_moves": 3,
+          "cursor_bits": 6,
+          "data_bits": 3,
+          "gate_events": 1,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 1,
+        "depth": 2,
+        "ic_IWAP": [
+          30,
+          58,
+          118,
+          38
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "literal",
+        "policy": "fifo",
+        "resident": {
+          "boundary_moves": 3,
+          "cursor_bits": 6,
+          "data_bits": 3,
+          "gate_events": 1,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 1,
+        "depth": 2,
+        "ic_IWAP": [
+          30,
+          58,
+          118,
+          32
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "literal",
+        "policy": "lifo",
+        "resident": {
+          "boundary_moves": 3,
+          "cursor_bits": 6,
+          "data_bits": 3,
+          "gate_events": 1,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 1,
+        "depth": 2,
+        "ic_IWAP": [
+          30,
+          58,
+          118,
+          40
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "literal",
+        "policy": "seed17",
+        "resident": {
+          "boundary_moves": 3,
+          "cursor_bits": 6,
+          "data_bits": 3,
+          "gate_events": 1,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 1,
+        "depth": 2,
+        "ic_IWAP": [
+          30,
+          78,
+          158,
+          46
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "native_fanout",
+        "policy": "fifo",
+        "resident": {
+          "boundary_moves": 3,
+          "cursor_bits": 6,
+          "data_bits": 3,
+          "gate_events": 1,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 1,
+        "depth": 2,
+        "ic_IWAP": [
+          30,
+          78,
+          158,
+          36
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "native_fanout",
+        "policy": "lifo",
+        "resident": {
+          "boundary_moves": 3,
+          "cursor_bits": 6,
+          "data_bits": 3,
+          "gate_events": 1,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 1,
+        "depth": 2,
+        "ic_IWAP": [
+          30,
+          78,
+          158,
+          44
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "native_fanout",
+        "policy": "seed17",
+        "resident": {
+          "boundary_moves": 3,
+          "cursor_bits": 6,
+          "data_bits": 3,
+          "gate_events": 1,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 1,
+        "depth": 2,
+        "ic_IWAP": [
+          30,
+          78,
+          158,
+          44
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "retained_chain",
+        "policy": "fifo",
+        "resident": {
+          "boundary_moves": 3,
+          "cursor_bits": 6,
+          "data_bits": 3,
+          "gate_events": 1,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 1,
+        "depth": 2,
+        "ic_IWAP": [
+          30,
+          78,
+          158,
+          36
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "retained_chain",
+        "policy": "lifo",
+        "resident": {
+          "boundary_moves": 3,
+          "cursor_bits": 6,
+          "data_bits": 3,
+          "gate_events": 1,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 1,
+        "depth": 2,
+        "ic_IWAP": [
+          30,
+          78,
+          158,
+          40
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "retained_chain",
+        "policy": "seed17",
+        "resident": {
+          "boundary_moves": 3,
+          "cursor_bits": 6,
+          "data_bits": 3,
+          "gate_events": 1,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 2,
+        "depth": 4,
+        "ic_IWAP": [
+          41,
+          51,
+          117,
+          49
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "literal",
+        "policy": "fifo",
+        "resident": {
+          "boundary_moves": 6,
+          "cursor_bits": 9,
+          "data_bits": 6,
+          "gate_events": 2,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 2,
+        "depth": 4,
+        "ic_IWAP": [
+          41,
+          51,
+          117,
+          43
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "literal",
+        "policy": "lifo",
+        "resident": {
+          "boundary_moves": 6,
+          "cursor_bits": 9,
+          "data_bits": 6,
+          "gate_events": 2,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 2,
+        "depth": 4,
+        "ic_IWAP": [
+          41,
+          51,
+          117,
+          51
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "literal",
+        "policy": "seed17",
+        "resident": {
+          "boundary_moves": 6,
+          "cursor_bits": 9,
+          "data_bits": 6,
+          "gate_events": 2,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 2,
+        "depth": 4,
+        "ic_IWAP": [
+          41,
+          91,
+          197,
+          61
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "native_fanout",
+        "policy": "fifo",
+        "resident": {
+          "boundary_moves": 6,
+          "cursor_bits": 9,
+          "data_bits": 6,
+          "gate_events": 2,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 2,
+        "depth": 4,
+        "ic_IWAP": [
+          41,
+          91,
+          197,
+          55
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "native_fanout",
+        "policy": "lifo",
+        "resident": {
+          "boundary_moves": 6,
+          "cursor_bits": 9,
+          "data_bits": 6,
+          "gate_events": 2,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 2,
+        "depth": 4,
+        "ic_IWAP": [
+          41,
+          91,
+          197,
+          57
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "native_fanout",
+        "policy": "seed17",
+        "resident": {
+          "boundary_moves": 6,
+          "cursor_bits": 9,
+          "data_bits": 6,
+          "gate_events": 2,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 2,
+        "depth": 4,
+        "ic_IWAP": [
+          41,
+          91,
+          197,
+          55
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "retained_chain",
+        "policy": "fifo",
+        "resident": {
+          "boundary_moves": 6,
+          "cursor_bits": 9,
+          "data_bits": 6,
+          "gate_events": 2,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 2,
+        "depth": 4,
+        "ic_IWAP": [
+          41,
+          91,
+          197,
+          47
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "retained_chain",
+        "policy": "lifo",
+        "resident": {
+          "boundary_moves": 6,
+          "cursor_bits": 9,
+          "data_bits": 6,
+          "gate_events": 2,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 2,
+        "depth": 4,
+        "ic_IWAP": [
+          41,
+          91,
+          197,
+          51
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "retained_chain",
+        "policy": "seed17",
+        "resident": {
+          "boundary_moves": 6,
+          "cursor_bits": 9,
+          "data_bits": 6,
+          "gate_events": 2,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 2,
+        "depth": 4,
+        "ic_IWAP": [
+          42,
+          65,
+          134,
+          50
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "literal",
+        "policy": "fifo",
+        "resident": {
+          "boundary_moves": 6,
+          "cursor_bits": 9,
+          "data_bits": 6,
+          "gate_events": 2,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 2,
+        "depth": 4,
+        "ic_IWAP": [
+          42,
+          65,
+          134,
+          44
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "literal",
+        "policy": "lifo",
+        "resident": {
+          "boundary_moves": 6,
+          "cursor_bits": 9,
+          "data_bits": 6,
+          "gate_events": 2,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 2,
+        "depth": 4,
+        "ic_IWAP": [
+          42,
+          65,
+          134,
+          52
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "literal",
+        "policy": "seed17",
+        "resident": {
+          "boundary_moves": 6,
+          "cursor_bits": 9,
+          "data_bits": 6,
+          "gate_events": 2,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 2,
+        "depth": 4,
+        "ic_IWAP": [
+          42,
+          105,
+          214,
+          62
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "native_fanout",
+        "policy": "fifo",
+        "resident": {
+          "boundary_moves": 6,
+          "cursor_bits": 9,
+          "data_bits": 6,
+          "gate_events": 2,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 2,
+        "depth": 4,
+        "ic_IWAP": [
+          42,
+          105,
+          214,
+          56
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "native_fanout",
+        "policy": "lifo",
+        "resident": {
+          "boundary_moves": 6,
+          "cursor_bits": 9,
+          "data_bits": 6,
+          "gate_events": 2,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 2,
+        "depth": 4,
+        "ic_IWAP": [
+          42,
+          105,
+          214,
+          58
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "native_fanout",
+        "policy": "seed17",
+        "resident": {
+          "boundary_moves": 6,
+          "cursor_bits": 9,
+          "data_bits": 6,
+          "gate_events": 2,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 2,
+        "depth": 4,
+        "ic_IWAP": [
+          42,
+          105,
+          214,
+          56
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "retained_chain",
+        "policy": "fifo",
+        "resident": {
+          "boundary_moves": 6,
+          "cursor_bits": 9,
+          "data_bits": 6,
+          "gate_events": 2,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 2,
+        "depth": 4,
+        "ic_IWAP": [
+          42,
+          105,
+          214,
+          48
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "retained_chain",
+        "policy": "lifo",
+        "resident": {
+          "boundary_moves": 6,
+          "cursor_bits": 9,
+          "data_bits": 6,
+          "gate_events": 2,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 2,
+        "depth": 4,
+        "ic_IWAP": [
+          42,
+          105,
+          214,
+          52
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "retained_chain",
+        "policy": "seed17",
+        "resident": {
+          "boundary_moves": 6,
+          "cursor_bits": 9,
+          "data_bits": 6,
+          "gate_events": 2,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 4,
+        "depth": 8,
+        "ic_IWAP": [
+          65,
+          67,
+          153,
+          73
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "literal",
+        "policy": "fifo",
+        "resident": {
+          "boundary_moves": 12,
+          "cursor_bits": 12,
+          "data_bits": 12,
+          "gate_events": 4,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 4,
+        "depth": 8,
+        "ic_IWAP": [
+          65,
+          67,
+          153,
+          67
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "literal",
+        "policy": "lifo",
+        "resident": {
+          "boundary_moves": 12,
+          "cursor_bits": 12,
+          "data_bits": 12,
+          "gate_events": 4,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 4,
+        "depth": 8,
+        "ic_IWAP": [
+          65,
+          67,
+          153,
+          75
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "literal",
+        "policy": "seed17",
+        "resident": {
+          "boundary_moves": 12,
+          "cursor_bits": 12,
+          "data_bits": 12,
+          "gate_events": 4,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 4,
+        "depth": 8,
+        "ic_IWAP": [
+          65,
+          147,
+          313,
+          101
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "native_fanout",
+        "policy": "fifo",
+        "resident": {
+          "boundary_moves": 12,
+          "cursor_bits": 12,
+          "data_bits": 12,
+          "gate_events": 4,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 4,
+        "depth": 8,
+        "ic_IWAP": [
+          65,
+          147,
+          313,
+          95
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "native_fanout",
+        "policy": "lifo",
+        "resident": {
+          "boundary_moves": 12,
+          "cursor_bits": 12,
+          "data_bits": 12,
+          "gate_events": 4,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 4,
+        "depth": 8,
+        "ic_IWAP": [
+          65,
+          147,
+          313,
+          99
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "native_fanout",
+        "policy": "seed17",
+        "resident": {
+          "boundary_moves": 12,
+          "cursor_bits": 12,
+          "data_bits": 12,
+          "gate_events": 4,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 4,
+        "depth": 8,
+        "ic_IWAP": [
+          65,
+          147,
+          313,
+          79
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "retained_chain",
+        "policy": "fifo",
+        "resident": {
+          "boundary_moves": 12,
+          "cursor_bits": 12,
+          "data_bits": 12,
+          "gate_events": 4,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 4,
+        "depth": 8,
+        "ic_IWAP": [
+          65,
+          147,
+          313,
+          71
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "retained_chain",
+        "policy": "lifo",
+        "resident": {
+          "boundary_moves": 12,
+          "cursor_bits": 12,
+          "data_bits": 12,
+          "gate_events": 4,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 4,
+        "depth": 8,
+        "ic_IWAP": [
+          65,
+          147,
+          313,
+          75
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "retained_chain",
+        "policy": "seed17",
+        "resident": {
+          "boundary_moves": 12,
+          "cursor_bits": 12,
+          "data_bits": 12,
+          "gate_events": 4,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 4,
+        "depth": 8,
+        "ic_IWAP": [
+          66,
+          81,
+          170,
+          74
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "literal",
+        "policy": "fifo",
+        "resident": {
+          "boundary_moves": 12,
+          "cursor_bits": 12,
+          "data_bits": 12,
+          "gate_events": 4,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 4,
+        "depth": 8,
+        "ic_IWAP": [
+          66,
+          81,
+          170,
+          68
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "literal",
+        "policy": "lifo",
+        "resident": {
+          "boundary_moves": 12,
+          "cursor_bits": 12,
+          "data_bits": 12,
+          "gate_events": 4,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 4,
+        "depth": 8,
+        "ic_IWAP": [
+          66,
+          81,
+          170,
+          76
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "literal",
+        "policy": "seed17",
+        "resident": {
+          "boundary_moves": 12,
+          "cursor_bits": 12,
+          "data_bits": 12,
+          "gate_events": 4,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 4,
+        "depth": 8,
+        "ic_IWAP": [
+          66,
+          161,
+          330,
+          102
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "native_fanout",
+        "policy": "fifo",
+        "resident": {
+          "boundary_moves": 12,
+          "cursor_bits": 12,
+          "data_bits": 12,
+          "gate_events": 4,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 4,
+        "depth": 8,
+        "ic_IWAP": [
+          66,
+          161,
+          330,
+          96
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "native_fanout",
+        "policy": "lifo",
+        "resident": {
+          "boundary_moves": 12,
+          "cursor_bits": 12,
+          "data_bits": 12,
+          "gate_events": 4,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 4,
+        "depth": 8,
+        "ic_IWAP": [
+          66,
+          161,
+          330,
+          100
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "native_fanout",
+        "policy": "seed17",
+        "resident": {
+          "boundary_moves": 12,
+          "cursor_bits": 12,
+          "data_bits": 12,
+          "gate_events": 4,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 4,
+        "depth": 8,
+        "ic_IWAP": [
+          66,
+          161,
+          330,
+          80
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "retained_chain",
+        "policy": "fifo",
+        "resident": {
+          "boundary_moves": 12,
+          "cursor_bits": 12,
+          "data_bits": 12,
+          "gate_events": 4,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 4,
+        "depth": 8,
+        "ic_IWAP": [
+          66,
+          161,
+          330,
+          72
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "retained_chain",
+        "policy": "lifo",
+        "resident": {
+          "boundary_moves": 12,
+          "cursor_bits": 12,
+          "data_bits": 12,
+          "gate_events": 4,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 4,
+        "depth": 8,
+        "ic_IWAP": [
+          66,
+          161,
+          330,
+          76
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "retained_chain",
+        "policy": "seed17",
+        "resident": {
+          "boundary_moves": 12,
+          "cursor_bits": 12,
+          "data_bits": 12,
+          "gate_events": 4,
+          "gate_sites": 1,
+          "lane_count": 3,
+          "scratch_bits": 0
+        },
+        "work": "and_A"
+      },
+      {
+        "count": 1,
+        "depth": 2,
+        "ic_IWAP": [
+          24,
+          37,
+          84,
+          32
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "literal",
+        "policy": "fifo",
+        "resident": {
+          "boundary_moves": 2,
+          "cursor_bits": 4,
+          "data_bits": 2,
+          "gate_events": 1,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 1,
+        "depth": 2,
+        "ic_IWAP": [
+          24,
+          37,
+          84,
+          26
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "literal",
+        "policy": "lifo",
+        "resident": {
+          "boundary_moves": 2,
+          "cursor_bits": 4,
+          "data_bits": 2,
+          "gate_events": 1,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 1,
+        "depth": 2,
+        "ic_IWAP": [
+          24,
+          37,
+          84,
+          32
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "literal",
+        "policy": "seed17",
+        "resident": {
+          "boundary_moves": 2,
+          "cursor_bits": 4,
+          "data_bits": 2,
+          "gate_events": 1,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 1,
+        "depth": 2,
+        "ic_IWAP": [
+          24,
+          51,
+          112,
+          34
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "native_fanout",
+        "policy": "fifo",
+        "resident": {
+          "boundary_moves": 2,
+          "cursor_bits": 4,
+          "data_bits": 2,
+          "gate_events": 1,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 1,
+        "depth": 2,
+        "ic_IWAP": [
+          24,
+          51,
+          112,
+          34
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "native_fanout",
+        "policy": "lifo",
+        "resident": {
+          "boundary_moves": 2,
+          "cursor_bits": 4,
+          "data_bits": 2,
+          "gate_events": 1,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 1,
+        "depth": 2,
+        "ic_IWAP": [
+          24,
+          51,
+          112,
+          32
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "native_fanout",
+        "policy": "seed17",
+        "resident": {
+          "boundary_moves": 2,
+          "cursor_bits": 4,
+          "data_bits": 2,
+          "gate_events": 1,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 1,
+        "depth": 2,
+        "ic_IWAP": [
+          24,
+          51,
+          112,
+          32
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "retained_chain",
+        "policy": "fifo",
+        "resident": {
+          "boundary_moves": 2,
+          "cursor_bits": 4,
+          "data_bits": 2,
+          "gate_events": 1,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 1,
+        "depth": 2,
+        "ic_IWAP": [
+          24,
+          51,
+          112,
+          34
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "retained_chain",
+        "policy": "lifo",
+        "resident": {
+          "boundary_moves": 2,
+          "cursor_bits": 4,
+          "data_bits": 2,
+          "gate_events": 1,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 1,
+        "depth": 2,
+        "ic_IWAP": [
+          24,
+          51,
+          112,
+          34
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "retained_chain",
+        "policy": "seed17",
+        "resident": {
+          "boundary_moves": 2,
+          "cursor_bits": 4,
+          "data_bits": 2,
+          "gate_events": 1,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 1,
+        "depth": 2,
+        "ic_IWAP": [
+          25,
+          48,
+          99,
+          33
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "literal",
+        "policy": "fifo",
+        "resident": {
+          "boundary_moves": 2,
+          "cursor_bits": 4,
+          "data_bits": 2,
+          "gate_events": 1,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 1,
+        "depth": 2,
+        "ic_IWAP": [
+          25,
+          48,
+          99,
+          27
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "literal",
+        "policy": "lifo",
+        "resident": {
+          "boundary_moves": 2,
+          "cursor_bits": 4,
+          "data_bits": 2,
+          "gate_events": 1,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 1,
+        "depth": 2,
+        "ic_IWAP": [
+          25,
+          48,
+          99,
+          33
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "literal",
+        "policy": "seed17",
+        "resident": {
+          "boundary_moves": 2,
+          "cursor_bits": 4,
+          "data_bits": 2,
+          "gate_events": 1,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 1,
+        "depth": 2,
+        "ic_IWAP": [
+          25,
+          62,
+          127,
+          35
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "native_fanout",
+        "policy": "fifo",
+        "resident": {
+          "boundary_moves": 2,
+          "cursor_bits": 4,
+          "data_bits": 2,
+          "gate_events": 1,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 1,
+        "depth": 2,
+        "ic_IWAP": [
+          25,
+          62,
+          127,
+          35
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "native_fanout",
+        "policy": "lifo",
+        "resident": {
+          "boundary_moves": 2,
+          "cursor_bits": 4,
+          "data_bits": 2,
+          "gate_events": 1,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 1,
+        "depth": 2,
+        "ic_IWAP": [
+          25,
+          62,
+          127,
+          33
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "native_fanout",
+        "policy": "seed17",
+        "resident": {
+          "boundary_moves": 2,
+          "cursor_bits": 4,
+          "data_bits": 2,
+          "gate_events": 1,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 1,
+        "depth": 2,
+        "ic_IWAP": [
+          25,
+          62,
+          127,
+          33
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "retained_chain",
+        "policy": "fifo",
+        "resident": {
+          "boundary_moves": 2,
+          "cursor_bits": 4,
+          "data_bits": 2,
+          "gate_events": 1,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 1,
+        "depth": 2,
+        "ic_IWAP": [
+          25,
+          62,
+          127,
+          35
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "retained_chain",
+        "policy": "lifo",
+        "resident": {
+          "boundary_moves": 2,
+          "cursor_bits": 4,
+          "data_bits": 2,
+          "gate_events": 1,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 1,
+        "depth": 2,
+        "ic_IWAP": [
+          25,
+          62,
+          127,
+          35
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "retained_chain",
+        "policy": "seed17",
+        "resident": {
+          "boundary_moves": 2,
+          "cursor_bits": 4,
+          "data_bits": 2,
+          "gate_events": 1,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 2,
+        "depth": 4,
+        "ic_IWAP": [
+          35,
+          45,
+          103,
+          43
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "literal",
+        "policy": "fifo",
+        "resident": {
+          "boundary_moves": 4,
+          "cursor_bits": 6,
+          "data_bits": 4,
+          "gate_events": 2,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 2,
+        "depth": 4,
+        "ic_IWAP": [
+          35,
+          45,
+          103,
+          37
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "literal",
+        "policy": "lifo",
+        "resident": {
+          "boundary_moves": 4,
+          "cursor_bits": 6,
+          "data_bits": 4,
+          "gate_events": 2,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 2,
+        "depth": 4,
+        "ic_IWAP": [
+          35,
+          45,
+          103,
+          43
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "literal",
+        "policy": "seed17",
+        "resident": {
+          "boundary_moves": 4,
+          "cursor_bits": 6,
+          "data_bits": 4,
+          "gate_events": 2,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 2,
+        "depth": 4,
+        "ic_IWAP": [
+          35,
+          73,
+          159,
+          47
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "native_fanout",
+        "policy": "fifo",
+        "resident": {
+          "boundary_moves": 4,
+          "cursor_bits": 6,
+          "data_bits": 4,
+          "gate_events": 2,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 2,
+        "depth": 4,
+        "ic_IWAP": [
+          35,
+          73,
+          159,
+          55
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "native_fanout",
+        "policy": "lifo",
+        "resident": {
+          "boundary_moves": 4,
+          "cursor_bits": 6,
+          "data_bits": 4,
+          "gate_events": 2,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 2,
+        "depth": 4,
+        "ic_IWAP": [
+          35,
+          73,
+          159,
+          47
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "native_fanout",
+        "policy": "seed17",
+        "resident": {
+          "boundary_moves": 4,
+          "cursor_bits": 6,
+          "data_bits": 4,
+          "gate_events": 2,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 2,
+        "depth": 4,
+        "ic_IWAP": [
+          35,
+          73,
+          159,
+          43
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "retained_chain",
+        "policy": "fifo",
+        "resident": {
+          "boundary_moves": 4,
+          "cursor_bits": 6,
+          "data_bits": 4,
+          "gate_events": 2,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 2,
+        "depth": 4,
+        "ic_IWAP": [
+          35,
+          73,
+          159,
+          45
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "retained_chain",
+        "policy": "lifo",
+        "resident": {
+          "boundary_moves": 4,
+          "cursor_bits": 6,
+          "data_bits": 4,
+          "gate_events": 2,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 2,
+        "depth": 4,
+        "ic_IWAP": [
+          35,
+          73,
+          159,
+          45
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "retained_chain",
+        "policy": "seed17",
+        "resident": {
+          "boundary_moves": 4,
+          "cursor_bits": 6,
+          "data_bits": 4,
+          "gate_events": 2,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 2,
+        "depth": 4,
+        "ic_IWAP": [
+          36,
+          56,
+          118,
+          44
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "literal",
+        "policy": "fifo",
+        "resident": {
+          "boundary_moves": 4,
+          "cursor_bits": 6,
+          "data_bits": 4,
+          "gate_events": 2,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 2,
+        "depth": 4,
+        "ic_IWAP": [
+          36,
+          56,
+          118,
+          38
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "literal",
+        "policy": "lifo",
+        "resident": {
+          "boundary_moves": 4,
+          "cursor_bits": 6,
+          "data_bits": 4,
+          "gate_events": 2,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 2,
+        "depth": 4,
+        "ic_IWAP": [
+          36,
+          56,
+          118,
+          44
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "literal",
+        "policy": "seed17",
+        "resident": {
+          "boundary_moves": 4,
+          "cursor_bits": 6,
+          "data_bits": 4,
+          "gate_events": 2,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 2,
+        "depth": 4,
+        "ic_IWAP": [
+          36,
+          84,
+          174,
+          48
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "native_fanout",
+        "policy": "fifo",
+        "resident": {
+          "boundary_moves": 4,
+          "cursor_bits": 6,
+          "data_bits": 4,
+          "gate_events": 2,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 2,
+        "depth": 4,
+        "ic_IWAP": [
+          36,
+          84,
+          174,
+          56
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "native_fanout",
+        "policy": "lifo",
+        "resident": {
+          "boundary_moves": 4,
+          "cursor_bits": 6,
+          "data_bits": 4,
+          "gate_events": 2,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 2,
+        "depth": 4,
+        "ic_IWAP": [
+          36,
+          84,
+          174,
+          48
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "native_fanout",
+        "policy": "seed17",
+        "resident": {
+          "boundary_moves": 4,
+          "cursor_bits": 6,
+          "data_bits": 4,
+          "gate_events": 2,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 2,
+        "depth": 4,
+        "ic_IWAP": [
+          36,
+          84,
+          174,
+          44
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "retained_chain",
+        "policy": "fifo",
+        "resident": {
+          "boundary_moves": 4,
+          "cursor_bits": 6,
+          "data_bits": 4,
+          "gate_events": 2,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 2,
+        "depth": 4,
+        "ic_IWAP": [
+          36,
+          84,
+          174,
+          46
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "retained_chain",
+        "policy": "lifo",
+        "resident": {
+          "boundary_moves": 4,
+          "cursor_bits": 6,
+          "data_bits": 4,
+          "gate_events": 2,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 2,
+        "depth": 4,
+        "ic_IWAP": [
+          36,
+          84,
+          174,
+          46
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "retained_chain",
+        "policy": "seed17",
+        "resident": {
+          "boundary_moves": 4,
+          "cursor_bits": 6,
+          "data_bits": 4,
+          "gate_events": 2,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 4,
+        "depth": 8,
+        "ic_IWAP": [
+          57,
+          60,
+          139,
+          65
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "literal",
+        "policy": "fifo",
+        "resident": {
+          "boundary_moves": 8,
+          "cursor_bits": 8,
+          "data_bits": 8,
+          "gate_events": 4,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 4,
+        "depth": 8,
+        "ic_IWAP": [
+          57,
+          60,
+          139,
+          59
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "literal",
+        "policy": "lifo",
+        "resident": {
+          "boundary_moves": 8,
+          "cursor_bits": 8,
+          "data_bits": 8,
+          "gate_events": 4,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 4,
+        "depth": 8,
+        "ic_IWAP": [
+          57,
+          60,
+          139,
+          65
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "literal",
+        "policy": "seed17",
+        "resident": {
+          "boundary_moves": 8,
+          "cursor_bits": 8,
+          "data_bits": 8,
+          "gate_events": 4,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 4,
+        "depth": 8,
+        "ic_IWAP": [
+          57,
+          116,
+          251,
+          81
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "native_fanout",
+        "policy": "fifo",
+        "resident": {
+          "boundary_moves": 8,
+          "cursor_bits": 8,
+          "data_bits": 8,
+          "gate_events": 4,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 4,
+        "depth": 8,
+        "ic_IWAP": [
+          57,
+          116,
+          251,
+          97
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "native_fanout",
+        "policy": "lifo",
+        "resident": {
+          "boundary_moves": 8,
+          "cursor_bits": 8,
+          "data_bits": 8,
+          "gate_events": 4,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 4,
+        "depth": 8,
+        "ic_IWAP": [
+          57,
+          116,
+          251,
+          89
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "native_fanout",
+        "policy": "seed17",
+        "resident": {
+          "boundary_moves": 8,
+          "cursor_bits": 8,
+          "data_bits": 8,
+          "gate_events": 4,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 4,
+        "depth": 8,
+        "ic_IWAP": [
+          57,
+          116,
+          251,
+          65
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "retained_chain",
+        "policy": "fifo",
+        "resident": {
+          "boundary_moves": 8,
+          "cursor_bits": 8,
+          "data_bits": 8,
+          "gate_events": 4,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 4,
+        "depth": 8,
+        "ic_IWAP": [
+          57,
+          116,
+          251,
+          67
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "retained_chain",
+        "policy": "lifo",
+        "resident": {
+          "boundary_moves": 8,
+          "cursor_bits": 8,
+          "data_bits": 8,
+          "gate_events": 4,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 4,
+        "depth": 8,
+        "ic_IWAP": [
+          57,
+          116,
+          251,
+          67
+        ],
+        "ic_reserve": "retain1",
+        "ic_strategy": "retained_chain",
+        "policy": "seed17",
+        "resident": {
+          "boundary_moves": 8,
+          "cursor_bits": 8,
+          "data_bits": 8,
+          "gate_events": 4,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 4,
+        "depth": 8,
+        "ic_IWAP": [
+          58,
+          71,
+          154,
+          66
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "literal",
+        "policy": "fifo",
+        "resident": {
+          "boundary_moves": 8,
+          "cursor_bits": 8,
+          "data_bits": 8,
+          "gate_events": 4,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 4,
+        "depth": 8,
+        "ic_IWAP": [
+          58,
+          71,
+          154,
+          60
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "literal",
+        "policy": "lifo",
+        "resident": {
+          "boundary_moves": 8,
+          "cursor_bits": 8,
+          "data_bits": 8,
+          "gate_events": 4,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 4,
+        "depth": 8,
+        "ic_IWAP": [
+          58,
+          71,
+          154,
+          66
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "literal",
+        "policy": "seed17",
+        "resident": {
+          "boundary_moves": 8,
+          "cursor_bits": 8,
+          "data_bits": 8,
+          "gate_events": 4,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 4,
+        "depth": 8,
+        "ic_IWAP": [
+          58,
+          127,
+          266,
+          82
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "native_fanout",
+        "policy": "fifo",
+        "resident": {
+          "boundary_moves": 8,
+          "cursor_bits": 8,
+          "data_bits": 8,
+          "gate_events": 4,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 4,
+        "depth": 8,
+        "ic_IWAP": [
+          58,
+          127,
+          266,
+          98
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "native_fanout",
+        "policy": "lifo",
+        "resident": {
+          "boundary_moves": 8,
+          "cursor_bits": 8,
+          "data_bits": 8,
+          "gate_events": 4,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 4,
+        "depth": 8,
+        "ic_IWAP": [
+          58,
+          127,
+          266,
+          90
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "native_fanout",
+        "policy": "seed17",
+        "resident": {
+          "boundary_moves": 8,
+          "cursor_bits": 8,
+          "data_bits": 8,
+          "gate_events": 4,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 4,
+        "depth": 8,
+        "ic_IWAP": [
+          58,
+          127,
+          266,
+          66
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "retained_chain",
+        "policy": "fifo",
+        "resident": {
+          "boundary_moves": 8,
+          "cursor_bits": 8,
+          "data_bits": 8,
+          "gate_events": 4,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 4,
+        "depth": 8,
+        "ic_IWAP": [
+          58,
+          127,
+          266,
+          68
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "retained_chain",
+        "policy": "lifo",
+        "resident": {
+          "boundary_moves": 8,
+          "cursor_bits": 8,
+          "data_bits": 8,
+          "gate_events": 4,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      },
+      {
+        "count": 4,
+        "depth": 8,
+        "ic_IWAP": [
+          58,
+          127,
+          266,
+          68
+        ],
+        "ic_reserve": "dispose_all",
+        "ic_strategy": "retained_chain",
+        "policy": "seed17",
+        "resident": {
+          "boundary_moves": 8,
+          "cursor_bits": 8,
+          "data_bits": 8,
+          "gate_events": 4,
+          "gate_sites": 1,
+          "lane_count": 2,
+          "scratch_bits": 0
+        },
+        "work": "copy_A"
+      }
+    ],
+    "shared_and": [
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          18,
+          37,
+          15
+        ],
+        "inputs": [
+          0,
+          0,
+          0
+        ],
+        "out": 0,
+        "policy": "fifo",
+        "readable": 12,
+        "variant": 0
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          18,
+          37,
+          15
+        ],
+        "inputs": [
+          0,
+          0,
+          0
+        ],
+        "out": 0,
+        "policy": "lifo",
+        "readable": 12,
+        "variant": 0
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          18,
+          37,
+          15
+        ],
+        "inputs": [
+          0,
+          0,
+          0
+        ],
+        "out": 0,
+        "policy": "seed17",
+        "readable": 12,
+        "variant": 0
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          17,
+          35,
+          13
+        ],
+        "inputs": [
+          0,
+          0,
+          1
+        ],
+        "out": 0,
+        "policy": "fifo",
+        "readable": 12,
+        "variant": 0
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          17,
+          35,
+          15
+        ],
+        "inputs": [
+          0,
+          0,
+          1
+        ],
+        "out": 0,
+        "policy": "lifo",
+        "readable": 12,
+        "variant": 0
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          17,
+          35,
+          15
+        ],
+        "inputs": [
+          0,
+          0,
+          1
+        ],
+        "out": 0,
+        "policy": "seed17",
+        "readable": 12,
+        "variant": 0
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          17,
+          35,
+          13
+        ],
+        "inputs": [
+          0,
+          1,
+          0
+        ],
+        "out": 0,
+        "policy": "fifo",
+        "readable": 12,
+        "variant": 0
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          17,
+          35,
+          15
+        ],
+        "inputs": [
+          0,
+          1,
+          0
+        ],
+        "out": 0,
+        "policy": "lifo",
+        "readable": 12,
+        "variant": 0
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          17,
+          35,
+          15
+        ],
+        "inputs": [
+          0,
+          1,
+          0
+        ],
+        "out": 0,
+        "policy": "seed17",
+        "readable": 12,
+        "variant": 0
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          16,
+          33,
+          13
+        ],
+        "inputs": [
+          0,
+          1,
+          1
+        ],
+        "out": 0,
+        "policy": "fifo",
+        "readable": 12,
+        "variant": 0
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          16,
+          33,
+          15
+        ],
+        "inputs": [
+          0,
+          1,
+          1
+        ],
+        "out": 0,
+        "policy": "lifo",
+        "readable": 12,
+        "variant": 0
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          16,
+          33,
+          15
+        ],
+        "inputs": [
+          0,
+          1,
+          1
+        ],
+        "out": 0,
+        "policy": "seed17",
+        "readable": 12,
+        "variant": 0
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          21,
+          43,
+          17
+        ],
+        "inputs": [
+          1,
+          0,
+          0
+        ],
+        "out": 0,
+        "policy": "fifo",
+        "readable": 12,
+        "variant": 0
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          21,
+          43,
+          15
+        ],
+        "inputs": [
+          1,
+          0,
+          0
+        ],
+        "out": 0,
+        "policy": "lifo",
+        "readable": 12,
+        "variant": 0
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          21,
+          43,
+          15
+        ],
+        "inputs": [
+          1,
+          0,
+          0
+        ],
+        "out": 0,
+        "policy": "seed17",
+        "readable": 12,
+        "variant": 0
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          18,
+          37,
+          15
+        ],
+        "inputs": [
+          1,
+          0,
+          1
+        ],
+        "out": 0,
+        "policy": "fifo",
+        "readable": 12,
+        "variant": 0
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          18,
+          37,
+          15
+        ],
+        "inputs": [
+          1,
+          0,
+          1
+        ],
+        "out": 0,
+        "policy": "lifo",
+        "readable": 12,
+        "variant": 0
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          18,
+          37,
+          15
+        ],
+        "inputs": [
+          1,
+          0,
+          1
+        ],
+        "out": 0,
+        "policy": "seed17",
+        "readable": 12,
+        "variant": 0
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          20,
+          41,
+          15
+        ],
+        "inputs": [
+          1,
+          1,
+          0
+        ],
+        "out": 0,
+        "policy": "fifo",
+        "readable": 12,
+        "variant": 0
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          20,
+          41,
+          15
+        ],
+        "inputs": [
+          1,
+          1,
+          0
+        ],
+        "out": 0,
+        "policy": "lifo",
+        "readable": 12,
+        "variant": 0
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          20,
+          41,
+          15
+        ],
+        "inputs": [
+          1,
+          1,
+          0
+        ],
+        "out": 0,
+        "policy": "seed17",
+        "readable": 12,
+        "variant": 0
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          20,
+          41,
+          15
+        ],
+        "inputs": [
+          1,
+          1,
+          1
+        ],
+        "out": 1,
+        "policy": "fifo",
+        "readable": 12,
+        "variant": 0
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          20,
+          41,
+          15
+        ],
+        "inputs": [
+          1,
+          1,
+          1
+        ],
+        "out": 1,
+        "policy": "lifo",
+        "readable": 12,
+        "variant": 0
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          20,
+          41,
+          15
+        ],
+        "inputs": [
+          1,
+          1,
+          1
+        ],
+        "out": 1,
+        "policy": "seed17",
+        "readable": 12,
+        "variant": 0
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          15,
+          31,
+          15
+        ],
+        "inputs": [
+          0,
+          0,
+          0
+        ],
+        "out": 0,
+        "policy": "fifo",
+        "readable": 12,
+        "variant": 1
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          15,
+          31,
+          15
+        ],
+        "inputs": [
+          0,
+          0,
+          0
+        ],
+        "out": 0,
+        "policy": "lifo",
+        "readable": 12,
+        "variant": 1
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          15,
+          31,
+          15
+        ],
+        "inputs": [
+          0,
+          0,
+          0
+        ],
+        "out": 0,
+        "policy": "seed17",
+        "readable": 12,
+        "variant": 1
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          14,
+          29,
+          13
+        ],
+        "inputs": [
+          0,
+          0,
+          1
+        ],
+        "out": 0,
+        "policy": "fifo",
+        "readable": 12,
+        "variant": 1
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          14,
+          29,
+          15
+        ],
+        "inputs": [
+          0,
+          0,
+          1
+        ],
+        "out": 0,
+        "policy": "lifo",
+        "readable": 12,
+        "variant": 1
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          14,
+          29,
+          15
+        ],
+        "inputs": [
+          0,
+          0,
+          1
+        ],
+        "out": 0,
+        "policy": "seed17",
+        "readable": 12,
+        "variant": 1
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          14,
+          29,
+          13
+        ],
+        "inputs": [
+          0,
+          1,
+          0
+        ],
+        "out": 0,
+        "policy": "fifo",
+        "readable": 12,
+        "variant": 1
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          14,
+          29,
+          15
+        ],
+        "inputs": [
+          0,
+          1,
+          0
+        ],
+        "out": 0,
+        "policy": "lifo",
+        "readable": 12,
+        "variant": 1
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          14,
+          29,
+          15
+        ],
+        "inputs": [
+          0,
+          1,
+          0
+        ],
+        "out": 0,
+        "policy": "seed17",
+        "readable": 12,
+        "variant": 1
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          13,
+          27,
+          13
+        ],
+        "inputs": [
+          0,
+          1,
+          1
+        ],
+        "out": 0,
+        "policy": "fifo",
+        "readable": 12,
+        "variant": 1
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          13,
+          27,
+          15
+        ],
+        "inputs": [
+          0,
+          1,
+          1
+        ],
+        "out": 0,
+        "policy": "lifo",
+        "readable": 12,
+        "variant": 1
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          13,
+          27,
+          15
+        ],
+        "inputs": [
+          0,
+          1,
+          1
+        ],
+        "out": 0,
+        "policy": "seed17",
+        "readable": 12,
+        "variant": 1
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          18,
+          37,
+          17
+        ],
+        "inputs": [
+          1,
+          0,
+          0
+        ],
+        "out": 0,
+        "policy": "fifo",
+        "readable": 12,
+        "variant": 1
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          18,
+          37,
+          15
+        ],
+        "inputs": [
+          1,
+          0,
+          0
+        ],
+        "out": 0,
+        "policy": "lifo",
+        "readable": 12,
+        "variant": 1
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          18,
+          37,
+          15
+        ],
+        "inputs": [
+          1,
+          0,
+          0
+        ],
+        "out": 0,
+        "policy": "seed17",
+        "readable": 12,
+        "variant": 1
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          15,
+          31,
+          15
+        ],
+        "inputs": [
+          1,
+          0,
+          1
+        ],
+        "out": 0,
+        "policy": "fifo",
+        "readable": 12,
+        "variant": 1
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          15,
+          31,
+          15
+        ],
+        "inputs": [
+          1,
+          0,
+          1
+        ],
+        "out": 0,
+        "policy": "lifo",
+        "readable": 12,
+        "variant": 1
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          15,
+          31,
+          15
+        ],
+        "inputs": [
+          1,
+          0,
+          1
+        ],
+        "out": 0,
+        "policy": "seed17",
+        "readable": 12,
+        "variant": 1
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          17,
+          35,
+          15
+        ],
+        "inputs": [
+          1,
+          1,
+          0
+        ],
+        "out": 0,
+        "policy": "fifo",
+        "readable": 12,
+        "variant": 1
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          17,
+          35,
+          15
+        ],
+        "inputs": [
+          1,
+          1,
+          0
+        ],
+        "out": 0,
+        "policy": "lifo",
+        "readable": 12,
+        "variant": 1
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          17,
+          35,
+          15
+        ],
+        "inputs": [
+          1,
+          1,
+          0
+        ],
+        "out": 0,
+        "policy": "seed17",
+        "readable": 12,
+        "variant": 1
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          15,
+          31,
+          15
+        ],
+        "inputs": [
+          1,
+          1,
+          1
+        ],
+        "out": 1,
+        "policy": "fifo",
+        "readable": 12,
+        "variant": 1
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          15,
+          31,
+          15
+        ],
+        "inputs": [
+          1,
+          1,
+          1
+        ],
+        "out": 1,
+        "policy": "lifo",
+        "readable": 12,
+        "variant": 1
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          15,
+          31,
+          15
+        ],
+        "inputs": [
+          1,
+          1,
+          1
+        ],
+        "out": 1,
+        "policy": "seed17",
+        "readable": 12,
+        "variant": 1
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          14,
+          29,
+          15
+        ],
+        "inputs": [
+          0,
+          0,
+          0
+        ],
+        "out": 0,
+        "policy": "fifo",
+        "readable": 12,
+        "variant": 2
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          14,
+          29,
+          15
+        ],
+        "inputs": [
+          0,
+          0,
+          0
+        ],
+        "out": 0,
+        "policy": "lifo",
+        "readable": 12,
+        "variant": 2
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          14,
+          29,
+          15
+        ],
+        "inputs": [
+          0,
+          0,
+          0
+        ],
+        "out": 0,
+        "policy": "seed17",
+        "readable": 12,
+        "variant": 2
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          13,
+          27,
+          13
+        ],
+        "inputs": [
+          0,
+          0,
+          1
+        ],
+        "out": 0,
+        "policy": "fifo",
+        "readable": 12,
+        "variant": 2
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          13,
+          27,
+          15
+        ],
+        "inputs": [
+          0,
+          0,
+          1
+        ],
+        "out": 0,
+        "policy": "lifo",
+        "readable": 12,
+        "variant": 2
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          13,
+          27,
+          15
+        ],
+        "inputs": [
+          0,
+          0,
+          1
+        ],
+        "out": 0,
+        "policy": "seed17",
+        "readable": 12,
+        "variant": 2
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          13,
+          27,
+          13
+        ],
+        "inputs": [
+          0,
+          1,
+          0
+        ],
+        "out": 0,
+        "policy": "fifo",
+        "readable": 12,
+        "variant": 2
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          13,
+          27,
+          15
+        ],
+        "inputs": [
+          0,
+          1,
+          0
+        ],
+        "out": 0,
+        "policy": "lifo",
+        "readable": 12,
+        "variant": 2
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          13,
+          27,
+          15
+        ],
+        "inputs": [
+          0,
+          1,
+          0
+        ],
+        "out": 0,
+        "policy": "seed17",
+        "readable": 12,
+        "variant": 2
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          12,
+          25,
+          13
+        ],
+        "inputs": [
+          0,
+          1,
+          1
+        ],
+        "out": 0,
+        "policy": "fifo",
+        "readable": 12,
+        "variant": 2
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          12,
+          25,
+          15
+        ],
+        "inputs": [
+          0,
+          1,
+          1
+        ],
+        "out": 0,
+        "policy": "lifo",
+        "readable": 12,
+        "variant": 2
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          12,
+          25,
+          15
+        ],
+        "inputs": [
+          0,
+          1,
+          1
+        ],
+        "out": 0,
+        "policy": "seed17",
+        "readable": 12,
+        "variant": 2
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          17,
+          35,
+          17
+        ],
+        "inputs": [
+          1,
+          0,
+          0
+        ],
+        "out": 0,
+        "policy": "fifo",
+        "readable": 12,
+        "variant": 2
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          17,
+          35,
+          15
+        ],
+        "inputs": [
+          1,
+          0,
+          0
+        ],
+        "out": 0,
+        "policy": "lifo",
+        "readable": 12,
+        "variant": 2
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          17,
+          35,
+          15
+        ],
+        "inputs": [
+          1,
+          0,
+          0
+        ],
+        "out": 0,
+        "policy": "seed17",
+        "readable": 12,
+        "variant": 2
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          14,
+          29,
+          15
+        ],
+        "inputs": [
+          1,
+          0,
+          1
+        ],
+        "out": 0,
+        "policy": "fifo",
+        "readable": 12,
+        "variant": 2
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          14,
+          29,
+          15
+        ],
+        "inputs": [
+          1,
+          0,
+          1
+        ],
+        "out": 0,
+        "policy": "lifo",
+        "readable": 12,
+        "variant": 2
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          14,
+          29,
+          15
+        ],
+        "inputs": [
+          1,
+          0,
+          1
+        ],
+        "out": 0,
+        "policy": "seed17",
+        "readable": 12,
+        "variant": 2
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          16,
+          33,
+          15
+        ],
+        "inputs": [
+          1,
+          1,
+          0
+        ],
+        "out": 0,
+        "policy": "fifo",
+        "readable": 12,
+        "variant": 2
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          16,
+          33,
+          15
+        ],
+        "inputs": [
+          1,
+          1,
+          0
+        ],
+        "out": 0,
+        "policy": "lifo",
+        "readable": 12,
+        "variant": 2
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          16,
+          33,
+          15
+        ],
+        "inputs": [
+          1,
+          1,
+          0
+        ],
+        "out": 0,
+        "policy": "seed17",
+        "readable": 12,
+        "variant": 2
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          14,
+          29,
+          15
+        ],
+        "inputs": [
+          1,
+          1,
+          1
+        ],
+        "out": 1,
+        "policy": "fifo",
+        "readable": 12,
+        "variant": 2
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          14,
+          29,
+          15
+        ],
+        "inputs": [
+          1,
+          1,
+          1
+        ],
+        "out": 1,
+        "policy": "lifo",
+        "readable": 12,
+        "variant": 2
+      },
+      {
+        "bits": 13,
+        "gates": 19,
+        "ic_IWAP": [
+          13,
+          14,
+          29,
+          15
+        ],
+        "inputs": [
+          1,
+          1,
+          1
+        ],
+        "out": 1,
+        "policy": "seed17",
+        "readable": 12,
+        "variant": 2
+      }
+    ]
+  },
+  "stage": "M4"
+}
