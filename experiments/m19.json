@@ -1,0 +1,58 @@
+{
+  "stage": "M19",
+  "version": 1,
+  "scope": "Reproducible campaign summary and offline report, no new superiority claims.",
+  "checkpoints": {
+    "M8": {
+      "commit": "5c8046302fc9d986ea672f9fab64eff9a9865182",
+      "sha256": "b52c5c3c9f6ff7bc96def4f77bbac8d47c12935ad6ab4a1eb1f755842cbbe266"
+    },
+    "M9": {
+      "commit": "4319b05d02b5da1d1f791cfa65b6b8317519439e",
+      "sha256": "4b05638f72838c47c98d7abddd68ee0c34ab3ad3444817fe2fcd4889af9609d5"
+    },
+    "M10": {
+      "commit": "375546509b830a75e4c9f074fad222b693f5e427",
+      "sha256": "5571d08b5a7a48fe149fd18bf257ff4c00bcbf3f77834c7afd2ef45de77ce23c"
+    },
+    "M11": {
+      "commit": "ff718fd9395e1629012c0b28ffd0f383da090ef8",
+      "sha256": "eb3f5bb37c9c717d7e9c96d1cca7165ee677b14998397ed22e8ea5e146b4f32c"
+    },
+    "M12": {
+      "commit": "3ec4f8c8b95fce6b3ae3079c42dc9f7f7c4b1172",
+      "sha256": "f90a84c7722d758f6778555ffae6bd9e0c19649b13899c8595fd873e5cec5a55"
+    },
+    "M13": {
+      "commit": "71dd25bde49346187979222708a44edbf897c3ba",
+      "sha256": "b6006f8cd5bc01f1b8facef201a9be2144eaa8bfe4b3e0a6d2c88ff32c63a099"
+    },
+    "M14": {
+      "commit": "91f250155f15ee5a534a45ad89d6cf2f835864b8",
+      "sha256": "de4c86753de306768ea4653d9d4d75e2fed206bd2859a1861147e1ee0d1cf2c9"
+    },
+    "M15": {
+      "commit": "9e6ffb41d71d1fb2dc2e307ce9ea48d4c6abd4a1",
+      "sha256": "01b0b4a9272ebac0a2d95d15cd2745f936a876bf8505c5211ae730f622619b2e"
+    },
+    "M16": {
+      "commit": "a2a23d2b16cc6527b20dc34397237cab0912ded6",
+      "sha256": "be263983943b12cc61f59471f56f2b4922b13a7335e972279c6405ac563a3a2c"
+    },
+    "M17": {
+      "commit": "1ec8a078fbdaabc6b9f023fd56148e4b9742ab56",
+      "sha256": "f75e6775df080f49a154e39186c89c6d74083cf4494dca41ac52bb18e2451149"
+    },
+    "M18": {
+      "commit": "b1a7ce53056672c925aaae91ed41a16b3f99cd5f",
+      "sha256": "a38c961e44af7adfb69d13ed3a7d96f0b36333ee602cf8664064224367f215ac"
+    }
+  },
+  "review": [
+    "Recheck canonical reports and all linked raw sidecars. Reject missing or altered sources.",
+    "Verify synthesis and retention rows, map deployments to their placement and cap, replay clock trajectories from the exact reported inputs, and preserve failed controls.",
+    "Interactive reading copy must work offline without remote code. Display both wins and counterexamples. Test phone and desktop widths.",
+    "Expose a command for new 1–7 input tables and a second command for the two-round causal switch. Strictly check input ranges and inverses."
+  ],
+  "next": "Write a Chinese account of the results and a prioritized, falsifiable follow-up plan."
+}
