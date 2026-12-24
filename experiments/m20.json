@@ -1,0 +1,48 @@
+{
+  "stage": "M20",
+  "version": 1,
+  "question": "Does removing address collisions, removing padding or predicting future popularity change the preferred reuse granularity? This is a new demand experiment on known M17 descriptions, not a blind test of new functions.",
+  "source": "M19 checkpoint for M17. Reconstruct the same canonical programs and recheck class membership. Reuse only archived M17 cold and local executions on the original five 256-job streams. Regenerate any missing or changed evidence only under its own protocol.",
+  "limits": {
+    "prefix": 64,
+    "test": 256,
+    "placements": [
+      null,
+      7,
+      17,
+      53,
+      89
+    ],
+    "gate_sites": [
+      31,
+      62,
+      124
+    ],
+    "methods": [
+      "parts",
+      "fused",
+      "portfolio"
+    ],
+    "temporary": 31,
+    "period": 64,
+    "shapes": [
+      "direct",
+      "padded",
+      "packed"
+    ]
+  },
+  "static": "Fixed set for the full test. Same Shelf service, one probe per call if any graph retained, rent each live graph per call, same installation and retirement. An idle capacity costs nothing. Cold has no probes. Direct uses the original seeded address and fixed span. Padded has the same number of slots without address conflicts. Packed uses actual gate counts. Bind selected graphs at startup. Hold metadata lookup convention fixed. No per-call relocation.",
+  "decision": "Use the exact M17 fixed-set tariff. Maximize net savings including probe overhead. Break ties by actual occupied gate sites then increasing selected-key tuple, prefer empty at zero gain. Validate by complete enumeration of subsets of the seen keys and by independently executing each distinct admitted subset. Verify no live residue, all targets, hits, capacities, outputs, cleanup and predicted bill. Match known M17 packed-oracle work. Deduplicate identical fixed deployments, record the identity of each execution.",
+  "decompose": "For paired placements local minus packed-hindsight equals (local minus direct terminal cleanup) + (local minus direct work up to cleanup) + (direct minus padded) + (padded minus packed). Last two terms nonnegative under full future information. Dynamic forward differences include admission, controller and timing. No interpretation as isolated causal price of dynamics.",
+  "streams": {
+    "types": "Every prefix and test uses the M17 stream input/target progression restarted at index 0. Material descriptions fixed. All test policies start with no deployed graphs except their billed initial selection. Prefix jobs always use cold service. Execute prefix policies and seal choices before building the test sequences. Only request distributions, not the catalog, are held out.",
+    "hot": "Prefix and stable test on shared indices. For each job draw Random(seed).randrange(2), then randrange(8). If first draw is 0 take index 0 otherwise take the second draw. Prefix seed 20341, test seed 20342.",
+    "swap": "Same prefix and test draws as hot. Replace the forced test index 0 by 7.",
+    "cycle": "Cycle the 12 mixed vectors for prefix. Use reverse order of the same 12 throughout test.",
+    "different": "Same prefix as cycle, cycle the six new vectors for test. No overlapping normalized class.",
+    "common_parts": "Alternate shared indices 0 and 7 for prefix. Cycle shared indices 1,2,3,4,5,6 for test. No overlapping normalized class."
+  },
+  "history": "Independent prefix choice from observed key counts scaled by 4, including the expected number of calls for rent. The same solver with actual test counts provides the hindsight control. Keep the real M17 online controller. Test history, direct-hindsight and online for every paired placement. Also check padded and packed with and without future information. Compare each with cold. Save the complete history decision files in a separate commit before running test workloads.",
+  "selection": "External DP, not reversible logic. Expose selection cost instead of treating the best placement as free. Count two operations per prefix command (read and increment), one initial counter per library entry, one score per observed key, one extension attempt per reachable prior DP state per key, one terminal comparison per final state, one copy per selected key. Show suffix-only service work, λ=1 and λ=4 sensitivity per selector operation, and prefix-cold + λ=1 + suffix. Do not charge the diagnostic exhaustive solver as selection work. Keep table compilation and M14 training outside all comparisons.",
+  "criteria": "Strict split win only below both whole strategies. Report paired wins per family and budget, including ties, history regret versus identical-layout hindsight, and invalid selections. Recommend split for a specific new stream only if strict net gains hold for all five paired placements at λ=1 with and without prefix cold execution. No inference beyond the declared streams. Distinguish externally chosen fixed sets and a genuinely local online protocol."
+}
