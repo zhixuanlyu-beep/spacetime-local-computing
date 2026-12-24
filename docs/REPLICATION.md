@@ -2,10 +2,10 @@
 
 ## 1　固定版本
 
-在有 Git 和 Python 3.11 或 3.12 的环境执行。也可下载 [M8 源码压缩包](https://github.com/zhixuanlyu-beep/spacetime-local-computing/archive/refs/tags/M8.zip)，解压后从创建虚拟环境开始。
+在有 Git 和 Python 3.11 或 3.12 的环境执行。也可下载 [M19 源码压缩包](https://github.com/zhixuanlyu-beep/spacetime-local-computing/archive/refs/tags/M19.zip)，解压后从创建虚拟环境开始。
 
 ```sh
-git clone --branch M8 --depth 1 https://github.com/zhixuanlyu-beep/spacetime-local-computing.git
+git clone --branch M19 --depth 1 https://github.com/zhixuanlyu-beep/spacetime-local-computing.git
 cd spacetime-local-computing
 python -m venv .venv
 . .venv/bin/activate
@@ -14,7 +14,7 @@ python -m unittest discover -s tests -v
 python -m stlocal verify
 ```
 
-Windows PowerShell 可用 `.venv\Scripts\Activate.ps1` 激活。安装阶段需能取得 [固定依赖](../requirements.txt)。标准验证既不读取 Git 历史，也不访问网络。M0 的协议在每次构建前校验，M1 至 M8 逐一重算。发现不一致会抛出异常并以非零返回码退出。
+Windows PowerShell 可用 `.venv\Scripts\Activate.ps1` 激活。安装阶段需能取得 [固定依赖](../requirements.txt)。标准验证既不读取 Git 历史，也不访问网络。M0 的协议在每次构建前校验，M1 至 M19 逐一重算。只复现首轮可选择 `M8` 标签。发现不一致会抛出异常并以非零返回码退出。
 
 ## 2　分开重放各层
 
@@ -24,13 +24,17 @@ Windows PowerShell 可用 `.venv\Scripts\Activate.ps1` 激活。安装阶段需�
 | 一条拒绝证据、一个通过的候选 | `python -m stlocal.probe binary_08 0` 和 `python -m stlocal.probe binary_08 10` |
 | 发现、复用、IC 配对和规则搜索 | `python -m stlocal verify M2 M3 M4 M5` |
 | 路由、干涉、逐层汇总 | `python -m stlocal verify M6 M7 M8` |
-| 只检查汇总引用与离线报告 | `python -m stlocal verify M8` |
+| 预算、IC 迁移与反馈 | `python -m stlocal verify M9 M10` |
+| 转录、观察者、相干匹配 | `python -m stlocal verify M11 M12 M13` |
+| 留存、匿名观测、同门集合成与同容量部署 | `python -m stlocal verify M14 M15 M16 M17` |
+| 粒子接边、局部钟反馈与逆向恢复 | `python -m stlocal verify M18` |
+| 只检查汇总引用、派生读数与两份离线报告 | `python -m stlocal verify M19` |
 | 重建所有实验结果和页面 | `python -m stlocal run` |
 | 隔离重建并比较，不覆盖当前结果 | `python tools/rebuild.py` |
 
-`verify` 是只读操作。`run` 会改写指定结果，建议在独立副本运行。M3、M4、M5 读取冻结的 M2，M7 需要 M6 的路由轨迹。M8 读取 M1 至 M7 的既有归档并重新计算汇总。单独核对 M8 不会重跑前七个实验。需要从空的 `results` 重建时，按默认顺序运行全部阶段。
+`verify` 是只读操作。`run` 会改写指定结果，建议在独立副本运行。M3、M4、M5 读取冻结的 M2，M7 需要 M6 的路由轨迹。M8 读取 M1 至 M7 的既有归档并重新计算汇总。M19 再核对 M8 与 M9 至 M18 的既有证据及其交叉引用。单独核对汇总阶段不会重跑全部前置实验。需要从空的 `results` 重建时，按默认顺序运行全部阶段。
 
-[隔离重建脚本](../tools/rebuild.py) 创建临时目录，只带入 `stlocal` 和 `experiments`。脚本从没有结果的状态运行整个流程，逐项比较 8 份 JSON、6 份解压证据和离线页面。Python 3.12 的 CI 额外执行此检查。
+[隔离重建脚本](../tools/rebuild.py) 创建临时目录，只带入 `stlocal` 和 `experiments`。脚本从没有结果的状态运行整个流程，逐项比较 19 份 JSON、19 份解压证据和 2 个离线页面。Python 3.12 的 CI 额外执行此检查。
 
 ## 3　复核 IC 原始档案
 
@@ -45,7 +49,7 @@ python -m stlocal.baseline --directory /path/to/archives
 
 ## 4　数据格式
 
-[检查点清单](../experiments/checkpoints.json) 记录 M0 至 M7 各标签的提交及摘要。M0 对协议原始字节计算摘要，M1 至 M7 对规范 JSON 计算。规范 JSON 采用 UTF-8、键排序、紧凑分隔符、有限数字，不接受重复键。每份 JSON 中的 `raw_sha256` 针对解压后的字节，不依赖 gzip 时间戳或压缩库版本。验证还会比较重算的原始字节和归档。
+[检查点清单](../experiments/checkpoints.json) 记录 M0 至 M7 各标签的提交及摘要。[M19 清单](../experiments/m19.json) 接续固定 M8 至 M18。M0 对协议原始字节计算摘要，各阶段结果对规范 JSON 计算。规范 JSON 采用 UTF-8、键排序、紧凑分隔符、有限数字，不接受重复键。每份 JSON 中的 `raw_sha256` 针对解压后的字节，不依赖 gzip 时间戳或压缩库版本。验证还会比较重算的原始字节和归档。
 
 | 原始文件 | 索引或内容 |
 |---|---|
@@ -55,6 +59,8 @@ python -m stlocal.baseline --directory /path/to/archives
 | [M5-probes.bin.gz](../results/M5-probes.bin.gz) | 交换对偏移后按二元掩码和候选编号排列，拒绝码同 M2 |
 | [M6-routes.json.gz](../results/M6-routes.json.gz) | 每个布线和载荷的正反轨迹、站点、钟读数与包内连线 |
 | [M7-ticks.json.gz](../results/M7-ticks.json.gz) | 真实轨迹中的钟事件顺序与可见度 |
+
+后续逐例记录按 [M9](M9.md)、[M10](M10.md)、[M11](M11.md)、[M12](M12.md)、[M13](M13.md)、[M14](M14.md)、[M15](M15.md)、[M16](M16.md)、[M17](M17.md) 和 [M18](M18.md) 的首行链接定位。M19 直接从这些文件导出交互页所需的片段，[字段索引](M19.md) 给出每列含义。
 
 例如，直接读出两次汇合的 2、1 布线的首个 FIFO 样本。
 
@@ -72,6 +78,19 @@ print(case["runs"]["fifo"]["ticks"])        # [4, 2]
 
 ## 5　离线交互版
 
+下载 [docs/explorer.html](explorer.html) 可复查第二份报告。对应[模板](../stlocal/explorer.template.html)和[浏览器脚本](../tools/check_explorer.py)独立于首轮。下面最后一条命令需要额外安装 Playwright 并提供本地 Chromium，验证 30 组部署、270 条电路的起点与终点、16 组图事件的全部切面和 202 种光学条件，在六种宽度下分别检查明暗主题。
+
+```sh
+python -m stlocal verify M19
+python -m stlocal.lab synth 3 0x96 --input 111 --target 1
+python -m stlocal.lab clock --cells 0010 --gray
+python tools/check_explorer.py --browser /path/to/chromium
+```
+
 下载 [docs/report.html](report.html) 后直接用浏览器打开。所有测量数据嵌在文件中，不加载远程资源。链接只有在主动点击时才导航。模板在 [stlocal/report.template.html](../stlocal/report.template.html)。`python -m stlocal run M8` 重新生成页面，`python -m stlocal verify M8` 检查页面是否与模板及数据一致。
 
 另有可选的[浏览器测试](../tools/check_report.py)。在装有 Playwright 和本地 Chromium 的独立开发环境执行 `python tools/check_report.py --browser /path/to/chromium`。已安装 Playwright 自带浏览器时可以省略 `--browser`。检查过程在离线上下文载入页面内容，覆盖 15 种部署、36 个任务、19 个干涉条件及 6 种宽度。它不属于核心依赖或默认 CI。
+
+## 6　核对历史标签
+
+标签审计是可选步骤。在包含全部历史和标签的 Git 克隆中运行 `python tools/check_releases.py`。[脚本](../tools/check_releases.py) 检查 M0 至 M18 的提交、祖先关系、各标签原始结果、19 个解压数据文件以及交互版引用的历史说明。它不连接远端。浅克隆和源码压缩包没有完整的 Git 历史，可以直接做前五节的复核。

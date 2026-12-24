@@ -1,0 +1,651 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>保留什么，才能少做工作？ · 可逆局域计算 02</title>
+<style>
+:root{
+ --paper:#f5f5ef;--sheet:#fffefa;--ink:#172f34;--dim:#546465;--rule:#cbd5cf;
+ --soft:#e8ede9;--accent:#00695b;--tint:#d9eee4;--on:#fff;--rust:#a8421c;--pale:#f5e5d8;--blue:#375d9a;
+ --serif:"Songti SC","Noto Serif CJK SC","Source Han Serif CN",serif;
+ --mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+}
+@media(prefers-color-scheme:dark){
+ :root{--paper:#111f22;--sheet:#172b2e;--ink:#eff5f1;--dim:#adc4c3;--rule:#3e5556;
+ --soft:#243d40;--accent:#74d9bc;--tint:#1a473f;--on:#0d2e2d;--rust:#ffad80;--pale:#4a3024;--blue:#aabfff}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+main{max-width:1220px;padding:0 clamp(14px,4.5vw,64px) 40px;margin:auto}
+a{color:var(--accent);text-underline-offset:4px}
+button,input,select{font:inherit;accent-color:var(--accent);color:var(--ink);max-width:100%}
+button,select{border:1px solid var(--rule);background:var(--sheet);border-radius:7px;padding:7px 13px;min-height:40px;cursor:pointer}
+button:hover,select:hover{border-color:var(--accent)}
+button:disabled{opacity:.45;cursor:auto}
+button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+[hidden]{display:none!important}
+p,h1,h2,h3,h4{margin:0}
+h1,h2{font-family:var(--serif);font-weight:700;line-height:1.34;text-wrap:balance}
+h1{font-size:clamp(26px,3.4vw,44px);letter-spacing:.015em;margin:23px 0 8px}
+h2{font-size:clamp(21px,2.2vw,29px)}
+h3{font-size:17px;line-height:1.5}
+small,.small,summary,.note,footer,.controls{font-size:14px}
+small,.small,.note,.muted,footer{color:var(--dim)}
+code,.mono{font: .94em/1.6 var(--mono)}
+b,strong{font-weight:650}
+.accent{color:var(--accent)}
+.rust{color:var(--rust)}
+.line,.controls,.brand,.spaced,footer,nav,.steps{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap}
+.spaced,footer{justify-content:space-between}
+.brand{font-weight:650;gap:9px}
+.brand svg{width:32px;height:29px;color:var(--accent)}
+.mast{padding:23px 0 15px;border-bottom:1px solid var(--rule)}
+.stamp{font:600 12px var(--mono);letter-spacing:.11em;color:var(--accent)}
+.lead{max-width:54em;color:var(--dim)}
+nav{gap:0;border-bottom:1px solid var(--rule);margin:20px 0 23px}
+nav a{display:block;flex:1 0 auto;padding:11px 12px 12px;text-align:center;white-space:nowrap;color:var(--dim);text-decoration:none;border-bottom:3px solid transparent}
+nav a[aria-current]{border-color:var(--accent);color:var(--accent);font-weight:700}
+nav a:hover{background:var(--soft)}
+.panel{background:var(--sheet);padding:clamp(16px,2.6vw,32px);border:1px solid var(--rule);border-radius:12px}
+.kicker{display:flex;align-items:center;gap:8px;font:600 12px var(--mono);letter-spacing:.09em;color:var(--accent);margin-bottom:7px}
+.kicker:before{content:"";width:20px;background:currentColor;height:2px}
+.heading{margin-bottom:18px}
+.heading p{color:var(--dim);margin-top:7px;max-width:64em}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+.cols>*{min-width:0}
+.right{border-left:1px solid var(--rule);padding-left:clamp(20px,3vw,36px)}
+.cols.wide{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+.controls{gap:10px 16px;margin:0 0 18px}
+.controls label,.picker{display:flex;align-items:center;gap:8px;max-width:100%;color:var(--dim);flex-wrap:wrap}
+.controls input[type=checkbox]{width:19px;height:19px;margin:0}
+.controls .toggle{min-height:42px;cursor:pointer;color:var(--ink)}
+select{min-width:0;font-size:15px}
+.note{margin-top:14px}
+.rule{border-top:1px solid var(--rule);padding-top:17px;margin-top:21px}
+.reading{padding:14px 16px;border-left:3px solid var(--accent);background:var(--tint);margin-top:17px;font-size:15px}
+.matrix,.data{width:100%;border-collapse:collapse;text-align:right;font-size:14px}
+th{color:var(--dim);font-weight:500}
+th:first-child,td:first-child{text-align:left}
+.matrix{margin:12px -4px 0;width:calc(100% + 8px);table-layout:fixed}
+.matrix th,.matrix td{text-align:center;padding:4px}
+.matrix th:first-child{text-align:left;width:30%;padding-left:5px}
+.matrix button{width:100%;border:0;background:var(--soft);padding:10px 2px;font:600 16px var(--mono);min-height:46px}
+.matrix button.some{background:var(--tint);color:var(--accent)}
+.matrix button[aria-pressed="true"]{box-shadow:0 0 0 2px var(--accent);background:var(--accent);color:var(--on)}
+.matrix button:focus-visible{outline-offset:4px}
+.matrix button:hover{box-shadow:0 0 0 2px var(--accent)}
+.data th,.data td{border-bottom:1px solid var(--rule);padding:8px 3px}
+.data tr:last-child td{border-bottom:0}
+.data button{min-width:90px;font-size:14px;padding:5px 9px}
+.data .focus td{background:var(--tint)}
+.data .focus td:first-child{border-radius:7px 0 0 7px}
+.data .focus td:last-child{border-radius:0 7px 7px 0}
+.bars{display:grid;gap:15px;margin:16px 0}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px;font-size:14px}
+.bar b{font:600 16px var(--mono)}
+.track{grid-column:1/-1;background:var(--soft);border-radius:3px;height:13px;overflow:hidden}
+.fill{height:100%;background:var(--accent)}
+.fill.b{background:var(--blue)}.fill.c{background:var(--rust)}
+.chips{display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+.chips button{padding:6px 10px;font:600 15px var(--mono);min-width:44px}
+.bits{display:flex;gap:4px;flex-wrap:wrap;align-content:start}
+.bit{background:var(--soft);border-radius:4px;min-width:22px;text-align:center;padding:2px 4px;font:500 14px/1.45 var(--mono)}
+.bit.on{background:var(--tint);color:var(--accent);font-weight:700}
+.bit.used{box-shadow:inset 0 0 0 2px var(--rust)}
+.frame{display:grid;gap:9px;margin:12px 0}
+.lane{display:grid;grid-template-columns:62px minmax(0,1fr);align-items:start;gap:6px;font-size:14px}
+.step{display:flex;align-items:center;gap:8px;margin-top:15px}
+.step input{width:100%;flex:1;min-width:42px}
+.step button{font-size:17px;font-weight:600;min-width:42px;padding:4px}
+.step output{font-size:14px;white-space:nowrap}
+.graph{width:100%;display:block;max-width:525px;margin:6px auto}
+.clockrow{display:flex;align-items:baseline;justify-content:space-between;gap:6px;margin:11px 0;flex-wrap:wrap}
+.figure{font:600 clamp(25px,3.3vw,40px) var(--mono);color:var(--accent)}
+.quads{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px;margin:20px 0 0}
+.quads div{text-align:center;font-size:14px}
+.quads i{background:var(--soft);display:flex;align-items:end;height:120px;justify-content:center;margin:6px 0}
+.quads em{display:block;background:var(--accent);width:100%}
+summary{cursor:pointer;color:var(--accent);font-weight:600}
+details>p{margin-top:10px}
+footer{padding-top:20px}
+.index{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:8px 16px;padding:12px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.index p{grid-column:2/-1;color:var(--dim);font-size:14px}
+.index span,.index>a{font:14px var(--mono)}
+.index h3{font-size:16px}
+@media(max-width:840px){
+ .cols,.cols.wide{grid-template-columns:minmax(0,1fr)}
+ .right{border-left:none;border-top:1px solid var(--rule);padding:19px 0 0}
+ .matrix button{padding:9px 2px}
+}
+@media(max-width:560px){
+ body{font-size:15px}
+ .panel{border-radius:8px;padding:15px 12px}
+ .mast{padding:16px 0 11px}.mast .stamp{font-size:11px;letter-spacing:.02em}
+ nav{margin:14px 0 16px}nav a{padding:10px 2px;font-size:14px}
+ .data,.matrix{font-size:13px}.data button{min-width:auto;padding:4px 6px}
+ .matrix th:first-child{width:28%}
+ .index{grid-template-columns:38px minmax(0,1fr) auto;gap:6px 8px}
+ .index p{grid-column:1/-1}.index span,.index>a{font-size:12px}
+ .controls{gap:8px 12px}.controls label{gap:5px}
+ select{padding:7px 9px}
+ .chips{gap:5px}.chips button{padding:6px 7px}
+ .step{gap:5px}.step output{font-size:13px}
+ .figure{font-size:26px}
+}
+@media(pointer:coarse){button,.step button,select{min-height:44px}}
+@media print{main{max-width:none;padding:0}.panel[hidden]{display:block!important}.panel{margin-top:20px;break-inside:avoid}nav,.step button{display:none}}
+</style>
+</head>
+<body>
+<main>
+<header class="mast spaced">
+ <div class="brand"><svg viewBox="0 0 34 30" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><path d="M5 7L29 23M5 23L29 7M5 7V23M29 7V23"/><g fill="var(--paper)"><circle cx="5" cy="7" r="4"/><circle cx="5" cy="23" r="4"/><circle cx="29" cy="7" r="4"/><circle cx="29" cy="23" r="4"/></g></svg>可逆局域计算</div>
+ <div class="stamp">研究记录 02　·　M09–M19</div>
+</header>
+<h1>保留什么，才能少做工作？</h1>
+<p class="lead">从真值表合成可回退的图，在相同门位预算下比较复用成本。另一条实验线追踪粒子如何改变接线、局部钟和干涉。</p>
+<nav aria-label="实验目录">
+ <a href="#reuse">复用</a><a href="#synth">合成</a><a href="#clock">钟反馈</a><a href="#record">干涉</a><a href="#ledger">证据</a>
+</nav>
+<noscript>此报告需要浏览器启用 JavaScript。也可以阅读仓库根目录的 SECOND_REPORT.md。</noscript>
+<section class="panel" id="reuse" aria-labelledby="rh">
+ <div class="heading">
+  <div class="kicker">01　/　M14 · M17</div>
+  <h2 id="rh">相同容量下，拆开存还是整张存？</h2>
+  <p id="rIntro"></p>
+ </div>
+ <div class="cols">
+  <div>
+   <div class="spaced">
+    <h3>分段胜出的放置比例</h3>
+    <label class="small picker">任务数<select id="jobs"><option>256</option><option>16</option></select></label>
+   </div>
+   <table class="matrix" aria-label="请求类型与常驻门位下，分段胜过两种整图的放置比例">
+    <thead><tr><th>请求类型</th><th>31 门位</th><th>62 门位</th><th>124 门位</th></tr></thead>
+    <tbody id="grid"></tbody>
+   </table>
+   <p class="note">选一格查看成本。每格比较 5 种放置，只有分段的总工作同时低于两种整图才记为胜出。比例只描述这 5 种放置。</p>
+  </div>
+  <div class="right">
+   <div class="spaced"><h3 id="rGroup"></h3><label class="small picker">条件<select id="placement"></select></label></div>
+   <div class="bars" id="work"></div>
+   <p class="small">工作量按逻辑操作计，越低越好。</p>
+   <div id="delta" class="reading" aria-live="polite"></div>
+   <table class="data" aria-label="各策略的命中、峰值及清理工作">
+    <thead><tr><th>方案</th><th>命中 / 调用</th><th>峰值门位</th><th>清理</th></tr></thead>
+    <tbody id="rRows"></tbody>
+   </table>
+   <p class="note" id="rNote"></p>
+   <details class="rule"><summary>何时得到结果？</summary>
+    <table class="data" aria-label="输出读数与依赖深度">
+     <thead><tr><th>方案</th><th>首读</th><th>末读</th><th>深度</th></tr></thead>
+     <tbody id="rTiming"></tbody>
+    </table>
+    <p class="small">首读和末读是首次与末次读取输出的操作序号，深度是最长的因果路径长度。清理仍需继续。</p>
+   </details>
+  </div>
+ </div>
+ <details class="rule"><summary>核算边界与对照条件</summary>
+  <p>分段逐次调用子图并回收中间位。融合整图使用相同表达式展开。择短整图还可改用代数正规形或选序决策图。任务先按输入重排归类。每组各有相同的常驻上限，另有一处最多 31 门的临时执行位置，峰值包括两者。</p>
+  <p>前五种放置使用同一控制器，以编号或重排后的编号分槽。预知方案提前知道整段请求，按实际大小排放，回收协议也有变化。完全不留存每次都要重建。总工作包含部署期的探测、连接、执行、存放与清理，编译、描述库与控制器训练另计。</p>
+ </details>
+</section>
+<section class="panel" id="synth" aria-labelledby="sh" hidden>
+ <div class="heading">
+  <div class="kicker">02　/　M15 · M16</div>
+  <h2 id="sh">给出一张真值表，能找到哪些可逆实现？</h2>
+  <p>六组件字典能拼出 60 张匿名表中的 45 张。放开拼法后，两类通用方法都覆盖了全部 75 张表，包括后来加入的 15 张。</p>
+ </div>
+ <div class="cols">
+  <div>
+   <div class="controls"><label>真值表<select id="item"></select></label></div>
+   <p class="small" id="identity"></p>
+   <p class="mono accent" id="truth"></p>
+   <table class="data rule" aria-label="各实现的资源和首次读出成本">
+    <thead><tr><th>合成方法</th><th>门数</th><th>辅助位</th><th>深度</th><th>首读</th></tr></thead>
+    <tbody id="methods"></tbody>
+   </table>
+   <p class="note">门数给出串行回放的总步数。深度是最长的因果路径长度。首读是按先进先出执行到输出首次可读时的操作序号。字典无解只说明该语法没有匹配项。</p>
+  </div>
+  <div class="right">
+   <h3 id="sTitle"></h3>
+   <p class="note">点击改变输入或目标初值，前后移动滑块检查中间状态。</p>
+   <div class="frame">
+    <div class="lane"><span>输入</span><div class="chips" id="inputs"></div></div>
+    <div class="lane"><span>目标初值</span><div class="chips"><button id="target" aria-label="翻转目标初值"></button></div></div>
+   </div>
+   <div class="step">
+    <button id="sPrev" aria-label="上一门">−</button>
+    <input type="range" id="sPos" min="0" aria-label="已执行的门数">
+    <button id="sNext" aria-label="下一门">+</button>
+    <output id="sCount" for="sPos"></output>
+   </div>
+   <p class="note" id="gate"></p>
+   <div id="frame" class="frame"></div>
+   <p class="reading" id="sOutcome" aria-live="polite"></p>
+  </div>
+ </div>
+ <details class="rule"><summary>怎样读真值表与门？</summary>
+  <p>输入按高位在左读成整数 j，从十六进制真值向量最低位起取第 j 位作为 f(x)，位号从 0 开始。所有辅助位从 0 出发，目标位 y 变为 y ⊕ f(x)，输入和辅助位应恢复。数据含全部归档门序列。</p>
+  <p>线号从 0 开始，依次为输入、辅助、目标。橙框标出上一步接触的线。X 直接翻转最后一根线，CX 和 CCX 分别在前一根或前两根线全为 1 时翻转末线。每个门都是自己的逆。回放按串行列表从初值重算，不模拟调度器。</p>
+ </details>
+</section>
+<section class="panel" id="clock" aria-labelledby="ch" hidden>
+ <div class="heading">
+  <div class="kicker">03　/　M11 · M18</div>
+  <h2 id="ch">中心返回两次，两端的钟各走几步？</h2>
+  <p>切换中心的右移粒子位，观察额外的两条边如何改变依赖。在第一轮合束后，只有接通反馈，输出端口才能切换第二轮的边。</p>
+ </div>
+ <div class="controls">
+  <label>中心粒子<select id="particle"><option value="1">有</option><option value="0">无</option></select></label>
+  <label>第一轮相位<select id="phase"><option value="0">0</option><option value="2">π</option></select></label>
+  <label>反馈线<select id="wire"><option value="1">接通</option><option value="0">断开</option></select></label>
+  <label>请求顺序<select id="side"><option value="0">先左侧</option><option value="1">先右侧</option></select></label>
+ </div>
+ <div class="cols wide">
+  <div>
+   <div class="spaced">
+    <label class="small picker">回放<select id="packet"><option value="0">第一轮</option><option value="1">第二轮</option></select></label>
+    <p id="event" class="small"></p>
+   </div>
+   <svg id="graph" role="img" class="graph" viewBox="0 0 440 190" aria-label="中央四格的局部依赖图"></svg>
+   <div class="step">
+    <button id="cPrev" aria-label="前一事件">−</button>
+    <input type="range" id="cPos" min="0" aria-label="已发生的图事件数">
+    <button id="cNext" aria-label="后一事件">+</button>
+    <output id="cCount" for="cPos"></output>
+   </div>
+   <div class="clockrow" id="instant" aria-live="polite"></div>
+   <p class="small">直箭头为黑边 b，弧线为膨胀边 d。圆内两位依次是左移和右移粒子。下方小点是灰链的中间节点。橙圈标出刚更新的位置。</p>
+   <p class="note" id="gray"></p>
+  </div>
+  <div class="right">
+   <h3>两轮完整读数</h3>
+   <table class="data" aria-label="两轮曝光的完整输出">
+    <thead><tr><th>轮次</th><th>膨胀边</th><th>事件</th><th>钟 A / B</th><th>端口</th></tr></thead>
+    <tbody id="pairs"></tbody>
+   </table>
+   <p class="reading" id="signal" aria-live="polite"></p>
+   <p class="note" id="orders"></p>
+   <p class="note">在 512 对相位干预中，接通时第二轮钟读数全部改变，断开时均未改变。第一轮的相位设置发生在钟走完之后。</p>
+  </div>
+ </div>
+ <details class="rule"><summary>读数的范围与回退成本</summary>
+  <p>轨迹来自半径 20 的环，保留右侧初始灰链，只展示中央四格、相邻灰链与两轮的事件位置。钟口 A、B 位于 −2、+1，只有本地触发才更新。沿中心点的因果前驱运行。滑块位置是回放索引，系统没有共享时钟。此处使用本征态和确定输出端。</p>
+  <p>主回退用 246 个额外计数位，2,048 例都能恢复。省略计数的另一种算法在初始时间标签全为零时通过，给远端 +18 一个非零初值就出错。粒子开关和光学器件由实验者指定，无法据此推出引力。</p>
+ </details>
+</section>
+<section class="panel" id="record" aria-labelledby="oh" hidden>
+ <div class="heading">
+  <div class="kicker">04　/　M12 · M13 · M18</div>
+  <h2 id="oh">哪些记录会让干涉条纹消失？</h2>
+  <p>先检查图事件驱动的钟，再在独立的小系统里移动路径记录。两组实验都从末态读出可见度 V。</p>
+ </div>
+ <div class="cols">
+  <div>
+   <h3>两条路径的合束 · M18</h3>
+   <div class="controls rule">
+    <label>背景<select id="background"><option value="1">有膨胀边</option><option value="0">普通</option></select></label>
+    <label>制备<select id="optical"></select></label>
+   </div>
+   <p class="small">四个分析相位下，端口 0 的输出概率</p>
+   <div class="quads" id="probe"></div>
+   <div class="clockrow" id="visibility" aria-live="polite"></div>
+   <p class="note">补齐时保持初始接线，在第二次曝光交换钟口。单一本征态能积累相位差，同时保持完整可见度。留有正交路径标记时，即使补齐了钟，条纹也不会恢复。</p>
+  </div>
+  <div class="right">
+   <h3>把信息移给环境 · M12</h3>
+   <div class="controls rule">
+    <label>策略<select id="policy"></select></label>
+    <label>写入角<select id="angle"></select></label>
+    <label>钟<select id="prepared"></select></label>
+   </div>
+   <div class="bars" id="distances"></div>
+   <p id="ops" class="small" aria-live="polite"></p>
+   <p class="note">D 表示通过条件态区分两条路径的能力。隐藏部分包括钟、观察者和环境。只读观察者，可能看不到留在其他位置的记录。</p>
+  </div>
+ </div>
+ <details class="rule" id="graphDetails"><summary>两种接线本身也能干涉吗？ · M13</summary>
+  <p>在独立的 32 维实验里，两种接线把同一路径送上不同轨道。将接线重新合束，读取原接线 G₀ 的概率。这里的两种匹配尚未覆盖 M18 的动态灰链。</p>
+  <div class="cols">
+   <div>
+    <div class="controls rule">
+     <label>轨道长度<select id="tracks"><option value="2">2 比 1</option><option value="1">1 比 1</option></select></label>
+     <label>钟态<select id="gstate"><option value="eigen">本征态</option><option value="zero">初态 0</option></select></label>
+     <label>标记<select id="gmark"><option value="clear">无记录</option><option value="mark">保留</option><option value="erase">撤销</option></select></label>
+    </div>
+    <p id="gv" class="reading" aria-live="polite"></p>
+   </div>
+   <div class="quads" id="gprobe"></div>
+  </div>
+ </details>
+</section>
+<section class="panel" id="ledger" aria-labelledby="eh" hidden>
+ <div class="heading">
+  <div class="kicker">05　/　M08–M19</div>
+  <h2 id="eh">每一个结论都能追到原始记录</h2>
+  <p>标题链接到对应阶段的说明，右侧短编号链接到当时提交的结果。展开摘要可查看规范化 JSON 的完整 SHA-256。</p>
+ </div>
+ <div id="sources"></div>
+ <p class="note">本页使用 M19 固定的数据副本。要在本地核对归档与两份报告，请运行 <code>python -m stlocal verify</code>。从空目录重建可用 <code>python tools/rebuild.py</code>。</p>
+</section>
+<footer><span>所有数据已内嵌。主动打开来源链接才需要网络。</span>
+ <span class="line"><a href="https://github.com/zhixuanlyu-beep/spacetime-local-computing/blob/M19/SECOND_REPORT.md">研究报告 ↗</a><a href="https://github.com/zhixuanlyu-beep/spacetime-local-computing/blob/M19/NEXT.md">后续计划 ↗</a></span>
+</footer>
+</main>
+<script type="application/json" id="data">@@DATA@@</script>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const data = JSON.parse($("data").textContent).result;
+const fmt = (v,d=1) => v.toLocaleString("en-US",{maximumFractionDigits:d});
+const percent = v => fmt(v*100)+"%";
+const show = (id,text) => { $(id).textContent=text; };
+function options(id, choices, value){
+  for(const [key,name] of Object.entries(choices)) $(id).add(new Option(name,key));
+  $(id).value=value;
+}
+function bars(id, entries, max, format){
+  $(id).innerHTML=entries.map(([name,value],i)=>
+    `<div class="bar"><span>${name}</span><b>${format(value)}</b><div class="track"><div class="fill ${["","b","c",""][i]}" style="width:${100*value/max}%"></div></div></div>`).join("");
+}
+function connect(ids,callback){
+  for(const id of ids) $(id).addEventListener("change",callback);
+}
+function stepper(prefix,callback){
+  const range=$(prefix+"Pos");
+  $(prefix+"Prev").onclick=()=>{range.stepDown();callback()};
+  $(prefix+"Next").onclick=()=>{range.stepUp();callback()};
+  range.oninput=callback;
+}
+function readStep(prefix,max){
+  const range=$(prefix+"Pos");
+  range.max=max;
+  const t=+range.value;
+  $(prefix+"Prev").disabled=t===0;
+  $(prefix+"Next").disabled=t===max;
+  show(prefix+"Count",t+" / "+max);
+  return t;
+}
+function navigate(){
+  const links=[...document.querySelectorAll("nav a")];
+  const active=links.find(a=>a.hash===location.hash) || links[0];
+  for(const a of links){
+    $(a.hash.substring(1)).hidden=a!==active;
+    if(a===active) a.setAttribute("aria-current","page");
+    else a.removeAttribute("aria-current");
+  }
+}
+window.addEventListener("hashchange",navigate);
+for(const a of document.querySelectorAll("nav a")){
+  a.addEventListener("click",event=>{
+    if(event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    if(location.hash!==a.hash) history.replaceState(null,"",a.hash);
+    navigate();
+  });
+}
+navigate();
+
+// Deployment records. The last two rows are distinct controls.
+const families={one:"重复同表",renamed:"换序同表",shared:"常用组件",mixed:"混合任务",new:"新连接"};
+const methods={parts:"分段子图",fused:"融合整图",portfolio:"择短整图"};
+const budgets=[31,62,124], placements=[0,1,2,3,4];
+let family="shared", cap=31;
+options("placement",{"0":"原编号","1":"种子 7","2":"种子 17","3":"种子 53","4":"种子 89","5":"预知请求","6":"完全不留存",mean:"五种均值"},"0");
+function trial(f,c){return data.series[[f,$("jobs").value,c].join("/")]}
+function margin(table,i){
+  return Math.min(table.fused[i][0],table.portfolio[i][0])-table.parts[i][0];
+}
+function grid(){
+  let robust=0;
+  const rows=[];
+  for(const [key,name] of Object.entries(families)){
+    const cells=[];
+    for(const c of budgets){
+      const table=trial(key,c);
+      const n=placements.filter(i=>margin(table,i)>0).length;
+      if(placements.every(i=>table.portfolio[i][0]<table.parts[i][0])) robust++;
+      cells.push(`<td><button data-key="${key}" data-cap="${c}" aria-label="${name}，${c} 门位，5 种放置中胜出 ${n} 种" class="${n?"some":""}">${percent(n/5)}</button></td>`);
+    }
+    rows.push(`<tr><th scope="row">${name}</th>${cells.join("")}</tr>`);
+  }
+  $("grid").innerHTML=rows.join("");
+  show("rIntro",`每组 ${ $("jobs").value } 个任务时，15 组条件里有 ${robust} 组的择短整图在 5 种放置下都比分段省工作。更换放置，某些组的结果会反转。`);
+  deployment();
+}
+$("grid").onclick=e=>{
+  const button=e.target.closest("button");
+  if(!button) return;
+  family=button.dataset.key;cap=+button.dataset.cap;
+  deployment();
+};
+function deployment(){
+  for(const b of $("grid").querySelectorAll("button"))
+    b.setAttribute("aria-pressed",b.dataset.key===family&&+b.dataset.cap===cap);
+  const table=trial(family,cap), ix=$("placement").value;
+  const stats=Object.entries(methods).map(([key,label])=>{
+    const v=table[key];
+    return [label,ix==="mean"?v[0].map((_,k)=>placements.reduce((a,i)=>a+v[i][k],0)/5):v[+ix]];
+  });
+  show("rGroup",families[family]+" · "+cap+" 门位");
+  const work=stats.map(([name,v])=>[name,v[0]]);
+  bars("work",work,Math.max(...work.map(w=>w[1])),x=>fmt(x));
+  const saving=Math.min(work[1][1],work[2][1])-work[0][1];
+  const wins=placements.filter(i=>margin(table,i)>0).length;
+  show("delta",(ix==="mean"?"取均值后，":"")+"与成本较低的整图相比，分段"+
+       (saving===0?"打平。":(saving>0?"少做 ":"多做 ")+fmt(Math.abs(saving))+" 次操作。")+
+       `五种放置中分段胜出 ${wins} 次。`);
+  $("rRows").innerHTML=stats.map(([name,v])=>`<tr><td>${name}</td><td>${fmt(v[1])} / ${fmt(v[2])}</td><td>${fmt(v[7])}</td><td>${fmt(v[5])}</td></tr>`).join("");
+  $("rTiming").innerHTML=stats.map(([name,v])=>`<tr><td>${name}</td><td>${fmt(v[3])}</td><td>${fmt(v[4])}</td><td>${fmt(v[6])}</td></tr>`).join("");
+  show("rNote",ix==="5"?"事先读取整段请求，按实际大小预装最佳固定集合。这一对照同时放松了多个条件。":
+       ix==="6"?"这个对照没有常驻图，所有请求均在临时位置执行。":
+       (ix==="mean"?"各列为五次部署的均值。":"")+"峰值含临时门位。分段含中间结果回收，每个任务可触发多次调用。");
+}
+connect(["jobs"],grid);
+connect(["placement"],deployment);
+grid();
+
+// A local replay of the archived, cleaned reversible circuits.
+const algorithms={anf:"代数正规形",ordered:"原序决策图",best_order:"选序决策图",dictionary:"六组件字典"};
+const banks={predicate:"独立谓词",constructed:"构造表",fresh:"新表"};
+const tables=Object.entries(data.synthesis).sort(([a],[b])=>Number(!a.startsWith("q"))-Number(!b.startsWith("q")) || a.localeCompare(b));
+options("item",Object.fromEntries(tables.map(([id,v])=>[id,`${id} · ${v.n} 位 · ${banks[v.bank]}`])),"q16");
+let table, algorithm="anf", input, target=0;
+function sample(){
+  table=data.synthesis[$("item").value];
+  if(!table.m[algorithm]) algorithm="anf";
+  target=0;
+  input=Array(table.n).fill(1);
+  show("identity","来源标记　"+table.names.join("、"));
+  show("truth","0x"+table.table.padStart(2**(table.n-2),"0"));
+  $("methods").innerHTML=Object.entries(algorithms).map(([id,name])=>{
+    const m=table.m[id];
+    return m ? `<tr><td><button data-id="${id}">${name}</button></td><td>${m.g.length}</td><td>${m.s}</td><td>${m.d}</td><td>${m.r}</td></tr>`
+             : `<tr><td>${name}</td><td colspan="4" class="rust">字典内无解</td></tr>`;
+  }).join("");
+  $("inputs").innerHTML=input.map((v,i)=>`<button data-ix="${i}" aria-label="输入线 ${i}"></button>`).join("");
+  choose();
+}
+function choose(){
+  for(const b of $("methods").querySelectorAll("button")){
+    const active=b.dataset.id===algorithm;
+    b.setAttribute("aria-pressed",active);
+    b.closest("tr").classList.toggle("focus",active);
+  }
+  show("sTitle",algorithms[algorithm]+" · 逐门回放");
+  $("sPos").max=table.m[algorithm].g.length;
+  $("sPos").value=$("sPos").max;
+  circuit();
+}
+function circuit(){
+  $("target").setAttribute("aria-pressed",Boolean(target));
+  show("target",target);
+  [...$("inputs").children].forEach((b,i)=>{
+    b.setAttribute("aria-pressed",Boolean(input[i]));
+    b.textContent=input[i];
+  });
+  const m=table.m[algorithm], t=readStep("s",m.g.length);
+  const state=[...input,...Array(m.s).fill(0),target];
+  let flip=false, touched=[];
+  for(const op of m.g.slice(0,t)){
+    touched=op.slice(1);
+    flip=touched.slice(0,-1).every(i=>state[i]===1);
+    if(flip) state[touched.at(-1)]^=1;
+  }
+  const x=parseInt(input.join(""),2);
+  const fx=Number((BigInt("0x"+table.table)>>BigInt(x))&1n);
+  const end=state.length-1, zeros=state.slice(table.n,end).every(v=>!v);
+  const lane=(title,start,stop)=>{
+    const bits=state.slice(start,stop).map((v,i)=>
+      `<span class="bit${v?" on":""}${touched.includes(start+i)?" used":""}" aria-label="线 ${start+i} 为 ${v}">${v}</span>`).join("");
+    return `<div class="lane"><span>${title}</span><div class="bits">${bits||"无"}</div></div>`;
+  };
+  $("frame").innerHTML=lane("输入线",0,table.n)+lane("辅助线",table.n,end)+lane("目标线",end,end+1);
+  show("gate",t?`第 ${t} 门　${m.g[t-1].join(" ")}　${flip?"已翻转":"条件不满足"}`:"初始切面，尚未执行。");
+  const status=t!==m.g.length?"中间状态":zeros&&state[end]===(target^fx)?"目标正确，辅助线归零":"未通过终态检查";
+  show("sOutcome",`f(${input.join("")}) = ${fx}，目标应为 ${target^fx}，当前为 ${state[end]}。${status}。`);
+}
+$("methods").onclick=e=>{
+  const button=e.target.closest("button");
+  if(button){algorithm=button.dataset.id;choose()}
+};
+$("inputs").onclick=e=>{
+  const button=e.target.closest("button");
+  if(button){input[+button.dataset.ix]^=1;circuit()}
+};
+$("target").onclick=()=>{target^=1;circuit()};
+connect(["item"],sample);
+stepper("s",circuit);
+sample();
+
+// Only the four central vertices and the three inner gray lines are drawn.
+const addresses=["−2","−1","0","+1"];
+const signed=x=>x>0?"+"+x:String(x).replace("-","−");
+const binary=v=>v.toString(2).padStart(2,"0");
+function diagram([at,a,b,x,cells,black,bridge,lines]){
+  const xx=[43,161,279,397];
+  const edge=(s,t,color,curve)=>{
+    const y=90, dir=Math.sign(t-s);
+    const dx=curve?17:26, top=curve?y-20:y;
+    const path=curve?`M ${s+dx*dir} ${top} Q ${(s+t)/2} ${curve} ${t-dx*dir} ${top}`:
+                     `M ${s+dx*dir} ${top} H ${t-dx*dir}`;
+    return `<path data-edge="${curve?"d":"b"}" d="${path}" fill="none" stroke="var(--${color})" stroke-width="2.6" marker-end="url(#arrow-${color})"/>`;
+  };
+  const arrow=(i,j,sign,curve=0)=>edge(xx[sign===1?i:j],xx[sign===1?j:i],curve?"blue":"ink",curve);
+  let drawing="<defs>"+["ink","blue"].map(c=>`<marker id="arrow-${c}" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7Z" fill="var(--${c})"/></marker>`).join("")+"</defs>";
+  if(bridge) drawing+=arrow(0,2,bridge,-34)+arrow(2,3,black[2],2);
+  black.forEach((s,i)=>{
+    drawing+=arrow(i,i+1,s);
+    const chain=lines[i];
+    if(chain.length){
+      drawing+=`<path d="M${xx[i]+17} 109Q${xx[i]+26} 127 ${xx[i]+35} 127H${xx[i+1]-35}Q${xx[i+1]-26} 127 ${xx[i+1]-17} 109" stroke="var(--dim)" stroke-width="1.6" fill="none"/>`;
+      chain.forEach((bits,j)=>{
+        const cx=xx[i]+59+16*(j-(chain.length-1)/2);
+        drawing+=`<circle cx="${cx}" cy="127" r="5.5" stroke="var(--dim)" stroke-width="1.5" fill="var(--${bits?"dim":"sheet"})"/>`;
+      });
+    }
+  });
+  cells.forEach((value,i)=>{
+    const hot=at!==null&&i===at+2;
+    const label=[ "A  −2","−1","中心  0","B  +1"][i];
+    drawing+=`<g transform="translate(${xx[i]} 90)" text-anchor="middle">
+      <circle r="24" fill="var(--${hot?"pale":"tint"})" stroke="var(--${hot?"rust":"accent"})" stroke-width="${hot?3.5:1.8}"/>
+      <path d="M0 -23V23" stroke="var(--${hot?"rust":"accent"})" opacity=".5"/>
+      <g fill="var(--ink)" font-family="var(--mono)" font-size="19">
+       <text x="-10" y="6">${value>>1}</text><text x="10" y="6">${value&1}</text>
+      </g>
+      <text y="77" fill="var(--ink)" font-size="19">${label}</text>
+     </g>`;
+  });
+  $("graph").innerHTML=drawing;
+  $("graph").setAttribute("aria-label",`中央四格粒子位为 ${cells.map(binary).join("、")}，黑边向 ${black.map(v=>v===1?"右":"左").join("、")}，${bridge?"有两条膨胀边":"无膨胀边"}`);
+  const chains=lines.flatMap((v,i)=>v.length?[addresses[i]+" 与 "+addresses[i+1]+" 之间的灰链为 "+v.map(binary).join(" ")]:[]);
+  show("gray",chains.length?chains.join("，")+"。":"当前窗口内没有灰链中间节点。");
+  show("event",at===null?"起始切面":"刚触发 "+signed(at)+(at<-2||at>1?"（窗口外）":""));
+  $("instant").innerHTML=`<strong class="figure">A ${a}　B ${b}</strong><span>中心返回 ${x} / 2</span>`;
+}
+let run;
+function trace(){
+  const k=+$("packet").value, frames=run.trace[k];
+  const t=readStep("c",frames.length-1);
+  diagram(frames[t]);
+}
+function clock(){
+  const p=$("particle").value, wire=$("wire").value==="1";
+  run=data.exposures[[p,$("phase").value,+wire,$("side").value].join("/")];
+  const k=+$("packet").value;
+  $("pairs").innerHTML=run.trace.map((frames,i)=>{
+    const end=frames.at(-1);
+    return `<tr class="${k===i?"focus":""}"><td>${i+1}</td><td>${frames[0][6]?"有":"无"}</td><td>${frames.length-1}</td><td>${end[1]} / ${end[2]}</td><td>${run.ports[i]}</td></tr>`;
+  }).join("");
+  show("signal","第一轮从端口 "+run.ports[0]+" 输出。"+(!wire?"反馈断开，保持原接线。":
+       run.ports[0]?"反馈接通，切换两条膨胀边。":"反馈接通，端口 0 保持原接线。")+
+       "第二轮从"+(run.trace[1][0][6]?"有":"无")+"膨胀边的切面出发。");
+  const r=data.schedules[p+"/3"];
+  show("orders",`这组第一轮的 ${r.events} 个事件共有 ${fmt(r.orders)} 种合法顺序。按 ${r.cuts} 个进度切面合并计数，独立事件换序不增加物理分支。`);
+  $("cPos").max=run.trace[k].length-1;
+  $("cPos").value=$("cPos").max;
+  trace();
+}
+stepper("c",trace);
+connect(["particle","phase","wire","side","packet"],clock);
+clock();
+
+// Three separate experiments. Their state spaces differ.
+function quads(id,probabilities){
+  $(id).innerHTML=probabilities.map((p,i)=>`<div><b>${percent(p)}</b><i><em style="height:${100*p}%"></em></i>${["0","π/2","π","3π/2"][i]}</div>`).join("");
+}
+options("optical",{zero:"初态 0",eigen:"单一本征态",echo:"交换钟口补齐",record:"补齐并保留标记",unrecord:"补齐并撤销标记"},"zero");
+function optics(){
+  const obj=data.optics[$("background").value+"/3"][$("optical").value];
+  quads("probe",obj.reading.probabilities);
+  $("visibility").innerHTML=`<strong class="figure">V ${percent(obj.reading.visibility)}</strong><span>更新数　${obj.updates.map(pair=>pair.join(" / ")).join(" → ")}</span>`;
+}
+options("angle",{"0/1":"0","1/6":"π/6","1/4":"π/4","1/3":"π/3","1/2":"π/2"},"1/2");
+options("prepared",{equal:"等长 · 初态 0",skew:"异长 · 初态 0",eigen:"异长 · 本征态",partial:"异长 · 部分重叠"},"equal");
+options("policy",{idle:"旁观",write:"写入",move:"转移至环境",undo:"撤销写入",return_and_undo:"送回再撤销",
+  copy:"复制基标签",copy_local_undo:"复制后只撤本地",uncopy_and_undo:"撤销复制和写入",overbook:"重复占用"},"move");
+function observer(){
+  const [v,m,e,h,ops,refusal]=data.observers[["prepared","policy","angle"].map(id=>$(id).value).join("/")];
+  bars("distances",[["路径可见度 V",v],["观察者 D(M)",m],["环境 D(E)",e],["全部隐藏部分 D(KME)",h]],1,percent);
+  show("ops",`已执行 ${ops||"空序列"}，共 ${ops.length} 步。${refusal?"重复占用被拒绝，保留首步。":""}`);
+}
+function probeGraph(){
+  const row=data.graph_probe.find(r=>r.lengths[0]===+$("tracks").value&&r.clock===$("gstate").value&&r.tag===$("gmark").value);
+  quads("gprobe",row.p_g0);
+  show("gv","接线可见度 V = "+percent(Math.sqrt(row.visibility_squared))+"。");
+}
+connect(["optical","background"],optics);
+connect(["policy","prepared","angle"],observer);
+connect(["tracks","gstate","gmark"],probeGraph);
+optics();observer();probeGraph();
+
+// Link every source to the precise Git revision checked by M19.
+const src="https://github.com/zhixuanlyu-beep/spacetime-local-computing/blob/";
+const overview=data.overview;
+const stages={
+  M8:["第一轮报告","有限接口中发现 34 项实现，无环境擦除留下两个反例。"],
+  M9:["预算与迁移",`宽松预算下短程序优先平均覆盖 ${fmt(data.search.short_first.ample,4)} 项，全部乱序为 ${fmt(data.search.uniform.ample,4)} 项。两类引擎的单次成本单位仍不同。`],
+  M10:["端口反馈",`${fmt(data.continued.reproduced)} 个单端口样本完成两轮，其余 ${data.continued.continued} 个双端口样本留给相干模型。`],
+  M11:["论文第六节的转录",`按图示半格标签直接读取时，${fmt(data.reversible.whole_ring_cases)} 例里有 ${fmt(data.reversible.transpose_failures)} 例转置失败。直接使用各自的逆置换仍可还原。`],
+  M12:["观察者与环境","720 种设置保留通过和拒绝记录。观察者失去某条信息，环境仍可能保留它。"],
+  M13:["两种接线的叠加",`核对 ${data.continued.matrix_blocks} 个幺正矩阵块，续算 ${data.continued.continued} 个双端口样本。删除接线间相干项后，恢复概率降至 1/2。`],
+  M14:["局部留存",`256 个任务时，局部留存在 ${data.controller.wins.description}/5 个任务族胜过只留描述，在 ${data.controller.wins.frozen}/5 个任务族胜过等槽固定库。`],
+  M15:["匿名真值表",`检查 ${fmt(overview.trees)} 种绑定，覆盖 45 张构造表。15 个独立谓词都未匹配。`],
+  M16:["同门集的通用合成",`代数正规形与有序决策图均覆盖 ${overview.tasks} 张表。变量选序和预先探索的开销另列。`],
+  M17:["同容量的部署",`${overview.builds.executions} 次部署，${fmt(overview.builds.tasks)} 个任务。长请求流中，择短整图在 ${overview.builds.whole_wins}/${overview.builds.pairs} 组稳定胜过分段。`],
+  M18:["局部钟与图反馈",`${fmt(overview.samples.restored)} 个样本以 ${overview.samples.counter_bits} 位计数辅助回退。只用时标时，位置 +${data.bad_tag.position} 的非零初值被误退。`]
+};
+$("sources").innerHTML=Object.entries(stages).map(([key,[title,desc]])=>{
+  const entry=data.sources[key], doc=key==="M8"?"REPORT.md":"docs/"+key+".md";
+  return `<article class="index"><span>${key}</span><h3><a href="${src+entry.commit}/${doc}">${title}</a></h3><a href="${src+entry.commit}/results/${key}.json">${entry.commit.slice(0,7)} ↗</a>
+    <p>${desc}</p><details style="grid-column:1/-1"><summary>${key} 摘要</summary><code>${entry.sha256}</code></details></article>`;
+}).join("");
+</script>
+</body>
+</html>
