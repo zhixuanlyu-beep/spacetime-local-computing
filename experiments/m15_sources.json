@@ -1,0 +1,183 @@
+{
+  "q00": [
+    "predicate/5/exactly_two"
+  ],
+  "q01": [
+    "predicate/6/exactly_two"
+  ],
+  "q02": [
+    "held/collision_cascade/0"
+  ],
+  "q03": [
+    "permuted/new/deep/1406235"
+  ],
+  "q04": [
+    "predicate/7/nonzero"
+  ],
+  "q05": [
+    "predicate/7/majority"
+  ],
+  "q06": [
+    "held/hot_fork/0",
+    "held/rotating_fork/2"
+  ],
+  "q07": [
+    "permuted/new/right/13042"
+  ],
+  "q08": [
+    "new/repeated"
+  ],
+  "q09": [
+    "permuted/held/mixed_fork/1/024531"
+  ],
+  "q10": [
+    "pair/13"
+  ],
+  "q11": [
+    "permuted/held/rotating_fork/2/234501"
+  ],
+  "q12": [
+    "pair/01"
+  ],
+  "q13": [
+    "held/mixed_fork/3"
+  ],
+  "q14": [
+    "permuted/pair/23/30421"
+  ],
+  "q15": [
+    "predicate/5/not_first"
+  ],
+  "q16": [
+    "held/mixed_fork/2"
+  ],
+  "q17": [
+    "pair/02"
+  ],
+  "q18": [
+    "permuted/held/shift_cascade/0/5064123"
+  ],
+  "q19": [
+    "held/mixed_fork/6"
+  ],
+  "q20": [
+    "predicate/5/majority"
+  ],
+  "q21": [
+    "predicate/5/nonzero"
+  ],
+  "q22": [
+    "held/rotating_fork/0"
+  ],
+  "q23": [
+    "permuted/held/mixed_fork/4/013452"
+  ],
+  "q24": [
+    "permuted/pair/01/42130"
+  ],
+  "q25": [
+    "new/bridge"
+  ],
+  "q26": [
+    "permuted/held/rotating_fork/1/301245"
+  ],
+  "q27": [
+    "permuted/pair/02/14320"
+  ],
+  "q28": [
+    "predicate/6/parity"
+  ],
+  "q29": [
+    "permuted/new/bridge/452301"
+  ],
+  "q30": [
+    "new/deep"
+  ],
+  "q31": [
+    "held/mixed_fork/0"
+  ],
+  "q32": [
+    "held/rotating_fork/1"
+  ],
+  "q33": [
+    "predicate/7/parity"
+  ],
+  "q34": [
+    "held/mixed_fork/1"
+  ],
+  "q35": [
+    "pair/23"
+  ],
+  "q36": [
+    "predicate/6/not_first"
+  ],
+  "q37": [
+    "permuted/held/mixed_fork/3/541320"
+  ],
+  "q38": [
+    "permuted/held/rotating_fork/0/543021"
+  ],
+  "q39": [
+    "permuted/held/mixed_fork/2/452301"
+  ],
+  "q40": [
+    "permuted/pair/13/12340"
+  ],
+  "q41": [
+    "permuted/held/hot_fork/0/302145"
+  ],
+  "q42": [
+    "held/shift_cascade/0"
+  ],
+  "q43": [
+    "permuted/held/mixed_fork/0/432105"
+  ],
+  "q44": [
+    "predicate/7/exactly_two"
+  ],
+  "q45": [
+    "predicate/5/parity"
+  ],
+  "q46": [
+    "predicate/6/nonzero"
+  ],
+  "q47": [
+    "predicate/7/not_first"
+  ],
+  "q48": [
+    "held/mixed_fork/4"
+  ],
+  "q49": [
+    "permuted/new/center/40231"
+  ],
+  "q50": [
+    "new/center"
+  ],
+  "q51": [
+    "predicate/6/majority"
+  ],
+  "q52": [
+    "permuted/held/mixed_fork/6/130245"
+  ],
+  "q53": [
+    "permuted/new/repeated/254130"
+  ],
+  "q54": [
+    "new/right"
+  ],
+  "q55": [
+    "new/siblings"
+  ],
+  "q56": [
+    "permuted/held/mixed_fork/5/543201"
+  ],
+  "q57": [
+    "permuted/held/collision_cascade/0/6342150"
+  ],
+  "q58": [
+    "held/mixed_fork/5"
+  ],
+  "q59": [
+    "permuted/new/siblings/0145632"
+  ]
+}

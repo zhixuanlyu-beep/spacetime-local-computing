@@ -1,0 +1,242 @@
+{
+  "q00": {
+    "hex": "01161668",
+    "width": 5
+  },
+  "q01": {
+    "hex": "0001011601161668",
+    "width": 6
+  },
+  "q02": {
+    "hex": "8aa88aa88a8a8aa88a8a8aa88aa88aa8",
+    "width": 7
+  },
+  "q03": {
+    "hex": "996633cccccccccc9c6c3ccccccccccc",
+    "width": 7
+  },
+  "q04": {
+    "hex": "fffffffffffffffffffffffffffffffe",
+    "width": 7
+  },
+  "q05": {
+    "hex": "fffefee8fee8e880fee8e880e8808000",
+    "width": 7
+  },
+  "q06": {
+    "hex": "a8a802a822888888",
+    "width": 6
+  },
+  "q07": {
+    "hex": "f3fcb3ec",
+    "width": 5
+  },
+  "q08": {
+    "hex": "ffffaa08aa80aa80",
+    "width": 6
+  },
+  "q09": {
+    "hex": "0202fdfd0105fefa",
+    "width": 6
+  },
+  "q10": {
+    "hex": "bbbebebe",
+    "width": 5
+  },
+  "q11": {
+    "hex": "f33f0000a6c00000",
+    "width": 6
+  },
+  "q12": {
+    "hex": "aaeaeaaa",
+    "width": 5
+  },
+  "q13": {
+    "hex": "bbbbbbeebfeabfea",
+    "width": 6
+  },
+  "q14": {
+    "hex": "ffa5ff96",
+    "width": 5
+  },
+  "q15": {
+    "hex": "0000ffff",
+    "width": 5
+  },
+  "q16": {
+    "hex": "2288882282288228",
+    "width": 6
+  },
+  "q17": {
+    "hex": "66565666",
+    "width": 5
+  },
+  "q18": {
+    "hex": "ff005f00ff00a000ff007f00ff008000",
+    "width": 7
+  },
+  "q19": {
+    "hex": "aefbaefbeabfbfea",
+    "width": 6
+  },
+  "q20": {
+    "hex": "fee8e880",
+    "width": 5
+  },
+  "q21": {
+    "hex": "fffffffe",
+    "width": 5
+  },
+  "q22": {
+    "hex": "6555655556555556",
+    "width": 6
+  },
+  "q23": {
+    "hex": "ff50ff55ff66ff60",
+    "width": 6
+  },
+  "q24": {
+    "hex": "ffff4800",
+    "width": 5
+  },
+  "q25": {
+    "hex": "0600000a60aa66a0",
+    "width": 6
+  },
+  "q26": {
+    "hex": "aaaa2888a8a82888",
+    "width": 6
+  },
+  "q27": {
+    "hex": "0b07f4f8",
+    "width": 5
+  },
+  "q28": {
+    "hex": "6996966996696996",
+    "width": 6
+  },
+  "q29": {
+    "hex": "0036390039360000",
+    "width": 6
+  },
+  "q30": {
+    "hex": "966696669666aaaaaaaaaaaaaaaaaaaa",
+    "width": 7
+  },
+  "q31": {
+    "hex": "aaaa56aa66aaaaaa",
+    "width": 6
+  },
+  "q32": {
+    "hex": "aa28aa28aa888888",
+    "width": 6
+  },
+  "q33": {
+    "hex": "96696996699696696996966996696996",
+    "width": 7
+  },
+  "q34": {
+    "hex": "5565556555565656",
+    "width": 6
+  },
+  "q35": {
+    "hex": "ebebebbe",
+    "width": 5
+  },
+  "q36": {
+    "hex": "00000000ffffffff",
+    "width": 6
+  },
+  "q37": {
+    "hex": "ffffffff05ff7288",
+    "width": 6
+  },
+  "q38": {
+    "hex": "00a0ff5f0041ffbe",
+    "width": 6
+  },
+  "q39": {
+    "hex": "748b00008b740000",
+    "width": 6
+  },
+  "q40": {
+    "hex": "ffff5666",
+    "width": 5
+  },
+  "q41": {
+    "hex": "a2a8828808a82888",
+    "width": 6
+  },
+  "q42": {
+    "hex": "8aa8a8a88aa8a8a88aa8a8a8a8a8a8a8",
+    "width": 7
+  },
+  "q43": {
+    "hex": "96aa96aaa6aaaaaa",
+    "width": 6
+  },
+  "q44": {
+    "hex": "00000001000101160001011601161668",
+    "width": 7
+  },
+  "q45": {
+    "hex": "96696996",
+    "width": 5
+  },
+  "q46": {
+    "hex": "fffffffffffffffe",
+    "width": 6
+  },
+  "q47": {
+    "hex": "0000000000000000ffffffffffffffff",
+    "width": 7
+  },
+  "q48": {
+    "hex": "bbaabbbbbebebeaa",
+    "width": 6
+  },
+  "q49": {
+    "hex": "ff28ff88",
+    "width": 5
+  },
+  "q50": {
+    "hex": "beeeaaaa",
+    "width": 5
+  },
+  "q51": {
+    "hex": "fee8e880e8808000",
+    "width": 6
+  },
+  "q52": {
+    "hex": "aaeeebafffbbbefa",
+    "width": 6
+  },
+  "q53": {
+    "hex": "eefcfeccaa00aa00",
+    "width": 6
+  },
+  "q54": {
+    "hex": "a8ffffa8",
+    "width": 5
+  },
+  "q55": {
+    "hex": "414141be414141be414141be41be41be",
+    "width": 7
+  },
+  "q56": {
+    "hex": "75ff0000ea600000",
+    "width": 6
+  },
+  "q57": {
+    "hex": "ccccefdfffffdcec0000000000000000",
+    "width": 7
+  },
+  "q58": {
+    "hex": "2828aa28aa888888",
+    "width": 6
+  },
+  "q59": {
+    "hex": "0303a9560303a9560303a95633339966",
+    "width": 7
+  }
+}
