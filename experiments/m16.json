@@ -1,0 +1,36 @@
+{
+  "stage": "M16",
+  "version": 1,
+  "goal": "Separate a grammar restriction from a limitation of the reversible gate alphabet.",
+  "m15_sha256": "01b0b4a9272ebac0a2d95d15cd2745f936a876bf8505c5211ae730f622619b2e",
+  "contract": "All n-bit words and both initial target values. Preserve sources, XOR f(x) into target, restore every scratch wire and reverse by a different scheduler.",
+  "inputs": {
+    "previous": "all 60 M15 anonymous tables, including 15 observed failures",
+    "new_widths": [
+      5,
+      6,
+      7
+    ],
+    "new": [
+      "Compare two floor(n/2)-bit numbers. Odd trailing bit selects <= instead of < when one.",
+      "Any adjacent ones on a cyclic chain.",
+      "Two-bit selector reads one of the next four bits, missing selected bit is 0, XOR any surplus bit.",
+      "Number of ones divisible by three including zero.",
+      "Uniform truth vector from Random(601600+n).getrandbits(1<<n), CPython 3.11 or 3.12."
+    ]
+  },
+  "methods": {
+    "dictionary": "M15 batch search with the same six motifs, full ordered trees and gate-first ranking",
+    "anf": "Positive-polarity algebraic normal form from the full truth vector. Prefix products share clean scratch. Last factor deposits directly into target. Reverse preparation.",
+    "ordered": "Reduced ordered decision diagram with complemented references. Shannon expansion into X, CX, CCX. One scratch per nonterminal except root, literal references use no scratch. Identity order.",
+    "best_order": "All n! orders. Minimize native gate count, then scratch count, then lexicographic order."
+  },
+  "audit": [
+    "Every selected physical graph executed on every admitted input, including both target initial values",
+    "Reconstruct primitive gate roles from M2 and charge all uncomputation",
+    "Direct scalar expansion and independent graph simulation; check exact table identity",
+    "Report compilation effort, gate count, scratch, causal depth and first read separately. No sum of unrelated units.",
+    "Report paired comparisons on the common domain, and own coverage on the independent bank. Keep previous tasks separate from fresh."
+  ],
+  "decision": "A failure common to all methods would need further investigation. A successful same-alphabet witness rules out gate impossibility for that specific truth table. No cross-framework or asymptotic speed claim."
+}
