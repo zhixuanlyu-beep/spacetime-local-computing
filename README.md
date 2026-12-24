@@ -1,5 +1,7 @@
 # Spacetime Local Computing · 可逆局域计算
 
+**第二轮进展**　[M9 搜索、迁移与占据换线](docs/M9.md) · [阶段记录](docs/CLAIM_LEDGER.md) · [计划](PLAN.md)
+
 **如果只给出输入、允许的观察和资源上限，能找到可以保存、组合和反复执行的局部结构吗？**
 
 首轮在有限可逆端口图上找到了 34 个组件，组成三个新任务。全加器连续处理 16 份输入时，一张驻留图只布置 20 个门，16 张并列图需要 320 个。两种方式都执行 320 次门事件。驻留图的因果深度更高。
@@ -51,6 +53,6 @@ python -m stlocal.probe binary_08 10
 ## 复核证据
 
 - [M0 实验协议](docs/PROTOCOL.md) 和[冻结清单](experiments/protocol.json) 给出输入、预算与判定准则。
-- `python -m stlocal verify` 重新计算 M1 到 M8，核对 JSON、解压后的原始记录与离线报告。`python -m stlocal run` 会重建这些文件。
+- `python -m stlocal verify` 重新计算全部已实现阶段，核对 JSON、解压后的原始记录与离线报告。`python -m stlocal run` 会重建这些文件。
 - [复现指南](docs/REPLICATION.md) 说明如何从三份原始 IC 档案重建精简表、检查个别阶段及验证浏览器读数。
-- [M0 至 M8 标签](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags) 保留每一阶段的代码和证据。下一轮优先检验局部占据是否能可逆地改变接线。
+- [阶段标签](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags) 保留每一阶段的代码和证据。`M8` 对应完整首轮，`main` 是最近已推送阶段。

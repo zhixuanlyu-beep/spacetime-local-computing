@@ -1,4 +1,4 @@
-"""Rebuild the first edition in isolation using only code, protocol and IC extract."""
+"""Rebuild all stages in isolation using only code, protocols and IC extract."""
 import gzip
 import json
 import os

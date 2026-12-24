@@ -9,7 +9,7 @@ from tempfile import NamedTemporaryFile
 
 from .protocol import PROTOCOL_ID, ROOT, protocol
 
-STAGES = ("M1", "M2", "M3", "M4", "M5", "M6", "M7", "M8")
+STAGES = ("M1", "M2", "M3", "M4", "M5", "M6", "M7", "M8", "M9")
 
 
 def canonical(obj):
@@ -47,12 +47,15 @@ def build(stage):
     if stage not in STAGES:
         raise ValueError("unknown stage")
     protocol()
+    from .edition import IDS, spec
+    if stage in IDS:
+        spec(stage)
     module = import_module(f"stlocal.{stage.lower()}")
     if hasattr(module, "artifacts"):
         result, files = module.artifacts()
     else:
         result, files = module.report(), {}
-    doc = {"stage": stage, "protocol": PROTOCOL_ID, "format": 1, "result": result}
+    doc = {"stage": stage, "protocol": IDS.get(stage, PROTOCOL_ID), "format": 1, "result": result}
     if files:
         doc["raw_sha256"] = {name: sha256(content).hexdigest() for name, content in files.items()}
     return doc, files
