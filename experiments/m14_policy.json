@@ -1,0 +1,248 @@
+{
+  "accesses": [
+    120,
+    66,
+    18,
+    12,
+    0,
+    0
+  ],
+  "catalog": [
+    {
+      "contacts": 16,
+      "digest": "3d176a76e5687646bcf9ef690411e3f22b5ea0b0d9480d1d5645a4448ecd045b",
+      "gates": 7,
+      "key": 0,
+      "masks": [
+        6,
+        8
+      ]
+    },
+    {
+      "contacts": 22,
+      "digest": "043b9a2232f4bcaed4d22b93a24a2e7a23f7b2bdbad094b2de149582fe537fe7",
+      "gates": 9,
+      "key": 1,
+      "masks": [
+        8,
+        14
+      ]
+    },
+    {
+      "contacts": 24,
+      "digest": "9b766d020ea70fa846a36e04bcf0aa1a80224f328d37ab1ef40ade7590240a23",
+      "gates": 11,
+      "key": 2,
+      "masks": [
+        14,
+        6
+      ]
+    },
+    {
+      "contacts": 24,
+      "digest": "b24d92d763fa8657a8b8e3d24d51d8f85acb894d4cb73dfed7b75b5acd1d787e",
+      "gates": 11,
+      "key": 3,
+      "masks": [
+        6,
+        14
+      ]
+    },
+    {
+      "contacts": 22,
+      "digest": "43007e536bb169189636869355d12090e061137601bc7f915e8be1aacb6d6201",
+      "gates": 9,
+      "key": 4,
+      "masks": [
+        14,
+        8
+      ]
+    },
+    {
+      "contacts": 16,
+      "digest": "96689c98e012fb648a99f16cf4c2b68373dfffd0b27c35b579c46f4a6db7b6b5",
+      "gates": 7,
+      "key": 5,
+      "masks": [
+        8,
+        6
+      ]
+    }
+  ],
+  "certification": {
+    "forward_and_inverse_events": 2880,
+    "probes": 96
+  },
+  "selection": {
+    "frozen": [
+      0,
+      1
+    ],
+    "period": 64
+  },
+  "training_work": 86799,
+  "trials": [
+    {
+      "period": 2,
+      "streams": {
+        "burst": {
+          "calls": 72,
+          "cleanup_work": 2876,
+          "gate_intervals": 1728,
+          "hits": 32,
+          "work": 8184
+        },
+        "clash": {
+          "calls": 72,
+          "cleanup_work": 2586,
+          "gate_intervals": 1044,
+          "hits": 30,
+          "work": 8052
+        },
+        "same": {
+          "calls": 72,
+          "cleanup_work": 3036,
+          "gate_intervals": 1320,
+          "hits": 36,
+          "work": 7704
+        }
+      },
+      "total": 23940
+    },
+    {
+      "period": 4,
+      "streams": {
+        "burst": {
+          "calls": 72,
+          "cleanup_work": 1213,
+          "gate_intervals": 2329,
+          "hits": 35,
+          "work": 6239
+        },
+        "clash": {
+          "calls": 72,
+          "cleanup_work": 1428,
+          "gate_intervals": 1512,
+          "hits": 45,
+          "work": 5736
+        },
+        "same": {
+          "calls": 72,
+          "cleanup_work": 1662,
+          "gate_intervals": 1812,
+          "hits": 54,
+          "work": 4956
+        }
+      },
+      "total": 16931
+    },
+    {
+      "period": 8,
+      "streams": {
+        "burst": {
+          "calls": 72,
+          "cleanup_work": 752,
+          "gate_intervals": 2332,
+          "hits": 41,
+          "work": 5292
+        },
+        "clash": {
+          "calls": 72,
+          "cleanup_work": 850,
+          "gate_intervals": 1887,
+          "hits": 52,
+          "work": 4593
+        },
+        "same": {
+          "calls": 72,
+          "cleanup_work": 975,
+          "gate_intervals": 2058,
+          "hits": 63,
+          "work": 3582
+        }
+      },
+      "total": 13467
+    },
+    {
+      "period": 16,
+      "streams": {
+        "burst": {
+          "calls": 72,
+          "cleanup_work": 582,
+          "gate_intervals": 2188,
+          "hits": 49,
+          "work": 4684
+        },
+        "clash": {
+          "calls": 72,
+          "cleanup_work": 575,
+          "gate_intervals": 2074,
+          "hits": 55,
+          "work": 4058
+        },
+        "same": {
+          "calls": 72,
+          "cleanup_work": 624,
+          "gate_intervals": 2181,
+          "hits": 67,
+          "work": 2895
+        }
+      },
+      "total": 11637
+    },
+    {
+      "period": 32,
+      "streams": {
+        "burst": {
+          "calls": 72,
+          "cleanup_work": 424,
+          "gate_intervals": 2256,
+          "hits": 51,
+          "work": 4368
+        },
+        "clash": {
+          "calls": 72,
+          "cleanup_work": 419,
+          "gate_intervals": 2178,
+          "hits": 57,
+          "work": 3746
+        },
+        "same": {
+          "calls": 72,
+          "cleanup_work": 424,
+          "gate_intervals": 2256,
+          "hits": 69,
+          "work": 2508
+        }
+      },
+      "total": 10622
+    },
+    {
+      "period": 64,
+      "streams": {
+        "burst": {
+          "calls": 72,
+          "cleanup_work": 353,
+          "gate_intervals": 2270,
+          "hits": 52,
+          "work": 4226
+        },
+        "clash": {
+          "calls": 72,
+          "cleanup_work": 351,
+          "gate_intervals": 2234,
+          "hits": 58,
+          "work": 3610
+        },
+        "same": {
+          "calls": 72,
+          "cleanup_work": 353,
+          "gate_intervals": 2270,
+          "hits": 70,
+          "work": 2366
+        }
+      },
+      "total": 10202
+    }
+  ]
+}
