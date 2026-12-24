@@ -15,7 +15,10 @@ python -m venv .venv
 . .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
+python -m stlocal verify
 ```
+
+`python -m stlocal run M1` 在本地重新生成指定报告。`python -m stlocal verify M1` 从实验定义重新计算，并严格核对归档。省略阶段名会依次处理全部已实现的阶段。
 
 ## 阅读路径
 
