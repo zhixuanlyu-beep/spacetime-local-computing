@@ -1,0 +1,80 @@
+{
+  "stage": "M13",
+  "version": 1,
+  "basis": {
+    "matchings": [
+      [
+        [
+          "A",
+          "L"
+        ],
+        [
+          "B",
+          "R"
+        ]
+      ],
+      [
+        [
+          "A",
+          "R"
+        ],
+        [
+          "B",
+          "L"
+        ]
+      ]
+    ],
+    "matching_equivalence": "ordered port roles are physical. Arbitrary storage order and simultaneous role-preserving reindexing are equivalent.",
+    "ordered_factors": [
+      "current matching (2)",
+      "second control t (2)",
+      "first packet (path 2, clock 4, environment 2)",
+      "second packet (path 2, clock 4, environment 2)"
+    ],
+    "dimension": 1024,
+    "external_control_blocks": [
+      0,
+      1
+    ],
+    "samples": "all M10 pairs of spectator tapes via actual Junction bijections. First and second terminal pulse labels are functions of g_final xor t and g_final."
+  },
+  "handoff": "replay all M10 settings and preparations, including the 640 previously held. t ^= port_1 if connected, graph ^= t, no sampling",
+  "routing": "map logical port to a physical rail at the switch, apply truly rail-local clock permutations in every M9 schedule, return to the same switch for logical decoding",
+  "topology_probe": {
+    "analysis_quarters": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "markers": [
+      "clear",
+      "mark",
+      "erase"
+    ],
+    "clocks": [
+      "zero",
+      "eigen"
+    ],
+    "lengths": [
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "input": "graph 0, logical particle A, unmarked. H(graph), route, optional graph tag into packet environment, optional inverse tag, phase, H(graph)"
+  },
+  "audit": [
+    "both Gram identities and independent reversed circuit on every column of every block",
+    "all legal schedule operators identical, forward and backward",
+    "zero leakage out of the declared basis, exact Gaussian integer numerators",
+    "compare every deterministic M10 input, both amplitudes of each previously held input, every tape reversal",
+    "compare coherent return with dephasing just the final graph and with erroneous addition over schedules",
+    "interference probe on the two graph matchings with environment controls and a single-clock spectator test"
+  ],
+  "failure": "No postselection, renormalization after truncation, probability thresholds or implicit summation over scheduler words. Any violated identity fails the run."
+}
