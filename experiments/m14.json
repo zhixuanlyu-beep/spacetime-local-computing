@@ -1,0 +1,233 @@
+{
+  "stage": "M14",
+  "version": 1,
+  "library": "Six two-operation motifs from M2. Preserve inputs and XOR a dirty target. Two zero scratch bits each.",
+  "masks": [
+    [
+      6,
+      8
+    ],
+    [
+      8,
+      14
+    ],
+    [
+      14,
+      6
+    ],
+    [
+      6,
+      14
+    ],
+    [
+      14,
+      8
+    ],
+    [
+      8,
+      6
+    ]
+  ],
+  "banks": 2,
+  "placement": "key mod 2. One temporary execution position beyond the two storage slots. No alternate bank search.",
+  "rule": "Each key cycles empty -> (key,1) -> ... -> (key,P-1) -> empty. Other occupants unchanged. A zero enable bit holds the label. During dispatch the previous matching cell is used if present. Invert label changes by a second reverse scan of each original command and its enable bit; charge all reinstalls and retirements.",
+  "training": {
+    "shape": "pair",
+    "jobs_per_stream": 24,
+    "streams": {
+      "same": [
+        [
+          0,
+          1
+        ]
+      ],
+      "burst": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "clash": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "periods": [
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "choice": "least sum of closed work on the three training streams; ties use smaller P. Frozen baseline stores most requested key in each bank; ties use smaller key. Seal training result, library and rule ahead of holdout."
+  },
+  "held": {
+    "jobs": [
+      1,
+      4,
+      16,
+      64,
+      256
+    ],
+    "families": {
+      "hot_fork": {
+        "shape": "fork",
+        "repeat": 1,
+        "keys": [
+          [
+            0,
+            1,
+            0
+          ]
+        ]
+      },
+      "shift_cascade": {
+        "shape": "cascade",
+        "repeat": 1,
+        "keys": [
+          [
+            4,
+            5,
+            4
+          ]
+        ]
+      },
+      "rotating_fork": {
+        "shape": "fork",
+        "repeat": 8,
+        "keys": [
+          [
+            2,
+            3,
+            2
+          ],
+          [
+            4,
+            5,
+            4
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ]
+      },
+      "collision_cascade": {
+        "shape": "cascade",
+        "repeat": 1,
+        "keys": [
+          [
+            0,
+            2,
+            4
+          ]
+        ]
+      },
+      "mixed_fork": {
+        "shape": "fork",
+        "repeat": 1,
+        "keys": [
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            4,
+            3,
+            2
+          ],
+          [
+            5,
+            2,
+            0
+          ],
+          [
+            1,
+            4,
+            3
+          ],
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            0,
+            5,
+            4
+          ],
+          [
+            2,
+            0,
+            3
+          ]
+        ]
+      }
+    },
+    "input": "task index i: (37*i+13) mod 2^(sources+1), high to low, last bit the dirty target",
+    "fault_control": "also run 64 jobs per family with a transient binding refusal on requests 2 mod 17 (zero based); retry through a clean temporary position. Do not transfer invalid results.",
+    "task_shapes": {
+      "pair": "y ^= B(A(a,b,c),d,e)",
+      "fork": "y ^= C(A(a,b,c),B(a,d,e),f)",
+      "cascade": "y ^= C(B(A(a,b,c),d,e),f,g)"
+    }
+  },
+  "strategies": [
+    "fresh",
+    "description",
+    "empty",
+    "frozen",
+    "resident",
+    "local",
+    "random"
+  ],
+  "random": {
+    "seeds": [
+      7,
+      17,
+      23,
+      37,
+      53,
+      71,
+      89,
+      101
+    ],
+    "enable": "one bit per request, Python Random(seed).getrandbits(1) in order, charged at both reads and external storage. Same P as local."
+  },
+  "accounting": {
+    "structural": "per build, one descriptor access, one event per gate and gate contact plus one return link per lane, compare each gate and each lane to the sealed layout, detach all contacts and gates on retirement. Fresh also emits each recipe gate and reads each witness.",
+    "operation": "one per gate and lane return, attach/detach per external lane. Admit one request at a time. Probe once per indexed lookup, one local transition per controller scan. Retry charges failed check, reissue and fallback service.",
+    "retention": "one unit per occupied bank per request at entry to each scan. Keep gate-site intervals and peaks separately. One extra unit per random tape read. Expose sensitivity at zero installation price and high rent.",
+    "scope": "gross work equals the sum of the stated local operation counts including final cleanup. Store separate costs of common semantic certification, training, immutable command tape and independent diagnostic replays. Never call this wall time or physical energy."
+  },
+  "decision": "Compare paired closed work against description-only, frozen and equal-capacity random, with full outputs and empty terminal workspaces. Require strictly lower work across each unseen family before asserting cross-family benefit. Separate cold starts and transferred learning expense. No retuning on held tasks."
+}
