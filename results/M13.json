@@ -1,0 +1,1683 @@
+{
+  "format": 1,
+  "protocol": "0be302888ef9e2e13e5eba50cded3f8a268f007479318d5547ccb7c33cb238b7",
+  "raw_sha256": {
+    "M13-coherent.json.gz": "811f1682645d9eb3fddaab8e1ab51513c50feed193e2ad13b85f201e583aa7eb"
+  },
+  "result": {
+    "graph_interference": [
+      {
+        "clock": "zero",
+        "lengths": [
+          2,
+          1
+        ],
+        "p_g0": [
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "tag": "clear",
+        "visibility_squared": 0.0
+      },
+      {
+        "clock": "zero",
+        "lengths": [
+          2,
+          1
+        ],
+        "p_g0": [
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "tag": "mark",
+        "visibility_squared": 0.0
+      },
+      {
+        "clock": "zero",
+        "lengths": [
+          2,
+          1
+        ],
+        "p_g0": [
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "tag": "erase",
+        "visibility_squared": 0.0
+      },
+      {
+        "clock": "eigen",
+        "lengths": [
+          2,
+          1
+        ],
+        "p_g0": [
+          0.5,
+          1.0,
+          0.5,
+          0.0
+        ],
+        "tag": "clear",
+        "visibility_squared": 1.0
+      },
+      {
+        "clock": "eigen",
+        "lengths": [
+          2,
+          1
+        ],
+        "p_g0": [
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "tag": "mark",
+        "visibility_squared": 0.0
+      },
+      {
+        "clock": "eigen",
+        "lengths": [
+          2,
+          1
+        ],
+        "p_g0": [
+          0.5,
+          1.0,
+          0.5,
+          0.0
+        ],
+        "tag": "erase",
+        "visibility_squared": 1.0
+      },
+      {
+        "clock": "zero",
+        "lengths": [
+          1,
+          1
+        ],
+        "p_g0": [
+          1.0,
+          0.5,
+          0.0,
+          0.5
+        ],
+        "tag": "clear",
+        "visibility_squared": 1.0
+      },
+      {
+        "clock": "zero",
+        "lengths": [
+          1,
+          1
+        ],
+        "p_g0": [
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "tag": "mark",
+        "visibility_squared": 0.0
+      },
+      {
+        "clock": "zero",
+        "lengths": [
+          1,
+          1
+        ],
+        "p_g0": [
+          1.0,
+          0.5,
+          0.0,
+          0.5
+        ],
+        "tag": "erase",
+        "visibility_squared": 1.0
+      },
+      {
+        "clock": "eigen",
+        "lengths": [
+          1,
+          1
+        ],
+        "p_g0": [
+          1.0,
+          0.5,
+          0.0,
+          0.5
+        ],
+        "tag": "clear",
+        "visibility_squared": 1.0
+      },
+      {
+        "clock": "eigen",
+        "lengths": [
+          1,
+          1
+        ],
+        "p_g0": [
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "tag": "mark",
+        "visibility_squared": 0.0
+      },
+      {
+        "clock": "eigen",
+        "lengths": [
+          1,
+          1
+        ],
+        "p_g0": [
+          1.0,
+          0.5,
+          0.0,
+          0.5
+        ],
+        "tag": "erase",
+        "visibility_squared": 1.0
+      }
+    ],
+    "graph_probe_matrices": 24,
+    "settings": {
+      "coupled": {
+        "by_input": {
+          "00": {
+            "branches": [
+              {
+                "matching": 0,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 0,
+                "second_control": 0,
+                "ticks": [
+                  2,
+                  1
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 1.0,
+            "first_port_visibility_squared": 0.0,
+            "graph_p": [
+              1.0,
+              0.0
+            ],
+            "held": false
+          },
+          "01": {
+            "branches": [
+              {
+                "matching": 0,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 1,
+                "second_control": 1,
+                "ticks": [
+                  2,
+                  1
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 1.0,
+            "first_port_visibility_squared": 0.0,
+            "graph_p": [
+              1.0,
+              0.0
+            ],
+            "held": false
+          },
+          "10": {
+            "branches": [
+              {
+                "matching": 0,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 1,
+                "second_control": 1,
+                "ticks": [
+                  2,
+                  1
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 1.0,
+            "first_port_visibility_squared": 0.0,
+            "graph_p": [
+              1.0,
+              0.0
+            ],
+            "held": false
+          },
+          "11": {
+            "branches": [
+              {
+                "matching": 0,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 0,
+                "second_control": 0,
+                "ticks": [
+                  2,
+                  1
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 1.0,
+            "first_port_visibility_squared": 0.0,
+            "graph_p": [
+              1.0,
+              0.0
+            ],
+            "held": false
+          }
+        },
+        "columns": 2048,
+        "continued": 0,
+        "entries": 32768,
+        "matrix_blocks": 2,
+        "orders_per_visit": [
+          "LLR",
+          "LRL",
+          "RLL"
+        ],
+        "physical_branches": 256,
+        "reproduced": 256,
+        "wrong_schedule_sum_norm_squared": 81.0
+      },
+      "cut": {
+        "by_input": {
+          "00": {
+            "branches": [
+              {
+                "matching": 0,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 0,
+                "second_control": 0,
+                "ticks": [
+                  2,
+                  1
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 1.0,
+            "first_port_visibility_squared": 0.0,
+            "graph_p": [
+              1.0,
+              0.0
+            ],
+            "held": false
+          },
+          "01": {
+            "branches": [
+              {
+                "matching": 1,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 1,
+                "second_control": 0,
+                "ticks": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 1.0,
+            "first_port_visibility_squared": 0.0,
+            "graph_p": [
+              0.0,
+              1.0
+            ],
+            "held": false
+          },
+          "10": {
+            "branches": [
+              {
+                "matching": 1,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 1,
+                "second_control": 0,
+                "ticks": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 1.0,
+            "first_port_visibility_squared": 0.0,
+            "graph_p": [
+              0.0,
+              1.0
+            ],
+            "held": false
+          },
+          "11": {
+            "branches": [
+              {
+                "matching": 0,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 0,
+                "second_control": 0,
+                "ticks": [
+                  2,
+                  1
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 1.0,
+            "first_port_visibility_squared": 0.0,
+            "graph_p": [
+              1.0,
+              0.0
+            ],
+            "held": false
+          }
+        },
+        "columns": 2048,
+        "continued": 0,
+        "entries": 32768,
+        "matrix_blocks": 2,
+        "orders_per_visit": [
+          "LLR",
+          "LRL",
+          "RLL"
+        ],
+        "physical_branches": 256,
+        "reproduced": 256,
+        "wrong_schedule_sum_norm_squared": 81.0
+      },
+      "cut_opposite": {
+        "by_input": {
+          "00": {
+            "branches": [
+              {
+                "matching": 0,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 1,
+                "second_control": 0,
+                "ticks": [
+                  2,
+                  1
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 1.0,
+            "first_port_visibility_squared": 0.0,
+            "graph_p": [
+              1.0,
+              0.0
+            ],
+            "held": false
+          },
+          "01": {
+            "branches": [
+              {
+                "matching": 1,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 0,
+                "second_control": 0,
+                "ticks": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 1.0,
+            "first_port_visibility_squared": 0.0,
+            "graph_p": [
+              0.0,
+              1.0
+            ],
+            "held": false
+          },
+          "10": {
+            "branches": [
+              {
+                "matching": 1,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 0,
+                "second_control": 0,
+                "ticks": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 1.0,
+            "first_port_visibility_squared": 0.0,
+            "graph_p": [
+              0.0,
+              1.0
+            ],
+            "held": false
+          },
+          "11": {
+            "branches": [
+              {
+                "matching": 0,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 1,
+                "second_control": 0,
+                "ticks": [
+                  2,
+                  1
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 1.0,
+            "first_port_visibility_squared": 0.0,
+            "graph_p": [
+              1.0,
+              0.0
+            ],
+            "held": false
+          }
+        },
+        "columns": 2048,
+        "continued": 0,
+        "entries": 32768,
+        "matrix_blocks": 2,
+        "orders_per_visit": [
+          "LLR",
+          "LRL",
+          "RLL"
+        ],
+        "physical_branches": 256,
+        "reproduced": 256,
+        "wrong_schedule_sum_norm_squared": 81.0
+      },
+      "equal": {
+        "by_input": {
+          "00": {
+            "branches": [
+              {
+                "matching": 0,
+                "orders": [
+                  2,
+                  2
+                ],
+                "port": 0,
+                "second_control": 0,
+                "ticks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "matching": 1,
+                "orders": [
+                  2,
+                  2
+                ],
+                "port": 1,
+                "second_control": 1,
+                "ticks": [
+                  1,
+                  1
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 0.5,
+            "first_port_visibility_squared": 1.0,
+            "graph_p": [
+              0.5,
+              0.5
+            ],
+            "held": true
+          },
+          "01": {
+            "branches": [
+              {
+                "matching": 1,
+                "orders": [
+                  2,
+                  2
+                ],
+                "port": 0,
+                "second_control": 0,
+                "ticks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "matching": 0,
+                "orders": [
+                  2,
+                  2
+                ],
+                "port": 1,
+                "second_control": 1,
+                "ticks": [
+                  1,
+                  1
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 0.5,
+            "first_port_visibility_squared": 1.0,
+            "graph_p": [
+              0.5,
+              0.5
+            ],
+            "held": true
+          },
+          "10": {
+            "branches": [
+              {
+                "matching": 1,
+                "orders": [
+                  2,
+                  2
+                ],
+                "port": 0,
+                "second_control": 0,
+                "ticks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "matching": 0,
+                "orders": [
+                  2,
+                  2
+                ],
+                "port": 1,
+                "second_control": 1,
+                "ticks": [
+                  1,
+                  1
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 0.5,
+            "first_port_visibility_squared": 1.0,
+            "graph_p": [
+              0.5,
+              0.5
+            ],
+            "held": true
+          },
+          "11": {
+            "branches": [
+              {
+                "matching": 0,
+                "orders": [
+                  2,
+                  2
+                ],
+                "port": 0,
+                "second_control": 0,
+                "ticks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "matching": 1,
+                "orders": [
+                  2,
+                  2
+                ],
+                "port": 1,
+                "second_control": 1,
+                "ticks": [
+                  1,
+                  1
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 0.5,
+            "first_port_visibility_squared": 1.0,
+            "graph_p": [
+              0.5,
+              0.5
+            ],
+            "held": true
+          }
+        },
+        "columns": 2048,
+        "continued": 64,
+        "entries": 4096,
+        "matrix_blocks": 2,
+        "orders_per_visit": [
+          "LR",
+          "RL"
+        ],
+        "physical_branches": 128,
+        "reproduced": 0,
+        "wrong_schedule_sum_norm_squared": 16.0
+      },
+      "equal_aligned": {
+        "by_input": {
+          "00": {
+            "branches": [
+              {
+                "matching": 0,
+                "orders": [
+                  2,
+                  2
+                ],
+                "port": 0,
+                "second_control": 0,
+                "ticks": [
+                  1,
+                  1
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 1.0,
+            "first_port_visibility_squared": 0.0,
+            "graph_p": [
+              1.0,
+              0.0
+            ],
+            "held": false
+          },
+          "01": {
+            "branches": [
+              {
+                "matching": 1,
+                "orders": [
+                  2,
+                  2
+                ],
+                "port": 0,
+                "second_control": 0,
+                "ticks": [
+                  1,
+                  1
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 1.0,
+            "first_port_visibility_squared": 0.0,
+            "graph_p": [
+              0.0,
+              1.0
+            ],
+            "held": false
+          },
+          "10": {
+            "branches": [
+              {
+                "matching": 1,
+                "orders": [
+                  2,
+                  2
+                ],
+                "port": 0,
+                "second_control": 0,
+                "ticks": [
+                  1,
+                  1
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 1.0,
+            "first_port_visibility_squared": 0.0,
+            "graph_p": [
+              0.0,
+              1.0
+            ],
+            "held": false
+          },
+          "11": {
+            "branches": [
+              {
+                "matching": 0,
+                "orders": [
+                  2,
+                  2
+                ],
+                "port": 0,
+                "second_control": 0,
+                "ticks": [
+                  1,
+                  1
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 1.0,
+            "first_port_visibility_squared": 0.0,
+            "graph_p": [
+              1.0,
+              0.0
+            ],
+            "held": false
+          }
+        },
+        "columns": 2048,
+        "continued": 0,
+        "entries": 2048,
+        "matrix_blocks": 2,
+        "orders_per_visit": [
+          "LR",
+          "RL"
+        ],
+        "physical_branches": 64,
+        "reproduced": 64,
+        "wrong_schedule_sum_norm_squared": 16.0
+      },
+      "equal_opposite": {
+        "by_input": {
+          "00": {
+            "branches": [
+              {
+                "matching": 0,
+                "orders": [
+                  2,
+                  2
+                ],
+                "port": 0,
+                "second_control": 0,
+                "ticks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "matching": 1,
+                "orders": [
+                  2,
+                  2
+                ],
+                "port": 1,
+                "second_control": 1,
+                "ticks": [
+                  1,
+                  1
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 0.5,
+            "first_port_visibility_squared": 1.0,
+            "graph_p": [
+              0.5,
+              0.5
+            ],
+            "held": true
+          },
+          "01": {
+            "branches": [
+              {
+                "matching": 1,
+                "orders": [
+                  2,
+                  2
+                ],
+                "port": 0,
+                "second_control": 0,
+                "ticks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "matching": 0,
+                "orders": [
+                  2,
+                  2
+                ],
+                "port": 1,
+                "second_control": 1,
+                "ticks": [
+                  1,
+                  1
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 0.5,
+            "first_port_visibility_squared": 1.0,
+            "graph_p": [
+              0.5,
+              0.5
+            ],
+            "held": true
+          },
+          "10": {
+            "branches": [
+              {
+                "matching": 1,
+                "orders": [
+                  2,
+                  2
+                ],
+                "port": 0,
+                "second_control": 0,
+                "ticks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "matching": 0,
+                "orders": [
+                  2,
+                  2
+                ],
+                "port": 1,
+                "second_control": 1,
+                "ticks": [
+                  1,
+                  1
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 0.5,
+            "first_port_visibility_squared": 1.0,
+            "graph_p": [
+              0.5,
+              0.5
+            ],
+            "held": true
+          },
+          "11": {
+            "branches": [
+              {
+                "matching": 0,
+                "orders": [
+                  2,
+                  2
+                ],
+                "port": 0,
+                "second_control": 0,
+                "ticks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "matching": 1,
+                "orders": [
+                  2,
+                  2
+                ],
+                "port": 1,
+                "second_control": 1,
+                "ticks": [
+                  1,
+                  1
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 0.5,
+            "first_port_visibility_squared": 1.0,
+            "graph_p": [
+              0.5,
+              0.5
+            ],
+            "held": true
+          }
+        },
+        "columns": 2048,
+        "continued": 64,
+        "entries": 4096,
+        "matrix_blocks": 2,
+        "orders_per_visit": [
+          "LR",
+          "RL"
+        ],
+        "physical_branches": 128,
+        "reproduced": 0,
+        "wrong_schedule_sum_norm_squared": 16.0
+      },
+      "erased": {
+        "by_input": {
+          "00": {
+            "branches": [
+              {
+                "matching": 0,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 0,
+                "second_control": 0,
+                "ticks": [
+                  2,
+                  1
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 1.0,
+            "first_port_visibility_squared": 0.0,
+            "graph_p": [
+              1.0,
+              0.0
+            ],
+            "held": false
+          },
+          "01": {
+            "branches": [
+              {
+                "matching": 0,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 1,
+                "second_control": 1,
+                "ticks": [
+                  2,
+                  1
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 1.0,
+            "first_port_visibility_squared": 0.0,
+            "graph_p": [
+              1.0,
+              0.0
+            ],
+            "held": false
+          },
+          "10": {
+            "branches": [
+              {
+                "matching": 0,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 1,
+                "second_control": 1,
+                "ticks": [
+                  2,
+                  1
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 1.0,
+            "first_port_visibility_squared": 0.0,
+            "graph_p": [
+              1.0,
+              0.0
+            ],
+            "held": false
+          },
+          "11": {
+            "branches": [
+              {
+                "matching": 0,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 0,
+                "second_control": 0,
+                "ticks": [
+                  2,
+                  1
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 1.0,
+            "first_port_visibility_squared": 0.0,
+            "graph_p": [
+              1.0,
+              0.0
+            ],
+            "held": false
+          }
+        },
+        "columns": 2048,
+        "continued": 0,
+        "entries": 32768,
+        "matrix_blocks": 2,
+        "orders_per_visit": [
+          "LLR",
+          "LRL",
+          "RLL"
+        ],
+        "physical_branches": 256,
+        "reproduced": 256,
+        "wrong_schedule_sum_norm_squared": 81.0
+      },
+      "erased_opposite": {
+        "by_input": {
+          "00": {
+            "branches": [
+              {
+                "matching": 1,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 1,
+                "second_control": 1,
+                "ticks": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 1.0,
+            "first_port_visibility_squared": 0.0,
+            "graph_p": [
+              0.0,
+              1.0
+            ],
+            "held": false
+          },
+          "01": {
+            "branches": [
+              {
+                "matching": 1,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 0,
+                "second_control": 0,
+                "ticks": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 1.0,
+            "first_port_visibility_squared": 0.0,
+            "graph_p": [
+              0.0,
+              1.0
+            ],
+            "held": false
+          },
+          "10": {
+            "branches": [
+              {
+                "matching": 1,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 0,
+                "second_control": 0,
+                "ticks": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 1.0,
+            "first_port_visibility_squared": 0.0,
+            "graph_p": [
+              0.0,
+              1.0
+            ],
+            "held": false
+          },
+          "11": {
+            "branches": [
+              {
+                "matching": 1,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 1,
+                "second_control": 1,
+                "ticks": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 1.0,
+            "first_port_visibility_squared": 0.0,
+            "graph_p": [
+              0.0,
+              1.0
+            ],
+            "held": false
+          }
+        },
+        "columns": 2048,
+        "continued": 0,
+        "entries": 32768,
+        "matrix_blocks": 2,
+        "orders_per_visit": [
+          "LLR",
+          "LRL",
+          "RLL"
+        ],
+        "physical_branches": 256,
+        "reproduced": 256,
+        "wrong_schedule_sum_norm_squared": 81.0
+      },
+      "marked": {
+        "by_input": {
+          "00": {
+            "branches": [
+              {
+                "matching": 0,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 0,
+                "second_control": 0,
+                "ticks": [
+                  2,
+                  1
+                ]
+              },
+              {
+                "matching": 1,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 1,
+                "second_control": 1,
+                "ticks": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 0.5,
+            "first_port_visibility_squared": 0.0,
+            "graph_p": [
+              0.5,
+              0.5
+            ],
+            "held": true
+          },
+          "01": {
+            "branches": [
+              {
+                "matching": 1,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 0,
+                "second_control": 0,
+                "ticks": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "matching": 0,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 1,
+                "second_control": 1,
+                "ticks": [
+                  2,
+                  1
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 0.5,
+            "first_port_visibility_squared": 0.0,
+            "graph_p": [
+              0.5,
+              0.5
+            ],
+            "held": true
+          },
+          "10": {
+            "branches": [
+              {
+                "matching": 1,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 0,
+                "second_control": 0,
+                "ticks": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "matching": 0,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 1,
+                "second_control": 1,
+                "ticks": [
+                  2,
+                  1
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 0.5,
+            "first_port_visibility_squared": 0.0,
+            "graph_p": [
+              0.5,
+              0.5
+            ],
+            "held": true
+          },
+          "11": {
+            "branches": [
+              {
+                "matching": 0,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 0,
+                "second_control": 0,
+                "ticks": [
+                  2,
+                  1
+                ]
+              },
+              {
+                "matching": 1,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 1,
+                "second_control": 1,
+                "ticks": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 0.5,
+            "first_port_visibility_squared": 0.0,
+            "graph_p": [
+              0.5,
+              0.5
+            ],
+            "held": true
+          }
+        },
+        "columns": 2048,
+        "continued": 256,
+        "entries": 32768,
+        "matrix_blocks": 2,
+        "orders_per_visit": [
+          "LLR",
+          "LRL",
+          "RLL"
+        ],
+        "physical_branches": 512,
+        "reproduced": 0,
+        "wrong_schedule_sum_norm_squared": 81.0
+      },
+      "marked_opposite": {
+        "by_input": {
+          "00": {
+            "branches": [
+              {
+                "matching": 0,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 0,
+                "second_control": 0,
+                "ticks": [
+                  2,
+                  1
+                ]
+              },
+              {
+                "matching": 1,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 1,
+                "second_control": 1,
+                "ticks": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 0.5,
+            "first_port_visibility_squared": 0.0,
+            "graph_p": [
+              0.5,
+              0.5
+            ],
+            "held": true
+          },
+          "01": {
+            "branches": [
+              {
+                "matching": 1,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 0,
+                "second_control": 0,
+                "ticks": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "matching": 0,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 1,
+                "second_control": 1,
+                "ticks": [
+                  2,
+                  1
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 0.5,
+            "first_port_visibility_squared": 0.0,
+            "graph_p": [
+              0.5,
+              0.5
+            ],
+            "held": true
+          },
+          "10": {
+            "branches": [
+              {
+                "matching": 1,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 0,
+                "second_control": 0,
+                "ticks": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "matching": 0,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 1,
+                "second_control": 1,
+                "ticks": [
+                  2,
+                  1
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 0.5,
+            "first_port_visibility_squared": 0.0,
+            "graph_p": [
+              0.5,
+              0.5
+            ],
+            "held": true
+          },
+          "11": {
+            "branches": [
+              {
+                "matching": 0,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 0,
+                "second_control": 0,
+                "ticks": [
+                  2,
+                  1
+                ]
+              },
+              {
+                "matching": 1,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 1,
+                "second_control": 1,
+                "ticks": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 0.5,
+            "first_port_visibility_squared": 0.0,
+            "graph_p": [
+              0.5,
+              0.5
+            ],
+            "held": true
+          }
+        },
+        "columns": 2048,
+        "continued": 256,
+        "entries": 32768,
+        "matrix_blocks": 2,
+        "orders_per_visit": [
+          "LLR",
+          "LRL",
+          "RLL"
+        ],
+        "physical_branches": 512,
+        "reproduced": 0,
+        "wrong_schedule_sum_norm_squared": 81.0
+      },
+      "opposite": {
+        "by_input": {
+          "00": {
+            "branches": [
+              {
+                "matching": 1,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 1,
+                "second_control": 1,
+                "ticks": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 1.0,
+            "first_port_visibility_squared": 0.0,
+            "graph_p": [
+              0.0,
+              1.0
+            ],
+            "held": false
+          },
+          "01": {
+            "branches": [
+              {
+                "matching": 1,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 0,
+                "second_control": 0,
+                "ticks": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 1.0,
+            "first_port_visibility_squared": 0.0,
+            "graph_p": [
+              0.0,
+              1.0
+            ],
+            "held": false
+          },
+          "10": {
+            "branches": [
+              {
+                "matching": 1,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 0,
+                "second_control": 0,
+                "ticks": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 1.0,
+            "first_port_visibility_squared": 0.0,
+            "graph_p": [
+              0.0,
+              1.0
+            ],
+            "held": false
+          },
+          "11": {
+            "branches": [
+              {
+                "matching": 1,
+                "orders": [
+                  3,
+                  3
+                ],
+                "port": 1,
+                "second_control": 1,
+                "ticks": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "coherent_return": 1,
+            "dephased_return": 1.0,
+            "first_port_visibility_squared": 0.0,
+            "graph_p": [
+              0.0,
+              1.0
+            ],
+            "held": false
+          }
+        },
+        "columns": 2048,
+        "continued": 0,
+        "entries": 32768,
+        "matrix_blocks": 2,
+        "orders_per_visit": [
+          "LLR",
+          "LRL",
+          "RLL"
+        ],
+        "physical_branches": 256,
+        "reproduced": 256,
+        "wrong_schedule_sum_norm_squared": 81.0
+      }
+    },
+    "totals": {
+      "columns": 22528,
+      "continued": 640,
+      "matrix_blocks": 22,
+      "physical_branches": 2880,
+      "reproduced": 1600
+    }
+  },
+  "stage": "M13"
+}
