@@ -1,0 +1,408 @@
+{
+  "format": 1,
+  "protocol": "97d4c7c1652592539dab3565909c3a3be988e36770fb2c703b05801bf86b8b31",
+  "raw_sha256": {
+    "M6-routes.json.gz": "054209d7e91d98b9fe29ad85e683963a8096e496d615848d61d82cb02ce5892a"
+  },
+  "result": {
+    "controls": {
+      "distinguishable": [
+        [
+          0,
+          [
+            [
+              "base",
+              "out"
+            ]
+          ]
+        ],
+        [
+          0,
+          [
+            [
+              "base",
+              "base.r"
+            ],
+            [
+              "base.r",
+              "out"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            [
+              "base",
+              "out"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            [
+              "base",
+              "base.r"
+            ],
+            [
+              "base.r",
+              "out"
+            ]
+          ]
+        ]
+      ],
+      "forced_drop_collisions": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "zero_capacity_rejected": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "layouts": {
+      "1-1/1": {
+        "cases": 4,
+        "clock_readings": [
+          [
+            1,
+            1
+          ]
+        ],
+        "peak_aux_both_arms": 0,
+        "proof_per_case": {
+          "orders": 2,
+          "states": 6,
+          "terminals": 1,
+          "transitions": 6
+        },
+        "ticks": [
+          1,
+          1
+        ],
+        "trace_id": "1-1/1/0"
+      },
+      "1-1/2": {
+        "cases": 16,
+        "clock_readings": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "peak_aux_both_arms": 0,
+        "proof_per_case": {
+          "orders": 4,
+          "states": 11,
+          "terminals": 1,
+          "transitions": 12
+        },
+        "ticks": [
+          2,
+          2
+        ],
+        "trace_id": "1-1/2/0"
+      },
+      "1-1/4": {
+        "cases": 4,
+        "clock_readings": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "peak_aux_both_arms": 0,
+        "proof_per_case": {
+          "orders": 16,
+          "states": 21,
+          "terminals": 1,
+          "transitions": 24
+        },
+        "ticks": [
+          4,
+          4
+        ],
+        "trace_id": "1-1/4/0"
+      },
+      "1-2/1": {
+        "cases": 8,
+        "clock_readings": [
+          [
+            1,
+            2
+          ]
+        ],
+        "peak_aux_both_arms": 1,
+        "proof_per_case": {
+          "orders": 3,
+          "states": 8,
+          "terminals": 1,
+          "transitions": 9
+        },
+        "ticks": [
+          1,
+          2
+        ],
+        "trace_id": "1-2/1/0"
+      },
+      "1-2/2": {
+        "cases": 64,
+        "clock_readings": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "peak_aux_both_arms": 1,
+        "proof_per_case": {
+          "orders": 9,
+          "states": 15,
+          "terminals": 1,
+          "transitions": 18
+        },
+        "ticks": [
+          2,
+          4
+        ],
+        "trace_id": "1-2/2/0"
+      },
+      "1-2/4": {
+        "cases": 8,
+        "clock_readings": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "peak_aux_both_arms": 1,
+        "proof_per_case": {
+          "orders": 81,
+          "states": 29,
+          "terminals": 1,
+          "transitions": 36
+        },
+        "ticks": [
+          4,
+          8
+        ],
+        "trace_id": "1-2/4/0"
+      },
+      "2-1/1": {
+        "cases": 8,
+        "clock_readings": [
+          [
+            2,
+            1
+          ]
+        ],
+        "peak_aux_both_arms": 1,
+        "proof_per_case": {
+          "orders": 3,
+          "states": 8,
+          "terminals": 1,
+          "transitions": 9
+        },
+        "ticks": [
+          2,
+          1
+        ],
+        "trace_id": "2-1/1/0"
+      },
+      "2-1/2": {
+        "cases": 64,
+        "clock_readings": [
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "peak_aux_both_arms": 1,
+        "proof_per_case": {
+          "orders": 9,
+          "states": 15,
+          "terminals": 1,
+          "transitions": 18
+        },
+        "ticks": [
+          4,
+          2
+        ],
+        "trace_id": "2-1/2/0"
+      },
+      "2-1/4": {
+        "cases": 8,
+        "clock_readings": [
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "peak_aux_both_arms": 1,
+        "proof_per_case": {
+          "orders": 81,
+          "states": 29,
+          "terminals": 1,
+          "transitions": 36
+        },
+        "ticks": [
+          8,
+          4
+        ],
+        "trace_id": "2-1/4/0"
+      },
+      "2-2/1": {
+        "cases": 16,
+        "clock_readings": [
+          [
+            2,
+            2
+          ]
+        ],
+        "peak_aux_both_arms": 2,
+        "proof_per_case": {
+          "orders": 6,
+          "states": 11,
+          "terminals": 1,
+          "transitions": 14
+        },
+        "ticks": [
+          2,
+          2
+        ],
+        "trace_id": "2-2/1/0"
+      },
+      "2-2/2": {
+        "cases": 256,
+        "clock_readings": [
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "peak_aux_both_arms": 2,
+        "proof_per_case": {
+          "orders": 36,
+          "states": 21,
+          "terminals": 1,
+          "transitions": 28
+        },
+        "ticks": [
+          4,
+          4
+        ],
+        "trace_id": "2-2/2/0"
+      },
+      "2-2/4": {
+        "cases": 16,
+        "clock_readings": [
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "peak_aux_both_arms": 2,
+        "proof_per_case": {
+          "orders": 1296,
+          "states": 41,
+          "terminals": 1,
+          "transitions": 56
+        },
+        "ticks": [
+          8,
+          8
+        ],
+        "trace_id": "2-2/4/0"
+      }
+    }
+  },
+  "stage": "M6"
+}
