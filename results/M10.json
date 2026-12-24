@@ -1,0 +1,625 @@
+{
+  "format": 1,
+  "protocol": "0ea6fdfb2076359901a7558c3b4563ff3f1ac686be98f3eb619b6433a094968c",
+  "raw_sha256": {
+    "M10-loop.json.gz": "9abe62547ee8168ec0621a8a6dceb62b75ed6d5696198507afd0d4b95254e639"
+  },
+  "result": {
+    "attempted": 2240,
+    "completed": 1600,
+    "effects": {
+      "coupled": {
+        "changed_second_routing": 256,
+        "compared": 256
+      },
+      "cut": {
+        "changed_second_routing": 0,
+        "compared": 256
+      },
+      "erased": {
+        "changed_second_routing": 256,
+        "compared": 256
+      }
+    },
+    "needs_coherence": 640,
+    "order_pairs_by_composition": 130560,
+    "settings": {
+      "coupled": {
+        "attempted": 256,
+        "by_input": {
+          "00": {
+            "first_ports": [
+              0
+            ],
+            "match_at_stop": 0,
+            "second_control": 0,
+            "second_ticks": [
+              2,
+              1
+            ]
+          },
+          "01": {
+            "first_ports": [
+              1
+            ],
+            "match_at_stop": 0,
+            "second_control": 1,
+            "second_ticks": [
+              2,
+              1
+            ]
+          },
+          "10": {
+            "first_ports": [
+              1
+            ],
+            "match_at_stop": 0,
+            "second_control": 1,
+            "second_ticks": [
+              2,
+              1
+            ]
+          },
+          "11": {
+            "first_ports": [
+              0
+            ],
+            "match_at_stop": 0,
+            "second_control": 0,
+            "second_ticks": [
+              2,
+              1
+            ]
+          }
+        },
+        "completed": 256,
+        "full_distinct": 256,
+        "match_histogram": [
+          256,
+          0
+        ],
+        "needs_coherence": 0,
+        "order_pairs_by_composition": 20736
+      },
+      "cut": {
+        "attempted": 256,
+        "by_input": {
+          "00": {
+            "first_ports": [
+              0
+            ],
+            "match_at_stop": 0,
+            "second_control": 0,
+            "second_ticks": [
+              2,
+              1
+            ]
+          },
+          "01": {
+            "first_ports": [
+              1
+            ],
+            "match_at_stop": 1,
+            "second_control": 0,
+            "second_ticks": [
+              1,
+              2
+            ]
+          },
+          "10": {
+            "first_ports": [
+              1
+            ],
+            "match_at_stop": 1,
+            "second_control": 0,
+            "second_ticks": [
+              1,
+              2
+            ]
+          },
+          "11": {
+            "first_ports": [
+              0
+            ],
+            "match_at_stop": 0,
+            "second_control": 0,
+            "second_ticks": [
+              2,
+              1
+            ]
+          }
+        },
+        "completed": 256,
+        "full_distinct": 256,
+        "match_histogram": [
+          128,
+          128
+        ],
+        "needs_coherence": 0,
+        "order_pairs_by_composition": 20736
+      },
+      "cut_opposite": {
+        "attempted": 256,
+        "by_input": {
+          "00": {
+            "first_ports": [
+              1
+            ],
+            "match_at_stop": 0,
+            "second_control": 0,
+            "second_ticks": [
+              2,
+              1
+            ]
+          },
+          "01": {
+            "first_ports": [
+              0
+            ],
+            "match_at_stop": 1,
+            "second_control": 0,
+            "second_ticks": [
+              1,
+              2
+            ]
+          },
+          "10": {
+            "first_ports": [
+              0
+            ],
+            "match_at_stop": 1,
+            "second_control": 0,
+            "second_ticks": [
+              1,
+              2
+            ]
+          },
+          "11": {
+            "first_ports": [
+              1
+            ],
+            "match_at_stop": 0,
+            "second_control": 0,
+            "second_ticks": [
+              2,
+              1
+            ]
+          }
+        },
+        "completed": 256,
+        "full_distinct": 256,
+        "match_histogram": [
+          128,
+          128
+        ],
+        "needs_coherence": 0,
+        "order_pairs_by_composition": 20736
+      },
+      "equal": {
+        "attempted": 64,
+        "by_input": {
+          "00": {
+            "first_ports": [
+              0,
+              1
+            ],
+            "match_at_stop": 0,
+            "second_control": null,
+            "second_ticks": null
+          },
+          "01": {
+            "first_ports": [
+              0,
+              1
+            ],
+            "match_at_stop": 1,
+            "second_control": null,
+            "second_ticks": null
+          },
+          "10": {
+            "first_ports": [
+              0,
+              1
+            ],
+            "match_at_stop": 1,
+            "second_control": null,
+            "second_ticks": null
+          },
+          "11": {
+            "first_ports": [
+              0,
+              1
+            ],
+            "match_at_stop": 0,
+            "second_control": null,
+            "second_ticks": null
+          }
+        },
+        "completed": 0,
+        "full_distinct": 64,
+        "match_histogram": [
+          32,
+          32
+        ],
+        "needs_coherence": 64,
+        "order_pairs_by_composition": 256
+      },
+      "equal_aligned": {
+        "attempted": 64,
+        "by_input": {
+          "00": {
+            "first_ports": [
+              0
+            ],
+            "match_at_stop": 0,
+            "second_control": 0,
+            "second_ticks": [
+              1,
+              1
+            ]
+          },
+          "01": {
+            "first_ports": [
+              0
+            ],
+            "match_at_stop": 1,
+            "second_control": 0,
+            "second_ticks": [
+              1,
+              1
+            ]
+          },
+          "10": {
+            "first_ports": [
+              0
+            ],
+            "match_at_stop": 1,
+            "second_control": 0,
+            "second_ticks": [
+              1,
+              1
+            ]
+          },
+          "11": {
+            "first_ports": [
+              0
+            ],
+            "match_at_stop": 0,
+            "second_control": 0,
+            "second_ticks": [
+              1,
+              1
+            ]
+          }
+        },
+        "completed": 64,
+        "full_distinct": 64,
+        "match_histogram": [
+          32,
+          32
+        ],
+        "needs_coherence": 0,
+        "order_pairs_by_composition": 1024
+      },
+      "equal_opposite": {
+        "attempted": 64,
+        "by_input": {
+          "00": {
+            "first_ports": [
+              0,
+              1
+            ],
+            "match_at_stop": 0,
+            "second_control": null,
+            "second_ticks": null
+          },
+          "01": {
+            "first_ports": [
+              0,
+              1
+            ],
+            "match_at_stop": 1,
+            "second_control": null,
+            "second_ticks": null
+          },
+          "10": {
+            "first_ports": [
+              0,
+              1
+            ],
+            "match_at_stop": 1,
+            "second_control": null,
+            "second_ticks": null
+          },
+          "11": {
+            "first_ports": [
+              0,
+              1
+            ],
+            "match_at_stop": 0,
+            "second_control": null,
+            "second_ticks": null
+          }
+        },
+        "completed": 0,
+        "full_distinct": 64,
+        "match_histogram": [
+          32,
+          32
+        ],
+        "needs_coherence": 64,
+        "order_pairs_by_composition": 256
+      },
+      "erased": {
+        "attempted": 256,
+        "by_input": {
+          "00": {
+            "first_ports": [
+              0
+            ],
+            "match_at_stop": 0,
+            "second_control": 0,
+            "second_ticks": [
+              2,
+              1
+            ]
+          },
+          "01": {
+            "first_ports": [
+              1
+            ],
+            "match_at_stop": 0,
+            "second_control": 1,
+            "second_ticks": [
+              2,
+              1
+            ]
+          },
+          "10": {
+            "first_ports": [
+              1
+            ],
+            "match_at_stop": 0,
+            "second_control": 1,
+            "second_ticks": [
+              2,
+              1
+            ]
+          },
+          "11": {
+            "first_ports": [
+              0
+            ],
+            "match_at_stop": 0,
+            "second_control": 0,
+            "second_ticks": [
+              2,
+              1
+            ]
+          }
+        },
+        "completed": 256,
+        "full_distinct": 256,
+        "match_histogram": [
+          256,
+          0
+        ],
+        "needs_coherence": 0,
+        "order_pairs_by_composition": 20736
+      },
+      "erased_opposite": {
+        "attempted": 256,
+        "by_input": {
+          "00": {
+            "first_ports": [
+              1
+            ],
+            "match_at_stop": 1,
+            "second_control": 1,
+            "second_ticks": [
+              1,
+              2
+            ]
+          },
+          "01": {
+            "first_ports": [
+              0
+            ],
+            "match_at_stop": 1,
+            "second_control": 0,
+            "second_ticks": [
+              1,
+              2
+            ]
+          },
+          "10": {
+            "first_ports": [
+              0
+            ],
+            "match_at_stop": 1,
+            "second_control": 0,
+            "second_ticks": [
+              1,
+              2
+            ]
+          },
+          "11": {
+            "first_ports": [
+              1
+            ],
+            "match_at_stop": 1,
+            "second_control": 1,
+            "second_ticks": [
+              1,
+              2
+            ]
+          }
+        },
+        "completed": 256,
+        "full_distinct": 256,
+        "match_histogram": [
+          0,
+          256
+        ],
+        "needs_coherence": 0,
+        "order_pairs_by_composition": 20736
+      },
+      "marked": {
+        "attempted": 256,
+        "by_input": {
+          "00": {
+            "first_ports": [
+              0,
+              1
+            ],
+            "match_at_stop": 0,
+            "second_control": null,
+            "second_ticks": null
+          },
+          "01": {
+            "first_ports": [
+              0,
+              1
+            ],
+            "match_at_stop": 1,
+            "second_control": null,
+            "second_ticks": null
+          },
+          "10": {
+            "first_ports": [
+              0,
+              1
+            ],
+            "match_at_stop": 1,
+            "second_control": null,
+            "second_ticks": null
+          },
+          "11": {
+            "first_ports": [
+              0,
+              1
+            ],
+            "match_at_stop": 0,
+            "second_control": null,
+            "second_ticks": null
+          }
+        },
+        "completed": 0,
+        "full_distinct": 256,
+        "match_histogram": [
+          128,
+          128
+        ],
+        "needs_coherence": 256,
+        "order_pairs_by_composition": 2304
+      },
+      "marked_opposite": {
+        "attempted": 256,
+        "by_input": {
+          "00": {
+            "first_ports": [
+              0,
+              1
+            ],
+            "match_at_stop": 0,
+            "second_control": null,
+            "second_ticks": null
+          },
+          "01": {
+            "first_ports": [
+              0,
+              1
+            ],
+            "match_at_stop": 1,
+            "second_control": null,
+            "second_ticks": null
+          },
+          "10": {
+            "first_ports": [
+              0,
+              1
+            ],
+            "match_at_stop": 1,
+            "second_control": null,
+            "second_ticks": null
+          },
+          "11": {
+            "first_ports": [
+              0,
+              1
+            ],
+            "match_at_stop": 0,
+            "second_control": null,
+            "second_ticks": null
+          }
+        },
+        "completed": 0,
+        "full_distinct": 256,
+        "match_histogram": [
+          128,
+          128
+        ],
+        "needs_coherence": 256,
+        "order_pairs_by_composition": 2304
+      },
+      "opposite": {
+        "attempted": 256,
+        "by_input": {
+          "00": {
+            "first_ports": [
+              1
+            ],
+            "match_at_stop": 1,
+            "second_control": 1,
+            "second_ticks": [
+              1,
+              2
+            ]
+          },
+          "01": {
+            "first_ports": [
+              0
+            ],
+            "match_at_stop": 1,
+            "second_control": 0,
+            "second_ticks": [
+              1,
+              2
+            ]
+          },
+          "10": {
+            "first_ports": [
+              0
+            ],
+            "match_at_stop": 1,
+            "second_control": 0,
+            "second_ticks": [
+              1,
+              2
+            ]
+          },
+          "11": {
+            "first_ports": [
+              1
+            ],
+            "match_at_stop": 1,
+            "second_control": 1,
+            "second_ticks": [
+              1,
+              2
+            ]
+          }
+        },
+        "completed": 256,
+        "full_distinct": 256,
+        "match_histogram": [
+          0,
+          256
+        ],
+        "needs_coherence": 0,
+        "order_pairs_by_composition": 20736
+      }
+    }
+  },
+  "stage": "M10"
+}
