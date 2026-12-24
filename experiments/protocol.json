@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "ic": {
+    "repository": "zhixuanlyu-beep/local-native-computing",
+    "main": "168f4f2db34e620d4eb74e74ee66a5b9043aa253",
+    "research": "692d62541b53cffffb7a9bf4b3d6b0b2967a8abc",
+    "blobs": {
+      "multitask_discovery.json.gz": "5f443f97222df3251cf19634ea94289d3f0861e9",
+      "structure_reuse.json.gz": "ad1f77b9d15d1f37776bc0514e3ed39c7388d1ec",
+      "localization.json.gz": "36d9b437c0f9ecea86c784234da3743682704750"
+    }
+  },
+  "schedules": [
+    "fifo",
+    "lifo",
+    "seed17"
+  ],
+  "limits": {
+    "states": 4096,
+    "transitions": 32768,
+    "events": 2000000
+  },
+  "discovery": {
+    "wires": 4,
+    "gates": 4,
+    "basis": [
+      "X",
+      "CX",
+      "CCX"
+    ],
+    "contracts": {
+      "binary": 16,
+      "unary": 16,
+      "copy": 2,
+      "erase": 2
+    },
+    "representations": [
+      "A",
+      "B"
+    ],
+    "order": "length then lexical"
+  },
+  "transfer": [
+    "shared_and",
+    "pair_and",
+    "full_adder"
+  ],
+  "repetitions": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "reuse": [
+    "per_task",
+    "library",
+    "resident"
+  ],
+  "chain_sizes": [
+    2,
+    3
+  ],
+  "rules": {
+    "states": 8,
+    "swaps": 28,
+    "selection": [
+      "maximize binary coverage",
+      "minimize total shortest length",
+      "lexicographic pair"
+    ]
+  },
+  "geometry": {
+    "arm_lengths": [
+      1,
+      2
+    ],
+    "meetings": [
+      1,
+      2,
+      4
+    ],
+    "aux_capacity": 1
+  },
+  "quantum": {
+    "dimension": 16,
+    "tolerance": 1e-12,
+    "orders": [
+      4,
+      2
+    ],
+    "visibility": {
+      "equal": 1,
+      "unequal": 0,
+      "eigen": 1,
+      "catch_up": 1,
+      "marked": 0,
+      "unmarked": 1,
+      "partial": 0.5
+    }
+  }
+}
