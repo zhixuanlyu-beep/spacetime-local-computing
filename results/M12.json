@@ -1,0 +1,659 @@
+{
+  "format": 1,
+  "protocol": "355155a0dd9809c8da85926ef19e3338a55335ef270fd59e8eb3b920aee03505",
+  "raw_sha256": {
+    "M12-observer.json.gz": "aadbb58fd1f34c1fa4daeeebc178c8953bfd2dfac1413d46462a2e7c21f37cb6"
+  },
+  "result": {
+    "amplitude_tolerance": 1e-12,
+    "basis_round_trips": 1600,
+    "conditions": 720,
+    "decisions": {
+      "accepted": 260,
+      "no_environment": 100,
+      "no_observer": 320,
+      "occupied": 40
+    },
+    "distinct_angle_prefixes": 50,
+    "equal_arm_examples": {
+      "[1, 2]": {
+        "copy": {
+          "distance": {
+            "clock": 0.0,
+            "environment": 1.0,
+            "hidden": 1.0,
+            "observer": 1.0,
+            "records": 1.0
+          },
+          "label": "both",
+          "p_one": {
+            "environment": 0.5,
+            "observer": 0.5
+          },
+          "prefix": "WC",
+          "probabilities": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "reserved": [
+            1,
+            1
+          ],
+          "support": {
+            "environment": [
+              "path",
+              "observer",
+              "environment"
+            ],
+            "observer": [
+              "path",
+              "observer",
+              "environment"
+            ]
+          },
+          "visibility": 0.0
+        },
+        "copy_local_undo": {
+          "distance": {
+            "clock": 0.0,
+            "environment": 1.0,
+            "hidden": 1.0,
+            "observer": 0.0,
+            "records": 1.0
+          },
+          "label": "residual",
+          "p_one": {
+            "environment": 0.5,
+            "observer": 0.0
+          },
+          "prefix": "WCU",
+          "probabilities": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "reserved": [
+            1,
+            1
+          ],
+          "support": {
+            "environment": [
+              "path",
+              "observer",
+              "environment"
+            ],
+            "observer": [
+              "observer",
+              "environment"
+            ]
+          },
+          "visibility": 0.0
+        },
+        "idle": {
+          "distance": {
+            "clock": 0.0,
+            "environment": 0.0,
+            "hidden": 0.0,
+            "observer": 0.0,
+            "records": 0.0
+          },
+          "label": "ready",
+          "p_one": {
+            "environment": 0.0,
+            "observer": 0.0
+          },
+          "prefix": "",
+          "probabilities": [
+            1.0,
+            0.5,
+            0.0,
+            0.5
+          ],
+          "reserved": [
+            0,
+            0
+          ],
+          "support": {
+            "environment": [
+              "environment"
+            ],
+            "observer": [
+              "observer"
+            ]
+          },
+          "visibility": 1.0
+        },
+        "move": {
+          "distance": {
+            "clock": 0.0,
+            "environment": 1.0,
+            "hidden": 1.0,
+            "observer": 0.0,
+            "records": 1.0
+          },
+          "label": "moved",
+          "p_one": {
+            "environment": 0.5,
+            "observer": 0.0
+          },
+          "prefix": "WS",
+          "probabilities": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "reserved": [
+            0,
+            1
+          ],
+          "support": {
+            "environment": [
+              "path",
+              "observer"
+            ],
+            "observer": [
+              "environment"
+            ]
+          },
+          "visibility": 0.0
+        },
+        "overbook": {
+          "distance": {
+            "clock": 0.0,
+            "environment": 0.0,
+            "hidden": 1.0,
+            "observer": 1.0,
+            "records": 1.0
+          },
+          "label": "live",
+          "p_one": {
+            "environment": 0.0,
+            "observer": 0.5
+          },
+          "prefix": "W",
+          "probabilities": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "reserved": [
+            1,
+            0
+          ],
+          "support": {
+            "environment": [
+              "environment"
+            ],
+            "observer": [
+              "path",
+              "observer"
+            ]
+          },
+          "visibility": 0.0
+        },
+        "return_and_undo": {
+          "distance": {
+            "clock": 0.0,
+            "environment": 0.0,
+            "hidden": 0.0,
+            "observer": 0.0,
+            "records": 0.0
+          },
+          "label": "ready",
+          "p_one": {
+            "environment": 0.0,
+            "observer": 0.0
+          },
+          "prefix": "WSSU",
+          "probabilities": [
+            1.0,
+            0.5,
+            0.0,
+            0.5
+          ],
+          "reserved": [
+            0,
+            0
+          ],
+          "support": {
+            "environment": [
+              "environment"
+            ],
+            "observer": [
+              "observer"
+            ]
+          },
+          "visibility": 1.0
+        },
+        "uncopy_and_undo": {
+          "distance": {
+            "clock": 0.0,
+            "environment": 0.0,
+            "hidden": 0.0,
+            "observer": 0.0,
+            "records": 0.0
+          },
+          "label": "ready",
+          "p_one": {
+            "environment": 0.0,
+            "observer": 0.0
+          },
+          "prefix": "WCCU",
+          "probabilities": [
+            1.0,
+            0.5,
+            0.0,
+            0.5
+          ],
+          "reserved": [
+            0,
+            0
+          ],
+          "support": {
+            "environment": [
+              "environment"
+            ],
+            "observer": [
+              "observer"
+            ]
+          },
+          "visibility": 1.0
+        },
+        "undo": {
+          "distance": {
+            "clock": 0.0,
+            "environment": 0.0,
+            "hidden": 0.0,
+            "observer": 0.0,
+            "records": 0.0
+          },
+          "label": "ready",
+          "p_one": {
+            "environment": 0.0,
+            "observer": 0.0
+          },
+          "prefix": "WU",
+          "probabilities": [
+            1.0,
+            0.5,
+            0.0,
+            0.5
+          ],
+          "reserved": [
+            0,
+            0
+          ],
+          "support": {
+            "environment": [
+              "environment"
+            ],
+            "observer": [
+              "observer"
+            ]
+          },
+          "visibility": 1.0
+        },
+        "write": {
+          "distance": {
+            "clock": 0.0,
+            "environment": 0.0,
+            "hidden": 1.0,
+            "observer": 1.0,
+            "records": 1.0
+          },
+          "label": "live",
+          "p_one": {
+            "environment": 0.0,
+            "observer": 0.5
+          },
+          "prefix": "W",
+          "probabilities": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "reserved": [
+            1,
+            0
+          ],
+          "support": {
+            "environment": [
+              "environment"
+            ],
+            "observer": [
+              "path",
+              "observer"
+            ]
+          },
+          "visibility": 0.0
+        }
+      },
+      "[1, 4]": {
+        "copy": {
+          "distance": {
+            "clock": 0.0,
+            "environment": 0.5,
+            "hidden": 0.70710678119,
+            "observer": 0.5,
+            "records": 0.70710678119
+          },
+          "label": "both",
+          "p_one": {
+            "environment": 0.25,
+            "observer": 0.25
+          },
+          "prefix": "WC",
+          "probabilities": [
+            0.85355339059,
+            0.5,
+            0.14644660941,
+            0.5
+          ],
+          "reserved": [
+            1,
+            1
+          ],
+          "support": {
+            "environment": [
+              "path",
+              "observer",
+              "environment"
+            ],
+            "observer": [
+              "path",
+              "observer",
+              "environment"
+            ]
+          },
+          "visibility": 0.70710678119
+        },
+        "copy_local_undo": {
+          "distance": {
+            "clock": 0.0,
+            "environment": 0.5,
+            "hidden": 0.86602540378,
+            "observer": 0.5,
+            "records": 0.86602540378
+          },
+          "label": "residual",
+          "p_one": {
+            "environment": 0.25,
+            "observer": 0.25
+          },
+          "prefix": "WCU",
+          "probabilities": [
+            0.75,
+            0.5,
+            0.25,
+            0.5
+          ],
+          "reserved": [
+            1,
+            1
+          ],
+          "support": {
+            "environment": [
+              "path",
+              "observer",
+              "environment"
+            ],
+            "observer": [
+              "path",
+              "observer",
+              "environment"
+            ]
+          },
+          "visibility": 0.5
+        },
+        "idle": {
+          "distance": {
+            "clock": 0.0,
+            "environment": 0.0,
+            "hidden": 0.0,
+            "observer": 0.0,
+            "records": 0.0
+          },
+          "label": "ready",
+          "p_one": {
+            "environment": 0.0,
+            "observer": 0.0
+          },
+          "prefix": "",
+          "probabilities": [
+            1.0,
+            0.5,
+            0.0,
+            0.5
+          ],
+          "reserved": [
+            0,
+            0
+          ],
+          "support": {
+            "environment": [
+              "environment"
+            ],
+            "observer": [
+              "observer"
+            ]
+          },
+          "visibility": 1.0
+        },
+        "move": {
+          "distance": {
+            "clock": 0.0,
+            "environment": 0.70710678119,
+            "hidden": 0.70710678119,
+            "observer": 0.0,
+            "records": 0.70710678119
+          },
+          "label": "moved",
+          "p_one": {
+            "environment": 0.25,
+            "observer": 0.0
+          },
+          "prefix": "WS",
+          "probabilities": [
+            0.85355339059,
+            0.5,
+            0.14644660941,
+            0.5
+          ],
+          "reserved": [
+            0,
+            1
+          ],
+          "support": {
+            "environment": [
+              "path",
+              "observer"
+            ],
+            "observer": [
+              "environment"
+            ]
+          },
+          "visibility": 0.70710678119
+        },
+        "overbook": {
+          "distance": {
+            "clock": 0.0,
+            "environment": 0.0,
+            "hidden": 0.70710678119,
+            "observer": 0.70710678119,
+            "records": 0.70710678119
+          },
+          "label": "live",
+          "p_one": {
+            "environment": 0.0,
+            "observer": 0.25
+          },
+          "prefix": "W",
+          "probabilities": [
+            0.85355339059,
+            0.5,
+            0.14644660941,
+            0.5
+          ],
+          "reserved": [
+            1,
+            0
+          ],
+          "support": {
+            "environment": [
+              "environment"
+            ],
+            "observer": [
+              "path",
+              "observer"
+            ]
+          },
+          "visibility": 0.70710678119
+        },
+        "return_and_undo": {
+          "distance": {
+            "clock": 0.0,
+            "environment": 0.0,
+            "hidden": 0.0,
+            "observer": 0.0,
+            "records": 0.0
+          },
+          "label": "ready",
+          "p_one": {
+            "environment": 0.0,
+            "observer": 0.0
+          },
+          "prefix": "WSSU",
+          "probabilities": [
+            1.0,
+            0.5,
+            0.0,
+            0.5
+          ],
+          "reserved": [
+            0,
+            0
+          ],
+          "support": {
+            "environment": [
+              "environment"
+            ],
+            "observer": [
+              "observer"
+            ]
+          },
+          "visibility": 1.0
+        },
+        "uncopy_and_undo": {
+          "distance": {
+            "clock": 0.0,
+            "environment": 0.0,
+            "hidden": 0.0,
+            "observer": 0.0,
+            "records": 0.0
+          },
+          "label": "ready",
+          "p_one": {
+            "environment": 0.0,
+            "observer": 0.0
+          },
+          "prefix": "WCCU",
+          "probabilities": [
+            1.0,
+            0.5,
+            0.0,
+            0.5
+          ],
+          "reserved": [
+            0,
+            0
+          ],
+          "support": {
+            "environment": [
+              "environment"
+            ],
+            "observer": [
+              "observer"
+            ]
+          },
+          "visibility": 1.0
+        },
+        "undo": {
+          "distance": {
+            "clock": 0.0,
+            "environment": 0.0,
+            "hidden": 0.0,
+            "observer": 0.0,
+            "records": 0.0
+          },
+          "label": "ready",
+          "p_one": {
+            "environment": 0.0,
+            "observer": 0.0
+          },
+          "prefix": "WU",
+          "probabilities": [
+            1.0,
+            0.5,
+            0.0,
+            0.5
+          ],
+          "reserved": [
+            0,
+            0
+          ],
+          "support": {
+            "environment": [
+              "environment"
+            ],
+            "observer": [
+              "observer"
+            ]
+          },
+          "visibility": 1.0
+        },
+        "write": {
+          "distance": {
+            "clock": 0.0,
+            "environment": 0.0,
+            "hidden": 0.70710678119,
+            "observer": 0.70710678119,
+            "records": 0.70710678119
+          },
+          "label": "live",
+          "p_one": {
+            "environment": 0.0,
+            "observer": 0.25
+          },
+          "prefix": "W",
+          "probabilities": [
+            0.85355339059,
+            0.5,
+            0.14644660941,
+            0.5
+          ],
+          "reserved": [
+            1,
+            0
+          ],
+          "support": {
+            "environment": [
+              "environment"
+            ],
+            "observer": [
+              "path",
+              "observer"
+            ]
+          },
+          "visibility": 0.70710678119
+        }
+      }
+    }
+  },
+  "stage": "M12"
+}
