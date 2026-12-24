@@ -1,0 +1,28 @@
+{
+  "stage": "M15",
+  "version": 1,
+  "inputs": {
+    "observations": "d10c024bf89fc61d9bd8511e8e3f19276fb2ba9b50b0971855cf9f6e0fe89d39",
+    "sources": "bc3d1ae15ad4c49f2692208cbcfd6f62271408d2a882aab1806c201d701305f8",
+    "bit_order": "bit rank of lexicographic input, first port most significant; preserve all sources and XOR a dirty target",
+    "solver_access": "width and full observation only. No task names, original decomposition, source index, training or deployment sequence."
+  },
+  "grammar": {
+    "motifs": "all six M14 two-operation programs",
+    "nodes_by_width": {
+      "5": 2,
+      "6": 3,
+      "7": 3
+    },
+    "shapes": "all ordered full ternary trees of the given size, arbitrary motif at each vertex",
+    "ports": "use every primary source at least once. A six-input task repeats one leaf. No two bare children of one vertex may be the same primary port.",
+    "selection": "minimum (number of fused native gates, total segmented gate events including the repeated prefix, ordered tree index, postorder keys, lexicographic leaf tuple). One representative per feasible shape and key word; retain multiplicities."
+  },
+  "tests": [
+    "all candidate bindings and full truth vectors, shared batch per width",
+    "independent scalar and counterexample-guided search at width 5 in the same ranked domain",
+    "every selected circuit on every input and both dirty targets, with reverse and clean scratch checks",
+    "report anonymous task failures as bounded. Reconcile reindexed challenge pairs after solving."
+  ],
+  "decision": "Separately report representable controls, unflagged predicates and unsupported cases. No assumption of uniqueness, original graph reconstruction or synthesis outside the grammar."
+}
