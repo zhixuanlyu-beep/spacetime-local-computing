@@ -1,0 +1,10 @@
+{
+  "stage": "M23",
+  "supplement": 2,
+  "prior": "The registered one-shot exterior-source family has 1024 different starts with the same complete bare terminal. This separate constructive extension asks how much that family misses when ordered exterior firings are allowed before entry.",
+  "seed": "Unchanged M23 ambiguity witness. Radius 20, foreground 0010, gray 022, two returns per packet, first phase pi and connected. Measure the baseline multiplicities once to define the bounded family. All prefix construction and validation is external to the inverse.",
+  "family": "Include every legal prefix firing at sites -16..-3 and 2..7 only, before particle arming, capped at each original firing multiplicity. Repeated firings and partial dependence within an arm are allowed. No preliminary clock socket, core or optical change. The two arms have disjoint read/write support. A cut, not each route to it, is counted once.",
+  "verification": "Enumerate both local cut graphs, test every permitted successor and compare merged states, check distinct initial arrows and agreement with an independent edge-difference enumeration. Report sizes, transitions and sinks. Encode with a lexicographic rank, verify the decoding, count unused words, charge the derived static tables separately. Compare against the original paired and full codes.",
+  "direct": "If the product contains at most 100000 cuts, run all of them through the physical two-packet switch and invert from each ranked observation, without a history. Count exact full terminal equivalence classes, incorrect cut/inverse, and record clearance. If larger, supply product size, exhaust single-arm factors, and report a fixed stride sample of up to 10000 products. Only a completely traversed product permits exact full-family claims. Preserve failure even if the rank description is longer than the general record.",
+  "scope": "This is a bound for the declared reachable family, not for all bounded causal pasts. The known orientation template, fixed optical controls, static decoding table, temporary registers and scan work are reported separately. No claim of a minimal universal code."
+}
