@@ -78,6 +78,13 @@ def alphabet(width, exchange=None):
     """Fixed order X, CX, CCX (or T), then lexical port tuples."""
     if type(width) is not int or not 1 <= width <= 4:
         raise ValueError("search supports one to four wires")
+    return ordered_gates(width, exchange)
+
+
+def ordered_gates(width, exchange=None):
+    """Same gate order on a wider port set, without changing the M2 search limit."""
+    if type(width) is not int or width < 1:
+        raise ValueError("expected a positive wire count")
     wires = range(width)
     ops = [Gate("X", (i,)) for i in wires]
     ops.extend(Gate("CX", p) for p in permutations(wires, 2))

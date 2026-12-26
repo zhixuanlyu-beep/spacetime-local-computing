@@ -1,0 +1,3828 @@
+{
+  "format": 1,
+  "protocol": "7670bfab095dc83f0c8c63288779491758e2a320d97a11e6e9c591afec790f61",
+  "raw_sha256": {
+    "M35-orders.json.gz": "2edb0f87836205885df9b796755febd78ec83b3acada90b8b7d492efa0014245"
+  },
+  "result": {
+    "panels": {
+      "2/direct/IC-P": {
+        "exhausted": {
+          "original": [
+            1,
+            1
+          ],
+          "ports": [
+            1,
+            1
+          ],
+          "random_35001": [
+            1,
+            0
+          ],
+          "random_35002": [
+            1,
+            1
+          ],
+          "random_35003": [
+            1,
+            0
+          ],
+          "random_35004": [
+            1,
+            1
+          ],
+          "random_35005": [
+            1,
+            0
+          ],
+          "random_35006": [
+            1,
+            0
+          ],
+          "random_35007": [
+            1,
+            1
+          ],
+          "random_35008": [
+            1,
+            0
+          ],
+          "reverse": [
+            1,
+            1
+          ],
+          "shape": [
+            1,
+            1
+          ]
+        },
+        "fixed": {
+          "cuts": {
+            "256": {
+              "best_controls": [
+                1,
+                1
+              ],
+              "eight_shuffle_sums": [
+                8,
+                3
+              ],
+              "original": [
+                1,
+                1
+              ],
+              "ports": [
+                1,
+                1
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                1,
+                1
+              ]
+            },
+            "64": {
+              "best_controls": [
+                1,
+                1
+              ],
+              "eight_shuffle_sums": [
+                3,
+                0
+              ],
+              "original": [
+                1,
+                1
+              ],
+              "ports": [
+                1,
+                1
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                1,
+                1
+              ]
+            }
+          },
+          "nondecreasing": true,
+          "passes": false,
+          "strict": false
+        },
+        "new_context_loss_ids": 0,
+        "prefix": {
+          "original": {
+            "1024": [
+              1,
+              1
+            ],
+            "130": [
+              1,
+              1
+            ],
+            "16": [
+              1,
+              1
+            ],
+            "256": [
+              1,
+              1
+            ],
+            "512": [
+              1,
+              1
+            ],
+            "64": [
+              1,
+              1
+            ]
+          },
+          "ports": {
+            "1024": [
+              1,
+              1
+            ],
+            "130": [
+              1,
+              1
+            ],
+            "16": [
+              1,
+              1
+            ],
+            "256": [
+              1,
+              1
+            ],
+            "512": [
+              1,
+              1
+            ],
+            "64": [
+              1,
+              1
+            ]
+          },
+          "reverse": {
+            "1024": [
+              0,
+              0
+            ],
+            "130": [
+              0,
+              0
+            ],
+            "16": [
+              0,
+              0
+            ],
+            "256": [
+              0,
+              0
+            ],
+            "512": [
+              0,
+              0
+            ],
+            "64": [
+              0,
+              0
+            ]
+          },
+          "shape": {
+            "1024": [
+              1,
+              1
+            ],
+            "130": [
+              1,
+              1
+            ],
+            "16": [
+              1,
+              1
+            ],
+            "256": [
+              1,
+              1
+            ],
+            "512": [
+              1,
+              1
+            ],
+            "64": [
+              1,
+              1
+            ]
+          }
+        },
+        "service": {
+          "candidates": 10,
+          "failed_contexts": 15,
+          "forward_wrong": 336,
+          "inverse": 67568,
+          "inverse_wrong": 48,
+          "loads": 1952,
+          "no_inverse": 288,
+          "peak": 98,
+          "rows": 1120,
+          "work": 100992
+        },
+        "size": 9155,
+        "tested_first_ids": 10,
+        "unsuccessful_ids": 5,
+        "work": {
+          "cuts": {
+            "256": {
+              "best_controls": [
+                1,
+                1
+              ],
+              "eight_shuffle_sums": [
+                8,
+                3
+              ],
+              "original": [
+                1,
+                1
+              ],
+              "ports": [
+                1,
+                1
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                1,
+                1
+              ]
+            },
+            "64": {
+              "best_controls": [
+                1,
+                1
+              ],
+              "eight_shuffle_sums": [
+                3,
+                0
+              ],
+              "original": [
+                1,
+                1
+              ],
+              "ports": [
+                1,
+                1
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                1,
+                1
+              ]
+            }
+          },
+          "nondecreasing": true,
+          "passes": false,
+          "strict": false
+        }
+      },
+      "2/direct/IC-S": {
+        "exhausted": {
+          "original": [
+            4,
+            2
+          ],
+          "ports": [
+            4,
+            2
+          ],
+          "random_35001": [
+            4,
+            2
+          ],
+          "random_35002": [
+            4,
+            1
+          ],
+          "random_35003": [
+            4,
+            1
+          ],
+          "random_35004": [
+            4,
+            1
+          ],
+          "random_35005": [
+            4,
+            1
+          ],
+          "random_35006": [
+            4,
+            2
+          ],
+          "random_35007": [
+            4,
+            1
+          ],
+          "random_35008": [
+            4,
+            1
+          ],
+          "reverse": [
+            4,
+            1
+          ],
+          "shape": [
+            4,
+            2
+          ]
+        },
+        "fixed": {
+          "cuts": {
+            "256": {
+              "best_controls": [
+                3,
+                2
+              ],
+              "eight_shuffle_sums": [
+                12,
+                8
+              ],
+              "original": [
+                1,
+                1
+              ],
+              "ports": [
+                2,
+                2
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                2,
+                2
+              ]
+            },
+            "64": {
+              "best_controls": [
+                2,
+                2
+              ],
+              "eight_shuffle_sums": [
+                6,
+                5
+              ],
+              "original": [
+                1,
+                1
+              ],
+              "ports": [
+                2,
+                2
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                1,
+                1
+              ]
+            }
+          },
+          "nondecreasing": false,
+          "passes": false,
+          "strict": false
+        },
+        "new_context_loss_ids": 0,
+        "prefix": {
+          "original": {
+            "1024": [
+              1,
+              1
+            ],
+            "130": [
+              1,
+              1
+            ],
+            "16": [
+              1,
+              1
+            ],
+            "256": [
+              1,
+              1
+            ],
+            "512": [
+              1,
+              1
+            ],
+            "64": [
+              1,
+              1
+            ]
+          },
+          "ports": {
+            "1024": [
+              2,
+              2
+            ],
+            "130": [
+              2,
+              2
+            ],
+            "16": [
+              2,
+              2
+            ],
+            "256": [
+              2,
+              2
+            ],
+            "512": [
+              2,
+              2
+            ],
+            "64": [
+              2,
+              2
+            ]
+          },
+          "reverse": {
+            "1024": [
+              0,
+              0
+            ],
+            "130": [
+              0,
+              0
+            ],
+            "16": [
+              0,
+              0
+            ],
+            "256": [
+              0,
+              0
+            ],
+            "512": [
+              0,
+              0
+            ],
+            "64": [
+              0,
+              0
+            ]
+          },
+          "shape": {
+            "1024": [
+              2,
+              2
+            ],
+            "130": [
+              2,
+              2
+            ],
+            "16": [
+              1,
+              1
+            ],
+            "256": [
+              2,
+              2
+            ],
+            "512": [
+              2,
+              2
+            ],
+            "64": [
+              1,
+              1
+            ]
+          }
+        },
+        "service": {
+          "candidates": 15,
+          "failed_contexts": 18,
+          "forward_wrong": 144,
+          "inverse": 89208,
+          "inverse_wrong": 144,
+          "loads": 3360,
+          "no_inverse": 0,
+          "peak": 66,
+          "rows": 1680,
+          "work": 89304
+        },
+        "size": 9155,
+        "tested_first_ids": 15,
+        "unsuccessful_ids": 6,
+        "work": {
+          "cuts": {
+            "256": {
+              "best_controls": [
+                3,
+                2
+              ],
+              "eight_shuffle_sums": [
+                11,
+                8
+              ],
+              "original": [
+                1,
+                1
+              ],
+              "ports": [
+                2,
+                2
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                2,
+                2
+              ]
+            },
+            "64": {
+              "best_controls": [
+                2,
+                2
+              ],
+              "eight_shuffle_sums": [
+                6,
+                5
+              ],
+              "original": [
+                1,
+                1
+              ],
+              "ports": [
+                2,
+                2
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                1,
+                1
+              ]
+            }
+          },
+          "nondecreasing": false,
+          "passes": false,
+          "strict": false
+        }
+      },
+      "2/direct/reversible": {
+        "exhausted": {
+          "original": [
+            15,
+            15
+          ]
+        },
+        "new_context_loss_ids": 0,
+        "prefix": {
+          "original": {
+            "1024": [
+              15,
+              15
+            ],
+            "130": [
+              11,
+              11
+            ],
+            "16": [
+              5,
+              5
+            ],
+            "256": [
+              11,
+              11
+            ],
+            "512": [
+              13,
+              13
+            ],
+            "64": [
+              8,
+              8
+            ]
+          }
+        },
+        "service": {
+          "candidates": 15,
+          "failed_contexts": 0,
+          "forward_wrong": 0,
+          "inverse": 12496,
+          "inverse_wrong": 0,
+          "loads": 120,
+          "no_inverse": 0,
+          "peak": 91,
+          "rows": 1680,
+          "work": 12496
+        },
+        "size": 1024,
+        "tested_first_ids": 15,
+        "unsuccessful_ids": 0
+      },
+      "2/wrapped/IC-P": {
+        "exhausted": {
+          "original": [
+            4,
+            4
+          ],
+          "ports": [
+            4,
+            4
+          ],
+          "random_35001": [
+            4,
+            4
+          ],
+          "random_35002": [
+            4,
+            3
+          ],
+          "random_35003": [
+            4,
+            3
+          ],
+          "random_35004": [
+            4,
+            3
+          ],
+          "random_35005": [
+            4,
+            3
+          ],
+          "random_35006": [
+            4,
+            4
+          ],
+          "random_35007": [
+            4,
+            3
+          ],
+          "random_35008": [
+            4,
+            3
+          ],
+          "reverse": [
+            4,
+            4
+          ],
+          "shape": [
+            4,
+            4
+          ]
+        },
+        "fixed": {
+          "cuts": {
+            "256": {
+              "best_controls": [
+                4,
+                4
+              ],
+              "eight_shuffle_sums": [
+                26,
+                20
+              ],
+              "original": [
+                4,
+                4
+              ],
+              "ports": [
+                4,
+                4
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                4,
+                4
+              ]
+            },
+            "64": {
+              "best_controls": [
+                4,
+                4
+              ],
+              "eight_shuffle_sums": [
+                16,
+                11
+              ],
+              "original": [
+                4,
+                4
+              ],
+              "ports": [
+                4,
+                4
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                4,
+                4
+              ]
+            }
+          },
+          "nondecreasing": true,
+          "passes": false,
+          "strict": false
+        },
+        "new_context_loss_ids": 0,
+        "prefix": {
+          "original": {
+            "1024": [
+              4,
+              4
+            ],
+            "130": [
+              4,
+              4
+            ],
+            "16": [
+              4,
+              4
+            ],
+            "256": [
+              4,
+              4
+            ],
+            "512": [
+              4,
+              4
+            ],
+            "64": [
+              4,
+              4
+            ]
+          },
+          "ports": {
+            "1024": [
+              4,
+              4
+            ],
+            "130": [
+              4,
+              4
+            ],
+            "16": [
+              4,
+              4
+            ],
+            "256": [
+              4,
+              4
+            ],
+            "512": [
+              4,
+              4
+            ],
+            "64": [
+              4,
+              4
+            ]
+          },
+          "reverse": {
+            "1024": [
+              4,
+              4
+            ],
+            "130": [
+              0,
+              0
+            ],
+            "16": [
+              0,
+              0
+            ],
+            "256": [
+              0,
+              0
+            ],
+            "512": [
+              1,
+              1
+            ],
+            "64": [
+              0,
+              0
+            ]
+          },
+          "shape": {
+            "1024": [
+              4,
+              4
+            ],
+            "130": [
+              4,
+              4
+            ],
+            "16": [
+              4,
+              4
+            ],
+            "256": [
+              4,
+              4
+            ],
+            "512": [
+              4,
+              4
+            ],
+            "64": [
+              4,
+              4
+            ]
+          }
+        },
+        "service": {
+          "candidates": 36,
+          "failed_contexts": 15,
+          "forward_wrong": 228,
+          "inverse": 457446,
+          "inverse_wrong": 96,
+          "loads": 7932,
+          "no_inverse": 132,
+          "peak": 122,
+          "rows": 4032,
+          "work": 479576
+        },
+        "size": 4708,
+        "tested_first_ids": 36,
+        "unsuccessful_ids": 5,
+        "work": {
+          "cuts": {
+            "256": {
+              "best_controls": [
+                4,
+                4
+              ],
+              "eight_shuffle_sums": [
+                28,
+                22
+              ],
+              "original": [
+                4,
+                4
+              ],
+              "ports": [
+                4,
+                4
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                4,
+                4
+              ]
+            },
+            "64": {
+              "best_controls": [
+                4,
+                4
+              ],
+              "eight_shuffle_sums": [
+                14,
+                9
+              ],
+              "original": [
+                4,
+                4
+              ],
+              "ports": [
+                4,
+                4
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                4,
+                4
+              ]
+            }
+          },
+          "nondecreasing": true,
+          "passes": false,
+          "strict": false
+        }
+      },
+      "2/wrapped/IC-S": {
+        "exhausted": {
+          "original": [
+            12,
+            12
+          ],
+          "ports": [
+            12,
+            12
+          ],
+          "random_35001": [
+            12,
+            12
+          ],
+          "random_35002": [
+            12,
+            12
+          ],
+          "random_35003": [
+            12,
+            12
+          ],
+          "random_35004": [
+            12,
+            11
+          ],
+          "random_35005": [
+            12,
+            12
+          ],
+          "random_35006": [
+            12,
+            12
+          ],
+          "random_35007": [
+            12,
+            11
+          ],
+          "random_35008": [
+            12,
+            12
+          ],
+          "reverse": [
+            12,
+            12
+          ],
+          "shape": [
+            12,
+            12
+          ]
+        },
+        "fixed": {
+          "cuts": {
+            "256": {
+              "best_controls": [
+                6,
+                6
+              ],
+              "eight_shuffle_sums": [
+                36,
+                34
+              ],
+              "original": [
+                4,
+                4
+              ],
+              "ports": [
+                12,
+                12
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                12,
+                12
+              ]
+            },
+            "64": {
+              "best_controls": [
+                4,
+                4
+              ],
+              "eight_shuffle_sums": [
+                26,
+                24
+              ],
+              "original": [
+                4,
+                4
+              ],
+              "ports": [
+                12,
+                12
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                12,
+                12
+              ]
+            }
+          },
+          "nondecreasing": true,
+          "passes": true,
+          "strict": true
+        },
+        "new_context_loss_ids": 0,
+        "prefix": {
+          "original": {
+            "1024": [
+              12,
+              12
+            ],
+            "130": [
+              4,
+              4
+            ],
+            "16": [
+              4,
+              4
+            ],
+            "256": [
+              4,
+              4
+            ],
+            "512": [
+              4,
+              4
+            ],
+            "64": [
+              4,
+              4
+            ]
+          },
+          "ports": {
+            "1024": [
+              12,
+              12
+            ],
+            "130": [
+              12,
+              12
+            ],
+            "16": [
+              10,
+              10
+            ],
+            "256": [
+              12,
+              12
+            ],
+            "512": [
+              12,
+              12
+            ],
+            "64": [
+              12,
+              12
+            ]
+          },
+          "reverse": {
+            "1024": [
+              4,
+              4
+            ],
+            "130": [
+              0,
+              0
+            ],
+            "16": [
+              0,
+              0
+            ],
+            "256": [
+              0,
+              0
+            ],
+            "512": [
+              1,
+              1
+            ],
+            "64": [
+              0,
+              0
+            ]
+          },
+          "shape": {
+            "1024": [
+              12,
+              12
+            ],
+            "130": [
+              12,
+              12
+            ],
+            "16": [
+              9,
+              9
+            ],
+            "256": [
+              12,
+              12
+            ],
+            "512": [
+              12,
+              12
+            ],
+            "64": [
+              12,
+              12
+            ]
+          }
+        },
+        "service": {
+          "candidates": 52,
+          "failed_contexts": 6,
+          "forward_wrong": 48,
+          "inverse": 413936,
+          "inverse_wrong": 48,
+          "loads": 11648,
+          "no_inverse": 0,
+          "peak": 82,
+          "rows": 5824,
+          "work": 414112
+        },
+        "size": 4708,
+        "tested_first_ids": 52,
+        "unsuccessful_ids": 2,
+        "work": {
+          "cuts": {
+            "256": {
+              "best_controls": [
+                6,
+                6
+              ],
+              "eight_shuffle_sums": [
+                36,
+                34
+              ],
+              "original": [
+                4,
+                4
+              ],
+              "ports": [
+                12,
+                12
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                12,
+                12
+              ]
+            },
+            "64": {
+              "best_controls": [
+                4,
+                4
+              ],
+              "eight_shuffle_sums": [
+                26,
+                24
+              ],
+              "original": [
+                4,
+                4
+              ],
+              "ports": [
+                12,
+                12
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                12,
+                12
+              ]
+            }
+          },
+          "nondecreasing": true,
+          "passes": true,
+          "strict": true
+        }
+      },
+      "2/wrapped/reversible": {
+        "exhausted": {
+          "original": [
+            16,
+            16
+          ]
+        },
+        "new_context_loss_ids": 0,
+        "prefix": {
+          "original": {
+            "1024": [
+              16,
+              16
+            ],
+            "130": [
+              11,
+              11
+            ],
+            "16": [
+              5,
+              5
+            ],
+            "256": [
+              14,
+              14
+            ],
+            "512": [
+              15,
+              15
+            ],
+            "64": [
+              11,
+              11
+            ]
+          }
+        },
+        "service": {
+          "candidates": 16,
+          "failed_contexts": 0,
+          "forward_wrong": 0,
+          "inverse": 20512,
+          "inverse_wrong": 0,
+          "loads": 128,
+          "no_inverse": 0,
+          "peak": 100,
+          "rows": 1792,
+          "work": 20512
+        },
+        "size": 1024,
+        "tested_first_ids": 16,
+        "unsuccessful_ids": 0
+      },
+      "3/direct/IC-P": {
+        "exhausted": {
+          "original": [
+            1,
+            1
+          ],
+          "ports": [
+            1,
+            1
+          ],
+          "random_35001": [
+            1,
+            1
+          ],
+          "random_35002": [
+            1,
+            1
+          ],
+          "random_35003": [
+            1,
+            1
+          ],
+          "random_35004": [
+            1,
+            1
+          ],
+          "random_35005": [
+            1,
+            1
+          ],
+          "random_35006": [
+            1,
+            0
+          ],
+          "random_35007": [
+            1,
+            1
+          ],
+          "random_35008": [
+            1,
+            0
+          ],
+          "reverse": [
+            1,
+            1
+          ],
+          "shape": [
+            1,
+            1
+          ]
+        },
+        "fixed": {
+          "cuts": {
+            "256": {
+              "best_controls": [
+                1,
+                1
+              ],
+              "eight_shuffle_sums": [
+                8,
+                6
+              ],
+              "original": [
+                1,
+                1
+              ],
+              "ports": [
+                1,
+                1
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                1,
+                1
+              ]
+            },
+            "64": {
+              "best_controls": [
+                1,
+                1
+              ],
+              "eight_shuffle_sums": [
+                2,
+                1
+              ],
+              "original": [
+                1,
+                1
+              ],
+              "ports": [
+                1,
+                1
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                1,
+                1
+              ]
+            }
+          },
+          "nondecreasing": true,
+          "passes": false,
+          "strict": false
+        },
+        "new_context_loss_ids": 0,
+        "prefix": {
+          "original": {
+            "1024": [
+              1,
+              1
+            ],
+            "130": [
+              1,
+              1
+            ],
+            "16": [
+              1,
+              1
+            ],
+            "256": [
+              1,
+              1
+            ],
+            "512": [
+              1,
+              1
+            ],
+            "64": [
+              1,
+              1
+            ]
+          },
+          "ports": {
+            "1024": [
+              1,
+              1
+            ],
+            "130": [
+              1,
+              1
+            ],
+            "16": [
+              1,
+              1
+            ],
+            "256": [
+              1,
+              1
+            ],
+            "512": [
+              1,
+              1
+            ],
+            "64": [
+              1,
+              1
+            ]
+          },
+          "reverse": {
+            "1024": [
+              0,
+              0
+            ],
+            "130": [
+              0,
+              0
+            ],
+            "16": [
+              0,
+              0
+            ],
+            "256": [
+              0,
+              0
+            ],
+            "512": [
+              0,
+              0
+            ],
+            "64": [
+              0,
+              0
+            ]
+          },
+          "shape": {
+            "1024": [
+              1,
+              1
+            ],
+            "130": [
+              1,
+              1
+            ],
+            "16": [
+              1,
+              1
+            ],
+            "256": [
+              1,
+              1
+            ],
+            "512": [
+              1,
+              1
+            ],
+            "64": [
+              1,
+              1
+            ]
+          }
+        },
+        "service": {
+          "candidates": 10,
+          "failed_contexts": 6,
+          "forward_wrong": 384,
+          "inverse": 167872,
+          "inverse_wrong": 0,
+          "loads": 4096,
+          "no_inverse": 384,
+          "peak": 105,
+          "rows": 2240,
+          "work": 211680
+        },
+        "size": 15774,
+        "tested_first_ids": 10,
+        "unsuccessful_ids": 2,
+        "work": {
+          "cuts": {
+            "256": {
+              "best_controls": [
+                1,
+                1
+              ],
+              "eight_shuffle_sums": [
+                6,
+                4
+              ],
+              "original": [
+                1,
+                1
+              ],
+              "ports": [
+                1,
+                1
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                1,
+                1
+              ]
+            },
+            "64": {
+              "best_controls": [
+                1,
+                1
+              ],
+              "eight_shuffle_sums": [
+                2,
+                1
+              ],
+              "original": [
+                1,
+                1
+              ],
+              "ports": [
+                1,
+                1
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                1,
+                1
+              ]
+            }
+          },
+          "nondecreasing": true,
+          "passes": false,
+          "strict": false
+        }
+      },
+      "3/direct/IC-S": {
+        "exhausted": {
+          "original": [
+            5,
+            2
+          ],
+          "ports": [
+            5,
+            2
+          ],
+          "random_35001": [
+            5,
+            2
+          ],
+          "random_35002": [
+            5,
+            1
+          ],
+          "random_35003": [
+            5,
+            1
+          ],
+          "random_35004": [
+            5,
+            1
+          ],
+          "random_35005": [
+            5,
+            1
+          ],
+          "random_35006": [
+            5,
+            1
+          ],
+          "random_35007": [
+            5,
+            1
+          ],
+          "random_35008": [
+            5,
+            1
+          ],
+          "reverse": [
+            5,
+            1
+          ],
+          "shape": [
+            5,
+            2
+          ]
+        },
+        "fixed": {
+          "cuts": {
+            "256": {
+              "best_controls": [
+                1,
+                1
+              ],
+              "eight_shuffle_sums": [
+                8,
+                7
+              ],
+              "original": [
+                1,
+                1
+              ],
+              "ports": [
+                2,
+                2
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                2,
+                2
+              ]
+            },
+            "64": {
+              "best_controls": [
+                1,
+                1
+              ],
+              "eight_shuffle_sums": [
+                6,
+                5
+              ],
+              "original": [
+                1,
+                1
+              ],
+              "ports": [
+                2,
+                2
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                1,
+                1
+              ]
+            }
+          },
+          "nondecreasing": true,
+          "passes": true,
+          "strict": true
+        },
+        "new_context_loss_ids": 0,
+        "prefix": {
+          "original": {
+            "1024": [
+              1,
+              1
+            ],
+            "130": [
+              1,
+              1
+            ],
+            "16": [
+              1,
+              1
+            ],
+            "256": [
+              1,
+              1
+            ],
+            "512": [
+              1,
+              1
+            ],
+            "64": [
+              1,
+              1
+            ]
+          },
+          "ports": {
+            "1024": [
+              2,
+              2
+            ],
+            "130": [
+              2,
+              2
+            ],
+            "16": [
+              1,
+              1
+            ],
+            "256": [
+              2,
+              2
+            ],
+            "512": [
+              2,
+              2
+            ],
+            "64": [
+              2,
+              2
+            ]
+          },
+          "reverse": {
+            "1024": [
+              0,
+              0
+            ],
+            "130": [
+              0,
+              0
+            ],
+            "16": [
+              0,
+              0
+            ],
+            "256": [
+              0,
+              0
+            ],
+            "512": [
+              0,
+              0
+            ],
+            "64": [
+              0,
+              0
+            ]
+          },
+          "shape": {
+            "1024": [
+              2,
+              2
+            ],
+            "130": [
+              1,
+              1
+            ],
+            "16": [
+              1,
+              1
+            ],
+            "256": [
+              2,
+              2
+            ],
+            "512": [
+              2,
+              2
+            ],
+            "64": [
+              1,
+              1
+            ]
+          }
+        },
+        "service": {
+          "candidates": 19,
+          "failed_contexts": 27,
+          "forward_wrong": 432,
+          "inverse": 240464,
+          "inverse_wrong": 432,
+          "loads": 8512,
+          "no_inverse": 0,
+          "peak": 71,
+          "rows": 4256,
+          "work": 240752
+        },
+        "size": 15774,
+        "tested_first_ids": 19,
+        "unsuccessful_ids": 9,
+        "work": {
+          "cuts": {
+            "256": {
+              "best_controls": [
+                1,
+                1
+              ],
+              "eight_shuffle_sums": [
+                8,
+                7
+              ],
+              "original": [
+                1,
+                1
+              ],
+              "ports": [
+                2,
+                2
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                2,
+                2
+              ]
+            },
+            "64": {
+              "best_controls": [
+                1,
+                1
+              ],
+              "eight_shuffle_sums": [
+                4,
+                4
+              ],
+              "original": [
+                1,
+                1
+              ],
+              "ports": [
+                2,
+                2
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                1,
+                1
+              ]
+            }
+          },
+          "nondecreasing": true,
+          "passes": true,
+          "strict": true
+        }
+      },
+      "3/direct/reversible": {
+        "exhausted": {
+          "original": [
+            29,
+            29
+          ]
+        },
+        "new_context_loss_ids": 0,
+        "prefix": {
+          "original": {
+            "1024": [
+              29,
+              29
+            ],
+            "130": [
+              11,
+              11
+            ],
+            "16": [
+              5,
+              5
+            ],
+            "256": [
+              19,
+              19
+            ],
+            "512": [
+              26,
+              26
+            ],
+            "64": [
+              8,
+              8
+            ]
+          }
+        },
+        "service": {
+          "candidates": 29,
+          "failed_contexts": 0,
+          "forward_wrong": 0,
+          "inverse": 53664,
+          "inverse_wrong": 0,
+          "loads": 232,
+          "no_inverse": 0,
+          "peak": 198,
+          "rows": 6496,
+          "work": 53664
+        },
+        "size": 1024,
+        "tested_first_ids": 29,
+        "unsuccessful_ids": 0
+      },
+      "3/wrapped/IC-P": {
+        "exhausted": {
+          "original": [
+            5,
+            5
+          ],
+          "ports": [
+            5,
+            5
+          ],
+          "random_35001": [
+            5,
+            5
+          ],
+          "random_35002": [
+            5,
+            5
+          ],
+          "random_35003": [
+            5,
+            5
+          ],
+          "random_35004": [
+            5,
+            4
+          ],
+          "random_35005": [
+            5,
+            4
+          ],
+          "random_35006": [
+            5,
+            4
+          ],
+          "random_35007": [
+            5,
+            4
+          ],
+          "random_35008": [
+            5,
+            4
+          ],
+          "reverse": [
+            5,
+            5
+          ],
+          "shape": [
+            5,
+            5
+          ]
+        },
+        "fixed": {
+          "cuts": {
+            "256": {
+              "best_controls": [
+                5,
+                5
+              ],
+              "eight_shuffle_sums": [
+                32,
+                27
+              ],
+              "original": [
+                5,
+                5
+              ],
+              "ports": [
+                5,
+                5
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                5,
+                5
+              ]
+            },
+            "64": {
+              "best_controls": [
+                5,
+                5
+              ],
+              "eight_shuffle_sums": [
+                20,
+                17
+              ],
+              "original": [
+                5,
+                5
+              ],
+              "ports": [
+                5,
+                5
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                5,
+                5
+              ]
+            }
+          },
+          "nondecreasing": true,
+          "passes": false,
+          "strict": false
+        },
+        "new_context_loss_ids": 0,
+        "prefix": {
+          "original": {
+            "1024": [
+              5,
+              5
+            ],
+            "130": [
+              5,
+              5
+            ],
+            "16": [
+              5,
+              5
+            ],
+            "256": [
+              5,
+              5
+            ],
+            "512": [
+              5,
+              5
+            ],
+            "64": [
+              5,
+              5
+            ]
+          },
+          "ports": {
+            "1024": [
+              5,
+              5
+            ],
+            "130": [
+              5,
+              5
+            ],
+            "16": [
+              5,
+              5
+            ],
+            "256": [
+              5,
+              5
+            ],
+            "512": [
+              5,
+              5
+            ],
+            "64": [
+              5,
+              5
+            ]
+          },
+          "reverse": {
+            "1024": [
+              2,
+              2
+            ],
+            "130": [
+              0,
+              0
+            ],
+            "16": [
+              0,
+              0
+            ],
+            "256": [
+              0,
+              0
+            ],
+            "512": [
+              0,
+              0
+            ],
+            "64": [
+              0,
+              0
+            ]
+          },
+          "shape": {
+            "1024": [
+              5,
+              5
+            ],
+            "130": [
+              5,
+              5
+            ],
+            "16": [
+              5,
+              5
+            ],
+            "256": [
+              5,
+              5
+            ],
+            "512": [
+              5,
+              5
+            ],
+            "64": [
+              5,
+              5
+            ]
+          }
+        },
+        "service": {
+          "candidates": 47,
+          "failed_contexts": 15,
+          "forward_wrong": 300,
+          "inverse": 1312188,
+          "inverse_wrong": 234,
+          "loads": 20990,
+          "no_inverse": 66,
+          "peak": 131,
+          "rows": 10528,
+          "work": 1327684
+        },
+        "size": 9155,
+        "tested_first_ids": 47,
+        "unsuccessful_ids": 5,
+        "work": {
+          "cuts": {
+            "256": {
+              "best_controls": [
+                5,
+                5
+              ],
+              "eight_shuffle_sums": [
+                32,
+                27
+              ],
+              "original": [
+                5,
+                5
+              ],
+              "ports": [
+                5,
+                5
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                5,
+                5
+              ]
+            },
+            "64": {
+              "best_controls": [
+                5,
+                5
+              ],
+              "eight_shuffle_sums": [
+                19,
+                17
+              ],
+              "original": [
+                5,
+                5
+              ],
+              "ports": [
+                5,
+                5
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                5,
+                5
+              ]
+            }
+          },
+          "nondecreasing": true,
+          "passes": false,
+          "strict": false
+        }
+      },
+      "3/wrapped/IC-S": {
+        "exhausted": {
+          "original": [
+            32,
+            32
+          ],
+          "ports": [
+            32,
+            32
+          ],
+          "random_35001": [
+            32,
+            31
+          ],
+          "random_35002": [
+            32,
+            32
+          ],
+          "random_35003": [
+            32,
+            32
+          ],
+          "random_35004": [
+            32,
+            32
+          ],
+          "random_35005": [
+            32,
+            31
+          ],
+          "random_35006": [
+            32,
+            32
+          ],
+          "random_35007": [
+            32,
+            31
+          ],
+          "random_35008": [
+            32,
+            31
+          ],
+          "reverse": [
+            32,
+            32
+          ],
+          "shape": [
+            32,
+            32
+          ]
+        },
+        "fixed": {
+          "cuts": {
+            "256": {
+              "best_controls": [
+                8,
+                8
+              ],
+              "eight_shuffle_sums": [
+                46,
+                42
+              ],
+              "original": [
+                5,
+                5
+              ],
+              "ports": [
+                32,
+                32
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                32,
+                32
+              ]
+            },
+            "64": {
+              "best_controls": [
+                5,
+                5
+              ],
+              "eight_shuffle_sums": [
+                32,
+                28
+              ],
+              "original": [
+                5,
+                5
+              ],
+              "ports": [
+                32,
+                32
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                28,
+                28
+              ]
+            }
+          },
+          "nondecreasing": true,
+          "passes": true,
+          "strict": true
+        },
+        "new_context_loss_ids": 0,
+        "prefix": {
+          "original": {
+            "1024": [
+              5,
+              5
+            ],
+            "130": [
+              5,
+              5
+            ],
+            "16": [
+              5,
+              5
+            ],
+            "256": [
+              5,
+              5
+            ],
+            "512": [
+              5,
+              5
+            ],
+            "64": [
+              5,
+              5
+            ]
+          },
+          "ports": {
+            "1024": [
+              32,
+              32
+            ],
+            "130": [
+              32,
+              32
+            ],
+            "16": [
+              16,
+              16
+            ],
+            "256": [
+              32,
+              32
+            ],
+            "512": [
+              32,
+              32
+            ],
+            "64": [
+              32,
+              32
+            ]
+          },
+          "reverse": {
+            "1024": [
+              2,
+              2
+            ],
+            "130": [
+              0,
+              0
+            ],
+            "16": [
+              0,
+              0
+            ],
+            "256": [
+              0,
+              0
+            ],
+            "512": [
+              0,
+              0
+            ],
+            "64": [
+              0,
+              0
+            ]
+          },
+          "shape": {
+            "1024": [
+              32,
+              32
+            ],
+            "130": [
+              32,
+              32
+            ],
+            "16": [
+              11,
+              11
+            ],
+            "256": [
+              32,
+              32
+            ],
+            "512": [
+              32,
+              32
+            ],
+            "64": [
+              28,
+              28
+            ]
+          }
+        },
+        "service": {
+          "candidates": 89,
+          "failed_contexts": 12,
+          "forward_wrong": 192,
+          "inverse": 1519424,
+          "inverse_wrong": 192,
+          "loads": 39872,
+          "no_inverse": 0,
+          "peak": 87,
+          "rows": 19936,
+          "work": 1519744
+        },
+        "size": 9155,
+        "tested_first_ids": 89,
+        "unsuccessful_ids": 4,
+        "work": {
+          "cuts": {
+            "256": {
+              "best_controls": [
+                8,
+                8
+              ],
+              "eight_shuffle_sums": [
+                46,
+                42
+              ],
+              "original": [
+                5,
+                5
+              ],
+              "ports": [
+                32,
+                32
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                32,
+                32
+              ]
+            },
+            "64": {
+              "best_controls": [
+                5,
+                5
+              ],
+              "eight_shuffle_sums": [
+                29,
+                27
+              ],
+              "original": [
+                5,
+                5
+              ],
+              "ports": [
+                32,
+                32
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                27,
+                27
+              ]
+            }
+          },
+          "nondecreasing": true,
+          "passes": true,
+          "strict": true
+        }
+      },
+      "3/wrapped/reversible": {
+        "exhausted": {
+          "original": [
+            38,
+            38
+          ]
+        },
+        "new_context_loss_ids": 0,
+        "prefix": {
+          "original": {
+            "1024": [
+              38,
+              38
+            ],
+            "130": [
+              17,
+              17
+            ],
+            "16": [
+              5,
+              5
+            ],
+            "256": [
+              25,
+              25
+            ],
+            "512": [
+              29,
+              29
+            ],
+            "64": [
+              11,
+              11
+            ]
+          }
+        },
+        "service": {
+          "candidates": 38,
+          "failed_contexts": 0,
+          "forward_wrong": 0,
+          "inverse": 107008,
+          "inverse_wrong": 0,
+          "loads": 304,
+          "no_inverse": 0,
+          "peak": 209,
+          "rows": 8512,
+          "work": 107008
+        },
+        "size": 1024,
+        "tested_first_ids": 38,
+        "unsuccessful_ids": 0
+      },
+      "4/direct/IC-P": {
+        "exhausted": {
+          "original": [
+            1,
+            1
+          ],
+          "ports": [
+            1,
+            1
+          ],
+          "random_35001": [
+            1,
+            1
+          ],
+          "random_35002": [
+            1,
+            0
+          ],
+          "random_35003": [
+            1,
+            0
+          ],
+          "random_35004": [
+            1,
+            1
+          ],
+          "random_35005": [
+            1,
+            1
+          ],
+          "random_35006": [
+            1,
+            0
+          ],
+          "random_35007": [
+            1,
+            1
+          ],
+          "random_35008": [
+            1,
+            1
+          ],
+          "reverse": [
+            1,
+            1
+          ],
+          "shape": [
+            1,
+            1
+          ]
+        },
+        "fixed": {
+          "cuts": {
+            "256": {
+              "best_controls": [
+                1,
+                1
+              ],
+              "eight_shuffle_sums": [
+                7,
+                4
+              ],
+              "original": [
+                1,
+                1
+              ],
+              "ports": [
+                1,
+                1
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                1,
+                1
+              ]
+            },
+            "64": {
+              "best_controls": [
+                1,
+                1
+              ],
+              "eight_shuffle_sums": [
+                3,
+                1
+              ],
+              "original": [
+                1,
+                1
+              ],
+              "ports": [
+                1,
+                1
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                1,
+                1
+              ]
+            }
+          },
+          "nondecreasing": true,
+          "passes": false,
+          "strict": false
+        },
+        "new_context_loss_ids": 0,
+        "prefix": {
+          "original": {
+            "1024": [
+              1,
+              1
+            ],
+            "130": [
+              1,
+              1
+            ],
+            "16": [
+              1,
+              1
+            ],
+            "256": [
+              1,
+              1
+            ],
+            "512": [
+              1,
+              1
+            ],
+            "64": [
+              1,
+              1
+            ]
+          },
+          "ports": {
+            "1024": [
+              1,
+              1
+            ],
+            "130": [
+              1,
+              1
+            ],
+            "16": [
+              1,
+              1
+            ],
+            "256": [
+              1,
+              1
+            ],
+            "512": [
+              1,
+              1
+            ],
+            "64": [
+              1,
+              1
+            ]
+          },
+          "reverse": {
+            "1024": [
+              0,
+              0
+            ],
+            "130": [
+              0,
+              0
+            ],
+            "16": [
+              0,
+              0
+            ],
+            "256": [
+              0,
+              0
+            ],
+            "512": [
+              0,
+              0
+            ],
+            "64": [
+              0,
+              0
+            ]
+          },
+          "shape": {
+            "1024": [
+              1,
+              1
+            ],
+            "130": [
+              1,
+              1
+            ],
+            "16": [
+              1,
+              1
+            ],
+            "256": [
+              1,
+              1
+            ],
+            "512": [
+              1,
+              1
+            ],
+            "64": [
+              1,
+              1
+            ]
+          }
+        },
+        "service": {
+          "candidates": 8,
+          "failed_contexts": 9,
+          "forward_wrong": 576,
+          "inverse": 309568,
+          "inverse_wrong": 192,
+          "loads": 6784,
+          "no_inverse": 384,
+          "peak": 108,
+          "rows": 3584,
+          "work": 356992
+        },
+        "size": 24997,
+        "tested_first_ids": 8,
+        "unsuccessful_ids": 3,
+        "work": {
+          "cuts": {
+            "256": {
+              "best_controls": [
+                1,
+                1
+              ],
+              "eight_shuffle_sums": [
+                7,
+                4
+              ],
+              "original": [
+                1,
+                1
+              ],
+              "ports": [
+                1,
+                1
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                1,
+                1
+              ]
+            },
+            "64": {
+              "best_controls": [
+                1,
+                1
+              ],
+              "eight_shuffle_sums": [
+                2,
+                1
+              ],
+              "original": [
+                1,
+                1
+              ],
+              "ports": [
+                1,
+                1
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                1,
+                1
+              ]
+            }
+          },
+          "nondecreasing": true,
+          "passes": false,
+          "strict": false
+        }
+      },
+      "4/direct/IC-S": {
+        "exhausted": {
+          "original": [
+            6,
+            2
+          ],
+          "ports": [
+            6,
+            2
+          ],
+          "random_35001": [
+            6,
+            1
+          ],
+          "random_35002": [
+            6,
+            2
+          ],
+          "random_35003": [
+            6,
+            2
+          ],
+          "random_35004": [
+            6,
+            1
+          ],
+          "random_35005": [
+            6,
+            2
+          ],
+          "random_35006": [
+            6,
+            2
+          ],
+          "random_35007": [
+            6,
+            1
+          ],
+          "random_35008": [
+            6,
+            2
+          ],
+          "reverse": [
+            6,
+            1
+          ],
+          "shape": [
+            6,
+            2
+          ]
+        },
+        "fixed": {
+          "cuts": {
+            "256": {
+              "best_controls": [
+                2,
+                1
+              ],
+              "eight_shuffle_sums": [
+                9,
+                8
+              ],
+              "original": [
+                1,
+                1
+              ],
+              "ports": [
+                2,
+                2
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                2,
+                2
+              ]
+            },
+            "64": {
+              "best_controls": [
+                1,
+                1
+              ],
+              "eight_shuffle_sums": [
+                4,
+                4
+              ],
+              "original": [
+                1,
+                1
+              ],
+              "ports": [
+                2,
+                2
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                1,
+                1
+              ]
+            }
+          },
+          "nondecreasing": true,
+          "passes": true,
+          "strict": true
+        },
+        "new_context_loss_ids": 0,
+        "prefix": {
+          "original": {
+            "1024": [
+              1,
+              1
+            ],
+            "130": [
+              1,
+              1
+            ],
+            "16": [
+              1,
+              1
+            ],
+            "256": [
+              1,
+              1
+            ],
+            "512": [
+              1,
+              1
+            ],
+            "64": [
+              1,
+              1
+            ]
+          },
+          "ports": {
+            "1024": [
+              2,
+              2
+            ],
+            "130": [
+              2,
+              2
+            ],
+            "16": [
+              1,
+              1
+            ],
+            "256": [
+              2,
+              2
+            ],
+            "512": [
+              2,
+              2
+            ],
+            "64": [
+              2,
+              2
+            ]
+          },
+          "reverse": {
+            "1024": [
+              0,
+              0
+            ],
+            "130": [
+              0,
+              0
+            ],
+            "16": [
+              0,
+              0
+            ],
+            "256": [
+              0,
+              0
+            ],
+            "512": [
+              0,
+              0
+            ],
+            "64": [
+              0,
+              0
+            ]
+          },
+          "shape": {
+            "1024": [
+              2,
+              2
+            ],
+            "130": [
+              1,
+              1
+            ],
+            "16": [
+              1,
+              1
+            ],
+            "256": [
+              2,
+              2
+            ],
+            "512": [
+              2,
+              2
+            ],
+            "64": [
+              1,
+              1
+            ]
+          }
+        },
+        "service": {
+          "candidates": 21,
+          "failed_contexts": 30,
+          "forward_wrong": 960,
+          "inverse": 568160,
+          "inverse_wrong": 960,
+          "loads": 18816,
+          "no_inverse": 0,
+          "peak": 76,
+          "rows": 9408,
+          "work": 568800
+        },
+        "size": 24997,
+        "tested_first_ids": 21,
+        "unsuccessful_ids": 10,
+        "work": {
+          "cuts": {
+            "256": {
+              "best_controls": [
+                1,
+                1
+              ],
+              "eight_shuffle_sums": [
+                8,
+                8
+              ],
+              "original": [
+                1,
+                1
+              ],
+              "ports": [
+                2,
+                2
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                1,
+                1
+              ]
+            },
+            "64": {
+              "best_controls": [
+                1,
+                1
+              ],
+              "eight_shuffle_sums": [
+                3,
+                3
+              ],
+              "original": [
+                1,
+                1
+              ],
+              "ports": [
+                2,
+                2
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                1,
+                1
+              ]
+            }
+          },
+          "nondecreasing": true,
+          "passes": true,
+          "strict": true
+        }
+      },
+      "4/direct/reversible": {
+        "exhausted": {
+          "original": [
+            46,
+            46
+          ]
+        },
+        "new_context_loss_ids": 0,
+        "prefix": {
+          "original": {
+            "1024": [
+              46,
+              46
+            ],
+            "130": [
+              12,
+              12
+            ],
+            "16": [
+              4,
+              4
+            ],
+            "256": [
+              12,
+              12
+            ],
+            "512": [
+              23,
+              23
+            ],
+            "64": [
+              12,
+              12
+            ]
+          }
+        },
+        "service": {
+          "candidates": 46,
+          "failed_contexts": 0,
+          "forward_wrong": 0,
+          "inverse": 191424,
+          "inverse_wrong": 0,
+          "loads": 368,
+          "no_inverse": 0,
+          "peak": 434,
+          "rows": 20608,
+          "work": 191424
+        },
+        "size": 1024,
+        "tested_first_ids": 46,
+        "unsuccessful_ids": 0
+      },
+      "4/wrapped/IC-P": {
+        "exhausted": {
+          "original": [
+            6,
+            6
+          ],
+          "ports": [
+            6,
+            6
+          ],
+          "random_35001": [
+            6,
+            6
+          ],
+          "random_35002": [
+            6,
+            5
+          ],
+          "random_35003": [
+            6,
+            5
+          ],
+          "random_35004": [
+            6,
+            5
+          ],
+          "random_35005": [
+            6,
+            5
+          ],
+          "random_35006": [
+            6,
+            6
+          ],
+          "random_35007": [
+            6,
+            6
+          ],
+          "random_35008": [
+            6,
+            6
+          ],
+          "reverse": [
+            6,
+            6
+          ],
+          "shape": [
+            6,
+            6
+          ]
+        },
+        "fixed": {
+          "cuts": {
+            "256": {
+              "best_controls": [
+                6,
+                6
+              ],
+              "eight_shuffle_sums": [
+                37,
+                33
+              ],
+              "original": [
+                6,
+                6
+              ],
+              "ports": [
+                6,
+                6
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                6,
+                6
+              ]
+            },
+            "64": {
+              "best_controls": [
+                6,
+                6
+              ],
+              "eight_shuffle_sums": [
+                10,
+                8
+              ],
+              "original": [
+                6,
+                6
+              ],
+              "ports": [
+                6,
+                6
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                6,
+                6
+              ]
+            }
+          },
+          "nondecreasing": true,
+          "passes": false,
+          "strict": false
+        },
+        "new_context_loss_ids": 0,
+        "prefix": {
+          "original": {
+            "1024": [
+              6,
+              6
+            ],
+            "130": [
+              6,
+              6
+            ],
+            "16": [
+              6,
+              6
+            ],
+            "256": [
+              6,
+              6
+            ],
+            "512": [
+              6,
+              6
+            ],
+            "64": [
+              6,
+              6
+            ]
+          },
+          "ports": {
+            "1024": [
+              6,
+              6
+            ],
+            "130": [
+              6,
+              6
+            ],
+            "16": [
+              6,
+              6
+            ],
+            "256": [
+              6,
+              6
+            ],
+            "512": [
+              6,
+              6
+            ],
+            "64": [
+              6,
+              6
+            ]
+          },
+          "reverse": {
+            "1024": [
+              0,
+              0
+            ],
+            "130": [
+              0,
+              0
+            ],
+            "16": [
+              0,
+              0
+            ],
+            "256": [
+              0,
+              0
+            ],
+            "512": [
+              0,
+              0
+            ],
+            "64": [
+              0,
+              0
+            ]
+          },
+          "shape": {
+            "1024": [
+              6,
+              6
+            ],
+            "130": [
+              6,
+              6
+            ],
+            "16": [
+              6,
+              6
+            ],
+            "256": [
+              6,
+              6
+            ],
+            "512": [
+              6,
+              6
+            ],
+            "64": [
+              6,
+              6
+            ]
+          }
+        },
+        "service": {
+          "candidates": 58,
+          "failed_contexts": 12,
+          "forward_wrong": 504,
+          "inverse": 3400872,
+          "inverse_wrong": 360,
+          "loads": 51824,
+          "no_inverse": 144,
+          "peak": 136,
+          "rows": 25984,
+          "work": 3434208
+        },
+        "size": 15774,
+        "tested_first_ids": 58,
+        "unsuccessful_ids": 4,
+        "work": {
+          "cuts": {
+            "256": {
+              "best_controls": [
+                6,
+                6
+              ],
+              "eight_shuffle_sums": [
+                36,
+                32
+              ],
+              "original": [
+                6,
+                6
+              ],
+              "ports": [
+                6,
+                6
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                6,
+                6
+              ]
+            },
+            "64": {
+              "best_controls": [
+                6,
+                6
+              ],
+              "eight_shuffle_sums": [
+                10,
+                8
+              ],
+              "original": [
+                6,
+                6
+              ],
+              "ports": [
+                6,
+                6
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                6,
+                6
+              ]
+            }
+          },
+          "nondecreasing": true,
+          "passes": false,
+          "strict": false
+        }
+      },
+      "4/wrapped/IC-S": {
+        "exhausted": {
+          "original": [
+            70,
+            70
+          ],
+          "ports": [
+            70,
+            70
+          ],
+          "random_35001": [
+            70,
+            70
+          ],
+          "random_35002": [
+            70,
+            70
+          ],
+          "random_35003": [
+            70,
+            70
+          ],
+          "random_35004": [
+            70,
+            70
+          ],
+          "random_35005": [
+            70,
+            70
+          ],
+          "random_35006": [
+            70,
+            70
+          ],
+          "random_35007": [
+            70,
+            69
+          ],
+          "random_35008": [
+            70,
+            70
+          ],
+          "reverse": [
+            70,
+            70
+          ],
+          "shape": [
+            70,
+            70
+          ]
+        },
+        "fixed": {
+          "cuts": {
+            "256": {
+              "best_controls": [
+                11,
+                11
+              ],
+              "eight_shuffle_sums": [
+                65,
+                64
+              ],
+              "original": [
+                6,
+                6
+              ],
+              "ports": [
+                70,
+                70
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                70,
+                70
+              ]
+            },
+            "64": {
+              "best_controls": [
+                7,
+                7
+              ],
+              "eight_shuffle_sums": [
+                41,
+                41
+              ],
+              "original": [
+                6,
+                6
+              ],
+              "ports": [
+                59,
+                59
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                37,
+                37
+              ]
+            }
+          },
+          "nondecreasing": true,
+          "passes": true,
+          "strict": true
+        },
+        "new_context_loss_ids": 0,
+        "prefix": {
+          "original": {
+            "1024": [
+              6,
+              6
+            ],
+            "130": [
+              6,
+              6
+            ],
+            "16": [
+              6,
+              6
+            ],
+            "256": [
+              6,
+              6
+            ],
+            "512": [
+              6,
+              6
+            ],
+            "64": [
+              6,
+              6
+            ]
+          },
+          "ports": {
+            "1024": [
+              70,
+              70
+            ],
+            "130": [
+              70,
+              70
+            ],
+            "16": [
+              16,
+              16
+            ],
+            "256": [
+              70,
+              70
+            ],
+            "512": [
+              70,
+              70
+            ],
+            "64": [
+              59,
+              59
+            ]
+          },
+          "reverse": {
+            "1024": [
+              0,
+              0
+            ],
+            "130": [
+              0,
+              0
+            ],
+            "16": [
+              0,
+              0
+            ],
+            "256": [
+              0,
+              0
+            ],
+            "512": [
+              0,
+              0
+            ],
+            "64": [
+              0,
+              0
+            ]
+          },
+          "shape": {
+            "1024": [
+              70,
+              70
+            ],
+            "130": [
+              65,
+              65
+            ],
+            "16": [
+              12,
+              12
+            ],
+            "256": [
+              70,
+              70
+            ],
+            "512": [
+              70,
+              70
+            ],
+            "64": [
+              37,
+              37
+            ]
+          }
+        },
+        "service": {
+          "candidates": 158,
+          "failed_contexts": 3,
+          "forward_wrong": 96,
+          "inverse": 5713504,
+          "inverse_wrong": 96,
+          "loads": 141568,
+          "no_inverse": 0,
+          "peak": 94,
+          "rows": 70784,
+          "work": 5713568
+        },
+        "size": 15774,
+        "tested_first_ids": 158,
+        "unsuccessful_ids": 1,
+        "work": {
+          "cuts": {
+            "256": {
+              "best_controls": [
+                10,
+                10
+              ],
+              "eight_shuffle_sums": [
+                64,
+                63
+              ],
+              "original": [
+                6,
+                6
+              ],
+              "ports": [
+                70,
+                70
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                70,
+                70
+              ]
+            },
+            "64": {
+              "best_controls": [
+                6,
+                6
+              ],
+              "eight_shuffle_sums": [
+                37,
+                37
+              ],
+              "original": [
+                6,
+                6
+              ],
+              "ports": [
+                58,
+                58
+              ],
+              "reverse": [
+                0,
+                0
+              ],
+              "shape": [
+                35,
+                35
+              ]
+            }
+          },
+          "nondecreasing": true,
+          "passes": true,
+          "strict": true
+        }
+      },
+      "4/wrapped/reversible": {
+        "exhausted": {
+          "original": [
+            61,
+            61
+          ]
+        },
+        "new_context_loss_ids": 0,
+        "prefix": {
+          "original": {
+            "1024": [
+              61,
+              61
+            ],
+            "130": [
+              17,
+              17
+            ],
+            "16": [
+              4,
+              4
+            ],
+            "256": [
+              26,
+              26
+            ],
+            "512": [
+              43,
+              43
+            ],
+            "64": [
+              12,
+              12
+            ]
+          }
+        },
+        "service": {
+          "candidates": 61,
+          "failed_contexts": 0,
+          "forward_wrong": 0,
+          "inverse": 359232,
+          "inverse_wrong": 0,
+          "loads": 488,
+          "no_inverse": 0,
+          "peak": 445,
+          "rows": 27328,
+          "work": 359232
+        },
+        "size": 1024,
+        "tested_first_ids": 61,
+        "unsuccessful_ids": 0
+      }
+    }
+  },
+  "stage": "M35"
+}

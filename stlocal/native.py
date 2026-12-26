@@ -5,7 +5,7 @@ from itertools import product
 from .components import Program
 from .interaction import Circuit, D, E, G
 from .logic import Gate
-from .search import alphabet
+from .search import ordered_gates
 
 
 def trees(sources, cells):
@@ -34,7 +34,7 @@ def population(n, mode, engine, cfg):
     if n not in cfg["widths"] or mode not in cfg["modes"] or engine not in cfg["engines"]:
         raise ValueError("outside the registered native domains")
     if engine == "reversible":
-        gates = alphabet(n+1)
+        gates = ordered_gates(n+1)
         for length in range(cfg["limits"]["core_gates"]+1):
             for word in product(gates, repeat=length):
                 yield length, word
@@ -54,7 +54,7 @@ class NativeIC(Circuit):
 
     def __init__(self, n, tree, rep, mode, context=None, inverse=False):
         if (rep not in ("S", "P") or mode not in ("direct", "wrapped")
-                or context not in (None, "and", "xor")):
+                or context not in (None, "and", "xor", "or_last")):
             raise ValueError("bad IC boundary")
         self.rep = rep
         self.outputs = n+1+int(bool(context))
@@ -69,8 +69,9 @@ class NativeIC(Circuit):
             if index < sources:
                 uses[index] += 1
         uses[n] += int(mode == "wrapped")
+        downstream = n-1 if context == "or_last" else 0
         if context:
-            uses[0] += 1
+            uses[downstream] += 1
             uses[n] += int(inverse)
         supplied = [self.fan(self.literal(None), uses[i]) for i in range(n+1)]
         exports = [supplied[k].popleft() for k in range(n)]
@@ -98,9 +99,13 @@ class NativeIC(Circuit):
                 control = supplied[n].popleft()
             else:
                 value, control = self.fan(value, 2)
-            first = supplied[0].popleft()
-            effect = (self.mux(control, first, self.literal(0)) if context == "and"
-                      else self.xor(control, first))
+            first = supplied[downstream].popleft()
+            if context == "or_last":
+                effect = self.mux(control, self.literal(1), first)
+            elif context == "and":
+                effect = self.mux(control, first, self.literal(0))
+            else:
+                effect = self.xor(control, first)
             exports.extend((value, self.xor(self.literal(None), effect)))
         else:
             exports.append(value)
@@ -116,7 +121,7 @@ class NativeIC(Circuit):
 
 
 def reversible(n, word, mode, context=None):
-    if mode not in ("direct", "wrapped") or context not in (None, "and", "xor"):
+    if mode not in ("direct", "wrapped") or context not in (None, "and", "xor", "or_last"):
         raise ValueError("bad gate boundary")
     scratch = int(mode == "wrapped")
     y, z = n+scratch, n+scratch+1
@@ -129,5 +134,7 @@ def reversible(n, word, mode, context=None):
         gates += (Gate("CCX", (0, y, z)),)
     elif context == "xor":
         gates += (Gate("CX", (0, z)), Gate("CX", (y, z)))
+    elif context == "or_last":
+        gates += (Gate("CX", (n-1, z)), Gate("CX", (y, z)), Gate("CCX", (n-1, y, z)))
     # Primitive gates are the search alphabet, not library substitutions.
     return Program(n, scratch, 1+int(bool(context)), gates, ())
