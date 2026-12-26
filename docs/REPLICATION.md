@@ -2,10 +2,10 @@
 
 ## 1　固定版本
 
-在有 Git 和 Python 3.11 或 3.12 的环境执行。也可下载 [M31 源码压缩包](https://github.com/zhixuanlyu-beep/spacetime-local-computing/archive/refs/tags/M31.zip)，解压后从创建虚拟环境开始。
+在有 Git 和 Python 3.11 或 3.12 的环境执行。也可下载 [M32 源码压缩包](https://github.com/zhixuanlyu-beep/spacetime-local-computing/archive/refs/tags/M32.zip)，解压后从创建虚拟环境开始。
 
 ```sh
-git clone --branch M31 --depth 1 https://github.com/zhixuanlyu-beep/spacetime-local-computing.git
+git clone --branch M32 --depth 1 https://github.com/zhixuanlyu-beep/spacetime-local-computing.git
 cd spacetime-local-computing
 python -m venv .venv
 . .venv/bin/activate
@@ -14,7 +14,7 @@ python -m unittest discover -s tests -v
 python -m stlocal verify
 ```
 
-Windows PowerShell 可用 `.venv\Scripts\Activate.ps1` 激活。安装阶段需能取得 [固定依赖](../requirements.txt)。标准验证既不读取 Git 历史，也不访问网络。M0 的协议在每次构建前校验，M1 至 M31 逐一重算。只复现首轮可选择 `M8` 标签。发现不一致会抛出异常并以非零返回码退出。
+Windows PowerShell 可用 `.venv\Scripts\Activate.ps1` 激活。安装阶段需能取得 [固定依赖](../requirements.txt)。标准验证既不读取 Git 历史，也不访问网络。M0 的协议在每次构建前校验，M1 至 M32 逐一重算。只复现首轮可选择 `M8` 标签。发现不一致会抛出异常并以非零返回码退出。
 
 ## 2　分开重放各层
 
@@ -41,12 +41,13 @@ Windows PowerShell 可用 `.venv\Scripts\Activate.ps1` 激活。安装阶段需�
 | [跨尺度预测与边界反例](M29.md) | `python -m stlocal verify M29`，`python tools/check_scales.py`，`python tools/retest_boundary.py` 和 `python -m stlocal.cut_orders` |
 | [短环方向余量与逐站预测](M30.md) | `python -m stlocal verify M30`，`python tools/check_rings.py` |
 | [第四轮综合与最后一段的唯一顺序](M31.md) | `python -m stlocal verify M31`，`python tools/check_forced.py` |
+| [镜像双柱的方向循环与同向冲突](M32.md) | `python -m stlocal verify M32`，`python tools/check_twins.py` |
 | 重建所有实验结果和页面 | `python -m stlocal run` |
 | 隔离重建并比较，不覆盖当前结果 | `python tools/rebuild.py` |
 
 `verify` 是只读操作。`run` 会改写指定结果，建议在独立副本运行。M3、M4、M5 读取冻结的 M2，M7 需要 M6 的路由轨迹。M8 读取 M1 至 M7 的既有归档并重新计算汇总。M19 再核对 M8 与 M9 至 M18 的既有证据及其交叉引用。M25 核对 M19 至 M24 的记录，重做最短长度搜索和新增见证的服务测试，生成第三份离线手册。M31 核对 M25 至 M30，并重算选择器与末尾压缩两项补测。单独核对汇总阶段不会重跑全部前置实验。需要从空的 `results` 重建时，运行全部阶段。默认单进程，若有空余核心可用 `python -m stlocal verify --workers 3` 或 `python tools/rebuild.py --workers 3`。并行任务等待同批次的依赖完成。单独点名的少数阶段仍需要已经存在的前置证据。
 
-[隔离重建脚本](../tools/rebuild.py) 创建临时目录，只带入 `stlocal` 和 `experiments`。脚本从没有结果的状态运行整个流程，逐项比较 31 份 JSON、31 份解压证据和 4 个离线页面。Python 3.12 的 CI 额外执行此检查。M29 的边界补测与依赖图核对见 [M29](M29.md)，第三种顺序的完整图重放另行运行。M28 单独核对固定的 M23 档案，另用 `test_rail.py` 重建原地压缩补测。M27 的选择器补测也可单独运行，完整命令见 [M27](M27.md)。M26 的事后接口干预在 `benchmarks`，由 `test_service.py` 单独重算。
+[隔离重建脚本](../tools/rebuild.py) 创建临时目录，只带入 `stlocal` 和 `experiments`。脚本从没有结果的状态运行整个流程，逐项比较 32 份 JSON、32 份解压证据和 4 个离线页面。Python 3.12 的 CI 额外执行此检查。M29 的边界补测与依赖图核对见 [M29](M29.md)，第三种顺序的完整图重放另行运行。M28 单独核对固定的 M23 档案，另用 `test_rail.py` 重建原地压缩补测。M27 的选择器补测也可单独运行，完整命令见 [M27](M27.md)。M26 的事后接口干预在 `benchmarks`，由 `test_service.py` 单独重算。
 
 ## 3　复核 IC 原始档案
 

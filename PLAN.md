@@ -1,6 +1,6 @@
 # 路线图
 
-M0 至 M31 已完成。[首轮报告](REPORT.md)、[第二份报告](SECOND_REPORT.md)、[第三份报告](THIRD_REPORT.md)和[第四份报告](FOURTH_REPORT.md)给出结论与反例。[后续计划](FOLLOW_UP.md)先研究不同区域间的方向流，再检验物质、相位、搜索顺序与分段调用。后文保留各轮原设计。每阶段先冻结问题、预算和失败判据，再做实验。完成后将提交和同名标签推送到[公开仓库](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags)。
+M0 至 M32 已完成。[首轮报告](REPORT.md)、[第二份报告](SECOND_REPORT.md)、[第三份报告](THIRD_REPORT.md)和[第四份报告](FOURTH_REPORT.md)给出结论与反例。[后续计划](FOLLOW_UP.md)先研究不同区域间的方向流，再检验物质、相位、搜索顺序与分段调用。后文保留各轮原设计。每阶段先冻结问题、预算和失败判据，再做实验。完成后将提交和同名标签推送到[公开仓库](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags)。
 
 | 阶段 | 交付和通过条件 | 状态 |
 |---|---|---|
@@ -36,6 +36,7 @@ M0 至 M31 已完成。[首轮报告](REPORT.md)、[第二份报告](SECOND_REPO
 | M29 | [局部反馈的逐站预测与短环反例](docs/M29.md) | 7 个留出尺度的 448 组通过，短环有 230 组钟读数正确且总量不同 |
 | M30 | [有限环的方向余量与逐站工作](docs/M30.md) | 2,688 组小环和 104 组长序列符合预测，粒子组单列 14 次容量拒绝 |
 | M31 | [第四份报告、手册和受阻路径](docs/M31.md) | 五页离线核对，302 次方向拒绝的最后一段均由唯一候选决定 |
+| M32 | [镜像双柱的方向循环与同向冲突](docs/M32.md) | 544 个小环入口，8,704 组联合切面，保留 6 对同向冲突 |
 
 ## 第二轮顺序
 

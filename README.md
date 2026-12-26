@@ -2,6 +2,13 @@
 
 **如果只给出输入、允许的观察和资源上限，能找到可以保存、组合和反复执行的局部结构吗？**
 
+**新实验**　[镜像双柱的持续循环](docs/M32.md)给出了一个无需外部重置的方向模型。两弧每站的长期触发比是 2∶1。把两根柱改为同向后，八站环上就能找到两个分别合法、合在一起却会形成有向环的动作。
+
+```sh
+python -m stlocal.twin_probe 2 2
+python -m stlocal.twin_probe 2 2 --layout same --prefix 1 5 6 2
+```
+
 **研究入口**　[第四份综合报告](FOURTH_REPORT.md) · [下载离线实验手册](https://github.com/zhixuanlyu-beep/spacetime-local-computing/raw/refs/tags/M31/docs/fieldbook.html) · [手册用法和失败前缀](docs/M31.md) · [后续计划](FOLLOW_UP.md) · [阶段记录](PLAN.md)
 
 [有限环的方向余量](docs/M30.md) · [尺度预测与短环反例](docs/M29.md) · [观察者需要几位](docs/M28.md) · [原生搜索与反例](docs/M27.md) · [学习片段的实际部署](docs/M26.md) · [第三份综合报告](THIRD_REPORT.md) · [自己试一张表或一组粒子](docs/M19.md)
