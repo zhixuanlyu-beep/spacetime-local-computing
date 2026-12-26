@@ -1,0 +1,11 @@
+{
+  "stage": "M26",
+  "version": 1,
+  "kind": "post-hoc diagnosis",
+  "prior_raw": "bf71a867be261e773af205f572d0ef07d72d25359f113f4f694ea058384b5425",
+  "source": "M26 formula, learned parts at 31 sites. The primary archive already showed logical function 130 in one prefix and one unseen table, physical key 10 with a final X for the former and key 13 without X for the latter. Neither survived selection. No changes to the primary test.",
+  "hypothesis": "Test two distinct causes: exact physical identity and expected retention rent. A key can recur logically without a physical hit. A reusable site may still be rejected at the measured call frequency.",
+  "intervention": "Replace only the function-130 occurrences with a single controlled-polarity implementation of the common three-gate core. Add a private read-only bit z from the compile-time descriptor and append CX(z,y), with z=1 for the final X and z=0 otherwise. Remap all parent and local wires. Never infer z from the requested target or truth entry. Charge an extra 2 units per affected job for providing and checking that control plus the usual input attachments and gate charges. Check all inputs and targets and the incorrect-polarity control before replaying real requests.",
+  "modes": "Replay cold prefix, predicted suffix and suffix with the prefix key forced on top of the same prediction under both encodings. Verify the forecast from prefix counts with unchanged M20 costing. Include an idle forced graph's price, real inverse and retirements. Recheck at capacity 31, price one. Charge the same decision effort for the diagnostic forced assignment and no extra fee for manually overriding it, an optimistic conditional comparison.",
+  "bound": "Report the minimum projected number of uses needed for a strictly positive marginal saving given nonempty selection and spare capacity. Show actual forward and cleanup hits, storage, prefix work, suffix and combined cost. This is an explanatory intervention on observed tables. No new blind result, change to M26 verdict or credit for choosing the forced key in hindsight."
+}
