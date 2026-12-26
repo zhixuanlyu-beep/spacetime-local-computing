@@ -1,0 +1,10 @@
+{
+  "stage": "M21",
+  "type": "supplement after training and before creating held-out tables",
+  "prior": "d9199b53b909c36d554e3d8c7f4ec982b7eee0335f63691c3d2c605b7e0e74e5",
+  "result_known": "Input-order training had five useful signatures, all available in every capacity-six training-only book. Random and learned selections are identical sets. Keep this null control in full.",
+  "amendment": "Use the same 96 training functions and enumerate every variable order for each. Retain the original node-interval eligibility, independent local checks and canonical signature. Each (table,order) gets weight one. Preserve costs of scanning and scoring; no new training truth vectors. Freeze this second book and its random alternatives before constructing the prespecified test cohorts.",
+  "greedy": "Reuse the registered greedy selection. A key can be scored via its marginal change only on graphs containing it. Preserve gate totals, score rows, counts of actual candidate and node visits and sampled training witnesses per key.",
+  "test": "Original M21 unchanged. In a separate sensitivity analysis apply the expanded book and its 16 same-seed random controls to (a) each original input-order graph and (b) the variable order already chosen by M16 on gates and scratch before replacement. Compare with fixed, no book and unrestricted local choices on both. Report each family, zero-use, costs and post-selection regressions. Do not select among training books based on test performance. Do not re-select variable orders for any book.",
+  "boundaries": "Same priced service model. Report external search separately from local execution. For a cost sensitivity count one unit per training column row read, task normalization permutation, interval probe, DP node and interval visit, materialized gate, and test-order interval probe and DP visit. Give the extra work margin and the number of repeated calls on one installed copy per held-out task to pay back this restricted proxy. Exclude validation from this proxy and disclose. Keep failure and tie cases."
+}
