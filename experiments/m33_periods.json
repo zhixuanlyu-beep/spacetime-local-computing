@@ -1,0 +1,19 @@
+{
+  "stage": "M33",
+  "scope": "Supplement registered after the primary M33 archive at 31ef927. Retrospective on the six original (s,t) geometries. Predict material permutations on other geometries without changing M33's outcome or raw data. All geometry parameters here refer to the active mirror model only.",
+  "observed": "Across all 68 primary direction words the orders at D=1,2,4 are equal. The cycle lengths for one passive residue and one channel suggest a two-track rotation. M32 previously used some longer rings for direction tests, but has no particle permutation test.",
+  "predictions": [
+    "Set U and V to the initial exterior reverse counts on the slow and fast paths. Put a=2*U+V+4, b=2*s+t+5-a. In each of 2D channel blocks the product of an M32 closed period is conjugate to rotations by two on separate tracks of a and b slots. Predicted order is lcm(a/gcd(a,2), b/gcd(b,2)). Do not fit coefficients.",
+    "Fix labels for each edge. A fast edge contributes one index and a slow edge two. Embed the low matter bit of site x on edge x (first slow slot), the high bit on edge x-1 (second slow slot), and the middle gray marker on the remaining slow slot. At positive residue j use fast slot j and slow slots j,j+D in clockwise coordinate order. Predict a slot-for-slot equality for every label, not just a matching order.",
+    "On the slow path, the one-sweep endpoint distance from A to B is U+1 and the return distance s-U. The fast path from B to A has distances V+1 and t-V. Each path sweep permutes all its path slots in a single cycle. Enumerate the relabeling via intermediate slow and fast paths, not from an observed full-cycle permutation."
+  ],
+  "primary": "Retest all primary entries using the saved full channel permutations. Do not include these in the new panel.",
+  "extension": {
+    "small": "All s,t >= 2 with 7 <= s+t <= 10, all exterior words, D=1,2,4,8. This excludes every M33 primary geometry.",
+    "large": [[7, 6], [11, 8], [13, 13], [24, 17], [35, 29], [63, 62]],
+    "words": "For each larger geometry use all forward, all reverse, even global bit positions reverse, and (j*j+3*j+1)%7 < 3 with zero-based j.",
+    "large_D": [1, 2, 8, 16],
+    "implementation": "Compare the explicit on-grid permutation under both time orders, without simulating named graphs. Verify cycle length multisets and the predicted map at every output channel. Store per-geometry totals, the first counterexample of each kind, order histograms, and maximal-order examples. Run a deliberately weaker control substituting the unweighted sum U+V for 2U+V.",
+    "criterion": "Retain a failure if a rotation, count, sweep or order prediction misses. Results are finite checks of a proposed derivation about material projection, not an all-state return of time-tagged names."
+  }
+}
