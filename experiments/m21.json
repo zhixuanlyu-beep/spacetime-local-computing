@@ -1,0 +1,59 @@
+{
+  "stage": "M21",
+  "version": 1,
+  "question": "Can a small library extracted from previous circuits reduce the cost of new executable graphs? This is compile-time subgraph replacement. It cannot claim on-line autonomous admission.",
+  "materials": "M2 checked X, CX, CCX. Start from the M16 reduced ordered decision graph, variables in input order, preserving sources and dirty XOR target. Max one additional reusable clean temporary across all replacement sites. No information from family labels, answers for individual inputs or original task expressions enters the optimizer.",
+  "candidate": "Consecutive intervals of 2 through 4 decision nodes. Exactly one exported node, the final one. No external readers of earlier created wires. All internals must feed that output, exactly 3 distinct necessary external signals, no input/output alias. Evaluate the clean target function on all independent values. Equate only by source permutation (minimum numeric truth, then lexicographically smallest port permutation). Locally synthesize the canonical 3-input table by M16 ANF. Require gate savings including uncomputation. Preserve the root complement separately. Log all rejected candidate counts by reason.",
+  "verification": "Check every discovered closed, eligible region, including zero and negative savings. Enumerate external bits and target seeds independently of outside correlations. Compare the original forward block with internal cleanup, its replacement and both inverses. For selected covers verify complete input and both target seeds on each distinct executable word, including restoration. Independently replay representative samples through the M3 Resident with a different reverse scheduler. Test a malformed extraction, dirty targets, disjoint cuts, overlapping candidates and a final complemented output.",
+  "capacity": 6,
+  "training": {
+    "family": "uniform random truth vectors drawn by getrandbits(2**n), require essential dependence on every source",
+    "widths": [
+      4,
+      5
+    ],
+    "count_each": 48,
+    "seed": 210001
+  },
+  "dedup": "Canonicalize whole functions up to all input permutations before admitting any task. Reject nonessential sources and duplicates within and across training and test sets. Draw in declared order, cap 10000 attempts per cohort. Do not use test data to select the library. Freeze training tables, mined candidates, decisions and control keys before constructing the held-out tests.",
+  "choose": "Within a circuit allow disjoint intervals only. Maximize primitive gates saved including compute and cleanup. Then minimize the number of selected intervals and use lexicographic order of interval endpoints. Starting from empty, add one key at a time by greatest marginal aggregate training gate reduction, then smaller stored word, then smaller truth. Stop at capacity 6 or candidate exhaustion. Record library size and materialization work separately. Equal capacity means six entries, not identical gate totals or space.",
+  "controls": {
+    "no_book": "Same compiler, no replacements.",
+    "fixed": "Use the six M14 truth functions normalized by source permutation. Same local synthesis for each library to avoid crediting a different primitive implementation.",
+    "random": "16 libraries sampled without replacement within each book from the sorted training set of distinct strictly useful signatures, Random(seed).sample, seed 21100..21115. No test-dependent filtering.",
+    "unbounded": "Allow any profitable local replacement observed on a test circuit as an upper bound for this grammar. Not pre-trained.",
+    "strong": "Compare with full-program ANF and exhaustively selected variable order on the same functions, report their extra compile effort. Also compare the best of ANF/ordered/optimized order with and without the trained replacements on the original-order graph. No after-the-fact compiler choice is free."
+  },
+  "test": [
+    {
+      "name": "same",
+      "width": 5,
+      "count": 20,
+      "seed": 210002,
+      "kind": "uniform"
+    },
+    {
+      "name": "wider",
+      "width": 6,
+      "count": 16,
+      "seed": 210003,
+      "kind": "uniform"
+    },
+    {
+      "name": "seven",
+      "width": 7,
+      "count": 8,
+      "seed": 210004,
+      "kind": "uniform"
+    },
+    {
+      "name": "formula",
+      "width": 6,
+      "count": 20,
+      "seed": 210005,
+      "kind": "random full binary tree. Start with one column per input in source order, repeatedly pop two independently uniform distinct remaining columns (first index then index in shortened list), append their Boolean operation sampled from AND, OR, XOR, NAND, NOR, equivalence in that order."
+    }
+  ],
+  "account": "For each compiler, retain exact emitted gate counts, scratch, graph depth, and first read, record candidate probes and reference work. Separate gate events from storage, full-graph installation and training. Record structural price C=1+3g+2*sum(path lengths)+3*width for loading and retiring a graph, attach/detach 2(n+1), gates g and lane returns per call. For one and 16 calls compute C + calls*(2(n+1)+g+width). For a sensitivity analysis count selection/canonicalization/extraction probes, local-word emissions and dynamic program interval visits outside the local execution. State the maximum additional overhead the measured savings can absorb and a break-even reuse point where meaningful. No assertion of wall-clock speedup.",
+  "decision": "Call it transferable gate savings on a family only if the trained book reduces aggregate gates versus no book, fixed book and the mean random book while satisfying every functional check. Report ties, failures, stronger competitors, cases of unchanged service and any new working-space charge. A universal benefit is not assumed."
+}
