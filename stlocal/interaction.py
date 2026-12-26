@@ -29,11 +29,13 @@ class Reduction:
 
 
 def reduce_graph(kinds, wires, outputs, *, limit=2_000_000, live_limit=250_000, trace=None,
-                 policy="fifo"):
+                 policy="fifo", meter=None):
     """Consume a fresh net. New pairs join the tail, with FIFO by default."""
     if policy not in ("fifo", "lifo"):
         raise ValueError("unknown IC scheduler")
     initial = live = peak = len(kinds) - outputs
+    if meter is not None:
+        meter["peak"] = initial
     if live > live_limit:
         raise Cutoff("IC initial cell budget")
     pending = deque((i, wires[i]) for i in range(outputs * 3, len(wires), 3)
@@ -90,6 +92,8 @@ def reduce_graph(kinds, wires, outputs, *, limit=2_000_000, live_limit=250_000, 
         else:
             census[4] += 1
             live += 2
+            if meter is not None:
+                meter["peak"] = max(peak, live)
             if live > live_limit:
                 raise Cutoff("IC live cell budget")
             peak = max(peak, live)
