@@ -1,0 +1,41 @@
+{
+  "stage": "M34",
+  "version": 1,
+  "prior": "M32 supplies a sustained 2:1 direction history on a fixed mirror pair, M33 a law for physical transport, and M29 a finite external preparation with switched bars. Here no closed sequence or clock is supplied to the evolving device. The background mirror pair is fixed. A second, changeable four-port optical matching on triangle A may respond to both the material and the recombiner. It cannot change the bars, guards or particle transport.",
+  "question": "Can a returning physical lane, detected locally, drive a reversible matching, clock, and later matching response under unrestricted order, with no reinitialization between visits? Can the observed ports distinguish a reversible temporary readout from a permanent record?",
+  "sample": {
+    "calibration": [[2, 2], [2, 3], [3, 3]],
+    "holdout": [[3, 8], [3, 9], [3, 10], [6, 9], [6, 10], [8, 11], [11, 12], [13, 12], [17, 18]],
+    "words": ["zero", "ones"],
+    "d": 2,
+    "loads": ["low", "high", "mixed"],
+    "load_rule": "One particle on A's W at low or high lane (same local occupation), or the M33 mixed profile including gray particles. The control reads the low bit at W. Use a common capacity 2D.",
+    "returns": 16,
+    "schedulers": ["minimum", "maximum"],
+    "stop": "Use actual locally enabled steps until A center returns 16 times. No joint-cut barrier. Bound each forward trace by 4096 events and each site's rollback counter by 13 bits. Preserve refusals, bound hits and disagreements. Audit full names, directions, chains and both particle counts. Undo from site counts with the opposite tie priority, deriving inverse controls from local predecessor data, not a forward tape.",
+    "remote": "On zero words compare the 3/8 vs 3/9, 3/9 vs 3/10, and 6/9 vs 6/10 low inputs. A geometry change can be detected at A only when the predicted drive sequences first differ. Report the first pulse difference and the first observable difference, including censorship."
+  },
+  "device": {
+    "state": "One packet at A. Path p, connection g, internal four-state cyclic clock j, marker e, and two reversible local readout bits r=(p,g). Initially all zero except the declared clock. g=0 connects paths 0/1 to F/W; g=1 exchanges the two output endpoints. A packet travels one edge after each local event F,W,F,C. All other sites act trivially on it. The three internal directed edges alone select the step.",
+    "steps": [
+      "First F undoes the last two readout copies by XOR, applies g XOR= W.low before the material event, splits p by H, and ticks the path matched to F by +1 mod 4.",
+      "W ticks the path matched to W and optionally marks e XOR= p.",
+      "Second F ticks the path matched to F again.",
+      "C optionally undoes the marker by XOR, multiplies path 1 by i^q, applies H, toggles g by the resulting p, and copies p,g into the local readout by XOR. Continue with all wires, never reset or project a port. Report exact Born weights at each return. Reading different cuts corresponds to independent terminal experiments."
+    ],
+    "clocks": ["z", "k0", "k1", "k2", "k3"],
+    "clock_rule": "z is clock basis zero, k labels eigenvalue i^k under +1 shift with amplitude i^(-kj)/2. Retain the full state.",
+    "q": [0, 1, 2, 3],
+    "markers": ["off", "keep", "erase"],
+    "cuts": ["matter", "clock", "feedback"],
+    "settings": "Cross all clocks, q and markers for the intact device. For each single cut use k1, all q, marker off. Respectively remove W.low-to-g, suppress just the second F tick (both matched routes now receive one tick), or remove p-to-g. No control changes mid-run.",
+    "resources": "Count local graph events, named storage, charged rollback counters, packet wires, local gates including two copies and two uncopies per return, W controlled operations and packet wire hops on inter-site links, temporary or permanent record bits, and maximum simultaneous basis support. Treat alternative schedules and experimental settings as separate trials, never coherent alternatives."
+  },
+  "predictions": [
+    "The sequence at A is first F,W,second F,C. At the first F of visit r starting at 1 the drive equals the initial lane at the source of W.low after r-1 M33 rotations. No information from a measured forward trace enters this prediction. For the low input the arrival period is b/gcd(b,2), independent of D; the high input never drives.",
+    "Independently predict the full 4-bin port record at each return and all terminal amplitudes by separating clock eigenmodes. Each round sums over two arms h with factors (-1)^(h*(p+out)) i^(q*h+k*ticks) / 2. Keep marker parity and changed matching. Compare both orders including inverse to the exact gate implementation.",
+    "At the first return, varying q gives path visibility one for any single eigenmode with marker off or erased, zero for z or a retained marker. A retained single bit may rephase on later returns; do not treat it as a fresh reservoir. Compare the intact k1 off case with a separate model making a permanent orthogonal two-bit port record after each C, without access to that record."
+  ],
+  "decision": "On each panel compare low to high at k1,q=1,off for any change of the path marginal through 16 returns. Require a response on every geometry and no response after matter or clock cuts. Compare q=1 vs 3 on low for any change of the matching marginal, requiring response on every geometry and none after feedback cut. Report all failures and both orders. Also report the first q=0 k1 off coherent/permanent-record separation and a one-visit indistinguishable example. This is conditional phase feedback at optical ports; even success does not imply active bar switching, bounded name storage, or gravity.",
+  "pressure": "For each geometry at word zero use two equally weighted, physically distinguishable preparations (vacuum and M33 fast) with the same narrow capacity D=2, under both priorities, z/q=0/keep. Stop a trace at a refused event before changing any register. Charge all unfinished probability, retain the exact prefix state, and undo it. Retest at 2D. This mixture is only a capacity stress test. No coherent branch discard or renormalization is allowed."
+}
