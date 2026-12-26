@@ -1,0 +1,64 @@
+{
+  "stage": "M23",
+  "version": 1,
+  "question": "At a two-packet minimal return cut, does the entire labelled ring plus both exact optical fields determine the input? If not, can a local record close the gap without a forward log or per-site counters?",
+  "prior": "M18 two returns per packet, radius 20, 246 counter bits. The zero-tag peeling and its failure at +18, the short directed cycles and the largest firing address 16 have already been seen. This is a constructive audit, not blind prediction.",
+  "domain": {
+    "rule": "M18 uniform one-bar extension, incoming dormant switch, bits on -2..1, initial b[-2],b[-1],b[0],bridge = +,+,-,+. Two equally long optical packets. A firing at -2 or 1 alone moves its clock. The first occupied port toggles both d edges if connected. An emitted field and terminal graph retain all names/tags, arrows, particles, active bit and gray sites. The known controls are radius through the ring shape, fixed experiment lengths, direction convention, analyzing phase and link. The seam, carrier, initial names, initial arrows, preliminary moves and individual firings are not given to the decoder.",
+    "window": "For k in {1,2,3} local returns per packet, total T=2k, allow firings at -4T through 2T-1 inclusive with a one-cell halo. The window is chosen in advance. Require strictly interior support on a non-wrapping interval. Reject escape, do not trim. Initialization and inverse do not read the rest of the ring. Independent full validation, reference runs and comparisons may read that ring.",
+    "k": [
+      1,
+      2,
+      3
+    ],
+    "geometry": [
+      28,
+      48,
+      128
+    ],
+    "baseline_radius": 20,
+    "gray": [
+      [],
+      [
+        0,
+        2,
+        2
+      ]
+    ],
+    "settings": [
+      [
+        0,
+        true
+      ],
+      [
+        2,
+        true
+      ],
+      [
+        0,
+        false
+      ],
+      [
+        2,
+        false
+      ]
+    ],
+    "max_gray_edges": 16,
+    "events_per_packet": 2048
+  },
+  "modes": {
+    "full": "Copy one initial direction bit per interior ordinary edge except the three fixed return arrows. Read only the current state during reversal and the record, then XOR-uncompute the record on the recovered cut.",
+    "paired": "Restrict the initial signs to the M18 alternating template or any subset of initially enabled exterior sources at negative even x=-4,-6,...,-4T and odd positive x=3,5,...,2T-1 fired once. Save one inward edge per pair of opposing signs. Check the paired pattern before accepting this code, do not use it for arbitrary cuts. Measure record bits and count all distinct preimages of a common full terminal.",
+    "fixed": "Known exactly alternating initial signs on the interval only, no retained bits. Reject incompatible starts. Run even with nonzero initial tags, distinct from assuming all tags zero.",
+    "method": "Use D[j]=(initial[j]-current[j])/2. Away from edge -2, D[j]=c[j]-c[j+1]. At -2 subtract the number of active central returns from that difference. Walk out from the known number of central returns, testing positive balances and local inverse guards. Use the surviving first port to locate a change of activity. Undo a central return then peel eligible noncentral events, never a forward trace or reconstructed persistent counter vector. Account separately for temporary arithmetic, scanning and external traces. The readout convention is not an autonomous local controller.",
+    "reference": "Original full counters and opposite legal order. Repeat unmodified M18.forward/backward when k=2. For other k count firings externally and compare with M18.rewind where counters fit. Check exact input, record clearance, every site balance against the actual multiset and field restoration."
+  },
+  "probes": {
+    "calibration": "All M18 4^4 foreground assignments x two gray loads x four controls at r=20 and k=2. Compare both schedules, the zero-bit fixed code, paired code and the counter oracle. Compare complete states, not just ports.",
+    "lower_bound": "At r=20,k=2, local 0010, chain 022, phase pi, connected, enumerate all subsets of the ten outer sources. Keep every preimage and terminal digest, totals and bit codes, restore with paired and general records. Publish an explicit pair of starts and chronological events if there is a collision. Flip a distinguishing bit to demonstrate the ambiguity. Use the largest verified class to lower-bound the extra capacity at this interface. The data do not bound arbitrary initial families.",
+    "arbitrary": "At k=1 and r=20, both carriers, chain 022, phase pi and connected, enumerate the 2^8 interior sign assignments outside the three fixed ones. Keep every attempt, escape, cycle, budget failure and deadlock. Require that every accepted paired case agrees with the full record. Explicitly reject incompatible paired codes.",
+    "scale": "Cross both particle values in 00p0, gray loads, all phase/link controls, both seams, all k and all geometry radii. Compare both scheduling preferences and whole-state recovery. Add positive and negative initial tags inside the interval and a tag on site +18 outside. Compare a common window only when the cone fits. Report maximum firing extent and temporary scan costs.",
+    "controls": "Repeat original r=3..8 guard tests, both closures and M18 +18 tag-only failure. Separate insufficient window, insufficient gray storage, guarded cycle, numeric budget, activation failure and restoration failure. Reject corrupt lengths and noncanonical register contents. No unsupported or rejected cut can count as a restoration.",
+    "claim": "Only a perfect finite record across the exercised closed cases supports continuation to coherent control. No claim on arbitrary cuts, infinite graphs, unconstrained gray chains or local microscopic controller costs."
+  }
+}
