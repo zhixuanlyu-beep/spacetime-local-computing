@@ -2,10 +2,10 @@
 
 ## 1　固定版本
 
-在有 Git 和 Python 3.11 或 3.12 的环境执行。也可下载 [M22 源码压缩包](https://github.com/zhixuanlyu-beep/spacetime-local-computing/archive/refs/tags/M22.zip)，解压后从创建虚拟环境开始。
+在有 Git 和 Python 3.11 或 3.12 的环境执行。也可下载 [M23 源码压缩包](https://github.com/zhixuanlyu-beep/spacetime-local-computing/archive/refs/tags/M23.zip)，解压后从创建虚拟环境开始。
 
 ```sh
-git clone --branch M22 --depth 1 https://github.com/zhixuanlyu-beep/spacetime-local-computing.git
+git clone --branch M23 --depth 1 https://github.com/zhixuanlyu-beep/spacetime-local-computing.git
 cd spacetime-local-computing
 python -m venv .venv
 . .venv/bin/activate
@@ -14,7 +14,7 @@ python -m unittest discover -s tests -v
 python -m stlocal verify
 ```
 
-Windows PowerShell 可用 `.venv\Scripts\Activate.ps1` 激活。安装阶段需能取得 [固定依赖](../requirements.txt)。标准验证既不读取 Git 历史，也不访问网络。M0 的协议在每次构建前校验，M1 至 M22 逐一重算。只复现首轮可选择 `M8` 标签。发现不一致会抛出异常并以非零返回码退出。
+Windows PowerShell 可用 `.venv\Scripts\Activate.ps1` 激活。安装阶段需能取得 [固定依赖](../requirements.txt)。标准验证既不读取 Git 历史，也不访问网络。M0 的协议在每次构建前校验，M1 至 M23 逐一重算。只复现首轮可选择 `M8` 标签。发现不一致会抛出异常并以非零返回码退出。
 
 ## 2　分开重放各层
 
@@ -32,12 +32,13 @@ Windows PowerShell 可用 `.venv\Scripts\Activate.ps1` 激活。安装阶段需�
 | [放置、预测与定价对照](M20.md) | `python -m stlocal verify M20` 和 `python -m stlocal.advantage` |
 | [自动提取、替换与跨任务验证](M21.md) | `python -m stlocal verify M21` |
 | [同源程序的 IC 配对](M22.md) | `python -m stlocal verify M22`，单机计时 `python tools/bench_paired.py` |
+| [回退的最小切面记录](M23.md) | `python -m stlocal verify M23`，现场交换记录 `python -m stlocal.lab origin 0 1` |
 | 重建所有实验结果和页面 | `python -m stlocal run` |
 | 隔离重建并比较，不覆盖当前结果 | `python tools/rebuild.py` |
 
 `verify` 是只读操作。`run` 会改写指定结果，建议在独立副本运行。M3、M4、M5 读取冻结的 M2，M7 需要 M6 的路由轨迹。M8 读取 M1 至 M7 的既有归档并重新计算汇总。M19 再核对 M8 与 M9 至 M18 的既有证据及其交叉引用。单独核对汇总阶段不会重跑全部前置实验。需要从空的 `results` 重建时，按默认顺序运行全部阶段。
 
-[隔离重建脚本](../tools/rebuild.py) 创建临时目录，只带入 `stlocal` 和 `experiments`。脚本从没有结果的状态运行整个流程，逐项比较 22 份 JSON、22 份解压证据和 2 个离线页面。Python 3.12 的 CI 额外执行此检查。
+[隔离重建脚本](../tools/rebuild.py) 创建临时目录，只带入 `stlocal` 和 `experiments`。脚本从没有结果的状态运行整个流程，逐项比较 23 份 JSON、23 份解压证据和 2 个离线页面。Python 3.12 的 CI 额外执行此检查。
 
 ## 3　复核 IC 原始档案
 

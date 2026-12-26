@@ -1,6 +1,6 @@
-"""Run a fresh small synthesis or reproduce the particle-controlled two-packet experiment."""
+"""Small synthesis, particle-controlled pulses and recovery from a chosen record."""
 import argparse
-from dataclasses import asdict
+from dataclasses import asdict, replace
 import json
 import sys
 from hashlib import sha256
@@ -98,6 +98,48 @@ def clocks(local, gray, phase, wire, right):
             "result": report, "fired_positions": traces, "exact_recovery": True}
 
 
+def origins(one, two, ranked=False, trace=False):
+    """Execute both starting cuts, then swap only their retained boundary records."""
+    from .cut_memory import Audit, Window, receive, send
+    from .ballot import Ballot
+
+    seed = background(20, (0, 0, 1, 0), (0, 2, 2))
+    if ranked:
+        book = Ballot()
+        size = book.size
+    else:
+        book = Window(2)
+        size = 1 << book.width
+    cases, starts, observations = [], [], []
+    for choice in (one, two):
+        if type(choice) is not int or not 0 <= choice < size:
+            raise ValueError(f"编号必须在 0 至 {size-1} 之间")
+        if ranked:
+            prefix = book.prepare(seed, choice)
+        else:
+            prefix = tuple(x for bit, x in enumerate(book.sources) if choice >> bit & 1)
+        start = seed
+        for x in prefix:
+            start = start.fire(x)
+        audits = (Audit([]), Audit([]))
+        end = send(start, book, 2, True, audits=audits, guard=True)
+        if receive(end, book, 2, True) != start:
+            raise ValueError("未恢复输入")
+        starts.append(start)
+        observations.append(end)
+        case = {"choice": choice, "preliminary": prefix, "events": [len(a.events) for a in audits],
+                "record": format(end.register, f"0{book.width}b"), "recovered": True}
+        if trace:
+            case["firings"] = [a.events for a in audits]
+        cases.append(case)
+    a, b = observations
+    swapped = replace(a, register=b.register)
+    return {"family_size": size, "record_bits": book.width, "cases": cases,
+            "different_origins": starts[0] != starts[1], "same_graph_with_tags": a.world == b.world,
+            "same_fields": (a.first, a.second) == (b.first, b.second),
+            "swapping_record_recovers_second": receive(swapped, book, 2, True) == starts[1]}
+
+
 def table_number(value):
     return int(value, 16 if value.lower().startswith("0x") else 10)
 
@@ -118,10 +160,17 @@ def main(argv=None):
     clock.add_argument("--phase", choices=("0", "pi"), default="0", help="第一轮分析相位")
     clock.add_argument("--disconnect", action="store_true", help="断开反馈")
     clock.add_argument("--right-first", action="store_true", help="优先请求右侧依赖")
+    origin = tools.add_parser("origin", help="比较两个初始切面，并只交换回退记录")
+    origin.add_argument("first", type=table_number, help="第一个初始切面的编号")
+    origin.add_argument("second", type=table_number, help="第二个初始切面的编号")
+    origin.add_argument("--ranked", action="store_true", help="使用允许重复触发的前缀编号")
+    origin.add_argument("--trace", action="store_true", help="列出各轮正向事件")
     args = parser.parse_args(argv)
     try:
         if args.command == "synth":
             result = synthesize(args.width, args.table, args.input, args.target, args.dictionary, args.regions)
+        elif args.command == "origin":
+            result = origins(args.first, args.second, args.ranked, args.trace)
         else:
             result = clocks(args.cells, args.gray, 2*int(args.phase == "pi"),
                             not args.disconnect, args.right_first)

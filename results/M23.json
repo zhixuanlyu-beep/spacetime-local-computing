@@ -1,0 +1,368 @@
+{
+  "format": 1,
+  "protocol": "5548f6f3b885000a51fda2d115050b44961fa58a7fd7fc21551adf3bd5c60bc5",
+  "raw_sha256": {
+    "M23-cuts.json.gz": "dc0998bedf479528f3c2985ef6e26ac8b32af8bc7d4c65a098bee3ec59b3b6c9"
+  },
+  "result": {
+    "arbitrary": {
+      "primary": {
+        "attempts": 512,
+        "max_balance": 3,
+        "max_scanned": 175,
+        "outcomes": {
+          "escape": 89,
+          "restored": 171,
+          "two_ports": 252
+        },
+        "range": [
+          -8,
+          3
+        ],
+        "total_events": 3150
+      },
+      "supplement": {
+        "attempts": 512,
+        "max_balance": 4,
+        "max_scanned": 201,
+        "outcomes": {
+          "escape": 215,
+          "restored": 297
+        },
+        "range": [
+          -8,
+          3
+        ],
+        "total_events": 6078
+      }
+    },
+    "bits": {
+      "1": {
+        "fixed": 0,
+        "full": 8,
+        "paired": 4
+      },
+      "2": {
+        "fixed": 0,
+        "full": 20,
+        "paired": 10
+      },
+      "3": {
+        "fixed": 0,
+        "full": 32,
+        "paired": 16
+      }
+    },
+    "collisions": {
+      "attempts": 1024,
+      "classes": 1,
+      "independent_sources": [
+        -4,
+        -6,
+        -8,
+        -10,
+        -12,
+        -14,
+        -16,
+        3,
+        5,
+        7
+      ],
+      "largest_preimage": 1024,
+      "max_balance": 8,
+      "max_scanned": 1058,
+      "minimum_bits": 10,
+      "one_bit_witness": true,
+      "outcomes": {
+        "restored": 1024
+      },
+      "range": [
+        -16,
+        7
+      ],
+      "retained_bits": 10,
+      "total_events": 84992
+    },
+    "limited": {
+      "gray": "gray_capacity",
+      "halo": "escape",
+      "time": "event_capacity"
+    },
+    "nonzero": {
+      "bounded_recovery": true,
+      "initial_tag": 1,
+      "instrumented_inverse": true,
+      "observed_tag": 0,
+      "position": 18,
+      "tags_only_inverse": false
+    },
+    "original": {
+      "attempts": 2048,
+      "max_balance": 8,
+      "max_scanned": 1058,
+      "outcomes": {
+        "restored": 2048
+      },
+      "range": [
+        -16,
+        7
+      ],
+      "total_events": 129024
+    },
+    "paired_eligible": 32,
+    "prefixes": {
+      "failures": 0,
+      "family": 20020,
+      "largest_preimage": 20020,
+      "left": {
+        "caps": [
+          7,
+          7,
+          6,
+          6,
+          5,
+          5,
+          4,
+          4,
+          3,
+          3,
+          2,
+          2,
+          1,
+          1
+        ],
+        "cuts": 1430,
+        "max_prefix": 28,
+        "merged": 3576,
+        "sinks": 1,
+        "sites": [
+          -3,
+          -4,
+          -5,
+          -6,
+          -7,
+          -8,
+          -9,
+          -10,
+          -11,
+          -12,
+          -13,
+          -14,
+          -15,
+          -16
+        ],
+        "transitions": 5005
+      },
+      "minimum_bits": 15,
+      "protocol": "610dc2c8d2e98dedc38dc08f155c91e3851961f3a6dbc04616422d90855e970e",
+      "rank_bits": 15,
+      "restored": 20020,
+      "right": {
+        "caps": [
+          3,
+          3,
+          2,
+          2,
+          1,
+          1
+        ],
+        "cuts": 14,
+        "max_prefix": 6,
+        "merged": 8,
+        "sinks": 1,
+        "sites": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "transitions": 21
+      },
+      "stride": 1,
+      "table_payload_bits": 20104,
+      "temporary_expanded_bits": 20,
+      "terminal_classes": 1,
+      "unused": 12748
+    },
+    "reference_bits": 246,
+    "scale": {
+      "primary": {
+        "attempts": 288,
+        "max_balance": 12,
+        "max_scanned": 3393,
+        "outcomes": {
+          "restored": 240,
+          "two_ports": 48
+        },
+        "range": [
+          -24,
+          11
+        ],
+        "total_events": 16440
+      },
+      "supplement": {
+        "attempts": 48,
+        "max_balance": 12,
+        "max_scanned": 3393,
+        "outcomes": {
+          "restored": 48
+        },
+        "range": [
+          -24,
+          11
+        ],
+        "total_events": 4344
+      }
+    },
+    "short": [
+      {
+        "outcome": [
+          "ValueError",
+          "directed cycle"
+        ],
+        "radius": 3,
+        "reverse_seam": false
+      },
+      {
+        "outcome": [
+          "ValueError",
+          "directed cycle"
+        ],
+        "radius": 3,
+        "reverse_seam": true
+      },
+      {
+        "outcome": [
+          "ValueError",
+          "directed cycle"
+        ],
+        "radius": 4,
+        "reverse_seam": false
+      },
+      {
+        "outcome": [
+          "ValueError",
+          "directed cycle"
+        ],
+        "radius": 4,
+        "reverse_seam": true
+      },
+      {
+        "outcome": [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "radius": 5,
+        "reverse_seam": false
+      },
+      {
+        "outcome": [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "radius": 5,
+        "reverse_seam": true
+      },
+      {
+        "outcome": [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "radius": 6,
+        "reverse_seam": false
+      },
+      {
+        "outcome": [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "radius": 6,
+        "reverse_seam": true
+      },
+      {
+        "outcome": [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "radius": 7,
+        "reverse_seam": false
+      },
+      {
+        "outcome": [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "radius": 7,
+        "reverse_seam": true
+      },
+      {
+        "outcome": [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "radius": 8,
+        "reverse_seam": false
+      },
+      {
+        "outcome": [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "radius": 8,
+        "reverse_seam": true
+      }
+    ],
+    "supplement_sha256": "9f39447aa6f3cdc823cc0856cc50601e3d01b4a850f92678ca542400fd2a1dd3"
+  },
+  "stage": "M23"
+}
