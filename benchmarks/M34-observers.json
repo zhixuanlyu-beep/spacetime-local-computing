@@ -1,0 +1,76 @@
+{
+  "checks": {
+    "g_witnesses": 153,
+    "joint_witnesses": 231,
+    "p_witnesses": 91,
+    "spectral_pairs": 11610
+  },
+  "devices": 72,
+  "record": {
+    "classes": {
+      "0": {
+        "g": false,
+        "joint": false,
+        "p": false,
+        "support": 1
+      },
+      "1": {
+        "g": false,
+        "joint": false,
+        "p": false,
+        "support": 2
+      },
+      "n>=2,mod4=0": {
+        "g": true,
+        "joint": true,
+        "p": true,
+        "support": 1
+      },
+      "n>=2,mod4=1": {
+        "g": false,
+        "joint": true,
+        "p": false,
+        "support": 2
+      },
+      "n>=2,mod4=2": {
+        "g": false,
+        "joint": false,
+        "p": false,
+        "support": 4
+      },
+      "n>=2,mod4=3": {
+        "g": true,
+        "joint": true,
+        "p": false,
+        "support": 2
+      }
+    },
+    "pairs": 19
+  },
+  "sha256": "8b0a74894aa01d20807e93974dfd591578505535a04d91ae17ba9c15061da2dd",
+  "unresolved": [],
+  "vectors": 10806,
+  "views": {
+    "g": [
+      18,
+      1942,
+      1,
+      192,
+      3
+    ],
+    "joint": [
+      22,
+      1958,
+      1,
+      192,
+      3
+    ],
+    "p": [
+      14,
+      451,
+      1,
+      24,
+      4
+    ]
+  }
+}

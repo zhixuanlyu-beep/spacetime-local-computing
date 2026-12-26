@@ -2,7 +2,9 @@
 
 **如果只给出输入、允许的观察和资源上限，能找到可以保存、组合和反复执行的局部结构吗？**
 
-**新实验**　[把粒子与灰链放回循环](docs/M33.md)后，可以从两段外弧的方向直接算出粒子的共同周期。36 组长程试验中粒子都能回到原位，完整名字却没有一次重复。只读黑站还有可能漏掉一整颗粒子。
+**新实验**　[连续运行的局部相位反馈](docs/M34.md)在 18 个留出入口上都能改变光路接线。把临时读数改成永久留存，第三次可以从接线概率看出差别，第四次只看路径就够了。固定实验设置后，经典有限状态表也能精确预测任意长驱动的末次端口分布。
+
+[把粒子与灰链放回循环](docs/M33.md)后，可以从两段外弧的方向直接算出粒子的共同周期。36 组长程试验中粒子都能回到原位，完整名字却没有一次重复。只读黑站还有可能漏掉一整颗粒子。
 
 [镜像双柱的持续循环](docs/M32.md)给出了一个无需外部重置的方向模型。两弧每站的长期触发比是 2∶1。把两根柱改为同向后，八站环上就能找到两个分别合法、合在一起却会形成有向环的动作。
 
@@ -11,6 +13,8 @@ python -m stlocal.twin_probe 2 2
 python -m stlocal.twin_probe 2 2 --layout same --prefix 1 5 6 2
 python -m stlocal.mirror_probe 2 2 --hidden
 python -m stlocal.mirror_probe 2 2 --d 4 --free --high --cycles 14
+python -m stlocal.pulse_probe 3 8 --count 4
+python -m stlocal.observer_probe 100 --compare k1/0/keep/none
 ```
 
 **研究入口**　[第四份综合报告](FOURTH_REPORT.md) · [下载离线实验手册](https://github.com/zhixuanlyu-beep/spacetime-local-computing/raw/refs/tags/M31/docs/fieldbook.html) · [手册用法和失败前缀](docs/M31.md) · [后续计划](FOLLOW_UP.md) · [阶段记录](PLAN.md)
