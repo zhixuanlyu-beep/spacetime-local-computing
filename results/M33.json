@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "protocol": "f4a0049265e0728fd425d4c1ed7b675ce37428b7e1929da0a620d057b45ca57a",
+  "raw_sha256": {
+    "M33-material.json.gz": "4a1b66e1b5209191b40990b0494cd3b8a71b7b764e77be09c76a1778cca1dee0"
+  },
+  "result": {
+    "counts": {
+      "basis_events": 28160,
+      "basis_inputs": 2360,
+      "basis_restored": 2360,
+      "entries": 204,
+      "hidden": 204,
+      "long_events": 4761,
+      "long_restored": 36,
+      "long_runs": 36,
+      "narrow": 204,
+      "narrow_refused": 204,
+      "narrow_restored": 204,
+      "profile_events": 20352,
+      "profile_inverse_changed": 1632,
+      "profile_restored": 1632,
+      "profile_runs": 1632,
+      "projected_lanes": 12824,
+      "same_erased": 2,
+      "same_material": 36,
+      "same_tagged": 0
+    },
+    "long_peak": {
+      "fast": 4,
+      "gray": 43,
+      "leaves": 52,
+      "name_bits": 1082,
+      "path": 7,
+      "slow": 8,
+      "tree_depth": 7
+    },
+    "long_statuses": {
+      "ok": 36
+    },
+    "permutation_orders": {
+      "10": 6,
+      "12": 18,
+      "14": 6,
+      "15": 6,
+      "18": 12,
+      "20": 24,
+      "21": 36,
+      "22": 6,
+      "28": 18,
+      "3": 6,
+      "35": 12,
+      "4": 6,
+      "45": 12,
+      "5": 6,
+      "7": 12,
+      "9": 18
+    }
+  },
+  "stage": "M33"
+}
