@@ -28,13 +28,17 @@ class Reduction:
         return (self.initial, self.interactions, self.peak, self.allocated, *self.census)
 
 
-def reduce_graph(kinds, wires, outputs, *, limit=2_000_000, live_limit=250_000, trace=None):
-    """Consume a fresh net. Newly exposed principal pairs join the FIFO tail."""
+def reduce_graph(kinds, wires, outputs, *, limit=2_000_000, live_limit=250_000, trace=None,
+                 policy="fifo"):
+    """Consume a fresh net. New pairs join the tail, with FIFO by default."""
+    if policy not in ("fifo", "lifo"):
+        raise ValueError("unknown IC scheduler")
     initial = live = peak = len(kinds) - outputs
     if live > live_limit:
         raise Cutoff("IC initial cell budget")
     pending = deque((i, wires[i]) for i in range(outputs * 3, len(wires), 3)
                     if i < wires[i] and wires[i] % 3 == 0)
+    take_pair = pending.popleft if policy == "fifo" else pending.pop
     census = [0] * 6
     work = 0
 
@@ -57,7 +61,7 @@ def reduce_graph(kinds, wires, outputs, *, limit=2_000_000, live_limit=250_000, 
     while pending:
         if work >= limit:
             raise Cutoff("IC interaction budget")
-        x, y = pending.popleft()
+        x, y = take_pair()
         a, b = kinds[x // 3], kinds[y // 3]
         if a > b:
             x, y, a, b = y, x, b, a

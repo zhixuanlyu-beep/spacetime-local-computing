@@ -2,7 +2,7 @@
 
 **如果只给出输入、允许的观察和资源上限，能找到可以保存、组合和反复执行的局部结构吗？**
 
-**最新研究**　[从训练电路提取局部结构](docs/M21.md) · [从实际部署拆开冲突与预知的收益](docs/M20.md) · [综合报告](SECOND_REPORT.md) · [下载离线交互版](https://github.com/zhixuanlyu-beep/spacetime-local-computing/raw/refs/tags/M19/docs/explorer.html) · [自己试一张表或一组粒子](docs/M19.md) · [下一轮计划](NEXT.md)
+**最新研究**　[同源程序的 IC 配对](docs/M22.md) · [从训练电路提取局部结构](docs/M21.md) · [从实际部署拆开冲突与预知的收益](docs/M20.md) · [综合报告](SECOND_REPORT.md) · [下载离线交互版](https://github.com/zhixuanlyu-beep/spacetime-local-computing/raw/refs/tags/M19/docs/explorer.html) · [自己试一张表或一组粒子](docs/M19.md) · [下一轮计划](NEXT.md)
 
 [同容量部署](docs/M17.md) · [由局部图事件驱动干涉](docs/M18.md) · [证据台账](docs/CLAIM_LEDGER.md) · [阶段记录](PLAN.md)
 
@@ -13,7 +13,7 @@
 
 首轮在有限可逆端口图上找到了 34 个组件，组成三个新任务。全加器连续处理 16 份输入时，一张驻留图只布置 20 个门，16 张并列图需要 320 个。两种方式都执行 320 次门事件。驻留图的因果深度更高。
 
-**建议保留可逆图与 IC 两条实验线。** 可逆图适合逐步回退、检查隐藏信息和计算复用成本。当前证据不足以认定它在相同预算下总体优于 IC。换规则在训练时减少了门数，三个留出组合的门数却都增加了。
+**建议保留可逆图与 IC 两条实验线。** 可逆图适合逐步回退、检查隐藏信息和计算复用成本。对相同的 3,520 个候选，IC 的两种编码与可逆图都找到了全部 16 张二输入表及 199 张三输入表，645 批接续服务全部成功。换规则在训练时减少了门数，三个留出组合的门数却都增加了。
 
 [首轮研究报告](REPORT.md) · [首轮离线版](https://github.com/zhixuanlyu-beep/spacetime-local-computing/raw/refs/tags/M8/docs/report.html) · [证据台账](docs/CLAIM_LEDGER.md) · [路线图](PLAN.md) · [持续集成](https://github.com/zhixuanlyu-beep/spacetime-local-computing/actions/workflows/audit.yml)
 
