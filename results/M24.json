@@ -1,0 +1,692 @@
+{
+  "format": 1,
+  "protocol": "64f72e04300bee772e8cd761c7c0a56e29410fb9d9aeef7bc76939d22183f996",
+  "raw_sha256": {
+    "M24-images.json.gz": "c0c6ac944d5a0d4a1b8c9aafe844794cfba9cb1c497a54efbec5acaefb842607"
+  },
+  "result": {
+    "different_checked_operators": 40,
+    "distinct_optical_layouts": 6,
+    "gram_columns_per_direction": 20480,
+    "incidents": {
+      "arbitrary": {
+        "attempts": 252,
+        "complete": 252,
+        "initial_complete": 126,
+        "initial_escape": 126,
+        "retry_complete": 126
+      },
+      "scale": {
+        "attempts": 48,
+        "complete": 48,
+        "initial_complete": 48
+      }
+    },
+    "m13_column_comparisons": 1280,
+    "primary": {
+      "audited_local_steps": 203776,
+      "balanced_connected": 4096,
+      "black_flips": 413696,
+      "changed_gray_population": 1024,
+      "different_bare_images": [
+        17,
+        8
+      ],
+      "different_checked_operators": 32,
+      "different_schedules": 6144,
+      "dimension_per_control": 1048576,
+      "distinct_layouts": 4,
+      "duplicate_history": {
+        "added": 16.0,
+        "once": 1.0,
+        "scheduler_pairs": 4
+      },
+      "extent": [
+        -16,
+        7
+      ],
+      "gray_populations": [
+        2,
+        3
+      ],
+      "images_per_control": [
+        2048,
+        2048
+      ],
+      "inputs": 2048,
+      "m18_exact": 8192,
+      "record_echo": {
+        "blocks": 1024,
+        "dephased_return": 0.0009765625,
+        "input_graphs": 1024,
+        "nonzero_amplitudes": 16384,
+        "phase_on_odd": [
+          1.0,
+          0.5,
+          0.0,
+          0.5
+        ],
+        "physical_graphs": 1,
+        "records": 1024,
+        "site_counts": [
+          43
+        ]
+      },
+      "representatives": {
+        "0/0/0": {
+          "active": [
+            1.0,
+            0.0
+          ],
+          "block": 1,
+          "echo": {
+            "coherent": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "dephase": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "erase": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "keep": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "ports": [
+            1.0,
+            0.0
+          ]
+        },
+        "0/0/1": {
+          "active": [
+            1.0,
+            0.0
+          ],
+          "block": 1,
+          "echo": {
+            "coherent": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "dephase": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "erase": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "keep": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "ports": [
+            0.5,
+            0.5
+          ]
+        },
+        "0/0/2": {
+          "active": [
+            1.0,
+            0.0
+          ],
+          "block": 1,
+          "echo": {
+            "coherent": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "dephase": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "erase": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "keep": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "ports": [
+            0.0,
+            1.0
+          ]
+        },
+        "0/0/3": {
+          "active": [
+            1.0,
+            0.0
+          ],
+          "block": 1,
+          "echo": {
+            "coherent": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "dephase": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "erase": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "keep": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "ports": [
+            0.5,
+            0.5
+          ]
+        },
+        "0/1/0": {
+          "active": [
+            1.0,
+            0.0
+          ],
+          "block": 0,
+          "echo": {
+            "coherent": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "dephase": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "erase": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "keep": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "ports": [
+            1.0,
+            0.0
+          ]
+        },
+        "0/1/1": {
+          "active": [
+            0.5,
+            0.5
+          ],
+          "block": 0,
+          "echo": {
+            "coherent": [
+              1.0,
+              0.5,
+              0.0,
+              0.5
+            ],
+            "dephase": [
+              0.5,
+              0.5,
+              0.5,
+              0.5
+            ],
+            "erase": [
+              1.0,
+              0.5,
+              0.0,
+              0.5
+            ],
+            "keep": [
+              0.5,
+              0.5,
+              0.5,
+              0.5
+            ]
+          },
+          "ports": [
+            0.5,
+            0.5
+          ]
+        },
+        "0/1/2": {
+          "active": [
+            0.0,
+            1.0
+          ],
+          "block": 0,
+          "echo": {
+            "coherent": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "dephase": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "erase": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "keep": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "ports": [
+            0.0,
+            1.0
+          ]
+        },
+        "0/1/3": {
+          "active": [
+            0.5,
+            0.5
+          ],
+          "block": 0,
+          "echo": {
+            "coherent": [
+              1.0,
+              0.5,
+              0.0,
+              0.5
+            ],
+            "dephase": [
+              0.5,
+              0.5,
+              0.5,
+              0.5
+            ],
+            "erase": [
+              1.0,
+              0.5,
+              0.0,
+              0.5
+            ],
+            "keep": [
+              0.5,
+              0.5,
+              0.5,
+              0.5
+            ]
+          },
+          "ports": [
+            0.5,
+            0.5
+          ]
+        },
+        "1/0/0": {
+          "active": [
+            0.0,
+            1.0
+          ],
+          "block": 3,
+          "echo": {
+            "coherent": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "dephase": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "erase": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "keep": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "ports": [
+            0.0,
+            1.0
+          ]
+        },
+        "1/0/1": {
+          "active": [
+            0.0,
+            1.0
+          ],
+          "block": 3,
+          "echo": {
+            "coherent": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "dephase": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "erase": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "keep": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "ports": [
+            0.5,
+            0.5
+          ]
+        },
+        "1/0/2": {
+          "active": [
+            0.0,
+            1.0
+          ],
+          "block": 3,
+          "echo": {
+            "coherent": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "dephase": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "erase": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "keep": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "ports": [
+            1.0,
+            0.0
+          ]
+        },
+        "1/0/3": {
+          "active": [
+            0.0,
+            1.0
+          ],
+          "block": 3,
+          "echo": {
+            "coherent": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "dephase": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "erase": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "keep": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "ports": [
+            0.5,
+            0.5
+          ]
+        },
+        "1/1/0": {
+          "active": [
+            1.0,
+            0.0
+          ],
+          "block": 2,
+          "echo": {
+            "coherent": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "dephase": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "erase": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "keep": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "ports": [
+            0.0,
+            1.0
+          ]
+        },
+        "1/1/1": {
+          "active": [
+            0.5,
+            0.5
+          ],
+          "block": 2,
+          "echo": {
+            "coherent": [
+              1.0,
+              0.5,
+              0.0,
+              0.5
+            ],
+            "dephase": [
+              0.5,
+              0.5,
+              0.5,
+              0.5
+            ],
+            "erase": [
+              1.0,
+              0.5,
+              0.0,
+              0.5
+            ],
+            "keep": [
+              0.5,
+              0.5,
+              0.5,
+              0.5
+            ]
+          },
+          "ports": [
+            0.5,
+            0.5
+          ]
+        },
+        "1/1/2": {
+          "active": [
+            0.0,
+            1.0
+          ],
+          "block": 2,
+          "echo": {
+            "coherent": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "dephase": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "erase": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "keep": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "ports": [
+            1.0,
+            0.0
+          ]
+        },
+        "1/1/3": {
+          "active": [
+            0.5,
+            0.5
+          ],
+          "block": 2,
+          "echo": {
+            "coherent": [
+              1.0,
+              0.5,
+              0.0,
+              0.5
+            ],
+            "dephase": [
+              0.5,
+              0.5,
+              0.5,
+              0.5
+            ],
+            "erase": [
+              1.0,
+              0.5,
+              0.0,
+              0.5
+            ],
+            "keep": [
+              0.5,
+              0.5,
+              0.5,
+              0.5
+            ]
+          },
+          "ports": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      "size_echo": {
+        "blocks": 2,
+        "dephased_return": 0.5,
+        "input_graphs": 2,
+        "nonzero_amplitudes": 32,
+        "phase_on_odd": [
+          1.0,
+          0.5,
+          0.0,
+          0.5
+        ],
+        "physical_graphs": 2,
+        "records": 1,
+        "site_counts": [
+          43,
+          44
+        ]
+      },
+      "terminal_graphs": 25,
+      "walks": 6144
+    }
+  },
+  "stage": "M24"
+}

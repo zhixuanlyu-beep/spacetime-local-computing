@@ -144,6 +144,35 @@ def table_number(value):
     return int(value, 16 if value.lower().startswith("0x") else 10)
 
 
+def echo_case(cells, gray, k, mask, quarter, link, trace=False):
+    from .cut_memory import Window
+    from .cut_unitary import diagnostics
+    from .m23 import prelim
+    from .quantum_graph import compile_cut
+
+    if not isinstance(cells, str) or len(cells) != 4 or set(cells)-set("0123"):
+        raise ValueError("四格粒子状态应为 0 到 3 的四个数字")
+    if type(gray) is not bool or type(link) is not bool:
+        raise ValueError("灰链和接线开关必须为布尔值")
+    window = Window(k)
+    if type(mask) is not int or not 0 <= mask < (1 << window.width):
+        raise ValueError(f"提前触发掩码必须在 0 至 {(1 << window.width)-1} 之间")
+    seed = background(max(20, 8*k+4), tuple(map(int, cells)), (0, 2, 2) if gray else ())
+    start = prelim(seed, window, mask)
+    circuit = compile_cut(start, window, guard=True)
+    optics = diagnostics(*circuit.layouts(link), quarter)
+    branches = []
+    for port, p in enumerate(optics["first_port"]):
+        leg = circuit.continuations[port if link else 0]
+        world = leg.travel.end
+        branches.append({"port": port, "probability": p, "active": world.active,
+                         "vertices": len(world.ring.sites()), "second": leg.report(trace)})
+    return {"input": cells, "turns": k, "wire": link, "quarter": quarter, "mask": mask,
+            "record": format(circuit.register, f"0{window.width}b"), "first": circuit.first.report(trace),
+            "branches": branches, "probe_quarters": [0, 1, 2, 3], "diagnostics": optics,
+            "both_graph_inverses": True}
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description="可逆局域计算 · 独立复现实验")
     tools = parser.add_subparsers(dest="command", required=True)
@@ -165,12 +194,23 @@ def main(argv=None):
     origin.add_argument("second", type=table_number, help="第二个初始切面的编号")
     origin.add_argument("--ranked", action="store_true", help="使用允许重复触发的前缀编号")
     origin.add_argument("--trace", action="store_true", help="列出各轮正向事件")
+    echo = tools.add_parser("echo", help="保留两个端口，测接线相位与回波")
+    echo.add_argument("--cells", default="0010", help="从 −2 到 +1 的四格粒子状态")
+    echo.add_argument("--gray", action="store_true", help="设置右侧灰链 022")
+    echo.add_argument("--turns", type=int, choices=(1, 2, 3), default=2, help="每束光的中心返回次数")
+    echo.add_argument("--mask", type=table_number, default=0, help="测量前已触发的外部位置掩码")
+    echo.add_argument("--quarter", type=int, choices=range(4), default=1, help="第一束分析相位，以 π/2 为单位")
+    echo.add_argument("--disconnect", action="store_true", help="不让第一端口切换接线")
+    echo.add_argument("--trace", action="store_true", help="包含两种推进顺序和逆过程的事件")
     args = parser.parse_args(argv)
     try:
         if args.command == "synth":
             result = synthesize(args.width, args.table, args.input, args.target, args.dictionary, args.regions)
         elif args.command == "origin":
             result = origins(args.first, args.second, args.ranked, args.trace)
+        elif args.command == "echo":
+            result = echo_case(args.cells, args.gray, args.turns, args.mask, args.quarter,
+                               not args.disconnect, args.trace)
         else:
             result = clocks(args.cells, args.gray, 2*int(args.phase == "pi"),
                             not args.disconnect, args.right_first)
