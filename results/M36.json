@@ -1,0 +1,6104 @@
+{
+  "format": 1,
+  "protocol": "4b29f60db96d3ce41a031e7e175c73a36452ad2b0913e6a181cb6a9f27e576ac",
+  "raw_sha256": {
+    "M36-groups.json.gz": "237c0d13d1b8dd732e6a796013d3efc46f8d6a7839494f4b4bc7c994e4014bf1"
+  },
+  "result": {
+    "cohorts": {
+      "formula": {
+        "actual": {
+          "calls": 64064,
+          "diagnostics": 685248,
+          "executions": 79,
+          "hits": 26816,
+          "jobs": 18688,
+          "loads": 37595
+        },
+        "repeat": {
+          "budget": {
+            "124": {
+              "0": {
+                "learned": {
+                  "forward": 192,
+                  "lower": 41584,
+                  "macro": 160,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 430005,
+                    "ban_macro": 424845,
+                    "cheapest": [
+                      23040,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 419510,
+                    "greedy": 419510,
+                    "margin": -396470,
+                    "singles": [
+                      80269,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      23040,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 178,
+                  "ready": {
+                    "ban": 69732,
+                    "ban_macro": 64572,
+                    "cheapest": [
+                      22803,
+                      "shortest_plus",
+                      "history"
+                    ],
+                    "goal": 59237,
+                    "greedy": 59237,
+                    "margin": -36434,
+                    "singles": [
+                      69894,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      22803,
+                      "shortest_plus",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1023,
+                  "test_layout": 595
+                },
+                "no_book": {
+                  "forward": 256,
+                  "lower": 45696,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 86457,
+                    "ban_macro": null,
+                    "cheapest": [
+                      23040,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 60639,
+                    "greedy": 60639,
+                    "margin": -37599,
+                    "singles": [
+                      80269,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      23040,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 197,
+                  "ready": {
+                    "ban": 86457,
+                    "ban_macro": null,
+                    "cheapest": [
+                      22803,
+                      "shortest_plus",
+                      "history"
+                    ],
+                    "goal": 60639,
+                    "greedy": 60639,
+                    "margin": -37836,
+                    "singles": [
+                      69894,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      22803,
+                      "shortest_plus",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1109,
+                  "test_layout": 1054
+                }
+              },
+              "1": {
+                "learned": {
+                  "forward": 192,
+                  "lower": 41584,
+                  "macro": 160,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 431502,
+                    "ban_macro": 426525,
+                    "cheapest": [
+                      23412,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 421306,
+                    "greedy": 420711,
+                    "margin": -397894,
+                    "singles": [
+                      81696,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      23412,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 178,
+                  "ready": {
+                    "ban": 71229,
+                    "ban_macro": 66252,
+                    "cheapest": [
+                      23135,
+                      "shortest_plus",
+                      "history"
+                    ],
+                    "goal": 61033,
+                    "greedy": 60438,
+                    "margin": -37898,
+                    "singles": [
+                      71083,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      23135,
+                      "shortest_plus",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1023,
+                  "test_layout": 595
+                },
+                "no_book": {
+                  "forward": 256,
+                  "lower": 45696,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 88294,
+                    "ban_macro": null,
+                    "cheapest": [
+                      23412,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 62999,
+                    "greedy": 61945,
+                    "margin": -39587,
+                    "singles": [
+                      81696,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      23412,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 197,
+                  "ready": {
+                    "ban": 88294,
+                    "ban_macro": null,
+                    "cheapest": [
+                      23135,
+                      "shortest_plus",
+                      "history"
+                    ],
+                    "goal": 62999,
+                    "greedy": 61945,
+                    "margin": -39864,
+                    "singles": [
+                      71083,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      23135,
+                      "shortest_plus",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1109,
+                  "test_layout": 1054
+                }
+              },
+              "4": {
+                "learned": {
+                  "forward": 192,
+                  "lower": 41584,
+                  "macro": 160,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 435993,
+                    "ban_macro": 431565,
+                    "cheapest": [
+                      24528,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 426694,
+                    "greedy": 424314,
+                    "margin": -402166,
+                    "singles": [
+                      85977,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      24528,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 178,
+                  "ready": {
+                    "ban": 75720,
+                    "ban_macro": 71292,
+                    "cheapest": [
+                      24131,
+                      "shortest_plus",
+                      "history"
+                    ],
+                    "goal": 66421,
+                    "greedy": 64041,
+                    "margin": -42290,
+                    "singles": [
+                      74650,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      24131,
+                      "shortest_plus",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1023,
+                  "test_layout": 595
+                },
+                "no_book": {
+                  "forward": 256,
+                  "lower": 45696,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 93805,
+                    "ban_macro": null,
+                    "cheapest": [
+                      24528,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 70079,
+                    "greedy": 65863,
+                    "margin": -45551,
+                    "singles": [
+                      85977,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      24528,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 197,
+                  "ready": {
+                    "ban": 93805,
+                    "ban_macro": null,
+                    "cheapest": [
+                      24131,
+                      "shortest_plus",
+                      "history"
+                    ],
+                    "goal": 70079,
+                    "greedy": 65863,
+                    "margin": -45948,
+                    "singles": [
+                      74650,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      24131,
+                      "shortest_plus",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1109,
+                  "test_layout": 1054
+                }
+              }
+            },
+            "31": {
+              "0": {
+                "learned": {
+                  "forward": 192,
+                  "lower": 41584,
+                  "macro": 64,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 430005,
+                    "ban_macro": 430266,
+                    "cheapest": [
+                      43212,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 424005,
+                    "greedy": 428677,
+                    "margin": -380793,
+                    "singles": [
+                      80269,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      43212,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 178,
+                  "ready": {
+                    "ban": 69732,
+                    "ban_macro": 69993,
+                    "cheapest": [
+                      42572,
+                      "shortest_plus",
+                      "history"
+                    ],
+                    "goal": 63732,
+                    "greedy": 68404,
+                    "margin": -21160,
+                    "singles": [
+                      69894,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      42572,
+                      "shortest_plus",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 905,
+                  "test_layout": 595
+                },
+                "no_book": {
+                  "forward": 160,
+                  "lower": 45696,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 86457,
+                    "ban_macro": null,
+                    "cheapest": [
+                      43212,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 78757,
+                    "greedy": 78757,
+                    "margin": -35545,
+                    "singles": [
+                      80269,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      43212,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 197,
+                  "ready": {
+                    "ban": 86457,
+                    "ban_macro": null,
+                    "cheapest": [
+                      42572,
+                      "shortest_plus",
+                      "history"
+                    ],
+                    "goal": 78757,
+                    "greedy": 78757,
+                    "margin": -36185,
+                    "singles": [
+                      69894,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      42572,
+                      "shortest_plus",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 835,
+                  "test_layout": 1054
+                }
+              },
+              "1": {
+                "learned": {
+                  "forward": 192,
+                  "lower": 41584,
+                  "macro": 64,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 431502,
+                    "ban_macro": 431875,
+                    "cheapest": [
+                      43439,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 425683,
+                    "greedy": 429760,
+                    "margin": -382244,
+                    "singles": [
+                      81696,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      43439,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 178,
+                  "ready": {
+                    "ban": 71229,
+                    "ban_macro": 71602,
+                    "cheapest": [
+                      42789,
+                      "shortest_plus",
+                      "history"
+                    ],
+                    "goal": 65410,
+                    "greedy": 69487,
+                    "margin": -22621,
+                    "singles": [
+                      71083,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      42789,
+                      "shortest_plus",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 905,
+                  "test_layout": 595
+                },
+                "no_book": {
+                  "forward": 160,
+                  "lower": 45696,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 88294,
+                    "ban_macro": null,
+                    "cheapest": [
+                      43439,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 80843,
+                    "greedy": 79789,
+                    "margin": -37404,
+                    "singles": [
+                      81696,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      43439,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 197,
+                  "ready": {
+                    "ban": 88294,
+                    "ban_macro": null,
+                    "cheapest": [
+                      42789,
+                      "shortest_plus",
+                      "history"
+                    ],
+                    "goal": 80843,
+                    "greedy": 79789,
+                    "margin": -38054,
+                    "singles": [
+                      71083,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      42789,
+                      "shortest_plus",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 835,
+                  "test_layout": 1054
+                }
+              },
+              "4": {
+                "learned": {
+                  "forward": 192,
+                  "lower": 41584,
+                  "macro": 64,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 435993,
+                    "ban_macro": 436702,
+                    "cheapest": [
+                      44120,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 430717,
+                    "greedy": 433009,
+                    "margin": -386597,
+                    "singles": [
+                      85977,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      44120,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 178,
+                  "ready": {
+                    "ban": 75720,
+                    "ban_macro": 76429,
+                    "cheapest": [
+                      43440,
+                      "shortest_plus",
+                      "history"
+                    ],
+                    "goal": 70444,
+                    "greedy": 72736,
+                    "margin": -27004,
+                    "singles": [
+                      74650,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      43440,
+                      "shortest_plus",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 905,
+                  "test_layout": 595
+                },
+                "no_book": {
+                  "forward": 160,
+                  "lower": 45696,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 93805,
+                    "ban_macro": null,
+                    "cheapest": [
+                      44120,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 87101,
+                    "greedy": 82885,
+                    "margin": -42981,
+                    "singles": [
+                      85977,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      44120,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 197,
+                  "ready": {
+                    "ban": 93805,
+                    "ban_macro": null,
+                    "cheapest": [
+                      43440,
+                      "shortest_plus",
+                      "history"
+                    ],
+                    "goal": 87101,
+                    "greedy": 82885,
+                    "margin": -43661,
+                    "singles": [
+                      74650,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      43440,
+                      "shortest_plus",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 835,
+                  "test_layout": 1054
+                }
+              }
+            },
+            "62": {
+              "0": {
+                "learned": {
+                  "forward": 192,
+                  "lower": 41584,
+                  "macro": 160,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 430005,
+                    "ban_macro": 424845,
+                    "cheapest": [
+                      34114,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 419510,
+                    "greedy": 419510,
+                    "margin": -385396,
+                    "singles": [
+                      80269,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      34114,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 178,
+                  "ready": {
+                    "ban": 69732,
+                    "ban_macro": 64572,
+                    "cheapest": [
+                      32792,
+                      "shortest_plus",
+                      "history"
+                    ],
+                    "goal": 59237,
+                    "greedy": 59237,
+                    "margin": -26445,
+                    "singles": [
+                      69894,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      32792,
+                      "shortest_plus",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1022,
+                  "test_layout": 595
+                },
+                "no_book": {
+                  "forward": 256,
+                  "lower": 45696,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 86457,
+                    "ban_macro": null,
+                    "cheapest": [
+                      34114,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 62229,
+                    "greedy": 62229,
+                    "margin": -28115,
+                    "singles": [
+                      80269,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      34114,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 197,
+                  "ready": {
+                    "ban": 86457,
+                    "ban_macro": null,
+                    "cheapest": [
+                      32792,
+                      "shortest_plus",
+                      "history"
+                    ],
+                    "goal": 62229,
+                    "greedy": 62229,
+                    "margin": -29437,
+                    "singles": [
+                      69894,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      32792,
+                      "shortest_plus",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1058,
+                  "test_layout": 1054
+                }
+              },
+              "1": {
+                "learned": {
+                  "forward": 192,
+                  "lower": 41584,
+                  "macro": 160,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 431502,
+                    "ban_macro": 426525,
+                    "cheapest": [
+                      34440,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 421305,
+                    "greedy": 420710,
+                    "margin": -386865,
+                    "singles": [
+                      81696,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      34440,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 178,
+                  "ready": {
+                    "ban": 71229,
+                    "ban_macro": 66252,
+                    "cheapest": [
+                      33088,
+                      "shortest_plus",
+                      "history"
+                    ],
+                    "goal": 61032,
+                    "greedy": 60437,
+                    "margin": -27944,
+                    "singles": [
+                      71083,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      33088,
+                      "shortest_plus",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1022,
+                  "test_layout": 595
+                },
+                "no_book": {
+                  "forward": 256,
+                  "lower": 45696,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 88294,
+                    "ban_macro": null,
+                    "cheapest": [
+                      34440,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 64538,
+                    "greedy": 63484,
+                    "margin": -30098,
+                    "singles": [
+                      81696,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      34440,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 197,
+                  "ready": {
+                    "ban": 88294,
+                    "ban_macro": null,
+                    "cheapest": [
+                      33088,
+                      "shortest_plus",
+                      "history"
+                    ],
+                    "goal": 64538,
+                    "greedy": 63484,
+                    "margin": -31450,
+                    "singles": [
+                      71083,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      33088,
+                      "shortest_plus",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1058,
+                  "test_layout": 1054
+                }
+              },
+              "4": {
+                "learned": {
+                  "forward": 192,
+                  "lower": 41584,
+                  "macro": 160,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 435993,
+                    "ban_macro": 431565,
+                    "cheapest": [
+                      35418,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 426690,
+                    "greedy": 424310,
+                    "margin": -391272,
+                    "singles": [
+                      85977,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      35418,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 178,
+                  "ready": {
+                    "ban": 75720,
+                    "ban_macro": 71292,
+                    "cheapest": [
+                      33976,
+                      "shortest_plus",
+                      "history"
+                    ],
+                    "goal": 66417,
+                    "greedy": 64037,
+                    "margin": -32441,
+                    "singles": [
+                      74650,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      33976,
+                      "shortest_plus",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1022,
+                  "test_layout": 595
+                },
+                "no_book": {
+                  "forward": 256,
+                  "lower": 45696,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 93805,
+                    "ban_macro": null,
+                    "cheapest": [
+                      35418,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 71465,
+                    "greedy": 67249,
+                    "margin": -36047,
+                    "singles": [
+                      85977,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      35418,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 197,
+                  "ready": {
+                    "ban": 93805,
+                    "ban_macro": null,
+                    "cheapest": [
+                      33976,
+                      "shortest_plus",
+                      "history"
+                    ],
+                    "goal": 71465,
+                    "greedy": 67249,
+                    "margin": -37489,
+                    "singles": [
+                      74650,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      33976,
+                      "shortest_plus",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1058,
+                  "test_layout": 1054
+                }
+              }
+            }
+          },
+          "scan": 295
+        },
+        "unseen": {
+          "budget": {
+            "124": {
+              "0": {
+                "learned": {
+                  "forward": 32,
+                  "lower": 54064,
+                  "macro": 32,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 448896,
+                    "ban_macro": 451480,
+                    "cheapest": [
+                      69440,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 455361,
+                    "greedy": 460609,
+                    "margin": -385921,
+                    "singles": [
+                      88077,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      69440,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 178,
+                  "ready": {
+                    "ban": 88356,
+                    "ban_macro": 90940,
+                    "cheapest": [
+                      67264,
+                      "shortest_plus",
+                      "cold"
+                    ],
+                    "goal": 94821,
+                    "greedy": 100069,
+                    "margin": -27557,
+                    "singles": [
+                      87814,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      67264,
+                      "shortest_plus",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1023,
+                  "test_layout": 992
+                },
+                "no_book": {
+                  "forward": 32,
+                  "lower": 51424,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 95801,
+                    "ban_macro": null,
+                    "cheapest": [
+                      69440,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 104607,
+                    "greedy": 106655,
+                    "margin": -35167,
+                    "singles": [
+                      88077,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      69440,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 197,
+                  "ready": {
+                    "ban": 95801,
+                    "ban_macro": null,
+                    "cheapest": [
+                      67264,
+                      "shortest_plus",
+                      "cold"
+                    ],
+                    "goal": 104607,
+                    "greedy": 106655,
+                    "margin": -37343,
+                    "singles": [
+                      87814,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      67264,
+                      "shortest_plus",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1109,
+                  "test_layout": 1096
+                }
+              },
+              "1": {
+                "learned": {
+                  "forward": 32,
+                  "lower": 54064,
+                  "macro": 32,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 450790,
+                    "ban_macro": 453557,
+                    "cheapest": [
+                      69440,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 457554,
+                    "greedy": 462013,
+                    "margin": -388114,
+                    "singles": [
+                      89504,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      69440,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 178,
+                  "ready": {
+                    "ban": 90250,
+                    "ban_macro": 93017,
+                    "cheapest": [
+                      67264,
+                      "shortest_plus",
+                      "cold"
+                    ],
+                    "goal": 97014,
+                    "greedy": 101473,
+                    "margin": -29750,
+                    "singles": [
+                      89003,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      67264,
+                      "shortest_plus",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1023,
+                  "test_layout": 992
+                },
+                "no_book": {
+                  "forward": 32,
+                  "lower": 51424,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 97680,
+                    "ban_macro": null,
+                    "cheapest": [
+                      69440,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 107009,
+                    "greedy": 108172,
+                    "margin": -37569,
+                    "singles": [
+                      89504,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      69440,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 197,
+                  "ready": {
+                    "ban": 97680,
+                    "ban_macro": null,
+                    "cheapest": [
+                      67264,
+                      "shortest_plus",
+                      "cold"
+                    ],
+                    "goal": 107009,
+                    "greedy": 108172,
+                    "margin": -39745,
+                    "singles": [
+                      89003,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      67264,
+                      "shortest_plus",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1109,
+                  "test_layout": 1096
+                }
+              },
+              "4": {
+                "learned": {
+                  "forward": 32,
+                  "lower": 54064,
+                  "macro": 32,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 456472,
+                    "ban_macro": 459788,
+                    "cheapest": [
+                      69440,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 464133,
+                    "greedy": 466225,
+                    "margin": -394693,
+                    "singles": [
+                      93785,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      69440,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 178,
+                  "ready": {
+                    "ban": 95932,
+                    "ban_macro": 99248,
+                    "cheapest": [
+                      67264,
+                      "shortest_plus",
+                      "cold"
+                    ],
+                    "goal": 103593,
+                    "greedy": 105685,
+                    "margin": -36329,
+                    "singles": [
+                      92570,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      67264,
+                      "shortest_plus",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1023,
+                  "test_layout": 992
+                },
+                "no_book": {
+                  "forward": 32,
+                  "lower": 51424,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 103317,
+                    "ban_macro": null,
+                    "cheapest": [
+                      69440,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 114215,
+                    "greedy": 112723,
+                    "margin": -44775,
+                    "singles": [
+                      93785,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      69440,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 197,
+                  "ready": {
+                    "ban": 103317,
+                    "ban_macro": null,
+                    "cheapest": [
+                      67264,
+                      "shortest_plus",
+                      "cold"
+                    ],
+                    "goal": 114215,
+                    "greedy": 112723,
+                    "margin": -46951,
+                    "singles": [
+                      92570,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      67264,
+                      "shortest_plus",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1109,
+                  "test_layout": 1096
+                }
+              }
+            },
+            "31": {
+              "0": {
+                "learned": {
+                  "forward": 32,
+                  "lower": 54064,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 448896,
+                    "ban_macro": 459333,
+                    "cheapest": [
+                      69440,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 461008,
+                    "greedy": 468752,
+                    "margin": -391568,
+                    "singles": [
+                      88077,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      69440,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 178,
+                  "ready": {
+                    "ban": 88356,
+                    "ban_macro": 98793,
+                    "cheapest": [
+                      67264,
+                      "shortest_plus",
+                      "cold"
+                    ],
+                    "goal": 100468,
+                    "greedy": 108212,
+                    "margin": -33204,
+                    "singles": [
+                      87814,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      67264,
+                      "shortest_plus",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 905,
+                  "test_layout": 992
+                },
+                "no_book": {
+                  "forward": 32,
+                  "lower": 51424,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 95801,
+                    "ban_macro": null,
+                    "cheapest": [
+                      69440,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 103397,
+                    "greedy": 107621,
+                    "margin": -33957,
+                    "singles": [
+                      88077,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      69440,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 197,
+                  "ready": {
+                    "ban": 95801,
+                    "ban_macro": null,
+                    "cheapest": [
+                      67264,
+                      "shortest_plus",
+                      "cold"
+                    ],
+                    "goal": 103397,
+                    "greedy": 107621,
+                    "margin": -36133,
+                    "singles": [
+                      87814,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      67264,
+                      "shortest_plus",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 835,
+                  "test_layout": 1096
+                }
+              },
+              "1": {
+                "learned": {
+                  "forward": 32,
+                  "lower": 54064,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 450790,
+                    "ban_macro": 461339,
+                    "cheapest": [
+                      69440,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 463083,
+                    "greedy": 470038,
+                    "margin": -393643,
+                    "singles": [
+                      89504,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      69440,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 178,
+                  "ready": {
+                    "ban": 90250,
+                    "ban_macro": 100799,
+                    "cheapest": [
+                      67264,
+                      "shortest_plus",
+                      "cold"
+                    ],
+                    "goal": 102543,
+                    "greedy": 109498,
+                    "margin": -35279,
+                    "singles": [
+                      89003,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      67264,
+                      "shortest_plus",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 905,
+                  "test_layout": 992
+                },
+                "no_book": {
+                  "forward": 32,
+                  "lower": 51424,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 97680,
+                    "ban_macro": null,
+                    "cheapest": [
+                      69440,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 105525,
+                    "greedy": 108864,
+                    "margin": -36085,
+                    "singles": [
+                      89504,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      69440,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 197,
+                  "ready": {
+                    "ban": 97680,
+                    "ban_macro": null,
+                    "cheapest": [
+                      67264,
+                      "shortest_plus",
+                      "cold"
+                    ],
+                    "goal": 105525,
+                    "greedy": 108864,
+                    "margin": -38261,
+                    "singles": [
+                      89003,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      67264,
+                      "shortest_plus",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 835,
+                  "test_layout": 1096
+                }
+              },
+              "4": {
+                "learned": {
+                  "forward": 32,
+                  "lower": 54064,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 456472,
+                    "ban_macro": 467357,
+                    "cheapest": [
+                      69440,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 469308,
+                    "greedy": 473896,
+                    "margin": -399868,
+                    "singles": [
+                      93785,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      69440,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 178,
+                  "ready": {
+                    "ban": 95932,
+                    "ban_macro": 106817,
+                    "cheapest": [
+                      67264,
+                      "shortest_plus",
+                      "cold"
+                    ],
+                    "goal": 108768,
+                    "greedy": 113356,
+                    "margin": -41504,
+                    "singles": [
+                      92570,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      67264,
+                      "shortest_plus",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 905,
+                  "test_layout": 992
+                },
+                "no_book": {
+                  "forward": 32,
+                  "lower": 51424,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 103317,
+                    "ban_macro": null,
+                    "cheapest": [
+                      69440,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 111909,
+                    "greedy": 112593,
+                    "margin": -42469,
+                    "singles": [
+                      93785,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      69440,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 197,
+                  "ready": {
+                    "ban": 103317,
+                    "ban_macro": null,
+                    "cheapest": [
+                      67264,
+                      "shortest_plus",
+                      "cold"
+                    ],
+                    "goal": 111909,
+                    "greedy": 112593,
+                    "margin": -44645,
+                    "singles": [
+                      92570,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      67264,
+                      "shortest_plus",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 835,
+                  "test_layout": 1096
+                }
+              }
+            },
+            "62": {
+              "0": {
+                "learned": {
+                  "forward": 32,
+                  "lower": 54064,
+                  "macro": 32,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 448896,
+                    "ban_macro": 451480,
+                    "cheapest": [
+                      69440,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 455361,
+                    "greedy": 460609,
+                    "margin": -385921,
+                    "singles": [
+                      88077,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      69440,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 178,
+                  "ready": {
+                    "ban": 88356,
+                    "ban_macro": 90940,
+                    "cheapest": [
+                      67264,
+                      "shortest_plus",
+                      "cold"
+                    ],
+                    "goal": 94821,
+                    "greedy": 100069,
+                    "margin": -27557,
+                    "singles": [
+                      87814,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      67264,
+                      "shortest_plus",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1022,
+                  "test_layout": 992
+                },
+                "no_book": {
+                  "forward": 32,
+                  "lower": 51424,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 95801,
+                    "ban_macro": null,
+                    "cheapest": [
+                      69440,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 106133,
+                    "greedy": 111509,
+                    "margin": -36693,
+                    "singles": [
+                      88077,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      69440,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 197,
+                  "ready": {
+                    "ban": 95801,
+                    "ban_macro": null,
+                    "cheapest": [
+                      67264,
+                      "shortest_plus",
+                      "cold"
+                    ],
+                    "goal": 106133,
+                    "greedy": 111509,
+                    "margin": -38869,
+                    "singles": [
+                      87814,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      67264,
+                      "shortest_plus",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1058,
+                  "test_layout": 1096
+                }
+              },
+              "1": {
+                "learned": {
+                  "forward": 32,
+                  "lower": 54064,
+                  "macro": 32,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 450790,
+                    "ban_macro": 453557,
+                    "cheapest": [
+                      69440,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 457553,
+                    "greedy": 462012,
+                    "margin": -388113,
+                    "singles": [
+                      89504,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      69440,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 178,
+                  "ready": {
+                    "ban": 90250,
+                    "ban_macro": 93017,
+                    "cheapest": [
+                      67264,
+                      "shortest_plus",
+                      "cold"
+                    ],
+                    "goal": 97013,
+                    "greedy": 101472,
+                    "margin": -29749,
+                    "singles": [
+                      89003,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      67264,
+                      "shortest_plus",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1022,
+                  "test_layout": 992
+                },
+                "no_book": {
+                  "forward": 32,
+                  "lower": 51424,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 97680,
+                    "ban_macro": null,
+                    "cheapest": [
+                      69440,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 108484,
+                    "greedy": 112975,
+                    "margin": -39044,
+                    "singles": [
+                      89504,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      69440,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 197,
+                  "ready": {
+                    "ban": 97680,
+                    "ban_macro": null,
+                    "cheapest": [
+                      67264,
+                      "shortest_plus",
+                      "cold"
+                    ],
+                    "goal": 108484,
+                    "greedy": 112975,
+                    "margin": -41220,
+                    "singles": [
+                      89003,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      67264,
+                      "shortest_plus",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1058,
+                  "test_layout": 1096
+                }
+              },
+              "4": {
+                "learned": {
+                  "forward": 32,
+                  "lower": 54064,
+                  "macro": 32,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 456472,
+                    "ban_macro": 459788,
+                    "cheapest": [
+                      69440,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 464129,
+                    "greedy": 466221,
+                    "margin": -394689,
+                    "singles": [
+                      93785,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      69440,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 178,
+                  "ready": {
+                    "ban": 95932,
+                    "ban_macro": 99248,
+                    "cheapest": [
+                      67264,
+                      "shortest_plus",
+                      "cold"
+                    ],
+                    "goal": 103589,
+                    "greedy": 105681,
+                    "margin": -36325,
+                    "singles": [
+                      92570,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      67264,
+                      "shortest_plus",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1022,
+                  "test_layout": 992
+                },
+                "no_book": {
+                  "forward": 32,
+                  "lower": 51424,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 103317,
+                    "ban_macro": null,
+                    "cheapest": [
+                      69440,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 115537,
+                    "greedy": 117373,
+                    "margin": -46097,
+                    "singles": [
+                      93785,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      69440,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 197,
+                  "ready": {
+                    "ban": 103317,
+                    "ban_macro": null,
+                    "cheapest": [
+                      67264,
+                      "shortest_plus",
+                      "cold"
+                    ],
+                    "goal": 115537,
+                    "greedy": 117373,
+                    "margin": -48273,
+                    "singles": [
+                      92570,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      67264,
+                      "shortest_plus",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1058,
+                  "test_layout": 1096
+                }
+              }
+            }
+          },
+          "scan": 562
+        }
+      },
+      "routed": {
+        "actual": {
+          "calls": 78976,
+          "diagnostics": 969760,
+          "executions": 78,
+          "hits": 34880,
+          "jobs": 18432,
+          "loads": 44412
+        },
+        "repeat": {
+          "budget": {
+            "124": {
+              "0": {
+                "learned": {
+                  "forward": 384,
+                  "lower": 64288,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 466977,
+                    "ban_macro": 447513,
+                    "cheapest": [
+                      53795,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 447513,
+                    "greedy": 447513,
+                    "margin": -393718,
+                    "singles": [
+                      100842,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      53795,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 290,
+                  "ready": {
+                    "ban": 106851,
+                    "ban_macro": 87387,
+                    "cheapest": [
+                      53795,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 87387,
+                    "greedy": 87387,
+                    "margin": -33592,
+                    "singles": [
+                      100842,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      53795,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1587,
+                  "test_layout": 1617
+                },
+                "no_book": {
+                  "forward": 384,
+                  "lower": 64288,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 106851,
+                    "ban_macro": null,
+                    "cheapest": [
+                      53795,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 87387,
+                    "greedy": 87387,
+                    "margin": -33592,
+                    "singles": [
+                      100842,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      53795,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 290,
+                  "ready": {
+                    "ban": 106851,
+                    "ban_macro": null,
+                    "cheapest": [
+                      53795,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 87387,
+                    "greedy": 87387,
+                    "margin": -33592,
+                    "singles": [
+                      100842,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      53795,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1587,
+                  "test_layout": 1617
+                }
+              },
+              "1": {
+                "learned": {
+                  "forward": 384,
+                  "lower": 64288,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 469595,
+                    "ban_macro": 451007,
+                    "cheapest": [
+                      54175,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 451007,
+                    "greedy": 449390,
+                    "margin": -396832,
+                    "singles": [
+                      102381,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      54175,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 290,
+                  "ready": {
+                    "ban": 109469,
+                    "ban_macro": 90881,
+                    "cheapest": [
+                      54175,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 90881,
+                    "greedy": 89264,
+                    "margin": -36706,
+                    "singles": [
+                      102381,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      54175,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1587,
+                  "test_layout": 1617
+                },
+                "no_book": {
+                  "forward": 384,
+                  "lower": 64288,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 109469,
+                    "ban_macro": null,
+                    "cheapest": [
+                      54175,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 90881,
+                    "greedy": 89264,
+                    "margin": -36706,
+                    "singles": [
+                      102381,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      54175,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 290,
+                  "ready": {
+                    "ban": 109469,
+                    "ban_macro": null,
+                    "cheapest": [
+                      54175,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 90881,
+                    "greedy": 89264,
+                    "margin": -36706,
+                    "singles": [
+                      102381,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      54175,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1587,
+                  "test_layout": 1617
+                }
+              },
+              "4": {
+                "learned": {
+                  "forward": 384,
+                  "lower": 64288,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 477449,
+                    "ban_macro": 461489,
+                    "cheapest": [
+                      55315,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 461489,
+                    "greedy": 455021,
+                    "margin": -406174,
+                    "singles": [
+                      106998,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      55315,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 290,
+                  "ready": {
+                    "ban": 117323,
+                    "ban_macro": 101363,
+                    "cheapest": [
+                      55315,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 101363,
+                    "greedy": 94895,
+                    "margin": -46048,
+                    "singles": [
+                      106998,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      55315,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1587,
+                  "test_layout": 1617
+                },
+                "no_book": {
+                  "forward": 384,
+                  "lower": 64288,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 117323,
+                    "ban_macro": null,
+                    "cheapest": [
+                      55315,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 101363,
+                    "greedy": 94895,
+                    "margin": -46048,
+                    "singles": [
+                      106998,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      55315,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 290,
+                  "ready": {
+                    "ban": 117323,
+                    "ban_macro": null,
+                    "cheapest": [
+                      55315,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 101363,
+                    "greedy": 94895,
+                    "margin": -46048,
+                    "singles": [
+                      106998,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      55315,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1587,
+                  "test_layout": 1617
+                }
+              }
+            },
+            "31": {
+              "0": {
+                "learned": {
+                  "forward": 160,
+                  "lower": 64288,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 466977,
+                    "ban_macro": 482097,
+                    "cheapest": [
+                      81818,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 482097,
+                    "greedy": 487473,
+                    "margin": -400279,
+                    "singles": [
+                      100842,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      81818,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 290,
+                  "ready": {
+                    "ban": 106851,
+                    "ban_macro": 121971,
+                    "cheapest": [
+                      81818,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 121971,
+                    "greedy": 127347,
+                    "margin": -40153,
+                    "singles": [
+                      100842,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      81818,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1073,
+                  "test_layout": 1617
+                },
+                "no_book": {
+                  "forward": 160,
+                  "lower": 64288,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 106851,
+                    "ban_macro": null,
+                    "cheapest": [
+                      81818,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 121971,
+                    "greedy": 127347,
+                    "margin": -40153,
+                    "singles": [
+                      100842,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      81818,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 290,
+                  "ready": {
+                    "ban": 106851,
+                    "ban_macro": null,
+                    "cheapest": [
+                      81818,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 121971,
+                    "greedy": 127347,
+                    "margin": -40153,
+                    "singles": [
+                      100842,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      81818,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1073,
+                  "test_layout": 1617
+                }
+              },
+              "1": {
+                "learned": {
+                  "forward": 160,
+                  "lower": 64288,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 469595,
+                    "ban_macro": 485077,
+                    "cheapest": [
+                      82004,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 485077,
+                    "greedy": 488836,
+                    "margin": -403073,
+                    "singles": [
+                      102381,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      82004,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 290,
+                  "ready": {
+                    "ban": 109469,
+                    "ban_macro": 124951,
+                    "cheapest": [
+                      82004,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 124951,
+                    "greedy": 128710,
+                    "margin": -42947,
+                    "singles": [
+                      102381,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      82004,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1073,
+                  "test_layout": 1617
+                },
+                "no_book": {
+                  "forward": 160,
+                  "lower": 64288,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 109469,
+                    "ban_macro": null,
+                    "cheapest": [
+                      82004,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 124951,
+                    "greedy": 128710,
+                    "margin": -42947,
+                    "singles": [
+                      102381,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      82004,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 290,
+                  "ready": {
+                    "ban": 109469,
+                    "ban_macro": null,
+                    "cheapest": [
+                      82004,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 124951,
+                    "greedy": 128710,
+                    "margin": -42947,
+                    "singles": [
+                      102381,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      82004,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1073,
+                  "test_layout": 1617
+                }
+              },
+              "4": {
+                "learned": {
+                  "forward": 160,
+                  "lower": 64288,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 477449,
+                    "ban_macro": 494017,
+                    "cheapest": [
+                      82562,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 494017,
+                    "greedy": 492925,
+                    "margin": -411455,
+                    "singles": [
+                      106998,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      82562,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 290,
+                  "ready": {
+                    "ban": 117323,
+                    "ban_macro": 133891,
+                    "cheapest": [
+                      82562,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 133891,
+                    "greedy": 132799,
+                    "margin": -51329,
+                    "singles": [
+                      106998,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      82562,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1073,
+                  "test_layout": 1617
+                },
+                "no_book": {
+                  "forward": 160,
+                  "lower": 64288,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 117323,
+                    "ban_macro": null,
+                    "cheapest": [
+                      82562,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 133891,
+                    "greedy": 132799,
+                    "margin": -51329,
+                    "singles": [
+                      106998,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      82562,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 290,
+                  "ready": {
+                    "ban": 117323,
+                    "ban_macro": null,
+                    "cheapest": [
+                      82562,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 133891,
+                    "greedy": 132799,
+                    "margin": -51329,
+                    "singles": [
+                      106998,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      82562,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1073,
+                  "test_layout": 1617
+                }
+              }
+            },
+            "62": {
+              "0": {
+                "learned": {
+                  "forward": 288,
+                  "lower": 64288,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 466977,
+                    "ban_macro": 467844,
+                    "cheapest": [
+                      72410,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 467844,
+                    "greedy": 470980,
+                    "margin": -395434,
+                    "singles": [
+                      100842,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      72410,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 290,
+                  "ready": {
+                    "ban": 106851,
+                    "ban_macro": 107718,
+                    "cheapest": [
+                      72410,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 107718,
+                    "greedy": 110854,
+                    "margin": -35308,
+                    "singles": [
+                      100842,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      72410,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1373,
+                  "test_layout": 1617
+                },
+                "no_book": {
+                  "forward": 288,
+                  "lower": 64288,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 106851,
+                    "ban_macro": null,
+                    "cheapest": [
+                      72410,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 107718,
+                    "greedy": 110854,
+                    "margin": -35308,
+                    "singles": [
+                      100842,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      72410,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 290,
+                  "ready": {
+                    "ban": 106851,
+                    "ban_macro": null,
+                    "cheapest": [
+                      72410,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 107718,
+                    "greedy": 110854,
+                    "margin": -35308,
+                    "singles": [
+                      100842,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      72410,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1373,
+                  "test_layout": 1617
+                }
+              },
+              "1": {
+                "learned": {
+                  "forward": 288,
+                  "lower": 64288,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 469595,
+                    "ban_macro": 471124,
+                    "cheapest": [
+                      72657,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 471124,
+                    "greedy": 472643,
+                    "margin": -398467,
+                    "singles": [
+                      102381,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      72657,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 290,
+                  "ready": {
+                    "ban": 109469,
+                    "ban_macro": 110998,
+                    "cheapest": [
+                      72657,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 110998,
+                    "greedy": 112517,
+                    "margin": -38341,
+                    "singles": [
+                      102381,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      72657,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1373,
+                  "test_layout": 1617
+                },
+                "no_book": {
+                  "forward": 288,
+                  "lower": 64288,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 109469,
+                    "ban_macro": null,
+                    "cheapest": [
+                      72657,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 110998,
+                    "greedy": 112517,
+                    "margin": -38341,
+                    "singles": [
+                      102381,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      72657,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 290,
+                  "ready": {
+                    "ban": 109469,
+                    "ban_macro": null,
+                    "cheapest": [
+                      72657,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 110998,
+                    "greedy": 112517,
+                    "margin": -38341,
+                    "singles": [
+                      102381,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      72657,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1373,
+                  "test_layout": 1617
+                }
+              },
+              "4": {
+                "learned": {
+                  "forward": 288,
+                  "lower": 64288,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 477449,
+                    "ban_macro": 480964,
+                    "cheapest": [
+                      73398,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 480964,
+                    "greedy": 477632,
+                    "margin": -407566,
+                    "singles": [
+                      106998,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      73398,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 290,
+                  "ready": {
+                    "ban": 117323,
+                    "ban_macro": 120838,
+                    "cheapest": [
+                      73398,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 120838,
+                    "greedy": 117506,
+                    "margin": -47440,
+                    "singles": [
+                      106998,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      73398,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1373,
+                  "test_layout": 1617
+                },
+                "no_book": {
+                  "forward": 288,
+                  "lower": 64288,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 117323,
+                    "ban_macro": null,
+                    "cheapest": [
+                      73398,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 120838,
+                    "greedy": 117506,
+                    "margin": -47440,
+                    "singles": [
+                      106998,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      73398,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 290,
+                  "ready": {
+                    "ban": 117323,
+                    "ban_macro": null,
+                    "cheapest": [
+                      73398,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 120838,
+                    "greedy": 117506,
+                    "margin": -47440,
+                    "singles": [
+                      106998,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      73398,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1373,
+                  "test_layout": 1617
+                }
+              }
+            }
+          },
+          "scan": 148
+        },
+        "unseen": {
+          "budget": {
+            "124": {
+              "0": {
+                "learned": {
+                  "forward": 128,
+                  "lower": 70304,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 479549,
+                    "ban_macro": 498485,
+                    "cheapest": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 498485,
+                    "greedy": 506549,
+                    "margin": -405013,
+                    "singles": [
+                      105642,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 290,
+                  "ready": {
+                    "ban": 119267,
+                    "ban_macro": 138203,
+                    "cheapest": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 138203,
+                    "greedy": 146267,
+                    "margin": -44731,
+                    "singles": [
+                      105642,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1587,
+                  "test_layout": 1754
+                },
+                "no_book": {
+                  "forward": 128,
+                  "lower": 70304,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 119267,
+                    "ban_macro": null,
+                    "cheapest": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 138203,
+                    "greedy": 146267,
+                    "margin": -44731,
+                    "singles": [
+                      105642,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 290,
+                  "ready": {
+                    "ban": 119267,
+                    "ban_macro": null,
+                    "cheapest": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 138203,
+                    "greedy": 146267,
+                    "margin": -44731,
+                    "singles": [
+                      105642,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1587,
+                  "test_layout": 1754
+                }
+              },
+              "1": {
+                "learned": {
+                  "forward": 128,
+                  "lower": 70304,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 482304,
+                    "ban_macro": 502116,
+                    "cheapest": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 502116,
+                    "greedy": 508715,
+                    "margin": -408644,
+                    "singles": [
+                      107181,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 290,
+                  "ready": {
+                    "ban": 122022,
+                    "ban_macro": 141834,
+                    "cheapest": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 141834,
+                    "greedy": 148433,
+                    "margin": -48362,
+                    "singles": [
+                      107181,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1587,
+                  "test_layout": 1754
+                },
+                "no_book": {
+                  "forward": 128,
+                  "lower": 70304,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 122022,
+                    "ban_macro": null,
+                    "cheapest": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 141834,
+                    "greedy": 148433,
+                    "margin": -48362,
+                    "singles": [
+                      107181,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 290,
+                  "ready": {
+                    "ban": 122022,
+                    "ban_macro": null,
+                    "cheapest": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 141834,
+                    "greedy": 148433,
+                    "margin": -48362,
+                    "singles": [
+                      107181,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1587,
+                  "test_layout": 1754
+                }
+              },
+              "4": {
+                "learned": {
+                  "forward": 128,
+                  "lower": 70304,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 490569,
+                    "ban_macro": 513009,
+                    "cheapest": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 513009,
+                    "greedy": 515213,
+                    "margin": -419537,
+                    "singles": [
+                      111798,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 290,
+                  "ready": {
+                    "ban": 130287,
+                    "ban_macro": 152727,
+                    "cheapest": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 152727,
+                    "greedy": 154931,
+                    "margin": -59255,
+                    "singles": [
+                      111798,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1587,
+                  "test_layout": 1754
+                },
+                "no_book": {
+                  "forward": 128,
+                  "lower": 70304,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 130287,
+                    "ban_macro": null,
+                    "cheapest": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 152727,
+                    "greedy": 154931,
+                    "margin": -59255,
+                    "singles": [
+                      111798,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 290,
+                  "ready": {
+                    "ban": 130287,
+                    "ban_macro": null,
+                    "cheapest": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 152727,
+                    "greedy": 154931,
+                    "margin": -59255,
+                    "singles": [
+                      111798,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1587,
+                  "test_layout": 1754
+                }
+              }
+            },
+            "31": {
+              "0": {
+                "learned": {
+                  "forward": 96,
+                  "lower": 70304,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 479549,
+                    "ban_macro": 497581,
+                    "cheapest": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 497581,
+                    "greedy": 502829,
+                    "margin": -404109,
+                    "singles": [
+                      105642,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 290,
+                  "ready": {
+                    "ban": 119267,
+                    "ban_macro": 137299,
+                    "cheapest": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 137299,
+                    "greedy": 142547,
+                    "margin": -43827,
+                    "singles": [
+                      105642,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1073,
+                  "test_layout": 1754
+                },
+                "no_book": {
+                  "forward": 96,
+                  "lower": 70304,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 119267,
+                    "ban_macro": null,
+                    "cheapest": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 137299,
+                    "greedy": 142547,
+                    "margin": -43827,
+                    "singles": [
+                      105642,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 290,
+                  "ready": {
+                    "ban": 119267,
+                    "ban_macro": null,
+                    "cheapest": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 137299,
+                    "greedy": 142547,
+                    "margin": -43827,
+                    "singles": [
+                      105642,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1073,
+                  "test_layout": 1754
+                }
+              },
+              "1": {
+                "learned": {
+                  "forward": 96,
+                  "lower": 70304,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 482304,
+                    "ban_macro": 500698,
+                    "cheapest": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 500698,
+                    "greedy": 504481,
+                    "margin": -407226,
+                    "singles": [
+                      107181,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 290,
+                  "ready": {
+                    "ban": 122022,
+                    "ban_macro": 140416,
+                    "cheapest": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 140416,
+                    "greedy": 144199,
+                    "margin": -46944,
+                    "singles": [
+                      107181,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1073,
+                  "test_layout": 1754
+                },
+                "no_book": {
+                  "forward": 96,
+                  "lower": 70304,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 122022,
+                    "ban_macro": null,
+                    "cheapest": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 140416,
+                    "greedy": 144199,
+                    "margin": -46944,
+                    "singles": [
+                      107181,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 290,
+                  "ready": {
+                    "ban": 122022,
+                    "ban_macro": null,
+                    "cheapest": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 140416,
+                    "greedy": 144199,
+                    "margin": -46944,
+                    "singles": [
+                      107181,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1073,
+                  "test_layout": 1754
+                }
+              },
+              "4": {
+                "learned": {
+                  "forward": 96,
+                  "lower": 70304,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 490569,
+                    "ban_macro": 510049,
+                    "cheapest": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 510049,
+                    "greedy": 509437,
+                    "margin": -416577,
+                    "singles": [
+                      111798,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 290,
+                  "ready": {
+                    "ban": 130287,
+                    "ban_macro": 149767,
+                    "cheapest": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 149767,
+                    "greedy": 149155,
+                    "margin": -56295,
+                    "singles": [
+                      111798,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1073,
+                  "test_layout": 1754
+                },
+                "no_book": {
+                  "forward": 96,
+                  "lower": 70304,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 130287,
+                    "ban_macro": null,
+                    "cheapest": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 149767,
+                    "greedy": 149155,
+                    "margin": -56295,
+                    "singles": [
+                      111798,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 290,
+                  "ready": {
+                    "ban": 130287,
+                    "ban_macro": null,
+                    "cheapest": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 149767,
+                    "greedy": 149155,
+                    "margin": -56295,
+                    "singles": [
+                      111798,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1073,
+                  "test_layout": 1754
+                }
+              }
+            },
+            "62": {
+              "0": {
+                "learned": {
+                  "forward": 128,
+                  "lower": 70304,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 479549,
+                    "ban_macro": 501568,
+                    "cheapest": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 501568,
+                    "greedy": 508288,
+                    "margin": -408096,
+                    "singles": [
+                      105642,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 290,
+                  "ready": {
+                    "ban": 119267,
+                    "ban_macro": 141286,
+                    "cheapest": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 141286,
+                    "greedy": 148006,
+                    "margin": -47814,
+                    "singles": [
+                      105642,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1373,
+                  "test_layout": 1754
+                },
+                "no_book": {
+                  "forward": 128,
+                  "lower": 70304,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 119267,
+                    "ban_macro": null,
+                    "cheapest": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 141286,
+                    "greedy": 148006,
+                    "margin": -47814,
+                    "singles": [
+                      105642,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 290,
+                  "ready": {
+                    "ban": 119267,
+                    "ban_macro": null,
+                    "cheapest": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 141286,
+                    "greedy": 148006,
+                    "margin": -47814,
+                    "singles": [
+                      105642,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1373,
+                  "test_layout": 1754
+                }
+              },
+              "1": {
+                "learned": {
+                  "forward": 128,
+                  "lower": 70304,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 482304,
+                    "ban_macro": 504985,
+                    "cheapest": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 504985,
+                    "greedy": 510240,
+                    "margin": -411513,
+                    "singles": [
+                      107181,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 290,
+                  "ready": {
+                    "ban": 122022,
+                    "ban_macro": 144703,
+                    "cheapest": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 144703,
+                    "greedy": 149958,
+                    "margin": -51231,
+                    "singles": [
+                      107181,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1373,
+                  "test_layout": 1754
+                },
+                "no_book": {
+                  "forward": 128,
+                  "lower": 70304,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 122022,
+                    "ban_macro": null,
+                    "cheapest": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 144703,
+                    "greedy": 149958,
+                    "margin": -51231,
+                    "singles": [
+                      107181,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 290,
+                  "ready": {
+                    "ban": 122022,
+                    "ban_macro": null,
+                    "cheapest": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 144703,
+                    "greedy": 149958,
+                    "margin": -51231,
+                    "singles": [
+                      107181,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1373,
+                  "test_layout": 1754
+                }
+              },
+              "4": {
+                "learned": {
+                  "forward": 128,
+                  "lower": 70304,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 490569,
+                    "ban_macro": 515236,
+                    "cheapest": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 515236,
+                    "greedy": 516096,
+                    "margin": -421764,
+                    "singles": [
+                      111798,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 290,
+                  "ready": {
+                    "ban": 130287,
+                    "ban_macro": 154954,
+                    "cheapest": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 154954,
+                    "greedy": 155814,
+                    "margin": -61482,
+                    "singles": [
+                      111798,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1373,
+                  "test_layout": 1754
+                },
+                "no_book": {
+                  "forward": 128,
+                  "lower": 70304,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 130287,
+                    "ban_macro": null,
+                    "cheapest": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 154954,
+                    "greedy": 155814,
+                    "margin": -61482,
+                    "singles": [
+                      111798,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 290,
+                  "ready": {
+                    "ban": 130287,
+                    "ban_macro": null,
+                    "cheapest": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 154954,
+                    "greedy": 155814,
+                    "margin": -61482,
+                    "singles": [
+                      111798,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      93472,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 1373,
+                  "test_layout": 1754
+                }
+              }
+            }
+          },
+          "scan": 304
+        }
+      },
+      "uniform": {
+        "actual": {
+          "calls": 196448,
+          "diagnostics": 2601856,
+          "executions": 72,
+          "hits": 78720,
+          "jobs": 16896,
+          "loads": 117984
+        },
+        "repeat": {
+          "budget": {
+            "124": {
+              "0": {
+                "learned": {
+                  "forward": 480,
+                  "lower": 178160,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 716329,
+                    "ban_macro": 696668,
+                    "cheapest": [
+                      224501,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 696668,
+                    "greedy": 705180,
+                    "margin": -472167,
+                    "singles": [
+                      294115,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      224501,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 742,
+                  "ready": {
+                    "ban": 355891,
+                    "ban_macro": 336230,
+                    "cheapest": [
+                      224501,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 336230,
+                    "greedy": 344742,
+                    "margin": -111729,
+                    "singles": [
+                      294115,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      224501,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 4589,
+                  "test_layout": 6196
+                },
+                "no_book": {
+                  "forward": 480,
+                  "lower": 178160,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 355891,
+                    "ban_macro": null,
+                    "cheapest": [
+                      224501,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 336230,
+                    "greedy": 344742,
+                    "margin": -111729,
+                    "singles": [
+                      294115,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      224501,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 742,
+                  "ready": {
+                    "ban": 355891,
+                    "ban_macro": null,
+                    "cheapest": [
+                      224501,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 336230,
+                    "greedy": 344742,
+                    "margin": -111729,
+                    "singles": [
+                      294115,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      224501,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 4589,
+                  "test_layout": 6196
+                }
+              },
+              "1": {
+                "learned": {
+                  "forward": 480,
+                  "lower": 178160,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 724633,
+                    "ban_macro": 708195,
+                    "cheapest": [
+                      224695,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 708195,
+                    "greedy": 710511,
+                    "margin": -483500,
+                    "singles": [
+                      298193,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      224695,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 742,
+                  "ready": {
+                    "ban": 364195,
+                    "ban_macro": 347757,
+                    "cheapest": [
+                      224695,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 347757,
+                    "greedy": 350073,
+                    "margin": -123062,
+                    "singles": [
+                      298193,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      224695,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 4589,
+                  "test_layout": 6196
+                },
+                "no_book": {
+                  "forward": 480,
+                  "lower": 178160,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 364195,
+                    "ban_macro": null,
+                    "cheapest": [
+                      224695,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 347757,
+                    "greedy": 350073,
+                    "margin": -123062,
+                    "singles": [
+                      298193,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      224695,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 742,
+                  "ready": {
+                    "ban": 364195,
+                    "ban_macro": null,
+                    "cheapest": [
+                      224695,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 347757,
+                    "greedy": 350073,
+                    "margin": -123062,
+                    "singles": [
+                      298193,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      224695,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 4589,
+                  "test_layout": 6196
+                }
+              },
+              "4": {
+                "learned": {
+                  "forward": 480,
+                  "lower": 178160,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 749545,
+                    "ban_macro": 742776,
+                    "cheapest": [
+                      225277,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 742776,
+                    "greedy": 726504,
+                    "margin": -517499,
+                    "singles": [
+                      310427,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      225277,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 742,
+                  "ready": {
+                    "ban": 389107,
+                    "ban_macro": 382338,
+                    "cheapest": [
+                      225277,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 382338,
+                    "greedy": 366066,
+                    "margin": -157061,
+                    "singles": [
+                      310427,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      225277,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 4589,
+                  "test_layout": 6196
+                },
+                "no_book": {
+                  "forward": 480,
+                  "lower": 178160,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 389107,
+                    "ban_macro": null,
+                    "cheapest": [
+                      225277,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 382338,
+                    "greedy": 366066,
+                    "margin": -157061,
+                    "singles": [
+                      310427,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      225277,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 742,
+                  "ready": {
+                    "ban": 389107,
+                    "ban_macro": null,
+                    "cheapest": [
+                      225277,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 382338,
+                    "greedy": 366066,
+                    "margin": -157061,
+                    "singles": [
+                      310427,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      225277,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 4589,
+                  "test_layout": 6196
+                }
+              }
+            },
+            "31": {
+              "0": {
+                "learned": {
+                  "forward": 288,
+                  "lower": 178160,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 716329,
+                    "ban_macro": 695933,
+                    "cheapest": [
+                      262080,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 695933,
+                    "greedy": 751805,
+                    "margin": -433853,
+                    "singles": [
+                      294115,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      262080,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 742,
+                  "ready": {
+                    "ban": 355891,
+                    "ban_macro": 335495,
+                    "cheapest": [
+                      262080,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 335495,
+                    "greedy": 391367,
+                    "margin": -73415,
+                    "singles": [
+                      294115,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      262080,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 2208,
+                  "test_layout": 6196
+                },
+                "no_book": {
+                  "forward": 288,
+                  "lower": 178160,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 355891,
+                    "ban_macro": null,
+                    "cheapest": [
+                      262080,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 335495,
+                    "greedy": 391367,
+                    "margin": -73415,
+                    "singles": [
+                      294115,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      262080,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 742,
+                  "ready": {
+                    "ban": 355891,
+                    "ban_macro": null,
+                    "cheapest": [
+                      262080,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 335495,
+                    "greedy": 391367,
+                    "margin": -73415,
+                    "singles": [
+                      294115,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      262080,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 2208,
+                  "test_layout": 6196
+                }
+              },
+              "1": {
+                "learned": {
+                  "forward": 288,
+                  "lower": 178160,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 724633,
+                    "ban_macro": 705079,
+                    "cheapest": [
+                      262080,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 705079,
+                    "greedy": 754755,
+                    "margin": -442999,
+                    "singles": [
+                      298193,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      262080,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 742,
+                  "ready": {
+                    "ban": 364195,
+                    "ban_macro": 344641,
+                    "cheapest": [
+                      262080,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 344641,
+                    "greedy": 394317,
+                    "margin": -82561,
+                    "singles": [
+                      298193,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      262080,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 2208,
+                  "test_layout": 6196
+                },
+                "no_book": {
+                  "forward": 288,
+                  "lower": 178160,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 364195,
+                    "ban_macro": null,
+                    "cheapest": [
+                      262080,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 344641,
+                    "greedy": 394317,
+                    "margin": -82561,
+                    "singles": [
+                      298193,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      262080,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 742,
+                  "ready": {
+                    "ban": 364195,
+                    "ban_macro": null,
+                    "cheapest": [
+                      262080,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 344641,
+                    "greedy": 394317,
+                    "margin": -82561,
+                    "singles": [
+                      298193,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      262080,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 2208,
+                  "test_layout": 6196
+                }
+              },
+              "4": {
+                "learned": {
+                  "forward": 288,
+                  "lower": 178160,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 749545,
+                    "ban_macro": 732517,
+                    "cheapest": [
+                      262080,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 732517,
+                    "greedy": 763605,
+                    "margin": -470437,
+                    "singles": [
+                      310427,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      262080,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 742,
+                  "ready": {
+                    "ban": 389107,
+                    "ban_macro": 372079,
+                    "cheapest": [
+                      262080,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 372079,
+                    "greedy": 403167,
+                    "margin": -109999,
+                    "singles": [
+                      310427,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      262080,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 2208,
+                  "test_layout": 6196
+                },
+                "no_book": {
+                  "forward": 288,
+                  "lower": 178160,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 389107,
+                    "ban_macro": null,
+                    "cheapest": [
+                      262080,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 372079,
+                    "greedy": 403167,
+                    "margin": -109999,
+                    "singles": [
+                      310427,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      262080,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 742,
+                  "ready": {
+                    "ban": 389107,
+                    "ban_macro": null,
+                    "cheapest": [
+                      262080,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 372079,
+                    "greedy": 403167,
+                    "margin": -109999,
+                    "singles": [
+                      310427,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      262080,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 2208,
+                  "test_layout": 6196
+                }
+              }
+            },
+            "62": {
+              "0": {
+                "learned": {
+                  "forward": 384,
+                  "lower": 178160,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 716329,
+                    "ban_macro": 694511,
+                    "cheapest": [
+                      243992,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 694511,
+                    "greedy": 735535,
+                    "margin": -450519,
+                    "singles": [
+                      294115,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      243992,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 742,
+                  "ready": {
+                    "ban": 355891,
+                    "ban_macro": 334073,
+                    "cheapest": [
+                      243992,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 334073,
+                    "greedy": 375097,
+                    "margin": -90081,
+                    "singles": [
+                      294115,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      243992,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 3093,
+                  "test_layout": 6196
+                },
+                "no_book": {
+                  "forward": 384,
+                  "lower": 178160,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 355891,
+                    "ban_macro": null,
+                    "cheapest": [
+                      243992,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 334073,
+                    "greedy": 375097,
+                    "margin": -90081,
+                    "singles": [
+                      294115,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      243992,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 742,
+                  "ready": {
+                    "ban": 355891,
+                    "ban_macro": null,
+                    "cheapest": [
+                      243992,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 334073,
+                    "greedy": 375097,
+                    "margin": -90081,
+                    "singles": [
+                      294115,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      243992,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 3093,
+                  "test_layout": 6196
+                }
+              },
+              "1": {
+                "learned": {
+                  "forward": 384,
+                  "lower": 178160,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 724633,
+                    "ban_macro": 704542,
+                    "cheapest": [
+                      244154,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 704542,
+                    "greedy": 739370,
+                    "margin": -460388,
+                    "singles": [
+                      298193,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      244154,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 742,
+                  "ready": {
+                    "ban": 364195,
+                    "ban_macro": 344104,
+                    "cheapest": [
+                      244154,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 344104,
+                    "greedy": 378932,
+                    "margin": -99950,
+                    "singles": [
+                      298193,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      244154,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 3093,
+                  "test_layout": 6196
+                },
+                "no_book": {
+                  "forward": 384,
+                  "lower": 178160,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 364195,
+                    "ban_macro": null,
+                    "cheapest": [
+                      244154,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 344104,
+                    "greedy": 378932,
+                    "margin": -99950,
+                    "singles": [
+                      298193,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      244154,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 742,
+                  "ready": {
+                    "ban": 364195,
+                    "ban_macro": null,
+                    "cheapest": [
+                      244154,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 344104,
+                    "greedy": 378932,
+                    "margin": -99950,
+                    "singles": [
+                      298193,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      244154,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 3093,
+                  "test_layout": 6196
+                }
+              },
+              "4": {
+                "learned": {
+                  "forward": 384,
+                  "lower": 178160,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 749545,
+                    "ban_macro": 734635,
+                    "cheapest": [
+                      244640,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 734635,
+                    "greedy": 750875,
+                    "margin": -489995,
+                    "singles": [
+                      310427,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      244640,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 742,
+                  "ready": {
+                    "ban": 389107,
+                    "ban_macro": 374197,
+                    "cheapest": [
+                      244640,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 374197,
+                    "greedy": 390437,
+                    "margin": -129557,
+                    "singles": [
+                      310427,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      244640,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 3093,
+                  "test_layout": 6196
+                },
+                "no_book": {
+                  "forward": 384,
+                  "lower": 178160,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 389107,
+                    "ban_macro": null,
+                    "cheapest": [
+                      244640,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 374197,
+                    "greedy": 390437,
+                    "margin": -129557,
+                    "singles": [
+                      310427,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      244640,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 742,
+                  "ready": {
+                    "ban": 389107,
+                    "ban_macro": null,
+                    "cheapest": [
+                      244640,
+                      "shortest",
+                      "history"
+                    ],
+                    "goal": 374197,
+                    "greedy": 390437,
+                    "margin": -129557,
+                    "singles": [
+                      310427,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      244640,
+                      "shortest",
+                      "history"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 3093,
+                  "test_layout": 6196
+                }
+              }
+            }
+          },
+          "scan": 460
+        },
+        "unseen": {
+          "budget": {
+            "124": {
+              "0": {
+                "learned": {
+                  "forward": 384,
+                  "lower": 194224,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 727589,
+                    "ban_macro": 732536,
+                    "cheapest": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 732536,
+                    "greedy": 823032,
+                    "margin": -487544,
+                    "singles": [
+                      295107,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 742,
+                  "ready": {
+                    "ban": 366675,
+                    "ban_macro": 371622,
+                    "cheapest": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 371622,
+                    "greedy": 462118,
+                    "margin": -126630,
+                    "singles": [
+                      295107,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 4589,
+                  "test_layout": 6233
+                },
+                "no_book": {
+                  "forward": 384,
+                  "lower": 194224,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 366675,
+                    "ban_macro": null,
+                    "cheapest": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 371622,
+                    "greedy": 462118,
+                    "margin": -126630,
+                    "singles": [
+                      295107,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 742,
+                  "ready": {
+                    "ban": 366675,
+                    "ban_macro": null,
+                    "cheapest": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 371622,
+                    "greedy": 462118,
+                    "margin": -126630,
+                    "singles": [
+                      295107,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 4589,
+                  "test_layout": 6233
+                }
+              },
+              "1": {
+                "learned": {
+                  "forward": 384,
+                  "lower": 194224,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 735930,
+                    "ban_macro": 744100,
+                    "cheapest": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 744100,
+                    "greedy": 829121,
+                    "margin": -499108,
+                    "singles": [
+                      299185,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 742,
+                  "ready": {
+                    "ban": 375016,
+                    "ban_macro": 383186,
+                    "cheapest": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 383186,
+                    "greedy": 468207,
+                    "margin": -138194,
+                    "singles": [
+                      299185,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 4589,
+                  "test_layout": 6233
+                },
+                "no_book": {
+                  "forward": 384,
+                  "lower": 194224,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 375016,
+                    "ban_macro": null,
+                    "cheapest": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 383186,
+                    "greedy": 468207,
+                    "margin": -138194,
+                    "singles": [
+                      299185,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 742,
+                  "ready": {
+                    "ban": 375016,
+                    "ban_macro": null,
+                    "cheapest": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 383186,
+                    "greedy": 468207,
+                    "margin": -138194,
+                    "singles": [
+                      299185,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 4589,
+                  "test_layout": 6233
+                }
+              },
+              "4": {
+                "learned": {
+                  "forward": 384,
+                  "lower": 194224,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 760953,
+                    "ban_macro": 778792,
+                    "cheapest": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 778792,
+                    "greedy": 847388,
+                    "margin": -533800,
+                    "singles": [
+                      311419,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 742,
+                  "ready": {
+                    "ban": 400039,
+                    "ban_macro": 417878,
+                    "cheapest": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 417878,
+                    "greedy": 486474,
+                    "margin": -172886,
+                    "singles": [
+                      311419,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 4589,
+                  "test_layout": 6233
+                },
+                "no_book": {
+                  "forward": 384,
+                  "lower": 194224,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 400039,
+                    "ban_macro": null,
+                    "cheapest": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 417878,
+                    "greedy": 486474,
+                    "margin": -172886,
+                    "singles": [
+                      311419,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 742,
+                  "ready": {
+                    "ban": 400039,
+                    "ban_macro": null,
+                    "cheapest": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 417878,
+                    "greedy": 486474,
+                    "margin": -172886,
+                    "singles": [
+                      311419,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 4589,
+                  "test_layout": 6233
+                }
+              }
+            },
+            "31": {
+              "0": {
+                "learned": {
+                  "forward": 256,
+                  "lower": 194224,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 727589,
+                    "ban_macro": 713177,
+                    "cheapest": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 713177,
+                    "greedy": 802137,
+                    "margin": -468185,
+                    "singles": [
+                      295107,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 742,
+                  "ready": {
+                    "ban": 366675,
+                    "ban_macro": 352263,
+                    "cheapest": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 352263,
+                    "greedy": 441223,
+                    "margin": -107271,
+                    "singles": [
+                      295107,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 2208,
+                  "test_layout": 6233
+                },
+                "no_book": {
+                  "forward": 256,
+                  "lower": 194224,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 366675,
+                    "ban_macro": null,
+                    "cheapest": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 352263,
+                    "greedy": 441223,
+                    "margin": -107271,
+                    "singles": [
+                      295107,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 742,
+                  "ready": {
+                    "ban": 366675,
+                    "ban_macro": null,
+                    "cheapest": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 352263,
+                    "greedy": 441223,
+                    "margin": -107271,
+                    "singles": [
+                      295107,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 2208,
+                  "test_layout": 6233
+                }
+              },
+              "1": {
+                "learned": {
+                  "forward": 256,
+                  "lower": 194224,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 735930,
+                    "ban_macro": 722360,
+                    "cheapest": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 722360,
+                    "greedy": 805845,
+                    "margin": -477368,
+                    "singles": [
+                      299185,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 742,
+                  "ready": {
+                    "ban": 375016,
+                    "ban_macro": 361446,
+                    "cheapest": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 361446,
+                    "greedy": 444931,
+                    "margin": -116454,
+                    "singles": [
+                      299185,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 2208,
+                  "test_layout": 6233
+                },
+                "no_book": {
+                  "forward": 256,
+                  "lower": 194224,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 375016,
+                    "ban_macro": null,
+                    "cheapest": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 361446,
+                    "greedy": 444931,
+                    "margin": -116454,
+                    "singles": [
+                      299185,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 742,
+                  "ready": {
+                    "ban": 375016,
+                    "ban_macro": null,
+                    "cheapest": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 361446,
+                    "greedy": 444931,
+                    "margin": -116454,
+                    "singles": [
+                      299185,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 2208,
+                  "test_layout": 6233
+                }
+              },
+              "4": {
+                "learned": {
+                  "forward": 256,
+                  "lower": 194224,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 760953,
+                    "ban_macro": 749909,
+                    "cheapest": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 749909,
+                    "greedy": 816969,
+                    "margin": -504917,
+                    "singles": [
+                      311419,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 742,
+                  "ready": {
+                    "ban": 400039,
+                    "ban_macro": 388995,
+                    "cheapest": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 388995,
+                    "greedy": 456055,
+                    "margin": -144003,
+                    "singles": [
+                      311419,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 2208,
+                  "test_layout": 6233
+                },
+                "no_book": {
+                  "forward": 256,
+                  "lower": 194224,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 400039,
+                    "ban_macro": null,
+                    "cheapest": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 388995,
+                    "greedy": 456055,
+                    "margin": -144003,
+                    "singles": [
+                      311419,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 742,
+                  "ready": {
+                    "ban": 400039,
+                    "ban_macro": null,
+                    "cheapest": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 388995,
+                    "greedy": 456055,
+                    "margin": -144003,
+                    "singles": [
+                      311419,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 2208,
+                  "test_layout": 6233
+                }
+              }
+            },
+            "62": {
+              "0": {
+                "learned": {
+                  "forward": 256,
+                  "lower": 194224,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 727589,
+                    "ban_macro": 729291,
+                    "cheapest": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 729291,
+                    "greedy": 809547,
+                    "margin": -484299,
+                    "singles": [
+                      295107,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 742,
+                  "ready": {
+                    "ban": 366675,
+                    "ban_macro": 368377,
+                    "cheapest": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 368377,
+                    "greedy": 448633,
+                    "margin": -123385,
+                    "singles": [
+                      295107,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 3093,
+                  "test_layout": 6233
+                },
+                "no_book": {
+                  "forward": 256,
+                  "lower": 194224,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 366675,
+                    "ban_macro": null,
+                    "cheapest": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 368377,
+                    "greedy": 448633,
+                    "margin": -123385,
+                    "singles": [
+                      295107,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 742,
+                  "ready": {
+                    "ban": 366675,
+                    "ban_macro": null,
+                    "cheapest": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 368377,
+                    "greedy": 448633,
+                    "margin": -123385,
+                    "singles": [
+                      295107,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 3093,
+                  "test_layout": 6233
+                }
+              },
+              "1": {
+                "learned": {
+                  "forward": 256,
+                  "lower": 194224,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 735930,
+                    "ban_macro": 739359,
+                    "cheapest": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 739359,
+                    "greedy": 814140,
+                    "margin": -494367,
+                    "singles": [
+                      299185,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 742,
+                  "ready": {
+                    "ban": 375016,
+                    "ban_macro": 378445,
+                    "cheapest": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 378445,
+                    "greedy": 453226,
+                    "margin": -133453,
+                    "singles": [
+                      299185,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 3093,
+                  "test_layout": 6233
+                },
+                "no_book": {
+                  "forward": 256,
+                  "lower": 194224,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 375016,
+                    "ban_macro": null,
+                    "cheapest": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 378445,
+                    "greedy": 453226,
+                    "margin": -133453,
+                    "singles": [
+                      299185,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 742,
+                  "ready": {
+                    "ban": 375016,
+                    "ban_macro": null,
+                    "cheapest": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 378445,
+                    "greedy": 453226,
+                    "margin": -133453,
+                    "singles": [
+                      299185,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 3093,
+                  "test_layout": 6233
+                }
+              },
+              "4": {
+                "learned": {
+                  "forward": 256,
+                  "lower": 194224,
+                  "macro": 0,
+                  "macro_passes": false,
+                  "paid": {
+                    "ban": 760953,
+                    "ban_macro": 769563,
+                    "cheapest": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 769563,
+                    "greedy": 827919,
+                    "margin": -524571,
+                    "singles": [
+                      311419,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 742,
+                  "ready": {
+                    "ban": 400039,
+                    "ban_macro": 408649,
+                    "cheapest": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 408649,
+                    "greedy": 467005,
+                    "margin": -163657,
+                    "singles": [
+                      311419,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 3093,
+                  "test_layout": 6233
+                },
+                "no_book": {
+                  "forward": 256,
+                  "lower": 194224,
+                  "macro": 0,
+                  "paid": {
+                    "ban": 400039,
+                    "ban_macro": null,
+                    "cheapest": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 408649,
+                    "greedy": 467005,
+                    "margin": -163657,
+                    "singles": [
+                      311419,
+                      "parts/no_book",
+                      "history"
+                    ],
+                    "whole": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "paid_passes": false,
+                  "prefix_layout": 742,
+                  "ready": {
+                    "ban": 400039,
+                    "ban_macro": null,
+                    "cheapest": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ],
+                    "goal": 408649,
+                    "greedy": 467005,
+                    "margin": -163657,
+                    "singles": [
+                      311419,
+                      "parts/learned",
+                      "history"
+                    ],
+                    "whole": [
+                      244992,
+                      "shortest",
+                      "cold"
+                    ]
+                  },
+                  "ready_passes": false,
+                  "selection": 3093,
+                  "test_layout": 6233
+                }
+              }
+            }
+          },
+          "scan": 936
+        }
+      }
+    },
+    "seal": "3949a375bd168b09dde2f3a868887813ebed8af4daf0b33f58667528f6e2da11",
+    "training": 359978
+  },
+  "stage": "M36"
+}
