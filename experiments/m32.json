@@ -1,0 +1,35 @@
+{
+  "stage": "M32",
+  "version": 1,
+  "question": "Can two separated local regions sustain a nonzero asymptotic clock-rate difference on a closed finite ring? Test direction dynamics first. No transported matter, clock phase, environment, or time-tag recurrence is inferred from a return of the arrows.",
+  "prior": "M30's single active bar consumes one reverse exterior edge per complete return. M31's post-hoc diagnostic describes a forced last incomplete return. No two-center outcome is used to fit this test.",
+  "geometry": {
+    "size": "s+t+4 black vertices indexed clockwise modulo N. A is 0 and has fast site -2, middle -1, slow site 1. At B choose same or mirror orientation. B's four stations always occupy [s,s+3] inclusive. In same order they are fast, middle, center, slow. In mirror order they are slow, center, middle, fast.",
+    "entry": "Fast -> middle -> center <- slow in each region. A fixed active region also has fast -> center and a short edge parallel to slow -> center. Inactive regions retain ordinary black rules. The two arcs of s and t sites include endpoints. Every free initial exterior bit is enumerated, 1 means counterclockwise, low bit first along the arc from 1 to s, then the one from s+3 to N-2.",
+    "evolution": "The M11/M30 uniform direction projection, reflected at a mirror. Fire any locally eligible site. Reject a candidate creating a directed cycle without changing the state. Record such choices separately. There is no section target, event quota or clock input to the local guards."
+  },
+  "small": {
+    "arcs": [[2, 2], [2, 3], [3, 2], [3, 3], [2, 4], [4, 2]],
+    "layouts": ["same", "mirror"],
+    "active_masks": [0, 1, 2, 3],
+    "center_bound": 3,
+    "all_seeds": 544,
+    "graph": "For each fixed layout, union the reachable direction states of all seeds. Expand every locally ready site, including refused edges. Check each legal step's local inverse. Check every pair of simultaneously admitted actions for both valid second steps and a common result. For every entry report reachable nontrivial cycles and reachable terminals. Count paths by state transitions, never by amplitudes.",
+    "cuts": "Independently use breadth-first search augmented by counts (u,v) of A and B center firings up to the bound, including zero and unequal requests. A complete cut restores both four-site internal shapes, including active chords. Keep a shortest visit vector and compare against the two separate arc balances. Include inconclusive and negative examples. Compare also the weaker test that considers only the total exterior reverse count.",
+    "budget": "Per configuration <=2^(N+2) direction states. Per entry <=16*2^(N+2) augmented states. Enumerate all enabled events at every reachable direction state. Store graph, entry and query records, not path permutations."
+  },
+  "claims_to_test": [
+    "At every prefix the counterclockwise indicator of edge j changes by n_j-n_(j+1), minus sigma*n_center on the fast-middle edge of each active region. Sigma is +1 at A or a same B and -1 at a mirror B.",
+    "For an arc of length l edges with M reverse, the residual is M+L-R, where L and R are requested visits of its left and right endpoints. The two interval bounds 0<=M+L-R<=l predict reachability of a joint cut. At an interior point with P initial forward edges to its left and Q initial reverse edges to its right predict max(0,L-P,R-Q) visits in the shortest execution. The endpoints request one visit per center firing, plus one more for an active fast endpoint. The middle requests one per center firing.",
+    "With one active region or two same-oriented active regions no nonempty cycle exists. With both inactive expect unit rate everywhere. With both mirror regions active expect a nonempty cycle for every entry, with equal center counts and twice as many visits on the fast arc as on the slow arc. Test separately whether every maximal execution can continue or some legal orders can terminate.",
+    "Construct a closed schedule for each mirror double-active entry: fire each slow-arc site once in a topological order of its initial path, the fast arc once, both middles, the fast arc again, both centers. Try both tie orders. Verify local guards, admissibility, inverse and exact direction recurrence. Test unconstrained min-site and max-site schedulers separately, stopping only at a repeated state, terminal or declared budget. No reset between firings."
+  ],
+  "extension": {
+    "arcs": [[4, 5], [7, 4], [11, 11], [17, 8], [31, 18], [32, 33], [63, 62]],
+    "directions": ["all forward", "all reverse", "even positions reverse", "(j*j+3*j+1) mod 7 < 3 using zero-based bit position"],
+    "layout": "mirror",
+    "active_mask": 3,
+    "scope": "Check both constructive orders. Follow each unconstrained priority for at most 8*N*N events or the first repeat or terminal. Record representative full prefixes, recurrent sections, accumulated frequencies and any budget refusal. Do not extrapolate finite state exhaustion on these larger rings."
+  },
+  "decision": "Only a closed nonempty direction cycle with unequal rates under real local guards counts as a witness. A scheduler-specific cycle, universal continuation on an explicitly exhausted finite domain and a general existence argument must be reported separately. A failure of the cut formula, diamond, or an arbitrary order must stay in the archive. Acyclicity validation is a global check in the host; only claim it can be removed on a certified invariant set where every locally allowed candidate is valid. Keep all single-bar evidence unchanged."
+}
