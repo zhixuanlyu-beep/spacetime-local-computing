@@ -1,0 +1,133 @@
+{
+  "stage": "M29",
+  "version": 1,
+  "question": "Does the M18 clock/edge loop have predictive power on held-out return counts and larger rings? Distinguish an explicit engineered response to a directed carrier from a scalar-density or gravity law.",
+  "background": "Keep the actual M11 uniform graph steps and M18 arm rule. M24 optical columns retain both first ports as controls. Earlier k=1,2,3 and some small seam failures were seen. New predictions are analytic, with no fitting on larger graphs. Do not reinterpret cell bits as elapsed time.",
+  "domain": {
+    "known_k": [
+      1,
+      2,
+      3
+    ],
+    "held_k": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      12
+    ],
+    "radii_above_8k": [
+      4,
+      10
+    ],
+    "reverse_seam": [
+      false,
+      true
+    ],
+    "remote_load": [
+      false,
+      true
+    ],
+    "center": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "gray": [
+      [],
+      [
+        0,
+        2,
+        2
+      ]
+    ],
+    "quarter": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "settings": [
+      "connected",
+      "cut_matter",
+      "cut_clock",
+      "cut_feedback",
+      "equal_inner",
+      "equal_outer"
+    ]
+  },
+  "preparation": "Full Cartesian product. Use M18 initial directions, particles at -5 and -3, foreground (0,0,m,0) and optional gray chain on [1,2]. The remote load adds two particles each at x=+/-(8k+2) and a canonical gray chain [0,2,2] on each of the two outgoing-index intervals there. All radii are in black sites. Compare the central chamber through radius 8k+1, excluding the outermost external intervals, both after the first pulse and after each continuation.",
+  "interventions": "Right-moving occupation at 0 (m & 1) toggles the dilation edges at the entrance. Feed first optical port p into a second toggle, on both branches even if one has zero amplitude. cut_matter sets only the entrance signal to zero. cut_clock preserves every graph event and omits both waves' shift impulses. cut_feedback passes zero on both output branches. Clock sockets are (-2,+1), except equal_inner (-1,+1) and equal_outer (-2,+2), two pairs equidistant by black intervals. First analyzer quarter q, second 0. All other controls remain identical.",
+  "dynamics": "No imposed clock quotas. Each packet samples k successive actual returns at 0, tracing both opposite prerequisite priorities from each physical initial cut. Require each local guard, equal graph and per-site histories modulo independent ordering, legal named boundaries, and exact inverse on each continuation and first segment with a fresh future-site priority. Preserve measured 8-bit per-site firing counters per packet for the inverse, no input graph or forward order as a runtime oracle. Check physical order, peak counts, and directions. Audit hidden assumptions. Errors remain rows. A shared physical route is permitted across settings only when its entrance graph and actual toggle choices coincide.",
+  "prediction": "For cumulative b central visits let a be b plus the number of visits with dilation active. Before any preliminary moves, predict n(0)=n(-1)=b, n(-j)=max(0,a-floor((j-1)/2)) for j>=2, n(j)=max(0,b-floor(j/2)) for j>=1. Total a^2+b^2+2b. Per-packet multiplicities are cumulative differences. The largest possible left extent after both packets is 8k. The sufficient symmetric halo to test is 8k+1, without claiming minimality.",
+  "optical": "For each packet count actual socket activations. If shifts are connected, d=visits(A)-visits(B), else d=0. For the i-eigenclock predict P(port 0)=(1+cos((q-d)*pi/2))/2. Use predicted n for predicted d. Joint probabilities in quarters are products of first probabilities and the respective conditional seconds. Do not feed any prediction into the simulator. Generate exact optical maps from the ordered actual socket firings, check inverse from independent reverse firings and check all 512 basis vectors per distinct map. Preserve joint weights of both branches. Report a q to q+2 paired effect on the final dilation probability and tests 0 versus 1, 1 versus 2, 1 versus 3, distinguishing orientation and total occupation. A phase-only change must not alter the first graph.",
+  "near_control": {
+    "k": [
+      2,
+      5,
+      8,
+      12
+    ],
+    "center": [
+      0,
+      1
+    ],
+    "gray": [
+      [],
+      [
+        0,
+        2,
+        2
+      ]
+    ],
+    "preparations": [
+      [
+        -4
+      ],
+      [
+        3
+      ],
+      [
+        -4,
+        3
+      ]
+    ],
+    "expectation": "At radius 8k+4, original seam, no load, apply these legal exterior firings before arming. Predict one fewer first-packet occurrence per prepared site and equal first and final graphs and optical distributions to the corresponding unadvanced input on both continuations. Compare ordinary clock sockets."
+  },
+  "pressure": {
+    "k": [
+      2,
+      4,
+      7,
+      12
+    ],
+    "radii": "unique 3,4,5,k+2,2k+1,4k+1,6k+1,8k,8k+1",
+    "center": [
+      0,
+      1
+    ],
+    "gray": [
+      [],
+      [
+        0,
+        2,
+        2
+      ]
+    ],
+    "seam": [
+      false,
+      true
+    ],
+    "conditions": "No remote load. Attempt each signal separately on the connected graph. Compare predicted total, complete site counts and ordinary socket counts separately. Check directed graph validity at every step through radius eight, at least each central return and packet boundary elsewhere. Preserve cycles, blocked ports, membership failures and overruns. Do not pool this stress panel into main estimates."
+  },
+  "resources": {
+    "events_per_packet": 8192,
+    "per_site_bits": 8,
+    "gray_limit": 16,
+    "local_orders": 2
+  },
+  "decision": "Report calibration and held-out separately. Require exact per-site counts, causal agreement on tested orders, recovery, chamber agreement and exact joint predictions before claiming finite robustness. Keep any mismatch, even with a valid clock ratio. Even multiples of four can hide different counts through phase wrapping. Equal-distance placement, orientation, forced controls and stress cases test overgeneralizations. No inferred metric, gravitational effect, continuum limit, arbitrary-order proof or clock-free external apparatus."
+}
