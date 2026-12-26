@@ -1,0 +1,8 @@
+{
+  "stage": "M31",
+  "scope": "Post-hoc diagnostic only. The original M30 and M31 endpoints remain unchanged.",
+  "source": "M30-rings.json.gz, measured and expanded entries in exhaustive, horizon and matter. Only attempted returns refused as a directed cycle. Exclude the earlier M29 pressure cases.",
+  "known": "Both priority schedules have the same final incomplete section in all 142 exhaustive, 104 horizon, 46 primary matter and 10 expanded matter refusals. Earlier completed sections can differ. Observed visiting order is 1,...,r,-r,...,-2 then rejection at -1.",
+  "question": "Is the entire sequence forced by local direction guards, independently of the preference rule?",
+  "check": "At every radius of these records use the spent exterior cut, test direction guards for every station before each next step and demand a unique eligible station. Reconstruct acyclicity independently, including the two dilation edges. Compare the forced prefix and the first rejected station to both schedules. This checks projected directions only, without claiming capacity for the gray or particle data."
+}
