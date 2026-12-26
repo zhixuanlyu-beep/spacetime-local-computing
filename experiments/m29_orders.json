@@ -1,0 +1,10 @@
+{
+  "stage": "M29",
+  "version": 1,
+  "supplement": true,
+  "reason": "Post-hoc after observing a small M29 sample and the M18 k=2 enumerations. Strengthen the two-schedule test for successful main-panel cut segments only. Do not pool failed or short rings, arbitrary added events or initial orientations.",
+  "hypothesis": "In the M11 uniform local transformation, distinct simultaneously enabled black sites in a fixed activity sector access disjoint changing components. Split opposite neighbor particle lanes and treat each gray interval as one resource. Include the chord, hidden site, central edge cases, all guard reads and the clock socket. Count every syntactic overlap conservatively, including read-read overlaps.",
+  "checks": "For each main radius and activity sector, enumerate all unordered site pairs. If their resource sets overlap require contradictory signs in their forward enablement guards. On every distinct main trajectory, order all touching operations on each resource and compare labeled precedence edges built separately for both demand orders. Test a topological order unrelated to the two priorities in the real graph, including cell bits, names, gray chains, inverse cuts and clock permutations. Check that the k-th center firing is the unique sink, and expose the two fixed untouched distant signs. Preserve failures.",
+  "counting": "Bound the number of linearizations from below using products of factorials of equal-height layer widths. Record exact integer lower bounds with depths, peak width, and reference order count. On k=2 ordinary and active first packets compare exact ideal enumeration against the historical M18 counts. No quantum amplitudes are assigned to relative event orders.",
+  "scope": "Provide a conditional interchange argument for the successful finite event multisets and the declared local semantics. Do not assume that data agreement for two traces proves arbitrary-order invariance. Distinguish external validation, conditioning on one finite cut, and additional events outside it."
+}
