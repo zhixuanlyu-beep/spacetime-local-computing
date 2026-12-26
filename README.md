@@ -2,12 +2,13 @@
 
 **如果只给出输入、允许的观察和资源上限，能找到可以保存、组合和反复执行的局部结构吗？**
 
-**研究入口**　[第三份综合报告](THIRD_REPORT.md) · [下载离线实验手册](https://github.com/zhixuanlyu-beep/spacetime-local-computing/raw/refs/tags/M25/docs/atlas.html) · [自己试一张表或一组粒子](docs/M19.md) · [后续计划](FOLLOW_UP.md) · [阶段记录](PLAN.md)
+**研究入口**　[学习片段的实际部署](docs/M26.md) · [第三份综合报告](THIRD_REPORT.md) · [下载离线实验手册](https://github.com/zhixuanlyu-beep/spacetime-local-computing/raw/refs/tags/M25/docs/atlas.html) · [自己试一张表或一组粒子](docs/M19.md) · [后续计划](FOLLOW_UP.md) · [阶段记录](PLAN.md)
 
 [四步覆盖](docs/M25.md) · [可变图相干反馈](docs/M24.md) · [回退需要几位](docs/M23.md) · [IC 配对](docs/M22.md) · [自动提取局部结构](docs/M21.md) · [部署与回收](docs/M20.md) · [第二份报告](SECOND_REPORT.md)
 
 - 输入是完整真值表且任务宽度不超过七位时，可以从局域门自动合成可回退的图。两类通用编译器覆盖本轮全部 75 个样本。只允许六个预制子图时覆盖 45 个。
 - 从训练电路自动提取三输入局部结构后，20 个新公式中有 12 个选序电路变短，44 张随机表没有变化。训练和全图变量选序另计。
+- 把学习库直接部署在另一组 32 张六输入表上，按前段预测保留片段。31 门位下的换新公式共用 80,821 单位工作，择短整图为 62,704。2,016 次命中全部来自普通节点。统一取反接口可以让学习片段也命中，计入接线和控制后仍多花 256。
 - 先尝试保留整图。相同门位上限下，每组处理 256 个任务，择短整图在 15 个条件中的 13 个稳定少做工作。另两组的结果随槽位分配变化。更换任务但继续使用相同的两个小组件时，31 门位上预装组件能节省工作。计入选择的单价提高后，优势消失。
 - 在中心点自身两次返回之间，改变一个粒子位可以让钟口的真实触发数从 2∶2 变成 4∶2。改变分析相位后，接通反馈的 512 对样本全部改变第二轮接线，断线为 0 对。膨胀边规则、钟和光学操作由人指定。
 - 单看带时间标签的末态图和全部光场，仍可能有 20,020 个不同的起点。对这组有限切面，多保留 15 位恰好能全部恢复。用 `python -m stlocal.lab origin 0 20019 --ranked` 实际交换两个起点的记录。
@@ -64,6 +65,12 @@ python -m stlocal.lab synth 3 0x96 --input 111 --target 1
 python -m stlocal.lab synth 6 0x0400400008008000 --regions --input 001111 --target 1
 python -m stlocal.lab clock --cells 0010 --gray
 python -m stlocal.lab clock --cells 0010 --gray --disconnect
+```
+
+用自己的两组表[比较常驻和整图的成本](docs/M26.md)。
+
+```sh
+python -m stlocal.try_service 6 --prefix 0x00ffed12ffffffff --test 0x0000408000008040 --sites 31
 ```
 
 想看一个实际的发现过程，可以重放 AND 的空程序与首个通过的候选。

@@ -1,0 +1,362 @@
+{
+  "controlled": {
+    "actual_uses": 64,
+    "extra_to_force": -784,
+    "forecast_calls": 2240,
+    "forecast_uses": 32,
+    "prefix": {
+      "calls": 560,
+      "control": 16,
+      "events": {
+        "attach": 1768,
+        "binding": 560,
+        "connect": 4672,
+        "description": 560,
+        "detach": 1768,
+        "disconnect": 4672,
+        "gates": 1288,
+        "install": 1288,
+        "lane_return": 1768,
+        "retire": 1288,
+        "validate": 3056
+      },
+      "gates": 1288,
+      "hits": 0,
+      "keep": [],
+      "macros": {
+        "130": {
+          "calls": 8,
+          "hit_tables": [],
+          "hits": 0,
+          "tables": [
+            "00ffed12ffffffff"
+          ]
+        },
+        "6": {
+          "calls": 8,
+          "hit_tables": [],
+          "hits": 0,
+          "tables": [
+            "eddddeeedeeeeddd"
+          ]
+        }
+      },
+      "outputs": "832a72d5c1f3480fa82bb657b1b2a0536918845385bd1d48f86f81f0a2789275",
+      "paid": 23200,
+      "parent": 496,
+      "roles": {
+        "macro_forward_calls": 16,
+        "node_cleanup_calls": 248,
+        "node_forward_calls": 296
+      },
+      "selection": 0,
+      "sites": 0,
+      "work": 22688
+    },
+    "prefix_install_retire": 48,
+    "prefix_key": 10,
+    "rows": {
+      "checked": 2048,
+      "detected": 160,
+      "wrong_polarity": 256
+    },
+    "strict_threshold": 48,
+    "suffix": {
+      "force": {
+        "calls": 2240,
+        "control": 64,
+        "events": {
+          "attach": 7136,
+          "binding": 2240,
+          "connect": 1840,
+          "description": 168,
+          "detach": 7136,
+          "disconnect": 1840,
+          "gates": 4512,
+          "install": 565,
+          "lane_return": 7136,
+          "probe": 2240,
+          "retain": 17920,
+          "retire": 565,
+          "validate": 1169
+        },
+        "gates": 4512,
+        "hits": 2080,
+        "including_prefix": 81077,
+        "keep": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6,
+          8,
+          10
+        ],
+        "macros": {
+          "130": {
+            "calls": 32,
+            "hit_tables": [
+              "0000408000008040"
+            ],
+            "hits": 32,
+            "tables": [
+              "0000408000008040"
+            ]
+          }
+        },
+        "outputs": "ce8dc4e2b07c028af9d67ab29902145ac32cb6240dc3757bfea08cb9a6a7fc3f",
+        "paid": 57877,
+        "parent": 1984,
+        "roles": {
+          "macro_cleanup_calls": 32,
+          "macro_cleanup_hits": 32,
+          "macro_forward_calls": 32,
+          "macro_forward_hits": 32,
+          "node_cleanup_calls": 960,
+          "node_cleanup_hits": 960,
+          "node_forward_calls": 1216,
+          "node_forward_hits": 1056
+        },
+        "selection": 1362,
+        "sites": 21,
+        "work": 54467
+      },
+      "prediction": {
+        "calls": 2240,
+        "control": 64,
+        "events": {
+          "attach": 7136,
+          "binding": 2240,
+          "connect": 2785,
+          "description": 231,
+          "detach": 7136,
+          "disconnect": 2785,
+          "gates": 4512,
+          "install": 817,
+          "lane_return": 7136,
+          "probe": 2240,
+          "retain": 15680,
+          "retire": 817,
+          "validate": 1736
+        },
+        "gates": 4512,
+        "hits": 2016,
+        "including_prefix": 81861,
+        "keep": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6,
+          8
+        ],
+        "macros": {
+          "130": {
+            "calls": 32,
+            "hit_tables": [],
+            "hits": 0,
+            "tables": [
+              "0000408000008040"
+            ]
+          }
+        },
+        "outputs": "ce8dc4e2b07c028af9d67ab29902145ac32cb6240dc3757bfea08cb9a6a7fc3f",
+        "paid": 58661,
+        "parent": 1984,
+        "roles": {
+          "macro_cleanup_calls": 32,
+          "macro_forward_calls": 32,
+          "node_cleanup_calls": 960,
+          "node_cleanup_hits": 960,
+          "node_forward_calls": 1216,
+          "node_forward_hits": 1056
+        },
+        "selection": 1362,
+        "sites": 17,
+        "work": 55251
+      }
+    },
+    "unseen_key": 10
+  },
+  "original": {
+    "actual_uses": 0,
+    "extra_to_force": 2283,
+    "forecast_calls": 2240,
+    "forecast_uses": 32,
+    "prefix": {
+      "calls": 560,
+      "control": 0,
+      "events": {
+        "attach": 1760,
+        "binding": 560,
+        "connect": 4656,
+        "description": 560,
+        "detach": 1760,
+        "disconnect": 4656,
+        "gates": 1288,
+        "install": 1288,
+        "lane_return": 1760,
+        "retire": 1288,
+        "validate": 3048
+      },
+      "gates": 1288,
+      "hits": 0,
+      "keep": [],
+      "macros": {
+        "130": {
+          "calls": 8,
+          "hit_tables": [],
+          "hits": 0,
+          "tables": [
+            "00ffed12ffffffff"
+          ]
+        },
+        "6": {
+          "calls": 8,
+          "hit_tables": [],
+          "hits": 0,
+          "tables": [
+            "eddddeeedeeeeddd"
+          ]
+        }
+      },
+      "outputs": "832a72d5c1f3480fa82bb657b1b2a0536918845385bd1d48f86f81f0a2789275",
+      "paid": 23120,
+      "parent": 496,
+      "roles": {
+        "macro_forward_calls": 16,
+        "node_cleanup_calls": 248,
+        "node_forward_calls": 296
+      },
+      "selection": 0,
+      "sites": 0,
+      "work": 22624
+    },
+    "prefix_install_retire": 43,
+    "prefix_key": 10,
+    "rows": {
+      "checked": 2048,
+      "detected": 0,
+      "wrong_polarity": 0
+    },
+    "strict_threshold": 54,
+    "suffix": {
+      "force": {
+        "calls": 2240,
+        "control": 0,
+        "events": {
+          "attach": 7072,
+          "binding": 2240,
+          "connect": 2606,
+          "description": 232,
+          "detach": 7072,
+          "disconnect": 2606,
+          "gates": 4448,
+          "install": 757,
+          "lane_return": 7072,
+          "probe": 2240,
+          "retain": 17920,
+          "retire": 757,
+          "validate": 1616
+        },
+        "gates": 4448,
+        "hits": 2016,
+        "including_prefix": 83104,
+        "keep": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6,
+          8,
+          10
+        ],
+        "macros": {
+          "130": {
+            "calls": 32,
+            "hit_tables": [],
+            "hits": 0,
+            "tables": [
+              "0000408000008040"
+            ]
+          }
+        },
+        "outputs": "ce8dc4e2b07c028af9d67ab29902145ac32cb6240dc3757bfea08cb9a6a7fc3f",
+        "paid": 59984,
+        "parent": 1984,
+        "roles": {
+          "macro_cleanup_calls": 32,
+          "macro_forward_calls": 32,
+          "node_cleanup_calls": 960,
+          "node_cleanup_hits": 960,
+          "node_forward_calls": 1216,
+          "node_forward_hits": 1056
+        },
+        "selection": 1362,
+        "sites": 21,
+        "work": 56638
+      },
+      "prediction": {
+        "calls": 2240,
+        "control": 0,
+        "events": {
+          "attach": 7072,
+          "binding": 2240,
+          "connect": 2593,
+          "description": 231,
+          "detach": 7072,
+          "disconnect": 2593,
+          "gates": 4448,
+          "install": 753,
+          "lane_return": 7072,
+          "probe": 2240,
+          "retain": 15680,
+          "retire": 753,
+          "validate": 1608
+        },
+        "gates": 4448,
+        "hits": 2016,
+        "including_prefix": 80821,
+        "keep": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6,
+          8
+        ],
+        "macros": {
+          "130": {
+            "calls": 32,
+            "hit_tables": [],
+            "hits": 0,
+            "tables": [
+              "0000408000008040"
+            ]
+          }
+        },
+        "outputs": "ce8dc4e2b07c028af9d67ab29902145ac32cb6240dc3757bfea08cb9a6a7fc3f",
+        "paid": 57701,
+        "parent": 1984,
+        "roles": {
+          "macro_cleanup_calls": 32,
+          "macro_forward_calls": 32,
+          "node_cleanup_calls": 960,
+          "node_cleanup_hits": 960,
+          "node_forward_calls": 1216,
+          "node_forward_hits": 1056
+        },
+        "selection": 1362,
+        "sites": 17,
+        "work": 54355
+      }
+    },
+    "unseen_key": 13
+  },
+  "primary_raw": "bf71a867be261e773af205f572d0ef07d72d25359f113f4f694ea058384b5425",
+  "protocol": "fc38ab69d87cb716889abf1256e918d80c9bcf500bc193a7e1af8835f60ee8c4"
+}
