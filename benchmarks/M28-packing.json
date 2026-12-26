@@ -1,0 +1,75 @@
+{
+  "layouts": {
+    "dense": {
+      "basis_roundtrips": 1048576,
+      "blocks": [
+        {
+          "controls": 19,
+          "cycles": {
+            "2": 20020
+          },
+          "flat_program_bits": 8813376,
+          "gates": 367224,
+          "width": 20
+        }
+      ],
+      "data_wires": 20,
+      "flat_program_bits": 8813376,
+      "gates": 367224,
+      "invalid": 12748,
+      "origins": 20020,
+      "parallel_block_depth": 367224,
+      "physical_roundtrips": 79,
+      "released": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "retained": 15,
+      "serial_index_bits": 19
+    },
+    "split": {
+      "basis_roundtrips": 1048576,
+      "blocks": [
+        {
+          "controls": 13,
+          "cycles": {
+            "2": 1430
+          },
+          "flat_program_bits": 364582,
+          "gates": 21446,
+          "width": 14
+        },
+        {
+          "controls": 5,
+          "cycles": {
+            "2": 10,
+            "3": 2
+          },
+          "flat_program_bits": 576,
+          "gates": 72,
+          "width": 6
+        }
+      ],
+      "data_wires": 20,
+      "flat_program_bits": 365158,
+      "gates": 21518,
+      "invalid": 12748,
+      "origins": 20020,
+      "parallel_block_depth": 21446,
+      "physical_roundtrips": 79,
+      "released": [
+        11,
+        12,
+        13,
+        18,
+        19
+      ],
+      "retained": 15,
+      "serial_index_bits": 15
+    }
+  },
+  "registration": "08dfdcc94ec2cf834046d44c26349dcbbbb0f5b30fd1e043d342d3920756f21a"
+}

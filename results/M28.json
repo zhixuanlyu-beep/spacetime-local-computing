@@ -1,0 +1,2096 @@
+{
+  "format": 1,
+  "protocol": "1a50ffb22d39499e1e7a2ddcfafbc69b54a71595d8d6595c0778aae83287265c",
+  "raw_sha256": {
+    "M28-observer.json.gz": "54cfdda07154e566c9c9b98e7d9da82a9b6bd7fd08a69f0938bd4983ee48b2ee"
+  },
+  "result": {
+    "fixed": {
+      "alternative": 1,
+      "controls": {
+        "displaced": "no enabled local instruction",
+        "links": [
+          {
+            "blocked_pc": 5,
+            "recovered": true,
+            "site": 0
+          },
+          {
+            "blocked_pc": 2,
+            "recovered": true,
+            "site": 0
+          }
+        ],
+        "prefix_recoveries": [
+          [
+            271,
+            271
+          ]
+        ],
+        "step": {
+          "blocked_pc": 3,
+          "recovered": true,
+          "site": 1
+        }
+      },
+      "data_ones": [
+        0,
+        0
+      ],
+      "environment": {
+        "all": {
+          "classes": 1,
+          "echo": [
+            1,
+            1
+          ],
+          "equal_pairs": 1,
+          "pair_sample": 1,
+          "width": 0
+        },
+        "all_uncopied": {
+          "classes": 1,
+          "echo": [
+            1,
+            1
+          ],
+          "equal_pairs": 1,
+          "pair_sample": 1,
+          "width": 0
+        },
+        "bit": {
+          "classes": 1,
+          "echo": [
+            1,
+            1
+          ],
+          "equal_pairs": 1,
+          "pair_sample": 1,
+          "width": 0
+        },
+        "bit_uncopied": {
+          "classes": 1,
+          "echo": [
+            1,
+            1
+          ],
+          "equal_pairs": 1,
+          "pair_sample": 1,
+          "width": 0
+        },
+        "blank": {
+          "classes": 1,
+          "echo": [
+            1,
+            1
+          ],
+          "equal_pairs": 1,
+          "pair_sample": 1,
+          "width": 0
+        }
+      },
+      "failures": [],
+      "firings": 88,
+      "inputs": 1,
+      "operational": true,
+      "peak_offset": 0,
+      "restored": 1,
+      "routes": [
+        {
+          "actions": 271,
+          "capture_hops": 0,
+          "codec_flat_rom_bits": 0,
+          "compact_program_bits": 3794,
+          "hops": 176,
+          "local_dispatch_bits": 9756,
+          "mutable_layout": 264,
+          "offsets": 0,
+          "ops": {
+            "arm": 1,
+            "east": 88,
+            "first": 24,
+            "mix1": 2,
+            "mix2": 2,
+            "phase": 1,
+            "second": 64,
+            "switch": 1,
+            "west": 88
+          },
+          "payload_width": 0,
+          "pc_width": 9,
+          "rail_slots": 264,
+          "ready_for_graph": 0,
+          "record_ready": 0,
+          "retained": 0,
+          "routed_control_slots": 1760,
+          "routed_data_slots": 0,
+          "scratch_record": 0,
+          "segments": {
+            "clear": {
+              "actions": 0,
+              "hops": 0
+            },
+            "distribute": {
+              "actions": 0,
+              "hops": 0
+            },
+            "graph": {
+              "actions": 271,
+              "hops": 176
+            },
+            "observe": {
+              "actions": 0,
+              "hops": 0
+            }
+          }
+        },
+        {
+          "actions": 271,
+          "capture_hops": 0,
+          "codec_flat_rom_bits": 0,
+          "compact_program_bits": 3794,
+          "hops": 176,
+          "local_dispatch_bits": 9756,
+          "mutable_layout": 264,
+          "offsets": 0,
+          "ops": {
+            "arm": 1,
+            "east": 88,
+            "first": 24,
+            "mix1": 2,
+            "mix2": 2,
+            "phase": 1,
+            "second": 64,
+            "switch": 1,
+            "west": 88
+          },
+          "payload_width": 0,
+          "pc_width": 9,
+          "rail_slots": 264,
+          "ready_for_graph": 0,
+          "record_ready": 0,
+          "retained": 0,
+          "routed_control_slots": 1760,
+          "routed_data_slots": 0,
+          "scratch_record": 0,
+          "segments": {
+            "clear": {
+              "actions": 0,
+              "hops": 0
+            },
+            "distribute": {
+              "actions": 0,
+              "hops": 0
+            },
+            "graph": {
+              "actions": 271,
+              "hops": 176
+            },
+            "observe": {
+              "actions": 0,
+              "hops": 0
+            }
+          }
+        }
+      ],
+      "views": {
+        "incident": [
+          {
+            "bits": 0,
+            "classes": 1,
+            "largest": 1,
+            "radius": 0,
+            "witness": []
+          },
+          {
+            "bits": 0,
+            "classes": 1,
+            "largest": 1,
+            "radius": 1,
+            "witness": []
+          },
+          {
+            "bits": 0,
+            "classes": 1,
+            "largest": 1,
+            "radius": 2,
+            "witness": []
+          },
+          {
+            "bits": 0,
+            "classes": 1,
+            "largest": 1,
+            "radius": 3,
+            "witness": []
+          },
+          {
+            "bits": 0,
+            "classes": 1,
+            "largest": 1,
+            "radius": 4,
+            "witness": []
+          },
+          {
+            "bits": 0,
+            "classes": 1,
+            "largest": 1,
+            "radius": 5,
+            "witness": []
+          },
+          {
+            "bits": 0,
+            "classes": 1,
+            "largest": 1,
+            "radius": 6,
+            "witness": []
+          },
+          {
+            "bits": 0,
+            "classes": 1,
+            "largest": 1,
+            "radius": 7,
+            "witness": []
+          },
+          {
+            "bits": 0,
+            "classes": 1,
+            "largest": 1,
+            "radius": 8,
+            "witness": []
+          },
+          {
+            "bits": 0,
+            "classes": 1,
+            "largest": 1,
+            "radius": 9,
+            "witness": []
+          },
+          {
+            "bits": 0,
+            "classes": 1,
+            "largest": 1,
+            "radius": 10,
+            "witness": []
+          },
+          {
+            "bits": 0,
+            "classes": 1,
+            "largest": 1,
+            "radius": 11,
+            "witness": []
+          },
+          {
+            "bits": 0,
+            "classes": 1,
+            "largest": 1,
+            "radius": 12,
+            "witness": []
+          },
+          {
+            "bits": 0,
+            "classes": 1,
+            "largest": 1,
+            "radius": 13,
+            "witness": []
+          },
+          {
+            "bits": 0,
+            "classes": 1,
+            "largest": 1,
+            "radius": 14,
+            "witness": []
+          },
+          {
+            "bits": 0,
+            "classes": 1,
+            "largest": 1,
+            "radius": 15,
+            "witness": []
+          },
+          {
+            "bits": 0,
+            "classes": 1,
+            "largest": 1,
+            "radius": 16,
+            "witness": []
+          }
+        ],
+        "sensors": [
+          {
+            "bits": 0,
+            "classes": 1,
+            "largest": 1,
+            "radius": 0,
+            "witness": []
+          },
+          {
+            "bits": 0,
+            "classes": 1,
+            "largest": 1,
+            "radius": 1,
+            "witness": []
+          },
+          {
+            "bits": 0,
+            "classes": 1,
+            "largest": 1,
+            "radius": 2,
+            "witness": []
+          },
+          {
+            "bits": 0,
+            "classes": 1,
+            "largest": 1,
+            "radius": 3,
+            "witness": []
+          },
+          {
+            "bits": 0,
+            "classes": 1,
+            "largest": 1,
+            "radius": 4,
+            "witness": []
+          },
+          {
+            "bits": 0,
+            "classes": 1,
+            "largest": 1,
+            "radius": 5,
+            "witness": []
+          },
+          {
+            "bits": 0,
+            "classes": 1,
+            "largest": 1,
+            "radius": 6,
+            "witness": []
+          },
+          {
+            "bits": 0,
+            "classes": 1,
+            "largest": 1,
+            "radius": 7,
+            "witness": []
+          },
+          {
+            "bits": 0,
+            "classes": 1,
+            "largest": 1,
+            "radius": 8,
+            "witness": []
+          },
+          {
+            "bits": 0,
+            "classes": 1,
+            "largest": 1,
+            "radius": 9,
+            "witness": []
+          },
+          {
+            "bits": 0,
+            "classes": 1,
+            "largest": 1,
+            "radius": 10,
+            "witness": []
+          },
+          {
+            "bits": 0,
+            "classes": 1,
+            "largest": 1,
+            "radius": 11,
+            "witness": []
+          },
+          {
+            "bits": 0,
+            "classes": 1,
+            "largest": 1,
+            "radius": 12,
+            "witness": []
+          },
+          {
+            "bits": 0,
+            "classes": 1,
+            "largest": 1,
+            "radius": 13,
+            "witness": []
+          },
+          {
+            "bits": 0,
+            "classes": 1,
+            "largest": 1,
+            "radius": 14,
+            "witness": []
+          },
+          {
+            "bits": 0,
+            "classes": 1,
+            "largest": 1,
+            "radius": 15,
+            "witness": []
+          },
+          {
+            "bits": 0,
+            "classes": 1,
+            "largest": 1,
+            "radius": 16,
+            "witness": []
+          }
+        ]
+      }
+    },
+    "paired": {
+      "alternative": 1024,
+      "controls": {
+        "capacity": "insufficient persistent record space",
+        "displaced": "no enabled local instruction",
+        "links": [
+          {
+            "blocked_pc": 0,
+            "recovered": true,
+            "site": 0
+          },
+          {
+            "blocked_pc": 154,
+            "recovered": true,
+            "site": 0
+          }
+        ],
+        "prefix_recoveries": [
+          [
+            861,
+            861
+          ],
+          [
+            861,
+            861
+          ]
+        ],
+        "sensor": {
+          "blocked_pc": 4,
+          "recovered": true,
+          "site": -4
+        },
+        "step": {
+          "blocked_pc": 393,
+          "recovered": true,
+          "site": 1
+        },
+        "swap": [
+          896,
+          127
+        ]
+      },
+      "data_ones": [
+        217600,
+        217600
+      ],
+      "environment": {
+        "all": {
+          "classes": 1024,
+          "echo": [
+            1,
+            1024
+          ],
+          "equal_pairs": 32,
+          "pair_sample": 32,
+          "width": 10
+        },
+        "all_uncopied": {
+          "classes": 1,
+          "echo": [
+            1,
+            1
+          ],
+          "equal_pairs": 1024,
+          "pair_sample": 32,
+          "width": 10
+        },
+        "bit": {
+          "classes": 2,
+          "echo": [
+            1,
+            2
+          ],
+          "equal_pairs": 512,
+          "pair_sample": 32,
+          "width": 1
+        },
+        "bit_uncopied": {
+          "classes": 1,
+          "echo": [
+            1,
+            1
+          ],
+          "equal_pairs": 1024,
+          "pair_sample": 32,
+          "width": 1
+        },
+        "blank": {
+          "classes": 1,
+          "echo": [
+            1,
+            1
+          ],
+          "equal_pairs": 1024,
+          "pair_sample": 32,
+          "width": 0
+        }
+      },
+      "failures": [],
+      "firings": 84992,
+      "inputs": 1024,
+      "operational": true,
+      "peak_offset": 1,
+      "restored": 1024,
+      "routes": [
+        {
+          "actions": 861,
+          "capture_hops": 170,
+          "codec_flat_rom_bits": 0,
+          "compact_program_bits": 12054,
+          "hops": 686,
+          "local_dispatch_bits": 32718,
+          "mutable_layout": 332,
+          "offsets": 10,
+          "ops": {
+            "arm": 1,
+            "copy": 40,
+            "east": 343,
+            "first": 24,
+            "mix1": 2,
+            "mix2": 2,
+            "offset": 20,
+            "phase": 1,
+            "second": 64,
+            "sense": 10,
+            "swap": 10,
+            "switch": 1,
+            "west": 343
+          },
+          "payload_width": 1,
+          "pc_width": 10,
+          "rail_slots": 312,
+          "ready_for_graph": 390,
+          "record_ready": 190,
+          "retained": 10,
+          "routed_control_slots": 7546,
+          "routed_data_slots": 686,
+          "scratch_record": 0,
+          "segments": {
+            "clear": {
+              "actions": 200,
+              "hops": 170
+            },
+            "distribute": {
+              "actions": 200,
+              "hops": 170
+            },
+            "graph": {
+              "actions": 271,
+              "hops": 176
+            },
+            "observe": {
+              "actions": 190,
+              "hops": 170
+            }
+          }
+        },
+        {
+          "actions": 861,
+          "capture_hops": 170,
+          "codec_flat_rom_bits": 0,
+          "compact_program_bits": 12054,
+          "hops": 686,
+          "local_dispatch_bits": 32718,
+          "mutable_layout": 332,
+          "offsets": 10,
+          "ops": {
+            "arm": 1,
+            "copy": 40,
+            "east": 343,
+            "first": 24,
+            "mix1": 2,
+            "mix2": 2,
+            "offset": 20,
+            "phase": 1,
+            "second": 64,
+            "sense": 10,
+            "swap": 10,
+            "switch": 1,
+            "west": 343
+          },
+          "payload_width": 1,
+          "pc_width": 10,
+          "rail_slots": 312,
+          "ready_for_graph": 390,
+          "record_ready": 190,
+          "retained": 10,
+          "routed_control_slots": 7546,
+          "routed_data_slots": 686,
+          "scratch_record": 0,
+          "segments": {
+            "clear": {
+              "actions": 200,
+              "hops": 170
+            },
+            "distribute": {
+              "actions": 200,
+              "hops": 170
+            },
+            "graph": {
+              "actions": 271,
+              "hops": 176
+            },
+            "observe": {
+              "actions": 190,
+              "hops": 170
+            }
+          }
+        }
+      ],
+      "views": {
+        "incident": [
+          {
+            "bits": 10,
+            "classes": 1,
+            "largest": 1024,
+            "radius": 0,
+            "witness": [
+              0,
+              1
+            ]
+          },
+          {
+            "bits": 10,
+            "classes": 1,
+            "largest": 1024,
+            "radius": 1,
+            "witness": [
+              0,
+              1
+            ]
+          },
+          {
+            "bits": 9,
+            "classes": 2,
+            "largest": 512,
+            "radius": 2,
+            "witness": [
+              0,
+              1
+            ]
+          },
+          {
+            "bits": 8,
+            "classes": 4,
+            "largest": 256,
+            "radius": 3,
+            "witness": [
+              0,
+              2
+            ]
+          },
+          {
+            "bits": 7,
+            "classes": 8,
+            "largest": 128,
+            "radius": 4,
+            "witness": [
+              0,
+              2
+            ]
+          },
+          {
+            "bits": 6,
+            "classes": 16,
+            "largest": 64,
+            "radius": 5,
+            "witness": [
+              0,
+              4
+            ]
+          },
+          {
+            "bits": 5,
+            "classes": 32,
+            "largest": 32,
+            "radius": 6,
+            "witness": [
+              0,
+              4
+            ]
+          },
+          {
+            "bits": 4,
+            "classes": 64,
+            "largest": 16,
+            "radius": 7,
+            "witness": [
+              0,
+              8
+            ]
+          },
+          {
+            "bits": 4,
+            "classes": 64,
+            "largest": 16,
+            "radius": 8,
+            "witness": [
+              0,
+              8
+            ]
+          },
+          {
+            "bits": 3,
+            "classes": 128,
+            "largest": 8,
+            "radius": 9,
+            "witness": [
+              0,
+              16
+            ]
+          },
+          {
+            "bits": 3,
+            "classes": 128,
+            "largest": 8,
+            "radius": 10,
+            "witness": [
+              0,
+              16
+            ]
+          },
+          {
+            "bits": 2,
+            "classes": 256,
+            "largest": 4,
+            "radius": 11,
+            "witness": [
+              0,
+              32
+            ]
+          },
+          {
+            "bits": 2,
+            "classes": 256,
+            "largest": 4,
+            "radius": 12,
+            "witness": [
+              0,
+              32
+            ]
+          },
+          {
+            "bits": 1,
+            "classes": 512,
+            "largest": 2,
+            "radius": 13,
+            "witness": [
+              0,
+              64
+            ]
+          },
+          {
+            "bits": 1,
+            "classes": 512,
+            "largest": 2,
+            "radius": 14,
+            "witness": [
+              0,
+              64
+            ]
+          },
+          {
+            "bits": 0,
+            "classes": 1024,
+            "largest": 1,
+            "radius": 15,
+            "witness": []
+          },
+          {
+            "bits": 0,
+            "classes": 1024,
+            "largest": 1,
+            "radius": 16,
+            "witness": []
+          }
+        ],
+        "sensors": [
+          {
+            "bits": 10,
+            "classes": 1,
+            "largest": 1024,
+            "radius": 0,
+            "witness": [
+              0,
+              1
+            ]
+          },
+          {
+            "bits": 10,
+            "classes": 1,
+            "largest": 1024,
+            "radius": 1,
+            "witness": [
+              0,
+              1
+            ]
+          },
+          {
+            "bits": 10,
+            "classes": 1,
+            "largest": 1024,
+            "radius": 2,
+            "witness": [
+              0,
+              1
+            ]
+          },
+          {
+            "bits": 9,
+            "classes": 2,
+            "largest": 512,
+            "radius": 3,
+            "witness": [
+              0,
+              1
+            ]
+          },
+          {
+            "bits": 8,
+            "classes": 4,
+            "largest": 256,
+            "radius": 4,
+            "witness": [
+              0,
+              2
+            ]
+          },
+          {
+            "bits": 7,
+            "classes": 8,
+            "largest": 128,
+            "radius": 5,
+            "witness": [
+              0,
+              2
+            ]
+          },
+          {
+            "bits": 6,
+            "classes": 16,
+            "largest": 64,
+            "radius": 6,
+            "witness": [
+              0,
+              4
+            ]
+          },
+          {
+            "bits": 5,
+            "classes": 32,
+            "largest": 32,
+            "radius": 7,
+            "witness": [
+              0,
+              4
+            ]
+          },
+          {
+            "bits": 4,
+            "classes": 64,
+            "largest": 16,
+            "radius": 8,
+            "witness": [
+              0,
+              8
+            ]
+          },
+          {
+            "bits": 4,
+            "classes": 64,
+            "largest": 16,
+            "radius": 9,
+            "witness": [
+              0,
+              8
+            ]
+          },
+          {
+            "bits": 3,
+            "classes": 128,
+            "largest": 8,
+            "radius": 10,
+            "witness": [
+              0,
+              16
+            ]
+          },
+          {
+            "bits": 3,
+            "classes": 128,
+            "largest": 8,
+            "radius": 11,
+            "witness": [
+              0,
+              16
+            ]
+          },
+          {
+            "bits": 2,
+            "classes": 256,
+            "largest": 4,
+            "radius": 12,
+            "witness": [
+              0,
+              32
+            ]
+          },
+          {
+            "bits": 2,
+            "classes": 256,
+            "largest": 4,
+            "radius": 13,
+            "witness": [
+              0,
+              32
+            ]
+          },
+          {
+            "bits": 1,
+            "classes": 512,
+            "largest": 2,
+            "radius": 14,
+            "witness": [
+              0,
+              64
+            ]
+          },
+          {
+            "bits": 1,
+            "classes": 512,
+            "largest": 2,
+            "radius": 15,
+            "witness": [
+              0,
+              64
+            ]
+          },
+          {
+            "bits": 0,
+            "classes": 1024,
+            "largest": 1,
+            "radius": 16,
+            "witness": []
+          }
+        ]
+      }
+    },
+    "ranked": {
+      "alternative": 79,
+      "controls": {
+        "capacity": "insufficient persistent record space",
+        "displaced": "no enabled local instruction",
+        "invalid": "unused rank",
+        "links": [
+          {
+            "blocked_pc": 0,
+            "recovered": true,
+            "site": 0
+          },
+          {
+            "blocked_pc": 294,
+            "recovered": true,
+            "site": 0
+          }
+        ],
+        "prefix_recoveries": [
+          [
+            1465,
+            1465
+          ],
+          [
+            1465,
+            1465
+          ]
+        ],
+        "sensor": {
+          "blocked_pc": 16,
+          "recovered": true,
+          "site": -16
+        },
+        "step": {
+          "blocked_pc": 780,
+          "recovered": true,
+          "site": 1
+        },
+        "swap": [
+          0,
+          20019
+        ]
+      },
+      "data_ones": [
+        8505230,
+        8505230
+      ],
+      "environment": {
+        "all": {
+          "classes": 20020,
+          "echo": [
+            1,
+            20020
+          ],
+          "equal_pairs": 32,
+          "pair_sample": 32,
+          "width": 15
+        },
+        "all_uncopied": {
+          "classes": 1,
+          "echo": [
+            1,
+            1
+          ],
+          "equal_pairs": 1024,
+          "pair_sample": 32,
+          "width": 15
+        },
+        "bit": {
+          "classes": 2,
+          "echo": [
+            1,
+            2
+          ],
+          "equal_pairs": 512,
+          "pair_sample": 32,
+          "width": 1
+        },
+        "bit_uncopied": {
+          "classes": 1,
+          "echo": [
+            1,
+            1
+          ],
+          "equal_pairs": 1024,
+          "pair_sample": 32,
+          "width": 1
+        },
+        "blank": {
+          "classes": 1,
+          "echo": [
+            1,
+            1
+          ],
+          "equal_pairs": 1024,
+          "pair_sample": 32,
+          "width": 0
+        }
+      },
+      "failures": [],
+      "firings": 1500348,
+      "inputs": 20020,
+      "operational": true,
+      "peak_offset": 4,
+      "restored": 20020,
+      "routes": [
+        {
+          "actions": 1465,
+          "capture_hops": 320,
+          "codec_flat_rom_bits": 16384000,
+          "compact_program_bits": 20510,
+          "hops": 1136,
+          "local_dispatch_bits": 58600,
+          "mutable_layout": 547,
+          "offsets": 80,
+          "ops": {
+            "arm": 1,
+            "carry": 72,
+            "copy": 80,
+            "east": 568,
+            "expand": 1,
+            "first": 24,
+            "mix1": 2,
+            "mix2": 2,
+            "offset": 40,
+            "phase": 1,
+            "rank": 1,
+            "second": 64,
+            "sense": 20,
+            "swap": 20,
+            "switch": 1,
+            "west": 568
+          },
+          "payload_width": 5,
+          "pc_width": 11,
+          "rail_slots": 432,
+          "ready_for_graph": 777,
+          "record_ready": 361,
+          "retained": 15,
+          "routed_control_slots": 13632,
+          "routed_data_slots": 5680,
+          "scratch_record": 20,
+          "segments": {
+            "clear": {
+              "actions": 417,
+              "hops": 320
+            },
+            "distribute": {
+              "actions": 416,
+              "hops": 320
+            },
+            "graph": {
+              "actions": 271,
+              "hops": 176
+            },
+            "observe": {
+              "actions": 361,
+              "hops": 320
+            }
+          }
+        },
+        {
+          "actions": 1465,
+          "capture_hops": 320,
+          "codec_flat_rom_bits": 16384000,
+          "compact_program_bits": 20510,
+          "hops": 1136,
+          "local_dispatch_bits": 58600,
+          "mutable_layout": 547,
+          "offsets": 80,
+          "ops": {
+            "arm": 1,
+            "carry": 72,
+            "copy": 80,
+            "east": 568,
+            "expand": 1,
+            "first": 24,
+            "mix1": 2,
+            "mix2": 2,
+            "offset": 40,
+            "phase": 1,
+            "rank": 1,
+            "second": 64,
+            "sense": 20,
+            "swap": 20,
+            "switch": 1,
+            "west": 568
+          },
+          "payload_width": 5,
+          "pc_width": 11,
+          "rail_slots": 432,
+          "ready_for_graph": 777,
+          "record_ready": 361,
+          "retained": 15,
+          "routed_control_slots": 13632,
+          "routed_data_slots": 5680,
+          "scratch_record": 20,
+          "segments": {
+            "clear": {
+              "actions": 417,
+              "hops": 320
+            },
+            "distribute": {
+              "actions": 416,
+              "hops": 320
+            },
+            "graph": {
+              "actions": 271,
+              "hops": 176
+            },
+            "observe": {
+              "actions": 361,
+              "hops": 320
+            }
+          }
+        }
+      ],
+      "views": {
+        "incident": [
+          {
+            "bits": 15,
+            "classes": 1,
+            "largest": 20020,
+            "radius": 0,
+            "witness": [
+              0,
+              1
+            ]
+          },
+          {
+            "bits": 15,
+            "classes": 1,
+            "largest": 20020,
+            "radius": 1,
+            "witness": [
+              0,
+              1
+            ]
+          },
+          {
+            "bits": 14,
+            "classes": 2,
+            "largest": 12870,
+            "radius": 2,
+            "witness": [
+              1,
+              3
+            ]
+          },
+          {
+            "bits": 13,
+            "classes": 6,
+            "largest": 5005,
+            "radius": 3,
+            "witness": [
+              6006,
+              6008
+            ]
+          },
+          {
+            "bits": 11,
+            "classes": 18,
+            "largest": 1716,
+            "radius": 4,
+            "witness": [
+              12014,
+              12017
+            ]
+          },
+          {
+            "bits": 10,
+            "classes": 54,
+            "largest": 594,
+            "radius": 5,
+            "witness": [
+              1848,
+              1856
+            ]
+          },
+          {
+            "bits": 8,
+            "classes": 140,
+            "largest": 165,
+            "radius": 6,
+            "witness": [
+              3696,
+              3710
+            ]
+          },
+          {
+            "bits": 7,
+            "classes": 280,
+            "largest": 90,
+            "radius": 7,
+            "witness": [
+              588,
+              602
+            ]
+          },
+          {
+            "bits": 6,
+            "classes": 490,
+            "largest": 48,
+            "radius": 8,
+            "witness": [
+              1176,
+              1190
+            ]
+          },
+          {
+            "bits": 5,
+            "classes": 980,
+            "largest": 28,
+            "radius": 9,
+            "witness": [
+              196,
+              210
+            ]
+          },
+          {
+            "bits": 4,
+            "classes": 1750,
+            "largest": 14,
+            "radius": 10,
+            "witness": [
+              0,
+              14
+            ]
+          },
+          {
+            "bits": 4,
+            "classes": 3388,
+            "largest": 9,
+            "radius": 11,
+            "witness": [
+              70,
+              84
+            ]
+          },
+          {
+            "bits": 3,
+            "classes": 5698,
+            "largest": 5,
+            "radius": 12,
+            "witness": [
+              0,
+              14
+            ]
+          },
+          {
+            "bits": 2,
+            "classes": 9856,
+            "largest": 3,
+            "radius": 13,
+            "witness": [
+              28,
+              42
+            ]
+          },
+          {
+            "bits": 1,
+            "classes": 14014,
+            "largest": 2,
+            "radius": 14,
+            "witness": [
+              0,
+              14
+            ]
+          },
+          {
+            "bits": 0,
+            "classes": 20020,
+            "largest": 1,
+            "radius": 15,
+            "witness": []
+          },
+          {
+            "bits": 0,
+            "classes": 20020,
+            "largest": 1,
+            "radius": 16,
+            "witness": []
+          }
+        ],
+        "sensors": [
+          {
+            "bits": 15,
+            "classes": 1,
+            "largest": 20020,
+            "radius": 0,
+            "witness": [
+              0,
+              1
+            ]
+          },
+          {
+            "bits": 15,
+            "classes": 1,
+            "largest": 20020,
+            "radius": 1,
+            "witness": [
+              0,
+              1
+            ]
+          },
+          {
+            "bits": 15,
+            "classes": 1,
+            "largest": 20020,
+            "radius": 2,
+            "witness": [
+              0,
+              1
+            ]
+          },
+          {
+            "bits": 14,
+            "classes": 2,
+            "largest": 12870,
+            "radius": 3,
+            "witness": [
+              1,
+              3
+            ]
+          },
+          {
+            "bits": 13,
+            "classes": 6,
+            "largest": 5005,
+            "radius": 4,
+            "witness": [
+              6006,
+              6008
+            ]
+          },
+          {
+            "bits": 11,
+            "classes": 18,
+            "largest": 1716,
+            "radius": 5,
+            "witness": [
+              12014,
+              12017
+            ]
+          },
+          {
+            "bits": 10,
+            "classes": 54,
+            "largest": 594,
+            "radius": 6,
+            "witness": [
+              1848,
+              1856
+            ]
+          },
+          {
+            "bits": 8,
+            "classes": 140,
+            "largest": 165,
+            "radius": 7,
+            "witness": [
+              3696,
+              3710
+            ]
+          },
+          {
+            "bits": 7,
+            "classes": 280,
+            "largest": 90,
+            "radius": 8,
+            "witness": [
+              588,
+              602
+            ]
+          },
+          {
+            "bits": 6,
+            "classes": 490,
+            "largest": 48,
+            "radius": 9,
+            "witness": [
+              1176,
+              1190
+            ]
+          },
+          {
+            "bits": 5,
+            "classes": 980,
+            "largest": 28,
+            "radius": 10,
+            "witness": [
+              196,
+              210
+            ]
+          },
+          {
+            "bits": 4,
+            "classes": 1750,
+            "largest": 14,
+            "radius": 11,
+            "witness": [
+              0,
+              14
+            ]
+          },
+          {
+            "bits": 4,
+            "classes": 3388,
+            "largest": 9,
+            "radius": 12,
+            "witness": [
+              70,
+              84
+            ]
+          },
+          {
+            "bits": 3,
+            "classes": 5698,
+            "largest": 5,
+            "radius": 13,
+            "witness": [
+              0,
+              14
+            ]
+          },
+          {
+            "bits": 2,
+            "classes": 9856,
+            "largest": 3,
+            "radius": 14,
+            "witness": [
+              28,
+              42
+            ]
+          },
+          {
+            "bits": 1,
+            "classes": 14014,
+            "largest": 2,
+            "radius": 15,
+            "witness": [
+              0,
+              14
+            ]
+          },
+          {
+            "bits": 0,
+            "classes": 20020,
+            "largest": 1,
+            "radius": 16,
+            "witness": []
+          }
+        ]
+      }
+    },
+    "raw": {
+      "alternative": 79,
+      "controls": {
+        "capacity": "insufficient persistent record space",
+        "displaced": "no enabled local instruction",
+        "links": [
+          {
+            "blocked_pc": 0,
+            "recovered": true,
+            "site": 0
+          },
+          {
+            "blocked_pc": 294,
+            "recovered": true,
+            "site": 0
+          }
+        ],
+        "prefix_recoveries": [
+          [
+            1463,
+            1463
+          ],
+          [
+            1463,
+            1463
+          ]
+        ],
+        "sensor": {
+          "blocked_pc": 16,
+          "recovered": true,
+          "site": -16
+        },
+        "step": {
+          "blocked_pc": 779,
+          "recovered": true,
+          "site": 1
+        },
+        "swap": [
+          174762,
+          933824
+        ]
+      },
+      "data_ones": [
+        8505230,
+        8505230
+      ],
+      "environment": {
+        "all": {
+          "classes": 20020,
+          "echo": [
+            1,
+            20020
+          ],
+          "equal_pairs": 32,
+          "pair_sample": 32,
+          "width": 20
+        },
+        "all_uncopied": {
+          "classes": 1,
+          "echo": [
+            1,
+            1
+          ],
+          "equal_pairs": 1024,
+          "pair_sample": 32,
+          "width": 20
+        },
+        "bit": {
+          "classes": 2,
+          "echo": [
+            29,
+            50
+          ],
+          "equal_pairs": 520,
+          "pair_sample": 32,
+          "width": 1
+        },
+        "bit_uncopied": {
+          "classes": 1,
+          "echo": [
+            1,
+            1
+          ],
+          "equal_pairs": 1024,
+          "pair_sample": 32,
+          "width": 1
+        },
+        "blank": {
+          "classes": 1,
+          "echo": [
+            1,
+            1
+          ],
+          "equal_pairs": 1024,
+          "pair_sample": 32,
+          "width": 0
+        }
+      },
+      "failures": [],
+      "firings": 1500348,
+      "inputs": 20020,
+      "operational": true,
+      "peak_offset": 4,
+      "restored": 20020,
+      "routes": [
+        {
+          "actions": 1463,
+          "capture_hops": 320,
+          "codec_flat_rom_bits": 0,
+          "compact_program_bits": 20482,
+          "hops": 1136,
+          "local_dispatch_bits": 58520,
+          "mutable_layout": 532,
+          "offsets": 80,
+          "ops": {
+            "arm": 1,
+            "carry": 72,
+            "copy": 80,
+            "east": 568,
+            "first": 24,
+            "mix1": 2,
+            "mix2": 2,
+            "offset": 40,
+            "phase": 1,
+            "second": 64,
+            "sense": 20,
+            "swap": 20,
+            "switch": 1,
+            "west": 568
+          },
+          "payload_width": 5,
+          "pc_width": 11,
+          "rail_slots": 432,
+          "ready_for_graph": 776,
+          "record_ready": 360,
+          "retained": 20,
+          "routed_control_slots": 13632,
+          "routed_data_slots": 5680,
+          "scratch_record": 0,
+          "segments": {
+            "clear": {
+              "actions": 416,
+              "hops": 320
+            },
+            "distribute": {
+              "actions": 416,
+              "hops": 320
+            },
+            "graph": {
+              "actions": 271,
+              "hops": 176
+            },
+            "observe": {
+              "actions": 360,
+              "hops": 320
+            }
+          }
+        },
+        {
+          "actions": 1463,
+          "capture_hops": 320,
+          "codec_flat_rom_bits": 0,
+          "compact_program_bits": 20482,
+          "hops": 1136,
+          "local_dispatch_bits": 58520,
+          "mutable_layout": 532,
+          "offsets": 80,
+          "ops": {
+            "arm": 1,
+            "carry": 72,
+            "copy": 80,
+            "east": 568,
+            "first": 24,
+            "mix1": 2,
+            "mix2": 2,
+            "offset": 40,
+            "phase": 1,
+            "second": 64,
+            "sense": 20,
+            "swap": 20,
+            "switch": 1,
+            "west": 568
+          },
+          "payload_width": 5,
+          "pc_width": 11,
+          "rail_slots": 432,
+          "ready_for_graph": 776,
+          "record_ready": 360,
+          "retained": 20,
+          "routed_control_slots": 13632,
+          "routed_data_slots": 5680,
+          "scratch_record": 0,
+          "segments": {
+            "clear": {
+              "actions": 416,
+              "hops": 320
+            },
+            "distribute": {
+              "actions": 416,
+              "hops": 320
+            },
+            "graph": {
+              "actions": 271,
+              "hops": 176
+            },
+            "observe": {
+              "actions": 360,
+              "hops": 320
+            }
+          }
+        }
+      ],
+      "views": {
+        "incident": [
+          {
+            "bits": 15,
+            "classes": 1,
+            "largest": 20020,
+            "radius": 0,
+            "witness": [
+              0,
+              1
+            ]
+          },
+          {
+            "bits": 15,
+            "classes": 1,
+            "largest": 20020,
+            "radius": 1,
+            "witness": [
+              0,
+              1
+            ]
+          },
+          {
+            "bits": 14,
+            "classes": 2,
+            "largest": 12870,
+            "radius": 2,
+            "witness": [
+              1,
+              3
+            ]
+          },
+          {
+            "bits": 13,
+            "classes": 6,
+            "largest": 5005,
+            "radius": 3,
+            "witness": [
+              6006,
+              6008
+            ]
+          },
+          {
+            "bits": 11,
+            "classes": 18,
+            "largest": 1716,
+            "radius": 4,
+            "witness": [
+              12014,
+              12017
+            ]
+          },
+          {
+            "bits": 10,
+            "classes": 54,
+            "largest": 594,
+            "radius": 5,
+            "witness": [
+              1848,
+              1856
+            ]
+          },
+          {
+            "bits": 8,
+            "classes": 140,
+            "largest": 165,
+            "radius": 6,
+            "witness": [
+              3696,
+              3710
+            ]
+          },
+          {
+            "bits": 7,
+            "classes": 280,
+            "largest": 90,
+            "radius": 7,
+            "witness": [
+              588,
+              602
+            ]
+          },
+          {
+            "bits": 6,
+            "classes": 490,
+            "largest": 48,
+            "radius": 8,
+            "witness": [
+              1176,
+              1190
+            ]
+          },
+          {
+            "bits": 5,
+            "classes": 980,
+            "largest": 28,
+            "radius": 9,
+            "witness": [
+              196,
+              210
+            ]
+          },
+          {
+            "bits": 4,
+            "classes": 1750,
+            "largest": 14,
+            "radius": 10,
+            "witness": [
+              0,
+              14
+            ]
+          },
+          {
+            "bits": 4,
+            "classes": 3388,
+            "largest": 9,
+            "radius": 11,
+            "witness": [
+              70,
+              84
+            ]
+          },
+          {
+            "bits": 3,
+            "classes": 5698,
+            "largest": 5,
+            "radius": 12,
+            "witness": [
+              0,
+              14
+            ]
+          },
+          {
+            "bits": 2,
+            "classes": 9856,
+            "largest": 3,
+            "radius": 13,
+            "witness": [
+              28,
+              42
+            ]
+          },
+          {
+            "bits": 1,
+            "classes": 14014,
+            "largest": 2,
+            "radius": 14,
+            "witness": [
+              0,
+              14
+            ]
+          },
+          {
+            "bits": 0,
+            "classes": 20020,
+            "largest": 1,
+            "radius": 15,
+            "witness": []
+          },
+          {
+            "bits": 0,
+            "classes": 20020,
+            "largest": 1,
+            "radius": 16,
+            "witness": []
+          }
+        ],
+        "sensors": [
+          {
+            "bits": 15,
+            "classes": 1,
+            "largest": 20020,
+            "radius": 0,
+            "witness": [
+              0,
+              1
+            ]
+          },
+          {
+            "bits": 15,
+            "classes": 1,
+            "largest": 20020,
+            "radius": 1,
+            "witness": [
+              0,
+              1
+            ]
+          },
+          {
+            "bits": 15,
+            "classes": 1,
+            "largest": 20020,
+            "radius": 2,
+            "witness": [
+              0,
+              1
+            ]
+          },
+          {
+            "bits": 14,
+            "classes": 2,
+            "largest": 12870,
+            "radius": 3,
+            "witness": [
+              1,
+              3
+            ]
+          },
+          {
+            "bits": 13,
+            "classes": 6,
+            "largest": 5005,
+            "radius": 4,
+            "witness": [
+              6006,
+              6008
+            ]
+          },
+          {
+            "bits": 11,
+            "classes": 18,
+            "largest": 1716,
+            "radius": 5,
+            "witness": [
+              12014,
+              12017
+            ]
+          },
+          {
+            "bits": 10,
+            "classes": 54,
+            "largest": 594,
+            "radius": 6,
+            "witness": [
+              1848,
+              1856
+            ]
+          },
+          {
+            "bits": 8,
+            "classes": 140,
+            "largest": 165,
+            "radius": 7,
+            "witness": [
+              3696,
+              3710
+            ]
+          },
+          {
+            "bits": 7,
+            "classes": 280,
+            "largest": 90,
+            "radius": 8,
+            "witness": [
+              588,
+              602
+            ]
+          },
+          {
+            "bits": 6,
+            "classes": 490,
+            "largest": 48,
+            "radius": 9,
+            "witness": [
+              1176,
+              1190
+            ]
+          },
+          {
+            "bits": 5,
+            "classes": 980,
+            "largest": 28,
+            "radius": 10,
+            "witness": [
+              196,
+              210
+            ]
+          },
+          {
+            "bits": 4,
+            "classes": 1750,
+            "largest": 14,
+            "radius": 11,
+            "witness": [
+              0,
+              14
+            ]
+          },
+          {
+            "bits": 4,
+            "classes": 3388,
+            "largest": 9,
+            "radius": 12,
+            "witness": [
+              70,
+              84
+            ]
+          },
+          {
+            "bits": 3,
+            "classes": 5698,
+            "largest": 5,
+            "radius": 13,
+            "witness": [
+              0,
+              14
+            ]
+          },
+          {
+            "bits": 2,
+            "classes": 9856,
+            "largest": 3,
+            "radius": 14,
+            "witness": [
+              28,
+              42
+            ]
+          },
+          {
+            "bits": 1,
+            "classes": 14014,
+            "largest": 2,
+            "radius": 15,
+            "witness": [
+              0,
+              14
+            ]
+          },
+          {
+            "bits": 0,
+            "classes": 20020,
+            "largest": 1,
+            "radius": 16,
+            "witness": []
+          }
+        ]
+      }
+    }
+  },
+  "stage": "M28"
+}
