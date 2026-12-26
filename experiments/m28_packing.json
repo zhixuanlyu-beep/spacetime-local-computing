@@ -1,0 +1,14 @@
+{
+  "stage": "M28",
+  "version": 1,
+  "supplement": true,
+  "reason": "Post-hoc. The main rail recovered all 20020 general origins. Its early 15-bit record required 20 scratch bits. This tests a later boundary and a different implementation without changing that result.",
+  "input": "Use precisely the 20-bit M28 raw records. Observe only after the raw route, counters and payload have cleared. At the inverse boundary recreate the zero wires and reverse the compressor before the other raw route. No new measurements.",
+  "candidates": [
+    "Dense ordinal 14*left_index+right_index in 15 low wires, on all twenty data wires.",
+    "Two independent permutations on the existing 14 and 6 wires. Retain the low 11 and 4 wires of the respective blocks, address the pair as (left_index<<4)|right_index. Record which five wires are released and all invalid codewords."
+  ],
+  "gates": "Extend the partial injection by closing each open chain, acting identically off the union. Decompose cycles by pivot swaps. Realize each swap by toggling differing bits from low to high on a Gray path, then returning except for the last edge. Each primitive is a target NOT conditioned on the exact pattern of the other wires of that block. Give data width, gate count, maximum controls, explicit pattern and target ROM, and optional sequential address storage separately. No claim about physical cost relative to XOR, or a minimum.",
+  "check": "Explicitly compose adjacent swaps to permute all 2^20 basis labels; check the inverse and unused cases. Independently evaluate individual gated circuits on boundary examples. Reconcile the two encodings with all M23 Cartesian-product indices and the M28 raw and ranked records. Verify invalid codes are refused, all five freed wires are zero, and via direct physical integration check the two endpoints and every 257th index.",
+  "decision": "A working replacement requires exact restoration, no increase in the twenty mutable data wires of the raw layout and a fifteen-wire cut. A later cut, different representation, static gates, control and time all remain separate costs."
+}
