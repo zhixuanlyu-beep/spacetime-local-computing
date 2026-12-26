@@ -1,0 +1,2940 @@
+{
+  "format": 1,
+  "protocol": "77686a11e3529c8b0e6c5d974b539550abee3310f463b1f18b514d42a656b769",
+  "raw_sha256": {
+    "M26-service.json.gz": "bf71a867be261e773af205f572d0ef07d72d25359f113f4f694ea058384b5425"
+  },
+  "result": {
+    "books": {
+      "21100": [
+        26,
+        42,
+        130,
+        158,
+        172,
+        188
+      ],
+      "fixed": [
+        30,
+        40,
+        106,
+        168,
+        190,
+        234
+      ],
+      "learned": [
+        6,
+        142,
+        130,
+        24,
+        46,
+        40
+      ],
+      "no_book": []
+    },
+    "cohorts": {
+      "formula": {
+        "actual": {
+          "activations": 32732,
+          "calls": 50352,
+          "diagnostics": 553112,
+          "executions": 74,
+          "hits": 17824,
+          "jobs": 17024
+        },
+        "outcomes": {
+          "repeat": {
+            "budgets": {
+              "124": {
+                "paid": false,
+                "prices": {
+                  "0": {
+                    "all": {
+                      "ban": 78243,
+                      "cold": 115600,
+                      "learned": 78243,
+                      "macro_forward_hits": 0,
+                      "margin": -53779,
+                      "other_parts": [
+                        75435,
+                        "parts/fixed",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        40367,
+                        "whole/learned",
+                        "history"
+                      ],
+                      "whole": [
+                        24464,
+                        "shortest_plus",
+                        "history"
+                      ]
+                    },
+                    "from_scratch": {
+                      "ban": 438505,
+                      "cold": 475862,
+                      "learned": 438505,
+                      "macro_forward_hits": 0,
+                      "margin": -413683,
+                      "other_parts": [
+                        75719,
+                        "parts/fixed",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        400629,
+                        "whole/learned",
+                        "history"
+                      ],
+                      "whole": [
+                        24822,
+                        "shortest",
+                        "history"
+                      ]
+                    },
+                    "test": {
+                      "ban": 55123,
+                      "cold": 92480,
+                      "learned": 55123,
+                      "macro_forward_hits": 0,
+                      "margin": -42035,
+                      "other_parts": [
+                        53867,
+                        "parts/fixed",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        25615,
+                        "whole/learned",
+                        "history"
+                      ],
+                      "whole": [
+                        13088,
+                        "shortest_plus",
+                        "history"
+                      ]
+                    }
+                  },
+                  "1": {
+                    "all": {
+                      "ban": 79539,
+                      "cold": 115600,
+                      "learned": 79614,
+                      "macro_forward_hits": 0,
+                      "margin": -54723,
+                      "other_parts": [
+                        76788,
+                        "parts/fixed",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        40727,
+                        "whole/learned",
+                        "history"
+                      ],
+                      "whole": [
+                        24891,
+                        "shortest_plus",
+                        "history"
+                      ]
+                    },
+                    "from_scratch": {
+                      "ban": 439801,
+                      "cold": 475862,
+                      "learned": 439876,
+                      "macro_forward_hits": 0,
+                      "margin": -414635,
+                      "other_parts": [
+                        77072,
+                        "parts/fixed",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        400989,
+                        "whole/learned",
+                        "history"
+                      ],
+                      "whole": [
+                        25241,
+                        "shortest",
+                        "history"
+                      ]
+                    },
+                    "test": {
+                      "ban": 56419,
+                      "cold": 92480,
+                      "learned": 56494,
+                      "macro_forward_hits": 0,
+                      "margin": -42979,
+                      "other_parts": [
+                        55220,
+                        "parts/fixed",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        25975,
+                        "whole/learned",
+                        "history"
+                      ],
+                      "whole": [
+                        13515,
+                        "shortest_plus",
+                        "history"
+                      ]
+                    }
+                  },
+                  "4": {
+                    "all": {
+                      "ban": 83427,
+                      "cold": 115600,
+                      "learned": 83727,
+                      "macro_forward_hits": 0,
+                      "margin": -57555,
+                      "other_parts": [
+                        80847,
+                        "parts/fixed",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        41807,
+                        "whole/learned",
+                        "history"
+                      ],
+                      "whole": [
+                        26172,
+                        "shortest_plus",
+                        "history"
+                      ]
+                    },
+                    "from_scratch": {
+                      "ban": 443689,
+                      "cold": 475862,
+                      "learned": 443989,
+                      "macro_forward_hits": 0,
+                      "margin": -417491,
+                      "other_parts": [
+                        81131,
+                        "parts/fixed",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        402069,
+                        "whole/learned",
+                        "history"
+                      ],
+                      "whole": [
+                        26498,
+                        "shortest",
+                        "history"
+                      ]
+                    },
+                    "test": {
+                      "ban": 60307,
+                      "cold": 92480,
+                      "learned": 60607,
+                      "macro_forward_hits": 0,
+                      "margin": -45811,
+                      "other_parts": [
+                        59279,
+                        "parts/fixed",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        27055,
+                        "whole/learned",
+                        "history"
+                      ],
+                      "whole": [
+                        14796,
+                        "shortest_plus",
+                        "history"
+                      ]
+                    }
+                  }
+                },
+                "ready": false
+              },
+              "31": {
+                "paid": false,
+                "prices": {
+                  "0": {
+                    "all": {
+                      "ban": 78243,
+                      "cold": 115600,
+                      "learned": 78243,
+                      "macro_forward_hits": 0,
+                      "margin": -30507,
+                      "other_parts": [
+                        75435,
+                        "parts/fixed",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        65995,
+                        "whole/learned",
+                        "history"
+                      ],
+                      "whole": [
+                        47736,
+                        "shortest_plus",
+                        "history"
+                      ]
+                    },
+                    "from_scratch": {
+                      "ban": 438505,
+                      "cold": 475862,
+                      "learned": 438505,
+                      "macro_forward_hits": 0,
+                      "margin": -389729,
+                      "other_parts": [
+                        75719,
+                        "parts/fixed",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        426257,
+                        "whole/learned",
+                        "history"
+                      ],
+                      "whole": [
+                        48776,
+                        "shortest",
+                        "history"
+                      ]
+                    },
+                    "test": {
+                      "ban": 55123,
+                      "cold": 92480,
+                      "learned": 55123,
+                      "macro_forward_hits": 0,
+                      "margin": -18763,
+                      "other_parts": [
+                        53867,
+                        "parts/fixed",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        51243,
+                        "whole/learned",
+                        "history"
+                      ],
+                      "whole": [
+                        36360,
+                        "shortest_plus",
+                        "history"
+                      ]
+                    }
+                  },
+                  "1": {
+                    "all": {
+                      "ban": 79539,
+                      "cold": 115600,
+                      "learned": 79605,
+                      "macro_forward_hits": 0,
+                      "margin": -31634,
+                      "other_parts": [
+                        76764,
+                        "parts/fixed",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        66174,
+                        "whole/learned",
+                        "history"
+                      ],
+                      "whole": [
+                        47971,
+                        "shortest_plus",
+                        "history"
+                      ]
+                    },
+                    "from_scratch": {
+                      "ban": 439801,
+                      "cold": 475862,
+                      "learned": 439867,
+                      "macro_forward_hits": 0,
+                      "margin": -390860,
+                      "other_parts": [
+                        77048,
+                        "parts/fixed",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        426436,
+                        "whole/learned",
+                        "history"
+                      ],
+                      "whole": [
+                        49007,
+                        "shortest",
+                        "history"
+                      ]
+                    },
+                    "test": {
+                      "ban": 56419,
+                      "cold": 92480,
+                      "learned": 56485,
+                      "macro_forward_hits": 0,
+                      "margin": -19890,
+                      "other_parts": [
+                        55196,
+                        "parts/fixed",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        51422,
+                        "whole/learned",
+                        "history"
+                      ],
+                      "whole": [
+                        36595,
+                        "shortest_plus",
+                        "history"
+                      ]
+                    }
+                  },
+                  "4": {
+                    "all": {
+                      "ban": 83427,
+                      "cold": 115600,
+                      "learned": 83691,
+                      "macro_forward_hits": 0,
+                      "margin": -35015,
+                      "other_parts": [
+                        80751,
+                        "parts/fixed",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        66711,
+                        "whole/learned",
+                        "history"
+                      ],
+                      "whole": [
+                        48676,
+                        "shortest_plus",
+                        "history"
+                      ]
+                    },
+                    "from_scratch": {
+                      "ban": 443689,
+                      "cold": 475862,
+                      "learned": 443953,
+                      "macro_forward_hits": 0,
+                      "margin": -394253,
+                      "other_parts": [
+                        81035,
+                        "parts/fixed",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        426973,
+                        "whole/learned",
+                        "history"
+                      ],
+                      "whole": [
+                        49700,
+                        "shortest",
+                        "history"
+                      ]
+                    },
+                    "test": {
+                      "ban": 60307,
+                      "cold": 92480,
+                      "learned": 60571,
+                      "macro_forward_hits": 0,
+                      "margin": -23271,
+                      "other_parts": [
+                        59183,
+                        "parts/fixed",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        51959,
+                        "whole/learned",
+                        "history"
+                      ],
+                      "whole": [
+                        37300,
+                        "shortest_plus",
+                        "history"
+                      ]
+                    }
+                  }
+                },
+                "ready": false
+              },
+              "62": {
+                "paid": false,
+                "prices": {
+                  "0": {
+                    "all": {
+                      "ban": 78243,
+                      "cold": 115600,
+                      "learned": 78243,
+                      "macro_forward_hits": 0,
+                      "margin": -39202,
+                      "other_parts": [
+                        75435,
+                        "parts/fixed",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        57765,
+                        "whole/learned",
+                        "history"
+                      ],
+                      "whole": [
+                        39041,
+                        "shortest_plus",
+                        "history"
+                      ]
+                    },
+                    "from_scratch": {
+                      "ban": 438505,
+                      "cold": 475862,
+                      "learned": 438505,
+                      "macro_forward_hits": 0,
+                      "margin": -398424,
+                      "other_parts": [
+                        75719,
+                        "parts/fixed",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        418027,
+                        "whole/learned",
+                        "history"
+                      ],
+                      "whole": [
+                        40081,
+                        "shortest",
+                        "history"
+                      ]
+                    },
+                    "test": {
+                      "ban": 55123,
+                      "cold": 92480,
+                      "learned": 55123,
+                      "macro_forward_hits": 0,
+                      "margin": -27458,
+                      "other_parts": [
+                        53867,
+                        "parts/fixed",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        43013,
+                        "whole/learned",
+                        "history"
+                      ],
+                      "whole": [
+                        27665,
+                        "shortest_plus",
+                        "history"
+                      ]
+                    }
+                  },
+                  "1": {
+                    "all": {
+                      "ban": 79539,
+                      "cold": 115600,
+                      "learned": 79614,
+                      "macro_forward_hits": 0,
+                      "margin": -40225,
+                      "other_parts": [
+                        76788,
+                        "parts/fixed",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        58011,
+                        "whole/learned",
+                        "history"
+                      ],
+                      "whole": [
+                        39389,
+                        "shortest_plus",
+                        "history"
+                      ]
+                    },
+                    "from_scratch": {
+                      "ban": 439801,
+                      "cold": 475862,
+                      "learned": 439876,
+                      "macro_forward_hits": 0,
+                      "margin": -399455,
+                      "other_parts": [
+                        77072,
+                        "parts/fixed",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        418273,
+                        "whole/learned",
+                        "history"
+                      ],
+                      "whole": [
+                        40421,
+                        "shortest",
+                        "history"
+                      ]
+                    },
+                    "test": {
+                      "ban": 56419,
+                      "cold": 92480,
+                      "learned": 56494,
+                      "macro_forward_hits": 0,
+                      "margin": -28481,
+                      "other_parts": [
+                        55220,
+                        "parts/fixed",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        43259,
+                        "whole/learned",
+                        "history"
+                      ],
+                      "whole": [
+                        28013,
+                        "shortest_plus",
+                        "history"
+                      ]
+                    }
+                  },
+                  "4": {
+                    "all": {
+                      "ban": 83427,
+                      "cold": 115600,
+                      "learned": 83727,
+                      "macro_forward_hits": 0,
+                      "margin": -43294,
+                      "other_parts": [
+                        80847,
+                        "parts/fixed",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        58749,
+                        "whole/learned",
+                        "history"
+                      ],
+                      "whole": [
+                        40433,
+                        "shortest_plus",
+                        "history"
+                      ]
+                    },
+                    "from_scratch": {
+                      "ban": 443689,
+                      "cold": 475862,
+                      "learned": 443989,
+                      "macro_forward_hits": 0,
+                      "margin": -402548,
+                      "other_parts": [
+                        81131,
+                        "parts/fixed",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        419011,
+                        "whole/learned",
+                        "history"
+                      ],
+                      "whole": [
+                        41441,
+                        "shortest",
+                        "history"
+                      ]
+                    },
+                    "test": {
+                      "ban": 60307,
+                      "cold": 92480,
+                      "learned": 60607,
+                      "macro_forward_hits": 0,
+                      "margin": -31550,
+                      "other_parts": [
+                        59279,
+                        "parts/fixed",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        43997,
+                        "whole/learned",
+                        "history"
+                      ],
+                      "whole": [
+                        29057,
+                        "shortest_plus",
+                        "history"
+                      ]
+                    }
+                  }
+                },
+                "ready": false
+              }
+            },
+            "scan": 284,
+            "stable_paid": false,
+            "stable_ready": false
+          },
+          "unseen": {
+            "budgets": {
+              "124": {
+                "paid": false,
+                "prices": {
+                  "0": {
+                    "all": {
+                      "ban": 79459,
+                      "cold": 111696,
+                      "learned": 79459,
+                      "macro_forward_hits": 0,
+                      "margin": -16755,
+                      "other_parts": [
+                        78979,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        69664,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        62704,
+                        "shortest_plus",
+                        "cold"
+                      ]
+                    },
+                    "from_scratch": {
+                      "ban": 440008,
+                      "cold": 472245,
+                      "learned": 440008,
+                      "macro_forward_hits": 0,
+                      "margin": -376584,
+                      "other_parts": [
+                        78979,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        430213,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        63424,
+                        "shortest",
+                        "cold"
+                      ]
+                    },
+                    "test": {
+                      "ban": 56339,
+                      "cold": 88576,
+                      "learned": 56339,
+                      "macro_forward_hits": 0,
+                      "margin": -5011,
+                      "other_parts": [
+                        54995,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        54912,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        51328,
+                        "shortest_plus",
+                        "cold"
+                      ]
+                    }
+                  },
+                  "1": {
+                    "all": {
+                      "ban": 80755,
+                      "cold": 111696,
+                      "learned": 80830,
+                      "macro_forward_hits": 0,
+                      "margin": -18126,
+                      "other_parts": [
+                        80406,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        69664,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        62704,
+                        "shortest_plus",
+                        "cold"
+                      ]
+                    },
+                    "from_scratch": {
+                      "ban": 441304,
+                      "cold": 472245,
+                      "learned": 441379,
+                      "macro_forward_hits": 0,
+                      "margin": -377955,
+                      "other_parts": [
+                        80406,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        430213,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        63424,
+                        "shortest",
+                        "cold"
+                      ]
+                    },
+                    "test": {
+                      "ban": 57635,
+                      "cold": 88576,
+                      "learned": 57710,
+                      "macro_forward_hits": 0,
+                      "margin": -6382,
+                      "other_parts": [
+                        56422,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        54912,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        51328,
+                        "shortest_plus",
+                        "cold"
+                      ]
+                    }
+                  },
+                  "4": {
+                    "all": {
+                      "ban": 84643,
+                      "cold": 111696,
+                      "learned": 84943,
+                      "macro_forward_hits": 0,
+                      "margin": -22239,
+                      "other_parts": [
+                        84687,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        69664,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        62704,
+                        "shortest_plus",
+                        "cold"
+                      ]
+                    },
+                    "from_scratch": {
+                      "ban": 445192,
+                      "cold": 472245,
+                      "learned": 445492,
+                      "macro_forward_hits": 0,
+                      "margin": -382068,
+                      "other_parts": [
+                        84687,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        430213,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        63424,
+                        "shortest",
+                        "cold"
+                      ]
+                    },
+                    "test": {
+                      "ban": 61523,
+                      "cold": 88576,
+                      "learned": 61823,
+                      "macro_forward_hits": 0,
+                      "margin": -10495,
+                      "other_parts": [
+                        60703,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        54912,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        51328,
+                        "shortest_plus",
+                        "cold"
+                      ]
+                    }
+                  }
+                },
+                "ready": false
+              },
+              "31": {
+                "paid": false,
+                "prices": {
+                  "0": {
+                    "all": {
+                      "ban": 79459,
+                      "cold": 111696,
+                      "learned": 79459,
+                      "macro_forward_hits": 0,
+                      "margin": -16755,
+                      "other_parts": [
+                        78979,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        69664,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        62704,
+                        "shortest_plus",
+                        "cold"
+                      ]
+                    },
+                    "from_scratch": {
+                      "ban": 440008,
+                      "cold": 472245,
+                      "learned": 440008,
+                      "macro_forward_hits": 0,
+                      "margin": -376584,
+                      "other_parts": [
+                        78979,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        430213,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        63424,
+                        "shortest",
+                        "cold"
+                      ]
+                    },
+                    "test": {
+                      "ban": 56339,
+                      "cold": 88576,
+                      "learned": 56339,
+                      "macro_forward_hits": 0,
+                      "margin": -5011,
+                      "other_parts": [
+                        54995,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        54912,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        51328,
+                        "shortest_plus",
+                        "cold"
+                      ]
+                    }
+                  },
+                  "1": {
+                    "all": {
+                      "ban": 80755,
+                      "cold": 111696,
+                      "learned": 80821,
+                      "macro_forward_hits": 0,
+                      "margin": -18117,
+                      "other_parts": [
+                        80403,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        69664,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        62704,
+                        "shortest_plus",
+                        "cold"
+                      ]
+                    },
+                    "from_scratch": {
+                      "ban": 441304,
+                      "cold": 472245,
+                      "learned": 441370,
+                      "macro_forward_hits": 0,
+                      "margin": -377946,
+                      "other_parts": [
+                        80403,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        430213,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        63424,
+                        "shortest",
+                        "cold"
+                      ]
+                    },
+                    "test": {
+                      "ban": 57635,
+                      "cold": 88576,
+                      "learned": 57701,
+                      "macro_forward_hits": 0,
+                      "margin": -6373,
+                      "other_parts": [
+                        56419,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        54912,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        51328,
+                        "shortest_plus",
+                        "cold"
+                      ]
+                    }
+                  },
+                  "4": {
+                    "all": {
+                      "ban": 84643,
+                      "cold": 111696,
+                      "learned": 84907,
+                      "macro_forward_hits": 0,
+                      "margin": -22203,
+                      "other_parts": [
+                        84675,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        69664,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        62704,
+                        "shortest_plus",
+                        "cold"
+                      ]
+                    },
+                    "from_scratch": {
+                      "ban": 445192,
+                      "cold": 472245,
+                      "learned": 445456,
+                      "macro_forward_hits": 0,
+                      "margin": -382032,
+                      "other_parts": [
+                        84675,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        430213,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        63424,
+                        "shortest",
+                        "cold"
+                      ]
+                    },
+                    "test": {
+                      "ban": 61523,
+                      "cold": 88576,
+                      "learned": 61787,
+                      "macro_forward_hits": 0,
+                      "margin": -10459,
+                      "other_parts": [
+                        60691,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        54912,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        51328,
+                        "shortest_plus",
+                        "cold"
+                      ]
+                    }
+                  }
+                },
+                "ready": false
+              },
+              "62": {
+                "paid": false,
+                "prices": {
+                  "0": {
+                    "all": {
+                      "ban": 79459,
+                      "cold": 111696,
+                      "learned": 79459,
+                      "macro_forward_hits": 0,
+                      "margin": -16755,
+                      "other_parts": [
+                        78979,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        69664,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        62704,
+                        "shortest_plus",
+                        "cold"
+                      ]
+                    },
+                    "from_scratch": {
+                      "ban": 440008,
+                      "cold": 472245,
+                      "learned": 440008,
+                      "macro_forward_hits": 0,
+                      "margin": -376584,
+                      "other_parts": [
+                        78979,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        430213,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        63424,
+                        "shortest",
+                        "cold"
+                      ]
+                    },
+                    "test": {
+                      "ban": 56339,
+                      "cold": 88576,
+                      "learned": 56339,
+                      "macro_forward_hits": 0,
+                      "margin": -5011,
+                      "other_parts": [
+                        54995,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        54912,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        51328,
+                        "shortest_plus",
+                        "cold"
+                      ]
+                    }
+                  },
+                  "1": {
+                    "all": {
+                      "ban": 80755,
+                      "cold": 111696,
+                      "learned": 80830,
+                      "macro_forward_hits": 0,
+                      "margin": -18126,
+                      "other_parts": [
+                        80406,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        69664,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        62704,
+                        "shortest_plus",
+                        "cold"
+                      ]
+                    },
+                    "from_scratch": {
+                      "ban": 441304,
+                      "cold": 472245,
+                      "learned": 441379,
+                      "macro_forward_hits": 0,
+                      "margin": -377955,
+                      "other_parts": [
+                        80406,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        430213,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        63424,
+                        "shortest",
+                        "cold"
+                      ]
+                    },
+                    "test": {
+                      "ban": 57635,
+                      "cold": 88576,
+                      "learned": 57710,
+                      "macro_forward_hits": 0,
+                      "margin": -6382,
+                      "other_parts": [
+                        56422,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        54912,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        51328,
+                        "shortest_plus",
+                        "cold"
+                      ]
+                    }
+                  },
+                  "4": {
+                    "all": {
+                      "ban": 84643,
+                      "cold": 111696,
+                      "learned": 84943,
+                      "macro_forward_hits": 0,
+                      "margin": -22239,
+                      "other_parts": [
+                        84687,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        69664,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        62704,
+                        "shortest_plus",
+                        "cold"
+                      ]
+                    },
+                    "from_scratch": {
+                      "ban": 445192,
+                      "cold": 472245,
+                      "learned": 445492,
+                      "macro_forward_hits": 0,
+                      "margin": -382068,
+                      "other_parts": [
+                        84687,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        430213,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        63424,
+                        "shortest",
+                        "cold"
+                      ]
+                    },
+                    "test": {
+                      "ban": 61523,
+                      "cold": 88576,
+                      "learned": 61823,
+                      "macro_forward_hits": 0,
+                      "margin": -10495,
+                      "other_parts": [
+                        60703,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        54912,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        51328,
+                        "shortest_plus",
+                        "cold"
+                      ]
+                    }
+                  }
+                },
+                "ready": false
+              }
+            },
+            "scan": 571,
+            "stable_paid": false,
+            "stable_ready": false
+          }
+        },
+        "tables": {
+          "prefix": {
+            "methods": {
+              "21100": {
+                "changed": 2,
+                "gates": 160,
+                "paired_rows": 1024,
+                "regions": 2,
+                "saved": 6
+              },
+              "fixed": {
+                "changed": 5,
+                "gates": 151,
+                "paired_rows": 1024,
+                "regions": 5,
+                "saved": 15
+              },
+              "learned": {
+                "changed": 2,
+                "gates": 161,
+                "paired_rows": 1024,
+                "regions": 2,
+                "saved": 5
+              },
+              "no_book": {
+                "changed": 0,
+                "gates": 166,
+                "paired_rows": 1024,
+                "regions": 0,
+                "saved": 0
+              },
+              "shortest": {
+                "choices": {
+                  "anf": 6,
+                  "no_book": 2
+                },
+                "gates": 116
+              },
+              "shortest_plus": {
+                "choices": {
+                  "anf": 6,
+                  "learned": 1,
+                  "no_book": 1
+                },
+                "gates": 113
+              }
+            },
+            "order_effort": {
+              "orders": 5760,
+              "retained_nodes_over_all_orders": 49932,
+              "row_reads": 368640
+            },
+            "scan": 284
+          },
+          "unseen": {
+            "methods": {
+              "21100": {
+                "changed": 1,
+                "gates": 139,
+                "paired_rows": 1024,
+                "regions": 1,
+                "saved": 2
+              },
+              "fixed": {
+                "changed": 4,
+                "gates": 130,
+                "paired_rows": 1024,
+                "regions": 4,
+                "saved": 11
+              },
+              "learned": {
+                "changed": 1,
+                "gates": 139,
+                "paired_rows": 1024,
+                "regions": 1,
+                "saved": 2
+              },
+              "no_book": {
+                "changed": 0,
+                "gates": 141,
+                "paired_rows": 1024,
+                "regions": 0,
+                "saved": 0
+              },
+              "shortest": {
+                "choices": {
+                  "anf": 1,
+                  "no_book": 7
+                },
+                "gates": 129
+              },
+              "shortest_plus": {
+                "choices": {
+                  "anf": 1,
+                  "learned": 1,
+                  "no_book": 6
+                },
+                "gates": 127
+              }
+            },
+            "order_effort": {
+              "orders": 5760,
+              "retained_nodes_over_all_orders": 43572,
+              "row_reads": 368640
+            },
+            "scan": 287
+          }
+        }
+      },
+      "uniform": {
+        "actual": {
+          "activations": 83852,
+          "calls": 149504,
+          "diagnostics": 1685296,
+          "executions": 54,
+          "hits": 65728,
+          "jobs": 11904
+        },
+        "outcomes": {
+          "repeat": {
+            "budgets": {
+              "124": {
+                "paid": false,
+                "prices": {
+                  "0": {
+                    "all": {
+                      "ban": 306419,
+                      "cold": 511200,
+                      "learned": 306419,
+                      "macro_forward_hits": 0,
+                      "margin": -87433,
+                      "other_parts": [
+                        306419,
+                        "parts/21100",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        267458,
+                        "whole/learned",
+                        "history"
+                      ],
+                      "whole": [
+                        218986,
+                        "shortest",
+                        "history"
+                      ]
+                    },
+                    "from_scratch": {
+                      "ban": 666885,
+                      "cold": 871666,
+                      "learned": 666885,
+                      "macro_forward_hits": 0,
+                      "margin": -447899,
+                      "other_parts": [
+                        306419,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        627924,
+                        "whole/learned",
+                        "history"
+                      ],
+                      "whole": [
+                        218986,
+                        "shortest",
+                        "history"
+                      ]
+                    },
+                    "test": {
+                      "ban": 204179,
+                      "cold": 408960,
+                      "learned": 204179,
+                      "macro_forward_hits": 0,
+                      "margin": -36537,
+                      "other_parts": [
+                        204179,
+                        "parts/21100",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        208898,
+                        "whole/learned",
+                        "history"
+                      ],
+                      "whole": [
+                        167642,
+                        "shortest",
+                        "history"
+                      ]
+                    }
+                  },
+                  "1": {
+                    "all": {
+                      "ban": 310718,
+                      "cold": 511200,
+                      "learned": 310718,
+                      "macro_forward_hits": 0,
+                      "margin": -91530,
+                      "other_parts": [
+                        310718,
+                        "parts/21100",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        267644,
+                        "whole/learned",
+                        "history"
+                      ],
+                      "whole": [
+                        219188,
+                        "shortest",
+                        "history"
+                      ]
+                    },
+                    "from_scratch": {
+                      "ban": 671184,
+                      "cold": 871666,
+                      "learned": 671184,
+                      "macro_forward_hits": 0,
+                      "margin": -451996,
+                      "other_parts": [
+                        310718,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        628110,
+                        "whole/learned",
+                        "history"
+                      ],
+                      "whole": [
+                        219188,
+                        "shortest",
+                        "history"
+                      ]
+                    },
+                    "test": {
+                      "ban": 208478,
+                      "cold": 408960,
+                      "learned": 208478,
+                      "macro_forward_hits": 0,
+                      "margin": -40634,
+                      "other_parts": [
+                        208478,
+                        "parts/21100",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        209084,
+                        "whole/learned",
+                        "history"
+                      ],
+                      "whole": [
+                        167844,
+                        "shortest",
+                        "history"
+                      ]
+                    }
+                  },
+                  "4": {
+                    "all": {
+                      "ban": 323615,
+                      "cold": 511200,
+                      "learned": 323615,
+                      "macro_forward_hits": 0,
+                      "margin": -103821,
+                      "other_parts": [
+                        323615,
+                        "parts/21100",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        268202,
+                        "whole/learned",
+                        "history"
+                      ],
+                      "whole": [
+                        219794,
+                        "shortest",
+                        "history"
+                      ]
+                    },
+                    "from_scratch": {
+                      "ban": 684081,
+                      "cold": 871666,
+                      "learned": 684081,
+                      "macro_forward_hits": 0,
+                      "margin": -464287,
+                      "other_parts": [
+                        323615,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        628668,
+                        "whole/learned",
+                        "history"
+                      ],
+                      "whole": [
+                        219794,
+                        "shortest",
+                        "history"
+                      ]
+                    },
+                    "test": {
+                      "ban": 221375,
+                      "cold": 408960,
+                      "learned": 221375,
+                      "macro_forward_hits": 0,
+                      "margin": -52925,
+                      "other_parts": [
+                        221375,
+                        "parts/21100",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        209642,
+                        "whole/learned",
+                        "history"
+                      ],
+                      "whole": [
+                        168450,
+                        "shortest",
+                        "history"
+                      ]
+                    }
+                  }
+                },
+                "ready": false
+              },
+              "31": {
+                "paid": false,
+                "prices": {
+                  "0": {
+                    "all": {
+                      "ban": 306419,
+                      "cold": 511200,
+                      "learned": 306419,
+                      "macro_forward_hits": 0,
+                      "margin": -49699,
+                      "other_parts": [
+                        306419,
+                        "parts/21100",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        292800,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        256720,
+                        "shortest",
+                        "cold"
+                      ]
+                    },
+                    "from_scratch": {
+                      "ban": 666885,
+                      "cold": 871666,
+                      "learned": 666885,
+                      "macro_forward_hits": 0,
+                      "margin": -410165,
+                      "other_parts": [
+                        306419,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        653266,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        256720,
+                        "shortest",
+                        "cold"
+                      ]
+                    },
+                    "test": {
+                      "ban": 204179,
+                      "cold": 408960,
+                      "learned": 204179,
+                      "macro_forward_hits": 0,
+                      "margin": 0,
+                      "other_parts": [
+                        204179,
+                        "parts/21100",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        234240,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        205376,
+                        "shortest",
+                        "cold"
+                      ]
+                    }
+                  },
+                  "1": {
+                    "all": {
+                      "ban": 310718,
+                      "cold": 511200,
+                      "learned": 310718,
+                      "macro_forward_hits": 0,
+                      "margin": -53998,
+                      "other_parts": [
+                        310718,
+                        "parts/21100",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        292800,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        256720,
+                        "shortest",
+                        "cold"
+                      ]
+                    },
+                    "from_scratch": {
+                      "ban": 671184,
+                      "cold": 871666,
+                      "learned": 671184,
+                      "macro_forward_hits": 0,
+                      "margin": -414464,
+                      "other_parts": [
+                        310718,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        653266,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        256720,
+                        "shortest",
+                        "cold"
+                      ]
+                    },
+                    "test": {
+                      "ban": 208478,
+                      "cold": 408960,
+                      "learned": 208478,
+                      "macro_forward_hits": 0,
+                      "margin": -3102,
+                      "other_parts": [
+                        208478,
+                        "parts/21100",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        234240,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        205376,
+                        "shortest",
+                        "cold"
+                      ]
+                    }
+                  },
+                  "4": {
+                    "all": {
+                      "ban": 323615,
+                      "cold": 511200,
+                      "learned": 323615,
+                      "macro_forward_hits": 0,
+                      "margin": -66895,
+                      "other_parts": [
+                        323615,
+                        "parts/21100",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        292800,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        256720,
+                        "shortest",
+                        "cold"
+                      ]
+                    },
+                    "from_scratch": {
+                      "ban": 684081,
+                      "cold": 871666,
+                      "learned": 684081,
+                      "macro_forward_hits": 0,
+                      "margin": -427361,
+                      "other_parts": [
+                        323615,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        653266,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        256720,
+                        "shortest",
+                        "cold"
+                      ]
+                    },
+                    "test": {
+                      "ban": 221375,
+                      "cold": 408960,
+                      "learned": 221375,
+                      "macro_forward_hits": 0,
+                      "margin": -15999,
+                      "other_parts": [
+                        221375,
+                        "parts/21100",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        234240,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        205376,
+                        "shortest",
+                        "cold"
+                      ]
+                    }
+                  }
+                },
+                "ready": false
+              },
+              "62": {
+                "paid": false,
+                "prices": {
+                  "0": {
+                    "all": {
+                      "ban": 306419,
+                      "cold": 511200,
+                      "learned": 306419,
+                      "macro_forward_hits": 0,
+                      "margin": -68407,
+                      "other_parts": [
+                        306419,
+                        "parts/21100",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        292800,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        238012,
+                        "shortest",
+                        "history"
+                      ]
+                    },
+                    "from_scratch": {
+                      "ban": 666885,
+                      "cold": 871666,
+                      "learned": 666885,
+                      "macro_forward_hits": 0,
+                      "margin": -428873,
+                      "other_parts": [
+                        306419,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        653266,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        238012,
+                        "shortest",
+                        "history"
+                      ]
+                    },
+                    "test": {
+                      "ban": 204179,
+                      "cold": 408960,
+                      "learned": 204179,
+                      "macro_forward_hits": 0,
+                      "margin": -17511,
+                      "other_parts": [
+                        204179,
+                        "parts/21100",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        234240,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        186668,
+                        "shortest",
+                        "history"
+                      ]
+                    }
+                  },
+                  "1": {
+                    "all": {
+                      "ban": 310718,
+                      "cold": 511200,
+                      "learned": 310718,
+                      "macro_forward_hits": 0,
+                      "margin": -72543,
+                      "other_parts": [
+                        310718,
+                        "parts/21100",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        292800,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        238175,
+                        "shortest",
+                        "history"
+                      ]
+                    },
+                    "from_scratch": {
+                      "ban": 671184,
+                      "cold": 871666,
+                      "learned": 671184,
+                      "macro_forward_hits": 0,
+                      "margin": -433009,
+                      "other_parts": [
+                        310718,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        653266,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        238175,
+                        "shortest",
+                        "history"
+                      ]
+                    },
+                    "test": {
+                      "ban": 208478,
+                      "cold": 408960,
+                      "learned": 208478,
+                      "macro_forward_hits": 0,
+                      "margin": -21647,
+                      "other_parts": [
+                        208478,
+                        "parts/21100",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        234240,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        186831,
+                        "shortest",
+                        "history"
+                      ]
+                    }
+                  },
+                  "4": {
+                    "all": {
+                      "ban": 323615,
+                      "cold": 511200,
+                      "learned": 323615,
+                      "macro_forward_hits": 0,
+                      "margin": -84951,
+                      "other_parts": [
+                        323615,
+                        "parts/21100",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        292800,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        238664,
+                        "shortest",
+                        "history"
+                      ]
+                    },
+                    "from_scratch": {
+                      "ban": 684081,
+                      "cold": 871666,
+                      "learned": 684081,
+                      "macro_forward_hits": 0,
+                      "margin": -445417,
+                      "other_parts": [
+                        323615,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        653266,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        238664,
+                        "shortest",
+                        "history"
+                      ]
+                    },
+                    "test": {
+                      "ban": 221375,
+                      "cold": 408960,
+                      "learned": 221375,
+                      "macro_forward_hits": 0,
+                      "margin": -34055,
+                      "other_parts": [
+                        221375,
+                        "parts/21100",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        234240,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        187320,
+                        "shortest",
+                        "history"
+                      ]
+                    }
+                  }
+                },
+                "ready": false
+              }
+            },
+            "scan": 488,
+            "stable_paid": false,
+            "stable_ready": false
+          },
+          "unseen": {
+            "budgets": {
+              "124": {
+                "paid": false,
+                "prices": {
+                  "0": {
+                    "all": {
+                      "ban": 305043,
+                      "cold": 510560,
+                      "learned": 305043,
+                      "macro_forward_hits": 0,
+                      "margin": -45379,
+                      "other_parts": [
+                        305043,
+                        "parts/21100",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        291712,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        259664,
+                        "shortest",
+                        "cold"
+                      ]
+                    },
+                    "from_scratch": {
+                      "ban": 666001,
+                      "cold": 871518,
+                      "learned": 666001,
+                      "macro_forward_hits": 0,
+                      "margin": -406337,
+                      "other_parts": [
+                        305043,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        652670,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        259664,
+                        "shortest",
+                        "cold"
+                      ]
+                    },
+                    "test": {
+                      "ban": 202803,
+                      "cold": 408320,
+                      "learned": 202803,
+                      "macro_forward_hits": 0,
+                      "margin": 0,
+                      "other_parts": [
+                        202803,
+                        "parts/21100",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        233152,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        208320,
+                        "shortest",
+                        "cold"
+                      ]
+                    }
+                  },
+                  "1": {
+                    "all": {
+                      "ban": 309342,
+                      "cold": 510560,
+                      "learned": 309342,
+                      "macro_forward_hits": 0,
+                      "margin": -49678,
+                      "other_parts": [
+                        309342,
+                        "parts/21100",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        291712,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        259664,
+                        "shortest",
+                        "cold"
+                      ]
+                    },
+                    "from_scratch": {
+                      "ban": 670300,
+                      "cold": 871518,
+                      "learned": 670300,
+                      "macro_forward_hits": 0,
+                      "margin": -410636,
+                      "other_parts": [
+                        309342,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        652670,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        259664,
+                        "shortest",
+                        "cold"
+                      ]
+                    },
+                    "test": {
+                      "ban": 207102,
+                      "cold": 408320,
+                      "learned": 207102,
+                      "macro_forward_hits": 0,
+                      "margin": 0,
+                      "other_parts": [
+                        207102,
+                        "parts/21100",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        233152,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        208320,
+                        "shortest",
+                        "cold"
+                      ]
+                    }
+                  },
+                  "4": {
+                    "all": {
+                      "ban": 322239,
+                      "cold": 510560,
+                      "learned": 322239,
+                      "macro_forward_hits": 0,
+                      "margin": -62575,
+                      "other_parts": [
+                        322239,
+                        "parts/21100",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        291712,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        259664,
+                        "shortest",
+                        "cold"
+                      ]
+                    },
+                    "from_scratch": {
+                      "ban": 683197,
+                      "cold": 871518,
+                      "learned": 683197,
+                      "macro_forward_hits": 0,
+                      "margin": -423533,
+                      "other_parts": [
+                        322239,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        652670,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        259664,
+                        "shortest",
+                        "cold"
+                      ]
+                    },
+                    "test": {
+                      "ban": 219999,
+                      "cold": 408320,
+                      "learned": 219999,
+                      "macro_forward_hits": 0,
+                      "margin": -11679,
+                      "other_parts": [
+                        219999,
+                        "parts/21100",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        233152,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        208320,
+                        "shortest",
+                        "cold"
+                      ]
+                    }
+                  }
+                },
+                "ready": false
+              },
+              "31": {
+                "paid": false,
+                "prices": {
+                  "0": {
+                    "all": {
+                      "ban": 305043,
+                      "cold": 510560,
+                      "learned": 305043,
+                      "macro_forward_hits": 0,
+                      "margin": -45379,
+                      "other_parts": [
+                        305043,
+                        "parts/21100",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        291712,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        259664,
+                        "shortest",
+                        "cold"
+                      ]
+                    },
+                    "from_scratch": {
+                      "ban": 666001,
+                      "cold": 871518,
+                      "learned": 666001,
+                      "macro_forward_hits": 0,
+                      "margin": -406337,
+                      "other_parts": [
+                        305043,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        652670,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        259664,
+                        "shortest",
+                        "cold"
+                      ]
+                    },
+                    "test": {
+                      "ban": 202803,
+                      "cold": 408320,
+                      "learned": 202803,
+                      "macro_forward_hits": 0,
+                      "margin": 0,
+                      "other_parts": [
+                        202803,
+                        "parts/21100",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        233152,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        208320,
+                        "shortest",
+                        "cold"
+                      ]
+                    }
+                  },
+                  "1": {
+                    "all": {
+                      "ban": 309342,
+                      "cold": 510560,
+                      "learned": 309342,
+                      "macro_forward_hits": 0,
+                      "margin": -49678,
+                      "other_parts": [
+                        309342,
+                        "parts/21100",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        291712,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        259664,
+                        "shortest",
+                        "cold"
+                      ]
+                    },
+                    "from_scratch": {
+                      "ban": 670300,
+                      "cold": 871518,
+                      "learned": 670300,
+                      "macro_forward_hits": 0,
+                      "margin": -410636,
+                      "other_parts": [
+                        309342,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        652670,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        259664,
+                        "shortest",
+                        "cold"
+                      ]
+                    },
+                    "test": {
+                      "ban": 207102,
+                      "cold": 408320,
+                      "learned": 207102,
+                      "macro_forward_hits": 0,
+                      "margin": 0,
+                      "other_parts": [
+                        207102,
+                        "parts/21100",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        233152,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        208320,
+                        "shortest",
+                        "cold"
+                      ]
+                    }
+                  },
+                  "4": {
+                    "all": {
+                      "ban": 322239,
+                      "cold": 510560,
+                      "learned": 322239,
+                      "macro_forward_hits": 0,
+                      "margin": -62575,
+                      "other_parts": [
+                        322239,
+                        "parts/21100",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        291712,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        259664,
+                        "shortest",
+                        "cold"
+                      ]
+                    },
+                    "from_scratch": {
+                      "ban": 683197,
+                      "cold": 871518,
+                      "learned": 683197,
+                      "macro_forward_hits": 0,
+                      "margin": -423533,
+                      "other_parts": [
+                        322239,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        652670,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        259664,
+                        "shortest",
+                        "cold"
+                      ]
+                    },
+                    "test": {
+                      "ban": 219999,
+                      "cold": 408320,
+                      "learned": 219999,
+                      "macro_forward_hits": 0,
+                      "margin": -11679,
+                      "other_parts": [
+                        219999,
+                        "parts/21100",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        233152,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        208320,
+                        "shortest",
+                        "cold"
+                      ]
+                    }
+                  }
+                },
+                "ready": false
+              },
+              "62": {
+                "paid": false,
+                "prices": {
+                  "0": {
+                    "all": {
+                      "ban": 305043,
+                      "cold": 510560,
+                      "learned": 305043,
+                      "macro_forward_hits": 0,
+                      "margin": -45379,
+                      "other_parts": [
+                        305043,
+                        "parts/21100",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        291712,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        259664,
+                        "shortest",
+                        "cold"
+                      ]
+                    },
+                    "from_scratch": {
+                      "ban": 666001,
+                      "cold": 871518,
+                      "learned": 666001,
+                      "macro_forward_hits": 0,
+                      "margin": -406337,
+                      "other_parts": [
+                        305043,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        652670,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        259664,
+                        "shortest",
+                        "cold"
+                      ]
+                    },
+                    "test": {
+                      "ban": 202803,
+                      "cold": 408320,
+                      "learned": 202803,
+                      "macro_forward_hits": 0,
+                      "margin": 0,
+                      "other_parts": [
+                        202803,
+                        "parts/21100",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        233152,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        208320,
+                        "shortest",
+                        "cold"
+                      ]
+                    }
+                  },
+                  "1": {
+                    "all": {
+                      "ban": 309342,
+                      "cold": 510560,
+                      "learned": 309342,
+                      "macro_forward_hits": 0,
+                      "margin": -49678,
+                      "other_parts": [
+                        309342,
+                        "parts/21100",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        291712,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        259664,
+                        "shortest",
+                        "cold"
+                      ]
+                    },
+                    "from_scratch": {
+                      "ban": 670300,
+                      "cold": 871518,
+                      "learned": 670300,
+                      "macro_forward_hits": 0,
+                      "margin": -410636,
+                      "other_parts": [
+                        309342,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        652670,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        259664,
+                        "shortest",
+                        "cold"
+                      ]
+                    },
+                    "test": {
+                      "ban": 207102,
+                      "cold": 408320,
+                      "learned": 207102,
+                      "macro_forward_hits": 0,
+                      "margin": 0,
+                      "other_parts": [
+                        207102,
+                        "parts/21100",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        233152,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        208320,
+                        "shortest",
+                        "cold"
+                      ]
+                    }
+                  },
+                  "4": {
+                    "all": {
+                      "ban": 322239,
+                      "cold": 510560,
+                      "learned": 322239,
+                      "macro_forward_hits": 0,
+                      "margin": -62575,
+                      "other_parts": [
+                        322239,
+                        "parts/21100",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        291712,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        259664,
+                        "shortest",
+                        "cold"
+                      ]
+                    },
+                    "from_scratch": {
+                      "ban": 683197,
+                      "cold": 871518,
+                      "learned": 683197,
+                      "macro_forward_hits": 0,
+                      "margin": -423533,
+                      "other_parts": [
+                        322239,
+                        "parts/no_book",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        652670,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        259664,
+                        "shortest",
+                        "cold"
+                      ]
+                    },
+                    "test": {
+                      "ban": 219999,
+                      "cold": 408320,
+                      "learned": 219999,
+                      "macro_forward_hits": 0,
+                      "margin": -11679,
+                      "other_parts": [
+                        219999,
+                        "parts/21100",
+                        "history"
+                      ],
+                      "passes": false,
+                      "same_gates": [
+                        233152,
+                        "whole/learned",
+                        "cold"
+                      ],
+                      "whole": [
+                        208320,
+                        "shortest",
+                        "cold"
+                      ]
+                    }
+                  }
+                },
+                "ready": false
+              }
+            },
+            "scan": 980,
+            "stable_paid": false,
+            "stable_ready": false
+          }
+        },
+        "tables": {
+          "prefix": {
+            "methods": {
+              "21100": {
+                "changed": 0,
+                "gates": 717,
+                "paired_rows": 1024,
+                "regions": 0,
+                "saved": 0
+              },
+              "fixed": {
+                "changed": 0,
+                "gates": 717,
+                "paired_rows": 1024,
+                "regions": 0,
+                "saved": 0
+              },
+              "learned": {
+                "changed": 0,
+                "gates": 717,
+                "paired_rows": 1024,
+                "regions": 0,
+                "saved": 0
+              },
+              "no_book": {
+                "changed": 0,
+                "gates": 717,
+                "paired_rows": 1024,
+                "regions": 0,
+                "saved": 0
+              },
+              "shortest": {
+                "choices": {
+                  "anf": 8
+                },
+                "gates": 555
+              },
+              "shortest_plus": {
+                "choices": {
+                  "anf": 8
+                },
+                "gates": 555
+              }
+            },
+            "order_effort": {
+              "orders": 5760,
+              "retained_nodes_over_all_orders": 107220,
+              "row_reads": 368640
+            },
+            "scan": 488
+          },
+          "unseen": {
+            "methods": {
+              "21100": {
+                "changed": 0,
+                "gates": 712,
+                "paired_rows": 1024,
+                "regions": 0,
+                "saved": 0
+              },
+              "fixed": {
+                "changed": 0,
+                "gates": 712,
+                "paired_rows": 1024,
+                "regions": 0,
+                "saved": 0
+              },
+              "learned": {
+                "changed": 0,
+                "gates": 712,
+                "paired_rows": 1024,
+                "regions": 0,
+                "saved": 0
+              },
+              "no_book": {
+                "changed": 0,
+                "gates": 712,
+                "paired_rows": 1024,
+                "regions": 0,
+                "saved": 0
+              },
+              "shortest": {
+                "choices": {
+                  "anf": 8
+                },
+                "gates": 563
+              },
+              "shortest_plus": {
+                "choices": {
+                  "anf": 8
+                },
+                "gates": 563
+              }
+            },
+            "order_effort": {
+              "orders": 5760,
+              "retained_nodes_over_all_orders": 106860,
+              "row_reads": 368640
+            },
+            "scan": 492
+          }
+        }
+      }
+    },
+    "excluded": 53,
+    "seal": "efb474c08823ef64420b465c5061c08cc8947c8bfea8ac1253cede1cd77d2cd7",
+    "training": {
+      "boundary_permutations": 1764,
+      "emitted_gates": 86,
+      "interval_probes": 144596,
+      "interval_visits": 710,
+      "node_visits": 3134,
+      "row_reads": 202752,
+      "task_permutations": 6936
+    }
+  },
+  "stage": "M26"
+}
