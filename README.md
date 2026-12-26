@@ -2,11 +2,12 @@
 
 **如果只给出输入、允许的观察和资源上限，能找到可以保存、组合和反复执行的局部结构吗？**
 
-**最新研究**　[从实际部署拆开冲突与预知的收益](docs/M20.md) · [综合报告](SECOND_REPORT.md) · [下载离线交互版](https://github.com/zhixuanlyu-beep/spacetime-local-computing/raw/refs/tags/M19/docs/explorer.html) · [自己试一张表或一组粒子](docs/M19.md) · [下一轮计划](NEXT.md)
+**最新研究**　[从训练电路提取局部结构](docs/M21.md) · [从实际部署拆开冲突与预知的收益](docs/M20.md) · [综合报告](SECOND_REPORT.md) · [下载离线交互版](https://github.com/zhixuanlyu-beep/spacetime-local-computing/raw/refs/tags/M19/docs/explorer.html) · [自己试一张表或一组粒子](docs/M19.md) · [下一轮计划](NEXT.md)
 
 [同容量部署](docs/M17.md) · [由局部图事件驱动干涉](docs/M18.md) · [证据台账](docs/CLAIM_LEDGER.md) · [阶段记录](PLAN.md)
 
 - 输入是完整真值表且任务宽度不超过七位时，可以从局域门自动合成可回退的图。两类通用编译器覆盖本轮全部 75 个样本。只允许六个预制子图时覆盖 45 个。
+- 从训练电路自动提取三输入局部结构后，20 个新公式中有 12 个选序电路变短，44 张随机表没有变化。训练和全图变量选序另计。
 - 先尝试保留整图。相同门位上限下，每组处理 256 个任务，择短整图在 15 个条件中的 13 个稳定少做工作。另两组的结果随槽位分配变化。更换任务但继续使用相同的两个小组件时，31 门位上预装组件能节省工作。计入选择的单价提高后，优势消失。
 - 在中心点自身两次返回之间，改变一个粒子位可以让钟口的真实触发数从 2∶2 变成 4∶2。改变分析相位后，接通反馈的 512 对样本全部改变第二轮接线，断线为 0 对。膨胀边规则、钟和光学操作由人指定。
 
@@ -54,10 +55,11 @@ python -m unittest discover -s tests -v
 python -m stlocal verify
 ```
 
-也可以直接合成一张新真值表，或指定中央四格粒子运行两轮钟实验。下面第一条计算三输入奇偶，目标初值为 1，输入为 111，输出目标为 0。后两条只改变反馈线的连接。详见[命令与读数](docs/M19.md)。
+也可以直接合成一张新真值表，或指定中央四格粒子运行两轮钟实验。下面第一条计算三输入奇偶，目标初值为 1，输入为 111，输出目标为 0。第二条用 M21 学习库替换两个区间，得到 8 门实现。后两条只改变反馈线的连接。详见[命令与读数](docs/M19.md)。
 
 ```sh
 python -m stlocal.lab synth 3 0x96 --input 111 --target 1
+python -m stlocal.lab synth 6 0x0400400008008000 --regions --input 001111 --target 1
 python -m stlocal.lab clock --cells 0010 --gray
 python -m stlocal.lab clock --cells 0010 --gray --disconnect
 ```

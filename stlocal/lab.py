@@ -3,19 +3,44 @@ import argparse
 from dataclasses import asdict
 import json
 import sys
+from hashlib import sha256
 
-from .boolean import checked_roles, validate
+from .boolean import checked_roles, diagram, validate
 from .causal_clock import background
 from .components import load_library
 from .edition import spec
+from .evidence import check, parse
 from .logic import bits_of
 from .m16 import observe, programs
 from .m18 import experiment
 from .motifs import recipes
+from .protocol import ROOT
+from .regions import compile_cover, cover, scan
 from .synthesis import search
 
 
-def synthesize(width, truth, sample=None, target=0, include_dictionary=False):
+def substitute(width, truth, best, candidates, roles):
+    """Use the sealed expanded book, never any test vectors or scores."""
+    from .m21 import ORDER_BOOK
+    raw = (ROOT/"experiments/m21_order_library.json").read_bytes()
+    check(sha256(raw).hexdigest(), ORDER_BOOK)
+    keys = parse(raw)["books"]["learned"]
+    values = tuple((truth >> j) & 1 for j in range(1 << width))
+    report = {"keys": keys}
+    for source, order in (("ordered", tuple(range(width))), ("best_order", best)):
+        graph = diagram(values, order)
+        options, tally = scan(graph, roles)
+        gain, chosen = cover(len(graph.nodes), options, set(keys))
+        name = "mined_"+source
+        if chosen:
+            candidates[name] = compile_cover(graph, chosen, roles)
+            check(len(candidates[name].gates)+gain, len(candidates[source].gates))
+        report[source] = {"gate_saving": gain, "intervals": [asdict(c) for c in chosen],
+                          "tally": tally}
+    return report
+
+
+def synthesize(width, truth, sample=None, target=0, include_dictionary=False, use_regions=False):
     validate(width, truth)
     if sample is not None and (not isinstance(sample, str) or len(sample) != width or set(sample)-set("01")):
         raise ValueError("输入数据必须恰好为指定宽度的二进制串")
@@ -38,6 +63,8 @@ def synthesize(width, truth, sample=None, target=0, include_dictionary=False):
         dictionary = {"candidates": summary["candidates"], "matches": sum(n for _, n in terms),
                       "first": asdict(entry) if entry else None}
     candidates, cost = programs(width, truth, entry, catalog, library, roles)
+    if use_regions:
+        cost["regions"] = substitute(width, truth, cost["best_order"], candidates, roles)
     verified = {name: observe(truth, p) for name, p in candidates.items()}
     chosen = min(candidates, key=lambda k: (verified[k]["gates"], verified[k]["scratch"], k))
     p = candidates[chosen]
@@ -84,6 +111,7 @@ def main(argv=None):
     synth.add_argument("--input", help="示例输入，如 0101，高位在左")
     synth.add_argument("--target", type=int, choices=(0, 1), default=0, help="目标初值")
     synth.add_argument("--dictionary", action="store_true", help="另做六组件穷举，仅限 5 至 7 位")
+    synth.add_argument("--regions", action="store_true", help="尝试用 M21 训练库替换决策图中的局部结构")
     clock = tools.add_parser("clock", help="局部粒子、钟与反馈回路")
     clock.add_argument("--cells", default="0010", help="从 −2 到 +1 的四格状态")
     clock.add_argument("--gray", action="store_true", help="在右侧加入含两粒子的灰链")
@@ -93,7 +121,7 @@ def main(argv=None):
     args = parser.parse_args(argv)
     try:
         if args.command == "synth":
-            result = synthesize(args.width, args.table, args.input, args.target, args.dictionary)
+            result = synthesize(args.width, args.table, args.input, args.target, args.dictionary, args.regions)
         else:
             result = clocks(args.cells, args.gray, 2*int(args.phase == "pi"),
                             not args.disconnect, args.right_first)

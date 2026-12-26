@@ -1,0 +1,1665 @@
+{
+  "format": 1,
+  "protocol": "9c0ec5c80ab7b2eb7ca9ebbd676a4ace955f4caa72c21ea2612a9b5b389674bd",
+  "raw_sha256": {
+    "M21-circuits.json.gz": "f359171e526630745a85798a87e8ad7ef43acf45fe09efaaa155132c8348d8dd"
+  },
+  "result": {
+    "books": {
+      "expanded": {
+        "effort": {
+          "boundary_permutations": 1764,
+          "emitted_gates": 86,
+          "interval_probes": 144596,
+          "interval_visits": 710,
+          "node_visits": 3134,
+          "row_reads": 202752,
+          "task_permutations": 6936
+        },
+        "keys": [
+          6,
+          142,
+          130,
+          24,
+          46,
+          40
+        ],
+        "pool": 19,
+        "random_sets": 16,
+        "training": {
+          "entries": 6,
+          "gate_sites": 22,
+          "saved": 464
+        }
+      },
+      "primary": {
+        "effort": {
+          "boundary_permutations": 54,
+          "emitted_gates": 20,
+          "interval_probes": 1506,
+          "interval_visits": 135,
+          "node_visits": 10410,
+          "row_reads": 2304,
+          "task_permutations": 6936
+        },
+        "keys": [
+          6,
+          106,
+          154,
+          188,
+          26
+        ],
+        "pool": 5,
+        "random_sets": 1,
+        "training": {
+          "entries": 5,
+          "gate_sites": 20,
+          "saved": 22
+        }
+      }
+    },
+    "cohorts": {
+      "all": {
+        "expanded": {
+          "changes": {
+            "affected": 1,
+            "depth_increased": 0,
+            "extra_scratch": 0,
+            "higher_service": 0,
+            "lower_service": 1
+          },
+          "cost": {
+            "fixed": {
+              "depth": 2881,
+              "gates": 5408,
+              "load_retire": 47518,
+              "one": 55134,
+              "per_call": 7616,
+              "read": 3104,
+              "scratch": 900,
+              "sixteen": 169374,
+              "trials": 7936
+            },
+            "learned": {
+              "depth": 2891,
+              "gates": 5422,
+              "load_retire": 47641,
+              "one": 55274,
+              "per_call": 7633,
+              "read": 3111,
+              "scratch": 903,
+              "sixteen": 169769,
+              "trials": 7936
+            },
+            "no_book": {
+              "depth": 2893,
+              "gates": 5424,
+              "load_retire": 47654,
+              "one": 55290,
+              "per_call": 7636,
+              "read": 3112,
+              "scratch": 904,
+              "sixteen": 169830,
+              "trials": 7936
+            },
+            "unbounded": {
+              "depth": 2880,
+              "gates": 5405,
+              "load_retire": 47496,
+              "one": 55108,
+              "per_call": 7612,
+              "read": 3103,
+              "scratch": 899,
+              "sixteen": 169288,
+              "trials": 7936
+            }
+          },
+          "examples": [
+            {
+              "after": 13,
+              "before": 15,
+              "table": "40bf000000000000",
+              "width": 6
+            }
+          ],
+          "payback": {
+            "external_proxy": 363557,
+            "fixed_gain": 13,
+            "gain_per_call": 3,
+            "threshold_for_positive_net": 121182
+          },
+          "random_gates": [
+            5422,
+            5424,
+            5424,
+            5424,
+            5424,
+            5424,
+            5422,
+            5422,
+            5424,
+            5416,
+            5422,
+            5424,
+            5422,
+            5422,
+            5422,
+            5422
+          ],
+          "tally": {
+            "boundary_width": 205,
+            "external_reader": 2302,
+            "no_saving": 7,
+            "useful": 6
+          },
+          "tasks": 64,
+          "test_probes": 3579,
+          "transfer": false
+        },
+        "primary": {
+          "changes": {
+            "affected": 2,
+            "depth_increased": 0,
+            "extra_scratch": 0,
+            "higher_service": 0,
+            "lower_service": 2
+          },
+          "cost": {
+            "fixed": {
+              "depth": 2881,
+              "gates": 5408,
+              "load_retire": 47518,
+              "one": 55134,
+              "per_call": 7616,
+              "read": 3104,
+              "scratch": 900,
+              "sixteen": 169374,
+              "trials": 7936
+            },
+            "learned": {
+              "depth": 2883,
+              "gates": 5416,
+              "load_retire": 47588,
+              "one": 55214,
+              "per_call": 7626,
+              "read": 3108,
+              "scratch": 902,
+              "sixteen": 169604,
+              "trials": 7936
+            },
+            "no_book": {
+              "depth": 2893,
+              "gates": 5424,
+              "load_retire": 47654,
+              "one": 55290,
+              "per_call": 7636,
+              "read": 3112,
+              "scratch": 904,
+              "sixteen": 169830,
+              "trials": 7936
+            },
+            "unbounded": {
+              "depth": 2880,
+              "gates": 5405,
+              "load_retire": 47496,
+              "one": 55108,
+              "per_call": 7612,
+              "read": 3103,
+              "scratch": 899,
+              "sixteen": 169288,
+              "trials": 7936
+            }
+          },
+          "examples": [
+            {
+              "after": 38,
+              "before": 44,
+              "table": "cc93939393cc9393",
+              "width": 6
+            },
+            {
+              "after": 13,
+              "before": 15,
+              "table": "40bf000000000000",
+              "width": 6
+            }
+          ],
+          "payback": {
+            "external_proxy": 24944,
+            "fixed_gain": 66,
+            "gain_per_call": 10,
+            "threshold_for_positive_net": 2488
+          },
+          "random_gates": [
+            5416,
+            5416,
+            5416,
+            5416,
+            5416,
+            5416,
+            5416,
+            5416,
+            5416,
+            5416,
+            5416,
+            5416,
+            5416,
+            5416,
+            5416,
+            5416
+          ],
+          "tally": {
+            "boundary_width": 205,
+            "external_reader": 2302,
+            "no_saving": 7,
+            "useful": 6
+          },
+          "tasks": 64,
+          "test_probes": 3579,
+          "transfer": false
+        },
+        "selected_order": {
+          "changes": {
+            "affected": 12,
+            "depth_increased": 0,
+            "extra_scratch": 0,
+            "higher_service": 0,
+            "lower_service": 12
+          },
+          "cost": {
+            "fixed": {
+              "depth": 2303,
+              "gates": 4084,
+              "load_retire": 36273,
+              "one": 42376,
+              "per_call": 6103,
+              "read": 2432,
+              "scratch": 711,
+              "sixteen": 133921,
+              "trials": 7936
+            },
+            "learned": {
+              "depth": 2303,
+              "gates": 4072,
+              "load_retire": 36176,
+              "one": 42262,
+              "per_call": 6086,
+              "read": 2429,
+              "scratch": 706,
+              "sixteen": 133552,
+              "trials": 7936
+            },
+            "no_book": {
+              "depth": 2338,
+              "gates": 4122,
+              "load_retire": 36590,
+              "one": 42744,
+              "per_call": 6154,
+              "read": 2452,
+              "scratch": 724,
+              "sixteen": 135054,
+              "trials": 7936
+            },
+            "unbounded": {
+              "depth": 2271,
+              "gates": 4049,
+              "load_retire": 35988,
+              "one": 42044,
+              "per_call": 6056,
+              "read": 2424,
+              "scratch": 699,
+              "sixteen": 132884,
+              "trials": 7936
+            }
+          },
+          "examples": [
+            {
+              "after": 21,
+              "before": 23,
+              "table": "cc93939393cc9393",
+              "width": 6
+            },
+            {
+              "after": 14,
+              "before": 22,
+              "table": "1f2fffff4f8fffff",
+              "width": 6
+            },
+            {
+              "after": 8,
+              "before": 17,
+              "table": "400400008008000",
+              "width": 6
+            },
+            {
+              "after": 15,
+              "before": 21,
+              "table": "5445a88aa88aa88a",
+              "width": 6
+            },
+            {
+              "after": 14,
+              "before": 16,
+              "table": "df7f7fdfffffffff",
+              "width": 6
+            },
+            {
+              "after": 18,
+              "before": 24,
+              "table": "fdf5df5ffefaefaf",
+              "width": 6
+            },
+            {
+              "after": 17,
+              "before": 19,
+              "table": "c00cffff8448ffff",
+              "width": 6
+            },
+            {
+              "after": 13,
+              "before": 15,
+              "table": "40bf000000000000",
+              "width": 6
+            },
+            {
+              "after": 21,
+              "before": 23,
+              "table": "8844000082410000",
+              "width": 6
+            },
+            {
+              "after": 18,
+              "before": 20,
+              "table": "4150140550410514",
+              "width": 6
+            },
+            {
+              "after": 17,
+              "before": 24,
+              "table": "f3f3f2f13f3f2f1f",
+              "width": 6
+            },
+            {
+              "after": 18,
+              "before": 20,
+              "table": "c3ff82aa3cff28aa",
+              "width": 6
+            }
+          ],
+          "payback": {
+            "external_proxy": 363173,
+            "fixed_gain": 414,
+            "gain_per_call": 68,
+            "threshold_for_positive_net": 5335
+          },
+          "random_gates": [
+            4095,
+            4111,
+            4120,
+            4122,
+            4120,
+            4089,
+            4070,
+            4074,
+            4094,
+            4083,
+            4093,
+            4111,
+            4068,
+            4074,
+            4091,
+            4095
+          ],
+          "tally": {
+            "boundary_width": 220,
+            "external_reader": 1699,
+            "no_saving": 30,
+            "useful": 31
+          },
+          "tasks": 64,
+          "test_probes": 3195,
+          "transfer": true
+        },
+        "whole": {
+          "anf": 3420,
+          "best": 3244,
+          "best_with_expanded": 3244,
+          "best_with_primary": 3244,
+          "best_with_selected_order": 3205,
+          "improved_by_expanded": 0,
+          "improved_by_primary": 0,
+          "improved_by_selected_order": 8,
+          "orders": 68640,
+          "row_reads": 6896640,
+          "selected": 4122
+        }
+      },
+      "formula": {
+        "expanded": {
+          "changes": {
+            "affected": 1,
+            "depth_increased": 0,
+            "extra_scratch": 0,
+            "higher_service": 0,
+            "lower_service": 1
+          },
+          "cost": {
+            "fixed": {
+              "depth": 571,
+              "gates": 955,
+              "load_retire": 8680,
+              "one": 10230,
+              "per_call": 1550,
+              "read": 594,
+              "scratch": 175,
+              "sixteen": 33480,
+              "trials": 2560
+            },
+            "learned": {
+              "depth": 581,
+              "gates": 969,
+              "load_retire": 8803,
+              "one": 10370,
+              "per_call": 1567,
+              "read": 601,
+              "scratch": 178,
+              "sixteen": 33875,
+              "trials": 2560
+            },
+            "no_book": {
+              "depth": 583,
+              "gates": 971,
+              "load_retire": 8816,
+              "one": 10386,
+              "per_call": 1570,
+              "read": 602,
+              "scratch": 179,
+              "sixteen": 33936,
+              "trials": 2560
+            },
+            "unbounded": {
+              "depth": 570,
+              "gates": 952,
+              "load_retire": 8658,
+              "one": 10204,
+              "per_call": 1546,
+              "read": 593,
+              "scratch": 174,
+              "sixteen": 33394,
+              "trials": 2560
+            }
+          },
+          "examples": [
+            {
+              "after": 13,
+              "before": 15,
+              "table": "40bf000000000000",
+              "width": 6
+            }
+          ],
+          "payback": {
+            "external_proxy": 360745,
+            "fixed_gain": 13,
+            "gain_per_call": 3,
+            "threshold_for_positive_net": 120245
+          },
+          "random_gates": [
+            969,
+            971,
+            971,
+            971,
+            971,
+            971,
+            969,
+            969,
+            971,
+            963,
+            969,
+            971,
+            969,
+            969,
+            969,
+            969
+          ],
+          "tally": {
+            "boundary_width": 72,
+            "external_reader": 392,
+            "no_saving": 7,
+            "useful": 6
+          },
+          "tasks": 20,
+          "test_probes": 767,
+          "transfer": false
+        },
+        "primary": {
+          "changes": {
+            "affected": 2,
+            "depth_increased": 0,
+            "extra_scratch": 0,
+            "higher_service": 0,
+            "lower_service": 2
+          },
+          "cost": {
+            "fixed": {
+              "depth": 571,
+              "gates": 955,
+              "load_retire": 8680,
+              "one": 10230,
+              "per_call": 1550,
+              "read": 594,
+              "scratch": 175,
+              "sixteen": 33480,
+              "trials": 2560
+            },
+            "learned": {
+              "depth": 573,
+              "gates": 963,
+              "load_retire": 8750,
+              "one": 10310,
+              "per_call": 1560,
+              "read": 598,
+              "scratch": 177,
+              "sixteen": 33710,
+              "trials": 2560
+            },
+            "no_book": {
+              "depth": 583,
+              "gates": 971,
+              "load_retire": 8816,
+              "one": 10386,
+              "per_call": 1570,
+              "read": 602,
+              "scratch": 179,
+              "sixteen": 33936,
+              "trials": 2560
+            },
+            "unbounded": {
+              "depth": 570,
+              "gates": 952,
+              "load_retire": 8658,
+              "one": 10204,
+              "per_call": 1546,
+              "read": 593,
+              "scratch": 174,
+              "sixteen": 33394,
+              "trials": 2560
+            }
+          },
+          "examples": [
+            {
+              "after": 38,
+              "before": 44,
+              "table": "cc93939393cc9393",
+              "width": 6
+            },
+            {
+              "after": 13,
+              "before": 15,
+              "table": "40bf000000000000",
+              "width": 6
+            }
+          ],
+          "payback": {
+            "external_proxy": 22132,
+            "fixed_gain": 66,
+            "gain_per_call": 10,
+            "threshold_for_positive_net": 2207
+          },
+          "random_gates": [
+            963,
+            963,
+            963,
+            963,
+            963,
+            963,
+            963,
+            963,
+            963,
+            963,
+            963,
+            963,
+            963,
+            963,
+            963,
+            963
+          ],
+          "tally": {
+            "boundary_width": 72,
+            "external_reader": 392,
+            "no_saving": 7,
+            "useful": 6
+          },
+          "tasks": 20,
+          "test_probes": 767,
+          "transfer": false
+        },
+        "selected_order": {
+          "changes": {
+            "affected": 12,
+            "depth_increased": 0,
+            "extra_scratch": 0,
+            "higher_service": 0,
+            "lower_service": 12
+          },
+          "cost": {
+            "fixed": {
+              "depth": 345,
+              "gates": 372,
+              "load_retire": 3570,
+              "one": 4436,
+              "per_call": 866,
+              "read": 299,
+              "scratch": 74,
+              "sixteen": 17426,
+              "trials": 2560
+            },
+            "learned": {
+              "depth": 345,
+              "gates": 360,
+              "load_retire": 3473,
+              "one": 4322,
+              "per_call": 849,
+              "read": 296,
+              "scratch": 69,
+              "sixteen": 17057,
+              "trials": 2560
+            },
+            "no_book": {
+              "depth": 380,
+              "gates": 410,
+              "load_retire": 3887,
+              "one": 4804,
+              "per_call": 917,
+              "read": 319,
+              "scratch": 87,
+              "sixteen": 18559,
+              "trials": 2560
+            },
+            "unbounded": {
+              "depth": 313,
+              "gates": 337,
+              "load_retire": 3285,
+              "one": 4104,
+              "per_call": 819,
+              "read": 291,
+              "scratch": 62,
+              "sixteen": 16389,
+              "trials": 2560
+            }
+          },
+          "examples": [
+            {
+              "after": 21,
+              "before": 23,
+              "table": "cc93939393cc9393",
+              "width": 6
+            },
+            {
+              "after": 14,
+              "before": 22,
+              "table": "1f2fffff4f8fffff",
+              "width": 6
+            },
+            {
+              "after": 8,
+              "before": 17,
+              "table": "400400008008000",
+              "width": 6
+            },
+            {
+              "after": 15,
+              "before": 21,
+              "table": "5445a88aa88aa88a",
+              "width": 6
+            },
+            {
+              "after": 14,
+              "before": 16,
+              "table": "df7f7fdfffffffff",
+              "width": 6
+            },
+            {
+              "after": 18,
+              "before": 24,
+              "table": "fdf5df5ffefaefaf",
+              "width": 6
+            },
+            {
+              "after": 17,
+              "before": 19,
+              "table": "c00cffff8448ffff",
+              "width": 6
+            },
+            {
+              "after": 13,
+              "before": 15,
+              "table": "40bf000000000000",
+              "width": 6
+            },
+            {
+              "after": 21,
+              "before": 23,
+              "table": "8844000082410000",
+              "width": 6
+            },
+            {
+              "after": 18,
+              "before": 20,
+              "table": "4150140550410514",
+              "width": 6
+            },
+            {
+              "after": 17,
+              "before": 24,
+              "table": "f3f3f2f13f3f2f1f",
+              "width": 6
+            },
+            {
+              "after": 18,
+              "before": 20,
+              "table": "c3ff82aa3cff28aa",
+              "width": 6
+            }
+          ],
+          "payback": {
+            "external_proxy": 360706,
+            "fixed_gain": 414,
+            "gain_per_call": 68,
+            "threshold_for_positive_net": 5299
+          },
+          "random_gates": [
+            383,
+            399,
+            408,
+            410,
+            408,
+            377,
+            358,
+            362,
+            382,
+            371,
+            381,
+            399,
+            356,
+            362,
+            379,
+            383
+          ],
+          "tally": {
+            "boundary_width": 85,
+            "external_reader": 56,
+            "no_saving": 29,
+            "useful": 31
+          },
+          "tasks": 20,
+          "test_probes": 728,
+          "transfer": true
+        },
+        "whole": {
+          "anf": 550,
+          "best": 388,
+          "best_with_expanded": 388,
+          "best_with_primary": 388,
+          "best_with_selected_order": 349,
+          "improved_by_expanded": 0,
+          "improved_by_primary": 0,
+          "improved_by_selected_order": 8,
+          "orders": 14400,
+          "row_reads": 921600,
+          "selected": 410
+        }
+      },
+      "same": {
+        "expanded": {
+          "changes": {
+            "affected": 0,
+            "depth_increased": 0,
+            "extra_scratch": 0,
+            "higher_service": 0,
+            "lower_service": 0
+          },
+          "cost": {
+            "fixed": {
+              "depth": 678,
+              "gates": 1096,
+              "load_retire": 9657,
+              "one": 11292,
+              "per_call": 1635,
+              "read": 680,
+              "scratch": 179,
+              "sixteen": 35817,
+              "trials": 1280
+            },
+            "learned": {
+              "depth": 678,
+              "gates": 1096,
+              "load_retire": 9657,
+              "one": 11292,
+              "per_call": 1635,
+              "read": 680,
+              "scratch": 179,
+              "sixteen": 35817,
+              "trials": 1280
+            },
+            "no_book": {
+              "depth": 678,
+              "gates": 1096,
+              "load_retire": 9657,
+              "one": 11292,
+              "per_call": 1635,
+              "read": 680,
+              "scratch": 179,
+              "sixteen": 35817,
+              "trials": 1280
+            },
+            "unbounded": {
+              "depth": 678,
+              "gates": 1096,
+              "load_retire": 9657,
+              "one": 11292,
+              "per_call": 1635,
+              "read": 680,
+              "scratch": 179,
+              "sixteen": 35817,
+              "trials": 1280
+            }
+          },
+          "examples": [],
+          "payback": {
+            "external_proxy": 360654,
+            "fixed_gain": 0,
+            "gain_per_call": 0,
+            "threshold_for_positive_net": null
+          },
+          "random_gates": [
+            1096,
+            1096,
+            1096,
+            1096,
+            1096,
+            1096,
+            1096,
+            1096,
+            1096,
+            1096,
+            1096,
+            1096,
+            1096,
+            1096,
+            1096,
+            1096
+          ],
+          "tally": {
+            "boundary_width": 61,
+            "external_reader": 416
+          },
+          "tasks": 20,
+          "test_probes": 676,
+          "transfer": false
+        },
+        "primary": {
+          "changes": {
+            "affected": 0,
+            "depth_increased": 0,
+            "extra_scratch": 0,
+            "higher_service": 0,
+            "lower_service": 0
+          },
+          "cost": {
+            "fixed": {
+              "depth": 678,
+              "gates": 1096,
+              "load_retire": 9657,
+              "one": 11292,
+              "per_call": 1635,
+              "read": 680,
+              "scratch": 179,
+              "sixteen": 35817,
+              "trials": 1280
+            },
+            "learned": {
+              "depth": 678,
+              "gates": 1096,
+              "load_retire": 9657,
+              "one": 11292,
+              "per_call": 1635,
+              "read": 680,
+              "scratch": 179,
+              "sixteen": 35817,
+              "trials": 1280
+            },
+            "no_book": {
+              "depth": 678,
+              "gates": 1096,
+              "load_retire": 9657,
+              "one": 11292,
+              "per_call": 1635,
+              "read": 680,
+              "scratch": 179,
+              "sixteen": 35817,
+              "trials": 1280
+            },
+            "unbounded": {
+              "depth": 678,
+              "gates": 1096,
+              "load_retire": 9657,
+              "one": 11292,
+              "per_call": 1635,
+              "read": 680,
+              "scratch": 179,
+              "sixteen": 35817,
+              "trials": 1280
+            }
+          },
+          "examples": [],
+          "payback": {
+            "external_proxy": 22041,
+            "fixed_gain": 0,
+            "gain_per_call": 0,
+            "threshold_for_positive_net": null
+          },
+          "random_gates": [
+            1096,
+            1096,
+            1096,
+            1096,
+            1096,
+            1096,
+            1096,
+            1096,
+            1096,
+            1096,
+            1096,
+            1096,
+            1096,
+            1096,
+            1096,
+            1096
+          ],
+          "tally": {
+            "boundary_width": 61,
+            "external_reader": 416
+          },
+          "tasks": 20,
+          "test_probes": 676,
+          "transfer": false
+        },
+        "selected_order": {
+          "changes": {
+            "affected": 0,
+            "depth_increased": 0,
+            "extra_scratch": 0,
+            "higher_service": 0,
+            "lower_service": 0
+          },
+          "cost": {
+            "fixed": {
+              "depth": 538,
+              "gates": 875,
+              "load_retire": 7809,
+              "one": 9192,
+              "per_call": 1383,
+              "read": 564,
+              "scratch": 148,
+              "sixteen": 29937,
+              "trials": 1280
+            },
+            "learned": {
+              "depth": 538,
+              "gates": 875,
+              "load_retire": 7809,
+              "one": 9192,
+              "per_call": 1383,
+              "read": 564,
+              "scratch": 148,
+              "sixteen": 29937,
+              "trials": 1280
+            },
+            "no_book": {
+              "depth": 538,
+              "gates": 875,
+              "load_retire": 7809,
+              "one": 9192,
+              "per_call": 1383,
+              "read": 564,
+              "scratch": 148,
+              "sixteen": 29937,
+              "trials": 1280
+            },
+            "unbounded": {
+              "depth": 538,
+              "gates": 875,
+              "load_retire": 7809,
+              "one": 9192,
+              "per_call": 1383,
+              "read": 564,
+              "scratch": 148,
+              "sixteen": 29937,
+              "trials": 1280
+            }
+          },
+          "examples": [],
+          "payback": {
+            "external_proxy": 360537,
+            "fixed_gain": 0,
+            "gain_per_call": 0,
+            "threshold_for_positive_net": null
+          },
+          "random_gates": [
+            875,
+            875,
+            875,
+            875,
+            875,
+            875,
+            875,
+            875,
+            875,
+            875,
+            875,
+            875,
+            875,
+            875,
+            875,
+            875
+          ],
+          "tally": {
+            "boundary_width": 63,
+            "external_reader": 320,
+            "no_saving": 1
+          },
+          "tasks": 20,
+          "test_probes": 559,
+          "transfer": false
+        },
+        "whole": {
+          "anf": 643,
+          "best": 629,
+          "best_with_expanded": 629,
+          "best_with_primary": 629,
+          "best_with_selected_order": 629,
+          "improved_by_expanded": 0,
+          "improved_by_primary": 0,
+          "improved_by_selected_order": 0,
+          "orders": 2400,
+          "row_reads": 76800,
+          "selected": 875
+        }
+      },
+      "seven": {
+        "expanded": {
+          "changes": {
+            "affected": 0,
+            "depth_increased": 0,
+            "extra_scratch": 0,
+            "higher_service": 0,
+            "lower_service": 0
+          },
+          "cost": {
+            "fixed": {
+              "depth": 760,
+              "gates": 1700,
+              "load_retire": 14662,
+              "one": 16820,
+              "per_call": 2158,
+              "read": 904,
+              "scratch": 266,
+              "sixteen": 49190,
+              "trials": 2048
+            },
+            "learned": {
+              "depth": 760,
+              "gates": 1700,
+              "load_retire": 14662,
+              "one": 16820,
+              "per_call": 2158,
+              "read": 904,
+              "scratch": 266,
+              "sixteen": 49190,
+              "trials": 2048
+            },
+            "no_book": {
+              "depth": 760,
+              "gates": 1700,
+              "load_retire": 14662,
+              "one": 16820,
+              "per_call": 2158,
+              "read": 904,
+              "scratch": 266,
+              "sixteen": 49190,
+              "trials": 2048
+            },
+            "unbounded": {
+              "depth": 760,
+              "gates": 1700,
+              "load_retire": 14662,
+              "one": 16820,
+              "per_call": 2158,
+              "read": 904,
+              "scratch": 266,
+              "sixteen": 49190,
+              "trials": 2048
+            }
+          },
+          "examples": [],
+          "payback": {
+            "external_proxy": 361026,
+            "fixed_gain": 0,
+            "gain_per_call": 0,
+            "threshold_for_positive_net": null
+          },
+          "random_gates": [
+            1700,
+            1700,
+            1700,
+            1700,
+            1700,
+            1700,
+            1700,
+            1700,
+            1700,
+            1700,
+            1700,
+            1700,
+            1700,
+            1700,
+            1700,
+            1700
+          ],
+          "tally": {
+            "boundary_width": 24,
+            "external_reader": 750
+          },
+          "tasks": 8,
+          "test_probes": 1048,
+          "transfer": false
+        },
+        "primary": {
+          "changes": {
+            "affected": 0,
+            "depth_increased": 0,
+            "extra_scratch": 0,
+            "higher_service": 0,
+            "lower_service": 0
+          },
+          "cost": {
+            "fixed": {
+              "depth": 760,
+              "gates": 1700,
+              "load_retire": 14662,
+              "one": 16820,
+              "per_call": 2158,
+              "read": 904,
+              "scratch": 266,
+              "sixteen": 49190,
+              "trials": 2048
+            },
+            "learned": {
+              "depth": 760,
+              "gates": 1700,
+              "load_retire": 14662,
+              "one": 16820,
+              "per_call": 2158,
+              "read": 904,
+              "scratch": 266,
+              "sixteen": 49190,
+              "trials": 2048
+            },
+            "no_book": {
+              "depth": 760,
+              "gates": 1700,
+              "load_retire": 14662,
+              "one": 16820,
+              "per_call": 2158,
+              "read": 904,
+              "scratch": 266,
+              "sixteen": 49190,
+              "trials": 2048
+            },
+            "unbounded": {
+              "depth": 760,
+              "gates": 1700,
+              "load_retire": 14662,
+              "one": 16820,
+              "per_call": 2158,
+              "read": 904,
+              "scratch": 266,
+              "sixteen": 49190,
+              "trials": 2048
+            }
+          },
+          "examples": [],
+          "payback": {
+            "external_proxy": 22413,
+            "fixed_gain": 0,
+            "gain_per_call": 0,
+            "threshold_for_positive_net": null
+          },
+          "random_gates": [
+            1700,
+            1700,
+            1700,
+            1700,
+            1700,
+            1700,
+            1700,
+            1700,
+            1700,
+            1700,
+            1700,
+            1700,
+            1700,
+            1700,
+            1700,
+            1700
+          ],
+          "tally": {
+            "boundary_width": 24,
+            "external_reader": 750
+          },
+          "tasks": 8,
+          "test_probes": 1048,
+          "transfer": false
+        },
+        "selected_order": {
+          "changes": {
+            "affected": 0,
+            "depth_increased": 0,
+            "extra_scratch": 0,
+            "higher_service": 0,
+            "lower_service": 0
+          },
+          "cost": {
+            "fixed": {
+              "depth": 666,
+              "gates": 1421,
+              "load_retire": 12392,
+              "one": 14244,
+              "per_call": 1852,
+              "read": 764,
+              "scratch": 239,
+              "sixteen": 42024,
+              "trials": 2048
+            },
+            "learned": {
+              "depth": 666,
+              "gates": 1421,
+              "load_retire": 12392,
+              "one": 14244,
+              "per_call": 1852,
+              "read": 764,
+              "scratch": 239,
+              "sixteen": 42024,
+              "trials": 2048
+            },
+            "no_book": {
+              "depth": 666,
+              "gates": 1421,
+              "load_retire": 12392,
+              "one": 14244,
+              "per_call": 1852,
+              "read": 764,
+              "scratch": 239,
+              "sixteen": 42024,
+              "trials": 2048
+            },
+            "unbounded": {
+              "depth": 666,
+              "gates": 1421,
+              "load_retire": 12392,
+              "one": 14244,
+              "per_call": 1852,
+              "read": 764,
+              "scratch": 239,
+              "sixteen": 42024,
+              "trials": 2048
+            }
+          },
+          "examples": [],
+          "payback": {
+            "external_proxy": 360918,
+            "fixed_gain": 0,
+            "gain_per_call": 0,
+            "threshold_for_positive_net": null
+          },
+          "random_gates": [
+            1421,
+            1421,
+            1421,
+            1421,
+            1421,
+            1421,
+            1421,
+            1421,
+            1421,
+            1421,
+            1421,
+            1421,
+            1421,
+            1421,
+            1421,
+            1421
+          ],
+          "tally": {
+            "boundary_width": 24,
+            "external_reader": 669
+          },
+          "tasks": 8,
+          "test_probes": 940,
+          "transfer": false
+        },
+        "whole": {
+          "anf": 1145,
+          "best": 1145,
+          "best_with_expanded": 1145,
+          "best_with_primary": 1145,
+          "best_with_selected_order": 1145,
+          "improved_by_expanded": 0,
+          "improved_by_primary": 0,
+          "improved_by_selected_order": 0,
+          "orders": 40320,
+          "row_reads": 5160960,
+          "selected": 1421
+        }
+      },
+      "wider": {
+        "expanded": {
+          "changes": {
+            "affected": 0,
+            "depth_increased": 0,
+            "extra_scratch": 0,
+            "higher_service": 0,
+            "lower_service": 0
+          },
+          "cost": {
+            "fixed": {
+              "depth": 872,
+              "gates": 1657,
+              "load_retire": 14519,
+              "one": 16792,
+              "per_call": 2273,
+              "read": 926,
+              "scratch": 280,
+              "sixteen": 50887,
+              "trials": 2048
+            },
+            "learned": {
+              "depth": 872,
+              "gates": 1657,
+              "load_retire": 14519,
+              "one": 16792,
+              "per_call": 2273,
+              "read": 926,
+              "scratch": 280,
+              "sixteen": 50887,
+              "trials": 2048
+            },
+            "no_book": {
+              "depth": 872,
+              "gates": 1657,
+              "load_retire": 14519,
+              "one": 16792,
+              "per_call": 2273,
+              "read": 926,
+              "scratch": 280,
+              "sixteen": 50887,
+              "trials": 2048
+            },
+            "unbounded": {
+              "depth": 872,
+              "gates": 1657,
+              "load_retire": 14519,
+              "one": 16792,
+              "per_call": 2273,
+              "read": 926,
+              "scratch": 280,
+              "sixteen": 50887,
+              "trials": 2048
+            }
+          },
+          "examples": [],
+          "payback": {
+            "external_proxy": 361066,
+            "fixed_gain": 0,
+            "gain_per_call": 0,
+            "threshold_for_positive_net": null
+          },
+          "random_gates": [
+            1657,
+            1657,
+            1657,
+            1657,
+            1657,
+            1657,
+            1657,
+            1657,
+            1657,
+            1657,
+            1657,
+            1657,
+            1657,
+            1657,
+            1657,
+            1657
+          ],
+          "tally": {
+            "boundary_width": 48,
+            "external_reader": 744
+          },
+          "tasks": 16,
+          "test_probes": 1088,
+          "transfer": false
+        },
+        "primary": {
+          "changes": {
+            "affected": 0,
+            "depth_increased": 0,
+            "extra_scratch": 0,
+            "higher_service": 0,
+            "lower_service": 0
+          },
+          "cost": {
+            "fixed": {
+              "depth": 872,
+              "gates": 1657,
+              "load_retire": 14519,
+              "one": 16792,
+              "per_call": 2273,
+              "read": 926,
+              "scratch": 280,
+              "sixteen": 50887,
+              "trials": 2048
+            },
+            "learned": {
+              "depth": 872,
+              "gates": 1657,
+              "load_retire": 14519,
+              "one": 16792,
+              "per_call": 2273,
+              "read": 926,
+              "scratch": 280,
+              "sixteen": 50887,
+              "trials": 2048
+            },
+            "no_book": {
+              "depth": 872,
+              "gates": 1657,
+              "load_retire": 14519,
+              "one": 16792,
+              "per_call": 2273,
+              "read": 926,
+              "scratch": 280,
+              "sixteen": 50887,
+              "trials": 2048
+            },
+            "unbounded": {
+              "depth": 872,
+              "gates": 1657,
+              "load_retire": 14519,
+              "one": 16792,
+              "per_call": 2273,
+              "read": 926,
+              "scratch": 280,
+              "sixteen": 50887,
+              "trials": 2048
+            }
+          },
+          "examples": [],
+          "payback": {
+            "external_proxy": 22453,
+            "fixed_gain": 0,
+            "gain_per_call": 0,
+            "threshold_for_positive_net": null
+          },
+          "random_gates": [
+            1657,
+            1657,
+            1657,
+            1657,
+            1657,
+            1657,
+            1657,
+            1657,
+            1657,
+            1657,
+            1657,
+            1657,
+            1657,
+            1657,
+            1657,
+            1657
+          ],
+          "tally": {
+            "boundary_width": 48,
+            "external_reader": 744
+          },
+          "tasks": 16,
+          "test_probes": 1088,
+          "transfer": false
+        },
+        "selected_order": {
+          "changes": {
+            "affected": 0,
+            "depth_increased": 0,
+            "extra_scratch": 0,
+            "higher_service": 0,
+            "lower_service": 0
+          },
+          "cost": {
+            "fixed": {
+              "depth": 754,
+              "gates": 1416,
+              "load_retire": 12502,
+              "one": 14504,
+              "per_call": 2002,
+              "read": 805,
+              "scratch": 250,
+              "sixteen": 44534,
+              "trials": 2048
+            },
+            "learned": {
+              "depth": 754,
+              "gates": 1416,
+              "load_retire": 12502,
+              "one": 14504,
+              "per_call": 2002,
+              "read": 805,
+              "scratch": 250,
+              "sixteen": 44534,
+              "trials": 2048
+            },
+            "no_book": {
+              "depth": 754,
+              "gates": 1416,
+              "load_retire": 12502,
+              "one": 14504,
+              "per_call": 2002,
+              "read": 805,
+              "scratch": 250,
+              "sixteen": 44534,
+              "trials": 2048
+            },
+            "unbounded": {
+              "depth": 754,
+              "gates": 1416,
+              "load_retire": 12502,
+              "one": 14504,
+              "per_call": 2002,
+              "read": 805,
+              "scratch": 250,
+              "sixteen": 44534,
+              "trials": 2048
+            }
+          },
+          "examples": [],
+          "payback": {
+            "external_proxy": 360946,
+            "fixed_gain": 0,
+            "gain_per_call": 0,
+            "threshold_for_positive_net": null
+          },
+          "random_gates": [
+            1416,
+            1416,
+            1416,
+            1416,
+            1416,
+            1416,
+            1416,
+            1416,
+            1416,
+            1416,
+            1416,
+            1416,
+            1416,
+            1416,
+            1416,
+            1416
+          ],
+          "tally": {
+            "boundary_width": 48,
+            "external_reader": 654
+          },
+          "tasks": 16,
+          "test_probes": 968,
+          "transfer": false
+        },
+        "whole": {
+          "anf": 1082,
+          "best": 1082,
+          "best_with_expanded": 1082,
+          "best_with_primary": 1082,
+          "best_with_selected_order": 1082,
+          "improved_by_expanded": 0,
+          "improved_by_primary": 0,
+          "improved_by_selected_order": 0,
+          "orders": 11520,
+          "row_reads": 737280,
+          "selected": 1416
+        }
+      }
+    },
+    "complete_trials": 27584,
+    "distinct_per_table": 221,
+    "draws": {
+      "formula": {
+        "draws": 20,
+        "permutations": 14400
+      },
+      "same": {
+        "draws": 20,
+        "permutations": 2400
+      },
+      "seven": {
+        "draws": 8,
+        "permutations": 40320
+      },
+      "wider": {
+        "draws": 16,
+        "permutations": 11520
+      }
+    },
+    "tables": 64
+  },
+  "stage": "M21"
+}
