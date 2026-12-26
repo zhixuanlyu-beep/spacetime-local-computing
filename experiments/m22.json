@@ -1,0 +1,49 @@
+{
+  "stage": "M22",
+  "version": 1,
+  "question": "When observation, source grammar, prefix budgets and demand are the same, does either implementation lose discovery or sustained service coverage? This tests physical executability of a common source family. Native syntax discovery remains separate.",
+  "source": {
+    "widths": [
+      2,
+      3
+    ],
+    "lengths": [
+      1,
+      2,
+      3
+    ],
+    "ops": [
+      "and",
+      "or",
+      "xor",
+      "nand"
+    ],
+    "bindings": "Build single-assignment expressions in length order. At step i use each registered operator in order then all two-element combinations of previous wire numbers in lexicographic order. Last result is required. Every other intermediate must be used later. Input sources may be ignored. No repeated operand on an operation. Do not quotient by semantic or source symmetry. Record all syntactic rejection counts.",
+    "targets": "Every truth table of each width. Inputs in bit lexicographic order, target seeds 0 and 1. Verify the target XOR and every retained source. A table has one shared bit per row with the least significant bit for the all-zero row."
+  },
+  "limits": {
+    "prefix_candidates": [
+      16,
+      64,
+      256,
+      1024
+    ],
+    "native_work": 100000,
+    "native_space": 10000,
+    "orders": [
+      "fifo",
+      "lifo"
+    ],
+    "engines": [
+      "IC-S",
+      "IC-P",
+      "reversible"
+    ]
+  },
+  "obligations": "Independently compile and physically evaluate every retained source on all assignments and both target seeds with FIFO, plus LIFO on each first discovery certificate. Each candidate gets all 2**(width+1) row probes even after a mismatch. Keep the first successful rank and full input work census; count the union, uncovered and missing cells. The complete prefix and each truncated prefix supply identical candidate and row budgets. A native limit failure is reported, not missing work at zero cost.",
+  "ic": "M9 six-rule interpreter with native Boolean selectors, fanout, erasure and decoding. XOR is a controlled choice between the second operand and its negation. NAND negates AND. No host boolean answers enter reduction. Final live cells exactly decode the retained input and each target, with no unused cells, bare cycles or aliased output. Count created cells, peak, final cells, and all six rule counts. For repeated service retain immutable descriptions but charge fresh instance counts. An inverse program is a separate reduction with its own encoding costs, not reversal of the IC microhistory.",
+  "reversible": "M2 checked binary operations, copying a root into a dirty target then uncomputing. Use M3 cyclic resident table for batches and verify zero scratch at every lane return. Count installed gate sites, gate events, lane returns, readout, causality depth, clean scratch, cursor and data bits, and independently replay an opposite reverse schedule including all source and target values. Neither event nor space units are common across models.",
+  "composition": "For each discovered truth function, the earliest syntax feeds y'=y XOR f(x) into z'=z XOR g(y',x0). Consumers g=AND and XOR. Keep x,y',z'. Make one wired graph per engine without a host intermediate read. Use all source values and both y,z seeds continuously, in the same order. Also run the simple y' boundary on both schedules. Check every output, count all executions and preserve the separate inverse diagnostic, including a wrong-order inverse control for the dependent context. Observe the complete terminal interface before accepting new use. Verify true in-place gate reuse separately from description reuse.",
+  "controls": "Rerun all first witnesses in FIFO and LIFO. Independently evaluate the grammar by bit planes and scalar logic. Test undersized budgets, invalid bindings, missing/aliased or extra residual cells, dirty scratch, and a wrong dependence. Record all trace digests and explicit traces for representative cases. Only a strict coverage improvement in one paired obligation with none worse can support an advantage for this finite boundary. Equal coverage does not imply native resource parity or efficient native search.",
+  "timing": "Separate exploratory host measurement outside regenerated archive. CPython, one process, warmed, rotate order across engines for 9 trials, no network. Report raw monotonic elapsed nanoseconds and median/range of the forward service, actual prepared graphs, full source set of representatives, checks and reloading. Do not mix timing with deterministic evidence or charge inverse diagnostics as user work. Timing is environment-dependent."
+}
