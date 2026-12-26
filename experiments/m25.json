@@ -1,0 +1,64 @@
+{
+  "stage": "M25",
+  "version": 1,
+  "scope": "Synthesize M19-M24 against the original discovery and reuse objective. Preserve negative evidence, control boundaries and dynamic-graph assumptions. Add one explicitly post-hoc search extension, then a downloadable offline report, reproduction guidance and a prioritized follow-up plan.",
+  "checkpoints": {
+    "M19": {
+      "commit": "557841af6e26aa02a8c081d7657a3e92aeca94d0",
+      "sha256": "c253555ba6a99a191766343108c67526281f628b1cc75d889b28340b9e7372ad"
+    },
+    "M20": {
+      "commit": "e590d80d6734d5d091f1412b395d7a5bb2073f72",
+      "sha256": "f26c9931e0f5fa98c52055ad6205d4c8a101ab39e056508bb00038f2fbf9ce90"
+    },
+    "M21": {
+      "commit": "76a3629eb3fa92fca0a9d9c4ecfccabbcdb10618",
+      "sha256": "69a67e71598d8977f3f19f18c09fc3eb93e7facea5a7f05bd98ed8b2fb5e8f0d"
+    },
+    "M22": {
+      "commit": "24cff98eb0e7cd6d7a0c98dc8dfb739bd8115090",
+      "sha256": "e26bf5414d2185c81d0d0e650cfbe78e58d02958a5af022052a296f547c5c841"
+    },
+    "M23": {
+      "commit": "2ba6698454363d908bccb8c3553878a89eb5ee8b",
+      "sha256": "f125feb7657aec31cef6a168c959e983abb21eab3c88f8a1ca9963b67529649b"
+    },
+    "M24": {
+      "commit": "a18c08375adf73ed16d0e59ac40ee63b1fe8dc3b",
+      "sha256": "1391c6b5213d8c807c9c4e1b04b2787c88668552a6a347906266687cce2b1082"
+    }
+  },
+  "search": {
+    "problem": "The M22 primary search missed 57 of 256 three-input functions. With no change to its operators, ordered two-distinct-wire syntax, dirty-target boundary or backend materials, how many disappear by increasing only the maximum source length? This post-hoc test measures representability, not relative search speed or a blind target set.",
+    "width": 3,
+    "ops": [
+      "and",
+      "or",
+      "xor",
+      "nand"
+    ],
+    "max_length": 6,
+    "state_cap": 300000,
+    "edge_cap": 10000000,
+    "rule": "Start with all three input truth planes, keeping the identity of distinct wires and allowing repeated values. At each length explore one representative for each sorted multiset of available wire truth planes. Retain multiplicities and only merge states at the same depth. Record first nonempty output witnesses, do not count free projections. Stop when every target is discovered or a registered cap is reached. Validate every witness with the M22 live-source check and scalar rows. Removing dead prior instructions gives a shorter witness, hence a first minimal witness must be live. Recheck all M22 minimal lengths against its exhaustive census and report any disagreement. Earlier first syntax ranks need not coincide after quotienting.",
+    "acceptance": "For each newly admitted table run one minimum-length witness through the M22 service in all three backends. All input rows and target seeds, simple, AND and XOR continuations, FIFO and LIFO, inverse diagnostics, return guards, failure costs and wrong-order control. Preserve uncovered, failed and ambiguous cases. Do not claim the same candidate budget. No retroactive edits to M22 ranks or controls."
+  },
+  "synthesis": {
+    "pricing": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "gate_sites": [
+      31,
+      62,
+      124
+    ],
+    "scope": "Recompute M20 stronger post-hoc whole-method comparison with and without training prefix at every declared placement. Compare M21 gates with the learned, fixed, random and no-book controls. Preserve separate random tables. Check M22 paired outcomes, M23 collisions versus rank codes, M24 phase sweeps and all two-port incidents. Store compact records for offline inspection and a separate raw file of extra probes.",
+    "verification": "Pin report and uncompressed raw content of M19-M24, audit previous checkpoint chain and stage metadata. Generate a self-contained offline artifact using local data only. No wall time is an invariant. Boundaries, inferred results, costs and future hypotheses are explicit."
+  }
+}
