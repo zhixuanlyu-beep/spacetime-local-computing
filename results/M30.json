@@ -1,0 +1,284 @@
+{
+  "format": 1,
+  "protocol": "8780ccaa7ca69599b0e1f04b6ab5bd66140e9db46b25d7364497df1d1511e541",
+  "raw_sha256": {
+    "M30-rings.json.gz": "23a7ade60133f4b2eb285535841f8439796fd77d577bb1a47323df0509b0ba2c"
+  },
+  "result": {
+    "exhaustive": {
+      "both_restored": 2688,
+      "comparisons": {
+        "added": 3240,
+        "completed": 7856,
+        "correct_availability": 7998,
+        "distinct_orders": 7714,
+        "events": 85364,
+        "packed": 432,
+        "periodic": 434,
+        "repeated_toggles": 1314,
+        "sites_and_arrows": 7856,
+        "streak_correct": 7980,
+        "tests": 7998,
+        "unfolded": 426
+      },
+      "expanded": 0,
+      "expanded_matched": 0,
+      "first_failures": {
+        "added": [
+          0,
+          1
+        ],
+        "packed": [
+          16,
+          1
+        ],
+        "periodic": [
+          0,
+          1
+        ],
+        "streak": [
+          13,
+          3
+        ],
+        "unfolded": [
+          0,
+          1
+        ]
+      },
+      "masks": 336,
+      "matched": 2688,
+      "mismatches": [],
+      "outcomes": {
+        "complete": 2546,
+        "cycle": 142
+      },
+      "peak_counter_bits": 264,
+      "runs": 2688,
+      "same_budget": [
+        [
+          8,
+          1,
+          7
+        ],
+        [
+          16,
+          1,
+          6
+        ]
+      ]
+    },
+    "horizon": {
+      "both_restored": 104,
+      "comparisons": {
+        "added": 94,
+        "completed": 1418,
+        "correct_availability": 1522,
+        "distinct_orders": 1314,
+        "events": 46366,
+        "packed": 642,
+        "periodic": 16,
+        "repeated_toggles": 48,
+        "sites_and_arrows": 1418,
+        "streak_correct": 1474,
+        "tests": 1522,
+        "unfolded": 16
+      },
+      "expanded": 0,
+      "expanded_matched": 0,
+      "first_failures": {
+        "added": [
+          1,
+          1
+        ],
+        "packed": [
+          6,
+          1
+        ],
+        "periodic": [
+          1,
+          1
+        ],
+        "streak": [
+          3,
+          5
+        ],
+        "unfolded": [
+          1,
+          1
+        ]
+      },
+      "masks": 52,
+      "matched": 104,
+      "mismatches": [],
+      "outcomes": {
+        "cycle": 104
+      },
+      "peak_counter_bits": 18760,
+      "runs": 104,
+      "same_budget": [
+        [
+          4,
+          1,
+          22
+        ],
+        [
+          6,
+          1,
+          20
+        ]
+      ]
+    },
+    "matter": {
+      "both_restored": 160,
+      "comparisons": {
+        "added": 164,
+        "completed": 1554,
+        "correct_availability": 1600,
+        "distinct_orders": 1330,
+        "events": 35066,
+        "packed": 924,
+        "periodic": 0,
+        "repeated_toggles": 128,
+        "sites_and_arrows": 1554,
+        "streak_correct": 1570,
+        "tests": 1600,
+        "unfolded": 0
+      },
+      "expanded": 14,
+      "expanded_matched": 14,
+      "first_failures": {
+        "added": [
+          0,
+          1
+        ],
+        "packed": [
+          16,
+          1
+        ],
+        "periodic": [
+          0,
+          1
+        ],
+        "streak": [
+          8,
+          10
+        ],
+        "unfolded": [
+          0,
+          1
+        ]
+      },
+      "masks": 20,
+      "matched": 146,
+      "mismatches": [
+        11,
+        15,
+        19,
+        23,
+        25,
+        29,
+        51,
+        55,
+        59,
+        63,
+        67,
+        71,
+        97,
+        101
+      ],
+      "outcomes": {
+        "capacity": 14,
+        "complete": 100,
+        "cycle": 46
+      },
+      "peak_counter_bits": 2784,
+      "runs": 160,
+      "same_budget": [
+        [
+          8,
+          1,
+          11
+        ],
+        [
+          16,
+          1,
+          6
+        ]
+      ]
+    },
+    "new_signs": {
+      "both_restored": 2640,
+      "comparisons": {
+        "added": 3176,
+        "completed": 7714,
+        "correct_availability": 7854,
+        "distinct_orders": 7574,
+        "events": 84080,
+        "packed": 432,
+        "periodic": 384,
+        "repeated_toggles": 1290,
+        "sites_and_arrows": 7714,
+        "streak_correct": 7836,
+        "tests": 7854,
+        "unfolded": 384
+      },
+      "expanded": 0,
+      "expanded_matched": 0,
+      "first_failures": {
+        "added": [
+          0,
+          1
+        ],
+        "packed": [
+          16,
+          1
+        ],
+        "periodic": [
+          0,
+          1
+        ],
+        "streak": [
+          13,
+          3
+        ],
+        "unfolded": [
+          0,
+          1
+        ]
+      },
+      "masks": 330,
+      "matched": 2640,
+      "mismatches": [],
+      "outcomes": {
+        "complete": 2500,
+        "cycle": 140
+      },
+      "peak_counter_bits": 264,
+      "runs": 2640,
+      "same_budget": [
+        [
+          8,
+          1,
+          7
+        ],
+        [
+          16,
+          1,
+          6
+        ]
+      ]
+    },
+    "retrospective": {
+      "groups": {
+        "direction_continuation": 56,
+        "direction_entrance": 64,
+        "material_limit": 2,
+        "old_match": 184,
+        "recovered_counts": 238
+      },
+      "inputs": 544,
+      "matched": 544
+    }
+  },
+  "stage": "M30"
+}
