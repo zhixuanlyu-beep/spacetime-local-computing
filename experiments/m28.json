@@ -1,0 +1,50 @@
+{
+  "stage": "M28",
+  "version": 1,
+  "question": "How much movement and transient storage does a bounded observer need to use M23's short cut records? Compare 15 versus 20 retained bits for exactly the same origins. Do not infer a minimum total memory, autonomy on arbitrary graphs, or a fundamental clock.",
+  "prior": "Use the previously disclosed M23 finite collision classes, not blind universes. M25 pins M23. Use independent coordinates to access each initial exterior arrow. M23's reference trajectory and signatures may calibrate one fixed controller per traversal order but no measured input, actual forward tape, count vector, original world, digest or global scan may enter the inverse apart from its explicit record and common bare terminal. Charge the immutable controller separately.",
+  "geometry": {
+    "radius": 20,
+    "left": -16,
+    "right": 7,
+    "foreground": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "gray": [
+      0,
+      2,
+      2
+    ],
+    "returns": 2,
+    "quarter": 2,
+    "connected": true
+  },
+  "modes": {
+    "fixed": {
+      "origins": 1,
+      "record": 0
+    },
+    "paired": {
+      "origins": 1024,
+      "record": 10
+    },
+    "raw": {
+      "origins": 20020,
+      "record": 20
+    },
+    "ranked": {
+      "origins": 20020,
+      "record": 15
+    }
+  },
+  "sample": "Use the M23 unadvanced seed, every subset of the ten independent preliminary events, and the entire product of 1430 and 14 admissible exterior prefixes, respectively. Read the M23 prefix program only in an external preparation and comparison harness. Compare bare world, both wave fields, real fired counts, final origin, and every restored register. Preserve refusals and mismatches individually. Do not use an exact claim on sampled rows.",
+  "machine": "One finite control token walks on an explicit reversible observer rail parallel to adjacent black sites. A move changes position by one. A sensor reads just its incident edge, XORs the direction into the payload and must deliver it back to the central port. Use a reversible bit swap to deposit each observation. Only the central port may access the record or evaluate the two bounded rank-XOR and expand-XOR gates. State the cost of these gates and a flat ROM implementation separately. Charge transport of control and data separately. No wall clock, remote memory address, nonlocal event ordering oracle, implicit sensor reset or input-specific instruction tape.",
+  "offsets": "Compute local prefix multiplicities over exterior initial arrows by reversible nearest-neighbor arithmetic. Use one bit per paired source, four per general exterior vertex. A temporary copy of the inward count must travel to its neighbor and back and be erased against its source. No label reads. Inverse actions may only consult the local offset, the fixed instruction, and the original M18 incident rules. Distinguish data-record availability from the public stopping location. Retain just the boundary record and a known control location between the two halves.",
+  "schedule": "Compile two static lists of inverse opportunities once from the known common terminal and the known all-unadvanced template with opposite arm priorities, without reading any per-case forward log. Reverse their order for forward use. Number each site's occurrences from one within the whole maximal forward history, not separately per packet. At the local site a slot fires exactly when its ordinal exceeds the local preliminary count, otherwise it is identity. Require the local graph guard. Implement clock impulses, mixing and edge switching on the same M18/M23 substrate. This tests a precompiled bounded family, not a universal local scheduler. Encode operations, positions and arguments, and record the static cost of both routes.",
+  "tests": "Run route A forward and B backward on all cases. Check B forward and A backward on all paired and fixed cases and every 257th general case plus both endpoints. Check the 15- and 20-bit observation maps agree via an independent rank and all offsets equal external preparation counts. At completion every payload and scratch bit is zero, plus the retained code when returning to the origin. Inspect intervening states of boundary examples and check prefixes can be reversed. Test missing links on both arms, insufficient registers, invalid ranks, displaced tokens, disabled read or step, and exchanging valid records. Report blockages instead of filling absent values. Construct pairs with the same near entries and terminal but different required origins, and the bit lower bound at each observation radius.",
+  "environment": "Copy a distinguishing record bit and the full code to a separate initially blank mark by XOR. Keep or uncopy before undoing the underlying measurement. On a uniform coherent ensemble over the origins compute exact return probability from the resulting equivalence classes after tracing over the mark, by sum of squared class fractions. Check small cases by explicit pairs. Report leftover mark width and distinguish this analytic extension from a microscopic model of collapse.",
+  "decision": "Count an observer as operational only for a domain with exact complete recovery and no unaccounted per-case information. Report static controller bits, peak mutable slots, cross-cut memory, earliest token read, physical firings and communication, recording and cleanup costs separately. A shorter record alone does not imply lower peak storage or less movement. Preserve any domain, boundary or guard failure."
+}
