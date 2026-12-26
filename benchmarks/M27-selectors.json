@@ -1,0 +1,3583 @@
+{
+  "panels": {
+    "2/direct": {
+      "IC-P": {
+        "all_syntax": 9505,
+        "controls": {
+          "1024": {
+            "ic_only": [],
+            "observed": 2,
+            "primary_ic": 1,
+            "primary_reversible": 15,
+            "reversible_only": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "served": 2
+          },
+          "130": {
+            "ic_only": [],
+            "observed": 2,
+            "primary_ic": 1,
+            "primary_reversible": 11,
+            "reversible_only": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              10,
+              12
+            ],
+            "served": 2
+          },
+          "16": {
+            "ic_only": [],
+            "observed": 1,
+            "primary_ic": 1,
+            "primary_reversible": 5,
+            "reversible_only": [
+              8,
+              10,
+              12,
+              15
+            ],
+            "served": 1
+          },
+          "1885": {
+            "ic_only": [],
+            "observed": 2,
+            "primary_ic": 1,
+            "primary_reversible": 15,
+            "reversible_only": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "served": 2
+          },
+          "256": {
+            "ic_only": [],
+            "observed": 2,
+            "primary_ic": 1,
+            "primary_reversible": 11,
+            "reversible_only": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              10,
+              12
+            ],
+            "served": 2
+          },
+          "64": {
+            "ic_only": [],
+            "observed": 1,
+            "primary_ic": 1,
+            "primary_reversible": 8,
+            "reversible_only": [
+              3,
+              5,
+              7,
+              8,
+              10,
+              12,
+              15
+            ],
+            "served": 1
+          }
+        },
+        "cost": {
+          "fifo_interactions": 833989,
+          "initial_cells": 85401,
+          "lifo_interactions": 833989
+        },
+        "executed": 1885,
+        "executed_rows_per_order": 15080,
+        "observed": [
+          0,
+          15
+        ],
+        "one_selector_end": 130,
+        "rejections": {
+          "target": 1697
+        },
+        "semantic_full_count": 6,
+        "service": {
+          "fifo": {
+            "batches": 6,
+            "cells": 380,
+            "inverse_work": 5848,
+            "loads": 80,
+            "peak": 92,
+            "rows": 80,
+            "work": 5848,
+            "wrong_order": 24
+          },
+          "rejected": {},
+          "served": [
+            0,
+            15
+          ]
+        }
+      },
+      "IC-S": {
+        "all_syntax": 9505,
+        "controls": {
+          "1024": {
+            "ic_only": [],
+            "observed": 2,
+            "primary_ic": 1,
+            "primary_reversible": 15,
+            "reversible_only": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "served": 2
+          },
+          "130": {
+            "ic_only": [],
+            "observed": 2,
+            "primary_ic": 1,
+            "primary_reversible": 11,
+            "reversible_only": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              10,
+              12
+            ],
+            "served": 2
+          },
+          "16": {
+            "ic_only": [],
+            "observed": 1,
+            "primary_ic": 1,
+            "primary_reversible": 5,
+            "reversible_only": [
+              8,
+              10,
+              12,
+              15
+            ],
+            "served": 1
+          },
+          "1885": {
+            "ic_only": [],
+            "observed": 2,
+            "primary_ic": 3,
+            "primary_reversible": 15,
+            "reversible_only": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "served": 2
+          },
+          "256": {
+            "ic_only": [],
+            "observed": 2,
+            "primary_ic": 1,
+            "primary_reversible": 11,
+            "reversible_only": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              10,
+              12
+            ],
+            "served": 2
+          },
+          "64": {
+            "ic_only": [],
+            "observed": 1,
+            "primary_ic": 1,
+            "primary_reversible": 8,
+            "reversible_only": [
+              3,
+              5,
+              7,
+              8,
+              10,
+              12,
+              15
+            ],
+            "served": 1
+          }
+        },
+        "cost": {
+          "fifo_interactions": 510289,
+          "initial_cells": 61053,
+          "lifo_interactions": 510289
+        },
+        "executed": 1885,
+        "executed_rows_per_order": 15080,
+        "observed": [
+          0,
+          15
+        ],
+        "one_selector_end": 130,
+        "rejections": {
+          "target": 1697
+        },
+        "semantic_full_count": 6,
+        "service": {
+          "fifo": {
+            "batches": 6,
+            "cells": 262,
+            "inverse_work": 3544,
+            "loads": 80,
+            "peak": 62,
+            "rows": 80,
+            "work": 3544,
+            "wrong_order": 24
+          },
+          "rejected": {},
+          "served": [
+            0,
+            15
+          ]
+        }
+      },
+      "repairs": {
+        "10": {
+          "adapter": {
+            "fifo": {
+              "batches": 1,
+              "cells": 35,
+              "inverse_work": 228,
+              "loads": 8,
+              "peak": 35,
+              "rows": 8,
+              "work": 228,
+              "wrong_order": 0
+            },
+            "rejected": {
+              "10": {
+                "and": {
+                  "fifo": "IC did not recover",
+                  "lifo": "IC did not recover"
+                },
+                "xor": {
+                  "fifo": "IC did not recover",
+                  "lifo": "IC did not recover"
+                }
+              }
+            },
+            "served": []
+          },
+          "candidates": 2,
+          "contexts": {
+            "and": {
+              "errors": {
+                "forward": 4,
+                "undo_actual": 4,
+                "undo_ideal": 0
+              },
+              "examples": {
+                "forward": {
+                  "expected": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "from_ideal": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "input": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "received": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "recovered": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                "undo_actual": {
+                  "expected": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "from_ideal": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "input": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "received": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "recovered": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              }
+            },
+            "xor": {
+              "errors": {
+                "forward": 4,
+                "undo_actual": 4,
+                "undo_ideal": 0
+              },
+              "examples": {
+                "forward": {
+                  "expected": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "from_ideal": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "input": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "received": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "recovered": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                "undo_actual": {
+                  "expected": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "from_ideal": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "input": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "received": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "recovered": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              }
+            }
+          },
+          "first_served": null,
+          "original_rank": 1870,
+          "served": 0
+        },
+        "12": {
+          "adapter": {
+            "fifo": {
+              "batches": 1,
+              "cells": 35,
+              "inverse_work": 228,
+              "loads": 8,
+              "peak": 37,
+              "rows": 8,
+              "work": 228,
+              "wrong_order": 0
+            },
+            "rejected": {
+              "12": {
+                "and": {
+                  "fifo": "IC did not recover",
+                  "lifo": "IC did not recover"
+                },
+                "xor": {
+                  "fifo": "IC did not recover",
+                  "lifo": "IC did not recover"
+                }
+              }
+            },
+            "served": []
+          },
+          "candidates": 2,
+          "contexts": {
+            "and": {
+              "errors": {
+                "forward": 4,
+                "undo_actual": 4,
+                "undo_ideal": 0
+              },
+              "examples": {
+                "forward": {
+                  "expected": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "from_ideal": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "input": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "received": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "recovered": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                "undo_actual": {
+                  "expected": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "from_ideal": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "input": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "received": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "recovered": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              }
+            },
+            "xor": {
+              "errors": {
+                "forward": 4,
+                "undo_actual": 4,
+                "undo_ideal": 0
+              },
+              "examples": {
+                "forward": {
+                  "expected": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "from_ideal": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "input": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "received": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "recovered": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                "undo_actual": {
+                  "expected": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "from_ideal": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "input": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "received": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "recovered": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              }
+            }
+          },
+          "first_served": null,
+          "original_rank": 1720,
+          "served": 0
+        }
+      }
+    },
+    "2/wrapped": {
+      "IC-P": {
+        "all_syntax": 3140,
+        "controls": {
+          "1024": {
+            "ic_only": [],
+            "observed": 14,
+            "primary_ic": 4,
+            "primary_reversible": 16,
+            "reversible_only": [
+              6,
+              9
+            ],
+            "served": 14
+          },
+          "16": {
+            "ic_only": [
+              2,
+              3,
+              11,
+              14
+            ],
+            "observed": 9,
+            "primary_ic": 4,
+            "primary_reversible": 5,
+            "reversible_only": [],
+            "served": 9
+          },
+          "1885": {
+            "ic_only": [],
+            "observed": 15,
+            "primary_ic": 4,
+            "primary_reversible": 16,
+            "reversible_only": [
+              9
+            ],
+            "served": 15
+          },
+          "256": {
+            "ic_only": [
+              11,
+              14
+            ],
+            "observed": 14,
+            "primary_ic": 4,
+            "primary_reversible": 14,
+            "reversible_only": [
+              6,
+              9
+            ],
+            "served": 14
+          },
+          "64": {
+            "ic_only": [
+              11,
+              13,
+              14
+            ],
+            "observed": 12,
+            "primary_ic": 4,
+            "primary_reversible": 11,
+            "reversible_only": [
+              6,
+              7
+            ],
+            "served": 12
+          },
+          "68": {
+            "ic_only": [
+              11,
+              13,
+              14
+            ],
+            "observed": 12,
+            "primary_ic": 4,
+            "primary_reversible": 11,
+            "reversible_only": [
+              6,
+              7
+            ],
+            "served": 12
+          }
+        },
+        "cost": {
+          "fifo_interactions": 1229324,
+          "initial_cells": 128767,
+          "lifo_interactions": 1229324
+        },
+        "executed": 1885,
+        "executed_rows_per_order": 15080,
+        "observed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "one_selector_end": 68,
+        "rejections": {},
+        "semantic_full_count": 16,
+        "service": {
+          "fifo": {
+            "batches": 45,
+            "cells": 3867,
+            "inverse_work": 71080,
+            "loads": 600,
+            "peak": 122,
+            "rows": 600,
+            "work": 71080,
+            "wrong_order": 180
+          },
+          "rejected": {},
+          "served": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        }
+      },
+      "IC-S": {
+        "all_syntax": 3140,
+        "controls": {
+          "1024": {
+            "ic_only": [],
+            "observed": 14,
+            "primary_ic": 12,
+            "primary_reversible": 16,
+            "reversible_only": [
+              6,
+              9
+            ],
+            "served": 14
+          },
+          "16": {
+            "ic_only": [
+              2,
+              3,
+              11,
+              14
+            ],
+            "observed": 9,
+            "primary_ic": 4,
+            "primary_reversible": 5,
+            "reversible_only": [],
+            "served": 9
+          },
+          "1885": {
+            "ic_only": [],
+            "observed": 15,
+            "primary_ic": 12,
+            "primary_reversible": 16,
+            "reversible_only": [
+              9
+            ],
+            "served": 15
+          },
+          "256": {
+            "ic_only": [
+              11,
+              14
+            ],
+            "observed": 14,
+            "primary_ic": 4,
+            "primary_reversible": 14,
+            "reversible_only": [
+              6,
+              9
+            ],
+            "served": 14
+          },
+          "64": {
+            "ic_only": [
+              11,
+              13,
+              14
+            ],
+            "observed": 12,
+            "primary_ic": 4,
+            "primary_reversible": 11,
+            "reversible_only": [
+              6,
+              7
+            ],
+            "served": 12
+          },
+          "68": {
+            "ic_only": [
+              11,
+              13,
+              14
+            ],
+            "observed": 12,
+            "primary_ic": 4,
+            "primary_reversible": 11,
+            "reversible_only": [
+              6,
+              7
+            ],
+            "served": 12
+          }
+        },
+        "cost": {
+          "fifo_interactions": 730244,
+          "initial_cells": 85989,
+          "lifo_interactions": 730244
+        },
+        "executed": 1885,
+        "executed_rows_per_order": 15080,
+        "observed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "one_selector_end": 68,
+        "rejections": {},
+        "semantic_full_count": 16,
+        "service": {
+          "fifo": {
+            "batches": 45,
+            "cells": 2583,
+            "inverse_work": 42220,
+            "loads": 600,
+            "peak": 80,
+            "rows": 600,
+            "work": 42220,
+            "wrong_order": 180
+          },
+          "rejected": {},
+          "served": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        }
+      }
+    },
+    "3/direct": {
+      "IC-P": {
+        "all_syntax": 23550,
+        "controls": {
+          "1024": {
+            "ic_only": [],
+            "observed": 2,
+            "primary_ic": 1,
+            "primary_reversible": 29,
+            "reversible_only": [
+              10,
+              12,
+              15,
+              34,
+              40,
+              48,
+              51,
+              60,
+              63,
+              68,
+              72,
+              80,
+              85,
+              90,
+              95,
+              96,
+              102,
+              106,
+              108,
+              119,
+              120,
+              136,
+              160,
+              170,
+              192,
+              204,
+              240
+            ],
+            "served": 2
+          },
+          "16": {
+            "ic_only": [],
+            "observed": 1,
+            "primary_ic": 1,
+            "primary_reversible": 5,
+            "reversible_only": [
+              170,
+              204,
+              240,
+              255
+            ],
+            "served": 1
+          },
+          "222": {
+            "ic_only": [],
+            "observed": 2,
+            "primary_ic": 1,
+            "primary_reversible": 19,
+            "reversible_only": [
+              15,
+              48,
+              51,
+              60,
+              63,
+              80,
+              85,
+              90,
+              95,
+              119,
+              120,
+              136,
+              160,
+              170,
+              192,
+              204,
+              240
+            ],
+            "served": 2
+          },
+          "256": {
+            "ic_only": [],
+            "observed": 2,
+            "primary_ic": 1,
+            "primary_reversible": 19,
+            "reversible_only": [
+              15,
+              48,
+              51,
+              60,
+              63,
+              80,
+              85,
+              90,
+              95,
+              119,
+              120,
+              136,
+              160,
+              170,
+              192,
+              204,
+              240
+            ],
+            "served": 2
+          },
+          "4096": {
+            "ic_only": [],
+            "observed": 2,
+            "primary_ic": 1,
+            "primary_reversible": 44,
+            "reversible_only": [
+              10,
+              12,
+              15,
+              34,
+              40,
+              48,
+              51,
+              60,
+              63,
+              68,
+              72,
+              80,
+              85,
+              90,
+              95,
+              96,
+              102,
+              106,
+              108,
+              119,
+              120,
+              135,
+              136,
+              147,
+              149,
+              153,
+              159,
+              160,
+              165,
+              170,
+              175,
+              183,
+              187,
+              192,
+              195,
+              204,
+              207,
+              215,
+              221,
+              240,
+              243,
+              245
+            ],
+            "served": 2
+          },
+          "64": {
+            "ic_only": [],
+            "observed": 1,
+            "primary_ic": 1,
+            "primary_reversible": 8,
+            "reversible_only": [
+              136,
+              160,
+              170,
+              192,
+              204,
+              240,
+              255
+            ],
+            "served": 1
+          },
+          "9155": {
+            "ic_only": [],
+            "observed": 3,
+            "primary_ic": 1,
+            "primary_reversible": 60,
+            "reversible_only": [
+              10,
+              12,
+              15,
+              34,
+              40,
+              48,
+              51,
+              60,
+              63,
+              68,
+              72,
+              80,
+              85,
+              90,
+              95,
+              96,
+              102,
+              106,
+              108,
+              119,
+              120,
+              132,
+              135,
+              136,
+              144,
+              147,
+              149,
+              150,
+              153,
+              154,
+              156,
+              159,
+              160,
+              165,
+              166,
+              170,
+              172,
+              175,
+              180,
+              183,
+              184,
+              187,
+              192,
+              195,
+              198,
+              204,
+              207,
+              210,
+              215,
+              216,
+              221,
+              228,
+              238,
+              243,
+              245,
+              250,
+              252
+            ],
+            "served": 3
+          }
+        },
+        "cost": {
+          "fifo_interactions": 9145752,
+          "initial_cells": 504090,
+          "lifo_interactions": 9145752
+        },
+        "executed": 9155,
+        "executed_rows_per_order": 146480,
+        "observed": [
+          0,
+          240,
+          255
+        ],
+        "one_selector_end": 222,
+        "rejections": {
+          "target": 8556
+        },
+        "semantic_full_count": 8,
+        "service": {
+          "fifo": {
+            "batches": 9,
+            "cells": 678,
+            "inverse_work": 21584,
+            "loads": 240,
+            "peak": 103,
+            "rows": 240,
+            "work": 21584,
+            "wrong_order": 80
+          },
+          "rejected": {},
+          "served": [
+            0,
+            240,
+            255
+          ]
+        }
+      },
+      "IC-S": {
+        "all_syntax": 23550,
+        "controls": {
+          "1024": {
+            "ic_only": [],
+            "observed": 2,
+            "primary_ic": 1,
+            "primary_reversible": 29,
+            "reversible_only": [
+              10,
+              12,
+              15,
+              34,
+              40,
+              48,
+              51,
+              60,
+              63,
+              68,
+              72,
+              80,
+              85,
+              90,
+              95,
+              96,
+              102,
+              106,
+              108,
+              119,
+              120,
+              136,
+              160,
+              170,
+              192,
+              204,
+              240
+            ],
+            "served": 2
+          },
+          "16": {
+            "ic_only": [],
+            "observed": 1,
+            "primary_ic": 1,
+            "primary_reversible": 5,
+            "reversible_only": [
+              170,
+              204,
+              240,
+              255
+            ],
+            "served": 1
+          },
+          "222": {
+            "ic_only": [],
+            "observed": 2,
+            "primary_ic": 1,
+            "primary_reversible": 19,
+            "reversible_only": [
+              15,
+              48,
+              51,
+              60,
+              63,
+              80,
+              85,
+              90,
+              95,
+              119,
+              120,
+              136,
+              160,
+              170,
+              192,
+              204,
+              240
+            ],
+            "served": 2
+          },
+          "256": {
+            "ic_only": [],
+            "observed": 2,
+            "primary_ic": 1,
+            "primary_reversible": 19,
+            "reversible_only": [
+              15,
+              48,
+              51,
+              60,
+              63,
+              80,
+              85,
+              90,
+              95,
+              119,
+              120,
+              136,
+              160,
+              170,
+              192,
+              204,
+              240
+            ],
+            "served": 2
+          },
+          "4096": {
+            "ic_only": [],
+            "observed": 2,
+            "primary_ic": 5,
+            "primary_reversible": 44,
+            "reversible_only": [
+              10,
+              12,
+              15,
+              34,
+              40,
+              48,
+              51,
+              60,
+              63,
+              68,
+              72,
+              80,
+              85,
+              90,
+              95,
+              96,
+              102,
+              106,
+              108,
+              119,
+              120,
+              135,
+              136,
+              147,
+              149,
+              153,
+              159,
+              160,
+              165,
+              170,
+              175,
+              183,
+              187,
+              192,
+              195,
+              204,
+              207,
+              215,
+              221,
+              240,
+              243,
+              245
+            ],
+            "served": 2
+          },
+          "64": {
+            "ic_only": [],
+            "observed": 1,
+            "primary_ic": 1,
+            "primary_reversible": 8,
+            "reversible_only": [
+              136,
+              160,
+              170,
+              192,
+              204,
+              240,
+              255
+            ],
+            "served": 1
+          },
+          "9155": {
+            "ic_only": [],
+            "observed": 3,
+            "primary_ic": 5,
+            "primary_reversible": 60,
+            "reversible_only": [
+              10,
+              12,
+              15,
+              34,
+              40,
+              48,
+              51,
+              60,
+              63,
+              68,
+              72,
+              80,
+              85,
+              90,
+              95,
+              96,
+              102,
+              106,
+              108,
+              119,
+              120,
+              132,
+              135,
+              136,
+              144,
+              147,
+              149,
+              150,
+              153,
+              154,
+              156,
+              159,
+              160,
+              165,
+              166,
+              170,
+              172,
+              175,
+              180,
+              183,
+              184,
+              187,
+              192,
+              195,
+              198,
+              204,
+              207,
+              210,
+              215,
+              216,
+              221,
+              228,
+              238,
+              243,
+              245,
+              250,
+              252
+            ],
+            "served": 3
+          }
+        },
+        "cost": {
+          "fifo_interactions": 5654152,
+          "initial_cells": 365486,
+          "lifo_interactions": 5654152
+        },
+        "executed": 9155,
+        "executed_rows_per_order": 146480,
+        "observed": [
+          0,
+          240,
+          255
+        ],
+        "one_selector_end": 222,
+        "rejections": {
+          "target": 8556
+        },
+        "semantic_full_count": 8,
+        "service": {
+          "fifo": {
+            "batches": 9,
+            "cells": 474,
+            "inverse_work": 13152,
+            "loads": 240,
+            "peak": 71,
+            "rows": 240,
+            "work": 13152,
+            "wrong_order": 80
+          },
+          "rejected": {},
+          "served": [
+            0,
+            240,
+            255
+          ]
+        }
+      },
+      "repairs": {
+        "170": {
+          "adapter": {
+            "fifo": {
+              "batches": 1,
+              "cells": 42,
+              "inverse_work": 512,
+              "loads": 16,
+              "peak": 42,
+              "rows": 16,
+              "work": 512,
+              "wrong_order": 0
+            },
+            "rejected": {
+              "170": {
+                "and": {
+                  "fifo": "IC did not recover",
+                  "lifo": "IC did not recover"
+                },
+                "xor": {
+                  "fifo": "IC did not recover",
+                  "lifo": "IC did not recover"
+                }
+              }
+            },
+            "served": []
+          },
+          "candidates": 2,
+          "contexts": {
+            "and": {
+              "errors": {
+                "forward": 8,
+                "undo_actual": 8,
+                "undo_ideal": 0
+              },
+              "examples": {
+                "forward": {
+                  "expected": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "from_ideal": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "input": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "received": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "recovered": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                "undo_actual": {
+                  "expected": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "from_ideal": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "input": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "received": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "recovered": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              }
+            },
+            "xor": {
+              "errors": {
+                "forward": 8,
+                "undo_actual": 8,
+                "undo_ideal": 0
+              },
+              "examples": {
+                "forward": {
+                  "expected": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "from_ideal": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "input": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "received": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "recovered": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                "undo_actual": {
+                  "expected": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "from_ideal": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "input": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "received": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "recovered": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              }
+            }
+          },
+          "first_served": null,
+          "original_rank": 3342,
+          "served": 0
+        },
+        "204": {
+          "adapter": {
+            "fifo": {
+              "batches": 1,
+              "cells": 42,
+              "inverse_work": 512,
+              "loads": 16,
+              "peak": 42,
+              "rows": 16,
+              "work": 512,
+              "wrong_order": 0
+            },
+            "rejected": {
+              "204": {
+                "and": {
+                  "fifo": "IC did not recover",
+                  "lifo": "IC did not recover"
+                },
+                "xor": {
+                  "fifo": "IC did not recover",
+                  "lifo": "IC did not recover"
+                }
+              }
+            },
+            "served": []
+          },
+          "candidates": 2,
+          "contexts": {
+            "and": {
+              "errors": {
+                "forward": 8,
+                "undo_actual": 8,
+                "undo_ideal": 0
+              },
+              "examples": {
+                "forward": {
+                  "expected": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "from_ideal": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "input": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "received": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "recovered": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                "undo_actual": {
+                  "expected": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "from_ideal": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "input": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "received": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "recovered": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              }
+            },
+            "xor": {
+              "errors": {
+                "forward": 8,
+                "undo_actual": 8,
+                "undo_ideal": 0
+              },
+              "examples": {
+                "forward": {
+                  "expected": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "from_ideal": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "input": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "received": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "recovered": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                "undo_actual": {
+                  "expected": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "from_ideal": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "input": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "received": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "recovered": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              }
+            }
+          },
+          "first_served": null,
+          "original_rank": 3126,
+          "served": 0
+        },
+        "240": {
+          "adapter": {
+            "fifo": {
+              "batches": 1,
+              "cells": 42,
+              "inverse_work": 512,
+              "loads": 16,
+              "peak": 44,
+              "rows": 16,
+              "work": 512,
+              "wrong_order": 0
+            },
+            "rejected": {
+              "240": {
+                "and": {
+                  "fifo": "IC did not recover",
+                  "lifo": "IC did not recover"
+                },
+                "xor": {
+                  "fifo": "IC did not recover",
+                  "lifo": "IC did not recover"
+                }
+              }
+            },
+            "served": []
+          },
+          "candidates": 2,
+          "contexts": {
+            "and": {
+              "errors": {
+                "forward": 8,
+                "undo_actual": 8,
+                "undo_ideal": 0
+              },
+              "examples": {
+                "forward": {
+                  "expected": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "from_ideal": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "input": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "received": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "recovered": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                "undo_actual": {
+                  "expected": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "from_ideal": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "input": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "received": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "recovered": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              }
+            },
+            "xor": {
+              "errors": {
+                "forward": 8,
+                "undo_actual": 8,
+                "undo_ideal": 0
+              },
+              "examples": {
+                "forward": {
+                  "expected": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "from_ideal": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "input": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "received": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "recovered": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                "undo_actual": {
+                  "expected": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "from_ideal": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "input": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "received": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "recovered": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              }
+            }
+          },
+          "first_served": null,
+          "original_rank": 2910,
+          "served": 0
+        }
+      }
+    },
+    "3/wrapped": {
+      "IC-P": {
+        "all_syntax": 9505,
+        "controls": {
+          "1024": {
+            "ic_only": [
+              2,
+              4,
+              8,
+              16,
+              17,
+              29,
+              32,
+              42,
+              53,
+              64,
+              76,
+              83,
+              128,
+              138,
+              140,
+              142,
+              162,
+              168,
+              171,
+              172,
+              174,
+              175,
+              176,
+              178,
+              184,
+              186,
+              187,
+              191,
+              196,
+              200,
+              202,
+              205,
+              206,
+              207,
+              208,
+              216,
+              220,
+              221,
+              223,
+              224,
+              226,
+              228,
+              232,
+              234,
+              236,
+              238,
+              239,
+              241,
+              242,
+              244,
+              247,
+              248,
+              250,
+              251,
+              252,
+              253,
+              254
+            ],
+            "observed": 80,
+            "primary_ic": 5,
+            "primary_reversible": 38,
+            "reversible_only": [
+              40,
+              60,
+              72,
+              90,
+              96,
+              102,
+              106,
+              108,
+              119,
+              120,
+              130,
+              132,
+              135,
+              165,
+              195
+            ],
+            "served": 80
+          },
+          "130": {
+            "ic_only": [
+              172,
+              175,
+              184,
+              187,
+              202,
+              207,
+              216,
+              221,
+              226,
+              228,
+              238,
+              243,
+              245,
+              250,
+              252
+            ],
+            "observed": 32,
+            "primary_ic": 5,
+            "primary_reversible": 17,
+            "reversible_only": [],
+            "served": 32
+          },
+          "16": {
+            "ic_only": [
+              160,
+              192,
+              202,
+              207,
+              250,
+              252
+            ],
+            "observed": 11,
+            "primary_ic": 5,
+            "primary_reversible": 5,
+            "reversible_only": [],
+            "served": 11
+          },
+          "256": {
+            "ic_only": [
+              2,
+              3,
+              4,
+              5,
+              168,
+              171,
+              172,
+              174,
+              175,
+              184,
+              187,
+              200,
+              202,
+              205,
+              206,
+              207,
+              216,
+              221,
+              226,
+              228,
+              238,
+              242,
+              243,
+              244,
+              245,
+              250,
+              252,
+              254
+            ],
+            "observed": 45,
+            "primary_ic": 5,
+            "primary_reversible": 25,
+            "reversible_only": [
+              40,
+              60,
+              63,
+              72,
+              90,
+              95,
+              119,
+              120
+            ],
+            "served": 45
+          },
+          "4096": {
+            "ic_only": [
+              2,
+              4,
+              8,
+              16,
+              27,
+              29,
+              32,
+              39,
+              42,
+              44,
+              46,
+              47,
+              53,
+              56,
+              58,
+              59,
+              64,
+              71,
+              74,
+              76,
+              79,
+              83,
+              92,
+              112,
+              128,
+              138,
+              140,
+              142,
+              143,
+              162,
+              168,
+              171,
+              172,
+              174,
+              176,
+              178,
+              179,
+              184,
+              186,
+              188,
+              191,
+              196,
+              200,
+              202,
+              205,
+              206,
+              208,
+              212,
+              216,
+              218,
+              220,
+              223,
+              224,
+              226,
+              228,
+              232,
+              234,
+              236,
+              238,
+              239,
+              241,
+              242,
+              244,
+              247,
+              248,
+              250,
+              251,
+              252,
+              253,
+              254
+            ],
+            "observed": 101,
+            "primary_ic": 5,
+            "primary_reversible": 59,
+            "reversible_only": [
+              6,
+              18,
+              20,
+              40,
+              72,
+              96,
+              102,
+              106,
+              108,
+              120,
+              130,
+              132,
+              135,
+              144,
+              147,
+              149,
+              153,
+              154,
+              156,
+              159,
+              165,
+              166,
+              180,
+              183,
+              195,
+              198,
+              210,
+              215
+            ],
+            "served": 101
+          },
+          "64": {
+            "ic_only": [
+              34,
+              48,
+              51,
+              172,
+              175,
+              184,
+              187,
+              202,
+              207,
+              216,
+              226,
+              228,
+              238,
+              243,
+              245,
+              250,
+              252
+            ],
+            "observed": 28,
+            "primary_ic": 5,
+            "primary_reversible": 11,
+            "reversible_only": [],
+            "served": 28
+          },
+          "9155": {
+            "ic_only": [
+              2,
+              4,
+              8,
+              11,
+              13,
+              14,
+              16,
+              27,
+              29,
+              32,
+              35,
+              39,
+              42,
+              44,
+              46,
+              47,
+              49,
+              50,
+              53,
+              56,
+              58,
+              59,
+              64,
+              69,
+              71,
+              74,
+              76,
+              78,
+              79,
+              81,
+              83,
+              84,
+              88,
+              92,
+              93,
+              98,
+              100,
+              112,
+              114,
+              115,
+              116,
+              117,
+              128,
+              138,
+              139,
+              141,
+              142,
+              143,
+              152,
+              162,
+              163,
+              164,
+              168,
+              171,
+              173,
+              174,
+              177,
+              178,
+              179,
+              185,
+              186,
+              188,
+              191,
+              194,
+              197,
+              200,
+              202,
+              203,
+              205,
+              206,
+              209,
+              212,
+              213,
+              217,
+              218,
+              220,
+              223,
+              224,
+              227,
+              229,
+              230,
+              232,
+              234,
+              236,
+              239,
+              241,
+              242,
+              244,
+              247,
+              248,
+              251,
+              253,
+              254
+            ],
+            "observed": 140,
+            "primary_ic": 5,
+            "primary_reversible": 75,
+            "reversible_only": [
+              6,
+              18,
+              20,
+              24,
+              36,
+              40,
+              66,
+              72,
+              96,
+              106,
+              108,
+              120,
+              130,
+              132,
+              135,
+              144,
+              147,
+              149,
+              150,
+              154,
+              156,
+              159,
+              166,
+              180,
+              183,
+              198,
+              210,
+              215
+            ],
+            "served": 140
+          }
+        },
+        "cost": {
+          "fifo_interactions": 13174112,
+          "initial_cells": 693218,
+          "lifo_interactions": 13174112
+        },
+        "executed": 9155,
+        "executed_rows_per_order": 146480,
+        "observed": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          27,
+          29,
+          32,
+          34,
+          35,
+          39,
+          42,
+          44,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          53,
+          56,
+          58,
+          59,
+          60,
+          63,
+          64,
+          68,
+          69,
+          71,
+          74,
+          76,
+          78,
+          79,
+          80,
+          81,
+          83,
+          84,
+          85,
+          88,
+          90,
+          92,
+          93,
+          95,
+          98,
+          100,
+          102,
+          112,
+          114,
+          115,
+          116,
+          117,
+          119,
+          128,
+          136,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          152,
+          153,
+          160,
+          162,
+          163,
+          164,
+          165,
+          168,
+          170,
+          171,
+          172,
+          173,
+          174,
+          175,
+          176,
+          177,
+          178,
+          179,
+          184,
+          185,
+          186,
+          187,
+          188,
+          191,
+          192,
+          194,
+          195,
+          196,
+          197,
+          200,
+          202,
+          203,
+          204,
+          205,
+          206,
+          207,
+          208,
+          209,
+          212,
+          213,
+          216,
+          217,
+          218,
+          220,
+          221,
+          223,
+          224,
+          226,
+          227,
+          228,
+          229,
+          230,
+          232,
+          234,
+          236,
+          238,
+          239,
+          240,
+          241,
+          242,
+          243,
+          244,
+          245,
+          247,
+          248,
+          250,
+          251,
+          252,
+          253,
+          254,
+          255
+        ],
+        "one_selector_end": 130,
+        "rejections": {},
+        "semantic_full_count": 140,
+        "service": {
+          "fifo": {
+            "batches": 420,
+            "cells": 41750,
+            "inverse_work": 1605120,
+            "loads": 11200,
+            "peak": 135,
+            "rows": 11200,
+            "work": 1605120,
+            "wrong_order": 3412
+          },
+          "rejected": {},
+          "served": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            27,
+            29,
+            32,
+            34,
+            35,
+            39,
+            42,
+            44,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            53,
+            56,
+            58,
+            59,
+            60,
+            63,
+            64,
+            68,
+            69,
+            71,
+            74,
+            76,
+            78,
+            79,
+            80,
+            81,
+            83,
+            84,
+            85,
+            88,
+            90,
+            92,
+            93,
+            95,
+            98,
+            100,
+            102,
+            112,
+            114,
+            115,
+            116,
+            117,
+            119,
+            128,
+            136,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            152,
+            153,
+            160,
+            162,
+            163,
+            164,
+            165,
+            168,
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179,
+            184,
+            185,
+            186,
+            187,
+            188,
+            191,
+            192,
+            194,
+            195,
+            196,
+            197,
+            200,
+            202,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            212,
+            213,
+            216,
+            217,
+            218,
+            220,
+            221,
+            223,
+            224,
+            226,
+            227,
+            228,
+            229,
+            230,
+            232,
+            234,
+            236,
+            238,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            247,
+            248,
+            250,
+            251,
+            252,
+            253,
+            254,
+            255
+          ]
+        }
+      },
+      "IC-S": {
+        "all_syntax": 9505,
+        "controls": {
+          "1024": {
+            "ic_only": [
+              2,
+              4,
+              8,
+              16,
+              17,
+              29,
+              32,
+              42,
+              53,
+              64,
+              76,
+              83,
+              128,
+              138,
+              140,
+              142,
+              162,
+              168,
+              171,
+              172,
+              174,
+              175,
+              176,
+              178,
+              184,
+              186,
+              187,
+              191,
+              196,
+              200,
+              202,
+              205,
+              206,
+              207,
+              208,
+              216,
+              220,
+              221,
+              223,
+              224,
+              226,
+              228,
+              232,
+              234,
+              236,
+              238,
+              239,
+              241,
+              242,
+              244,
+              247,
+              248,
+              250,
+              251,
+              252,
+              253,
+              254
+            ],
+            "observed": 80,
+            "primary_ic": 5,
+            "primary_reversible": 38,
+            "reversible_only": [
+              40,
+              60,
+              72,
+              90,
+              96,
+              102,
+              106,
+              108,
+              119,
+              120,
+              130,
+              132,
+              135,
+              165,
+              195
+            ],
+            "served": 80
+          },
+          "130": {
+            "ic_only": [
+              172,
+              175,
+              184,
+              187,
+              202,
+              207,
+              216,
+              221,
+              226,
+              228,
+              238,
+              243,
+              245,
+              250,
+              252
+            ],
+            "observed": 32,
+            "primary_ic": 5,
+            "primary_reversible": 17,
+            "reversible_only": [],
+            "served": 32
+          },
+          "16": {
+            "ic_only": [
+              160,
+              192,
+              202,
+              207,
+              250,
+              252
+            ],
+            "observed": 11,
+            "primary_ic": 5,
+            "primary_reversible": 5,
+            "reversible_only": [],
+            "served": 11
+          },
+          "256": {
+            "ic_only": [
+              2,
+              3,
+              4,
+              5,
+              168,
+              171,
+              172,
+              174,
+              175,
+              184,
+              187,
+              200,
+              202,
+              205,
+              206,
+              207,
+              216,
+              221,
+              226,
+              228,
+              238,
+              242,
+              243,
+              244,
+              245,
+              250,
+              252,
+              254
+            ],
+            "observed": 45,
+            "primary_ic": 5,
+            "primary_reversible": 25,
+            "reversible_only": [
+              40,
+              60,
+              63,
+              72,
+              90,
+              95,
+              119,
+              120
+            ],
+            "served": 45
+          },
+          "4096": {
+            "ic_only": [
+              2,
+              4,
+              8,
+              16,
+              27,
+              29,
+              32,
+              39,
+              42,
+              44,
+              46,
+              47,
+              53,
+              56,
+              58,
+              59,
+              64,
+              71,
+              74,
+              76,
+              79,
+              83,
+              92,
+              112,
+              128,
+              138,
+              140,
+              142,
+              143,
+              162,
+              168,
+              171,
+              172,
+              174,
+              176,
+              178,
+              179,
+              184,
+              186,
+              188,
+              191,
+              196,
+              200,
+              202,
+              205,
+              206,
+              208,
+              212,
+              216,
+              218,
+              220,
+              223,
+              224,
+              226,
+              228,
+              232,
+              234,
+              236,
+              238,
+              239,
+              241,
+              242,
+              244,
+              247,
+              248,
+              250,
+              251,
+              252,
+              253,
+              254
+            ],
+            "observed": 101,
+            "primary_ic": 32,
+            "primary_reversible": 59,
+            "reversible_only": [
+              6,
+              18,
+              20,
+              40,
+              72,
+              96,
+              102,
+              106,
+              108,
+              120,
+              130,
+              132,
+              135,
+              144,
+              147,
+              149,
+              153,
+              154,
+              156,
+              159,
+              165,
+              166,
+              180,
+              183,
+              195,
+              198,
+              210,
+              215
+            ],
+            "served": 101
+          },
+          "64": {
+            "ic_only": [
+              34,
+              48,
+              51,
+              172,
+              175,
+              184,
+              187,
+              202,
+              207,
+              216,
+              226,
+              228,
+              238,
+              243,
+              245,
+              250,
+              252
+            ],
+            "observed": 28,
+            "primary_ic": 5,
+            "primary_reversible": 11,
+            "reversible_only": [],
+            "served": 28
+          },
+          "9155": {
+            "ic_only": [
+              2,
+              4,
+              8,
+              11,
+              13,
+              14,
+              16,
+              27,
+              29,
+              32,
+              35,
+              39,
+              42,
+              44,
+              46,
+              47,
+              49,
+              50,
+              53,
+              56,
+              58,
+              59,
+              64,
+              69,
+              71,
+              74,
+              76,
+              78,
+              79,
+              81,
+              83,
+              84,
+              88,
+              92,
+              93,
+              98,
+              100,
+              112,
+              114,
+              115,
+              116,
+              117,
+              128,
+              138,
+              139,
+              141,
+              142,
+              143,
+              152,
+              162,
+              163,
+              164,
+              168,
+              171,
+              173,
+              174,
+              177,
+              178,
+              179,
+              185,
+              186,
+              188,
+              191,
+              194,
+              197,
+              200,
+              202,
+              203,
+              205,
+              206,
+              209,
+              212,
+              213,
+              217,
+              218,
+              220,
+              223,
+              224,
+              227,
+              229,
+              230,
+              232,
+              234,
+              236,
+              239,
+              241,
+              242,
+              244,
+              247,
+              248,
+              251,
+              253,
+              254
+            ],
+            "observed": 140,
+            "primary_ic": 32,
+            "primary_reversible": 75,
+            "reversible_only": [
+              6,
+              18,
+              20,
+              24,
+              36,
+              40,
+              66,
+              72,
+              96,
+              106,
+              108,
+              120,
+              130,
+              132,
+              135,
+              144,
+              147,
+              149,
+              150,
+              154,
+              156,
+              159,
+              166,
+              180,
+              183,
+              198,
+              210,
+              215
+            ],
+            "served": 140
+          }
+        },
+        "cost": {
+          "fifo_interactions": 7907712,
+          "initial_cells": 474644,
+          "lifo_interactions": 7907712
+        },
+        "executed": 9155,
+        "executed_rows_per_order": 146480,
+        "observed": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          27,
+          29,
+          32,
+          34,
+          35,
+          39,
+          42,
+          44,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          53,
+          56,
+          58,
+          59,
+          60,
+          63,
+          64,
+          68,
+          69,
+          71,
+          74,
+          76,
+          78,
+          79,
+          80,
+          81,
+          83,
+          84,
+          85,
+          88,
+          90,
+          92,
+          93,
+          95,
+          98,
+          100,
+          102,
+          112,
+          114,
+          115,
+          116,
+          117,
+          119,
+          128,
+          136,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          152,
+          153,
+          160,
+          162,
+          163,
+          164,
+          165,
+          168,
+          170,
+          171,
+          172,
+          173,
+          174,
+          175,
+          176,
+          177,
+          178,
+          179,
+          184,
+          185,
+          186,
+          187,
+          188,
+          191,
+          192,
+          194,
+          195,
+          196,
+          197,
+          200,
+          202,
+          203,
+          204,
+          205,
+          206,
+          207,
+          208,
+          209,
+          212,
+          213,
+          216,
+          217,
+          218,
+          220,
+          221,
+          223,
+          224,
+          226,
+          227,
+          228,
+          229,
+          230,
+          232,
+          234,
+          236,
+          238,
+          239,
+          240,
+          241,
+          242,
+          243,
+          244,
+          245,
+          247,
+          248,
+          250,
+          251,
+          252,
+          253,
+          254,
+          255
+        ],
+        "one_selector_end": 130,
+        "rejections": {},
+        "semantic_full_count": 140,
+        "service": {
+          "fifo": {
+            "batches": 420,
+            "cells": 28324,
+            "inverse_work": 956960,
+            "loads": 11200,
+            "peak": 91,
+            "rows": 11200,
+            "work": 956960,
+            "wrong_order": 3412
+          },
+          "rejected": {},
+          "served": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            27,
+            29,
+            32,
+            34,
+            35,
+            39,
+            42,
+            44,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            53,
+            56,
+            58,
+            59,
+            60,
+            63,
+            64,
+            68,
+            69,
+            71,
+            74,
+            76,
+            78,
+            79,
+            80,
+            81,
+            83,
+            84,
+            85,
+            88,
+            90,
+            92,
+            93,
+            95,
+            98,
+            100,
+            102,
+            112,
+            114,
+            115,
+            116,
+            117,
+            119,
+            128,
+            136,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            152,
+            153,
+            160,
+            162,
+            163,
+            164,
+            165,
+            168,
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179,
+            184,
+            185,
+            186,
+            187,
+            188,
+            191,
+            192,
+            194,
+            195,
+            196,
+            197,
+            200,
+            202,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            212,
+            213,
+            216,
+            217,
+            218,
+            220,
+            221,
+            223,
+            224,
+            226,
+            227,
+            228,
+            229,
+            230,
+            232,
+            234,
+            236,
+            238,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            247,
+            248,
+            250,
+            251,
+            252,
+            253,
+            254,
+            255
+          ]
+        }
+      }
+    }
+  },
+  "protocol": "e94970b02f194373ab0e1b76d81aad535ebbbec4320372400c4585246919115a",
+  "raw_sha256": "3fbfa81b86c1603c312834413586052d32a95345f216f406ff59aebff26d4b62"
+}

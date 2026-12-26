@@ -3,7 +3,7 @@ from collections import Counter
 from itertools import product
 
 from .components import Program
-from .interaction import Circuit, D, G
+from .interaction import Circuit, D, E, G
 from .logic import Gate
 from .search import alphabet
 
@@ -20,6 +20,9 @@ def trees(sources, cells):
 
 
 def leaves(tree):
+    # An explicit eraser is used only in the P-selector stress test.
+    if tree is None:
+        return
     if type(tree) is int:
         yield tree
     else:
@@ -73,6 +76,8 @@ class NativeIC(Circuit):
         exports = [supplied[k].popleft() for k in range(n)]
 
         def build(node):
+            if node is None:
+                return self.cell(E)
             if type(node) is int:
                 return (supplied[node].popleft() if node < sources
                         else self.literal(node-sources))

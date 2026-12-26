@@ -1,0 +1,133 @@
+{
+  "machine": "x86_64",
+  "observed": {
+    "2/direct/IC-P": {
+      "search": {
+        "elapsed_ns": 5393573680,
+        "process_ns": 5391823434
+      },
+      "service": {
+        "elapsed_ns": 8360442,
+        "process_ns": 8357840
+      }
+    },
+    "2/direct/IC-S": {
+      "search": {
+        "elapsed_ns": 4123768628,
+        "process_ns": 4119827268
+      },
+      "service": {
+        "elapsed_ns": 15993179,
+        "process_ns": 15992132
+      }
+    },
+    "2/direct/reversible": {
+      "search": {
+        "elapsed_ns": 496142235,
+        "process_ns": 495758518
+      },
+      "service": {
+        "elapsed_ns": 58019139,
+        "process_ns": 58019935
+      }
+    },
+    "2/wrapped/IC-P": {
+      "search": {
+        "elapsed_ns": 4688909266,
+        "process_ns": 4688630105
+      },
+      "service": {
+        "elapsed_ns": 49635166,
+        "process_ns": 49636440
+      }
+    },
+    "2/wrapped/IC-S": {
+      "search": {
+        "elapsed_ns": 2901196351,
+        "process_ns": 2901045744
+      },
+      "service": {
+        "elapsed_ns": 100972401,
+        "process_ns": 100974444
+      }
+    },
+    "2/wrapped/reversible": {
+      "search": {
+        "elapsed_ns": 792071029,
+        "process_ns": 791788911
+      },
+      "service": {
+        "elapsed_ns": 102989193,
+        "process_ns": 102783101
+      }
+    },
+    "3/direct/IC-P": {
+      "search": {
+        "elapsed_ns": 20791829851,
+        "process_ns": 20774869745
+      },
+      "service": {
+        "elapsed_ns": 16294660,
+        "process_ns": 16292981
+      }
+    },
+    "3/direct/IC-S": {
+      "search": {
+        "elapsed_ns": 14220942913,
+        "process_ns": 14212093803
+      },
+      "service": {
+        "elapsed_ns": 31164717,
+        "process_ns": 31164520
+      }
+    },
+    "3/direct/reversible": {
+      "search": {
+        "elapsed_ns": 11863533424,
+        "process_ns": 11838453098
+      },
+      "service": {
+        "elapsed_ns": 654755508,
+        "process_ns": 654513152
+      }
+    },
+    "3/wrapped/IC-P": {
+      "search": {
+        "elapsed_ns": 18754314643,
+        "process_ns": 18740943731
+      },
+      "service": {
+        "elapsed_ns": 127064510,
+        "process_ns": 127068105
+      }
+    },
+    "3/wrapped/IC-S": {
+      "search": {
+        "elapsed_ns": 11725947722,
+        "process_ns": 11714293915
+      },
+      "service": {
+        "elapsed_ns": 592998156,
+        "process_ns": 592953565
+      }
+    },
+    "3/wrapped/reversible": {
+      "search": {
+        "elapsed_ns": 18737356159,
+        "process_ns": 18713390560
+      },
+      "service": {
+        "elapsed_ns": 1201407064,
+        "process_ns": 1201101852
+      }
+    }
+  },
+  "protocol": "4420fed8b456c4e0fa0564083b5f5130df99fa3ef11b86a80ae88e529e68f043",
+  "python": "3.12.14",
+  "raw_sha256": {
+    "M27-native.json.gz": "bba71ea0ea0fff1693c770ba9542874ce4957572a1bc56fbb22f9460439219cb"
+  },
+  "runtime": "CPython",
+  "scope": "one sequential run, includes construction and in-loop audits",
+  "system": "Linux"
+}

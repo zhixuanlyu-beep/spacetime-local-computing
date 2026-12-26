@@ -2,10 +2,11 @@
 
 **如果只给出输入、允许的观察和资源上限，能找到可以保存、组合和反复执行的局部结构吗？**
 
-**研究入口**　[学习片段的实际部署](docs/M26.md) · [第三份综合报告](THIRD_REPORT.md) · [下载离线实验手册](https://github.com/zhixuanlyu-beep/spacetime-local-computing/raw/refs/tags/M25/docs/atlas.html) · [自己试一张表或一组粒子](docs/M19.md) · [后续计划](FOLLOW_UP.md) · [阶段记录](PLAN.md)
+**研究入口**　[原生搜索与反例](docs/M27.md) · [学习片段的实际部署](docs/M26.md) · [第三份综合报告](THIRD_REPORT.md) · [下载离线实验手册](https://github.com/zhixuanlyu-beep/spacetime-local-computing/raw/refs/tags/M25/docs/atlas.html) · [自己试一张表或一组粒子](docs/M19.md) · [后续计划](FOLLOW_UP.md) · [阶段记录](PLAN.md)
 
 [四步覆盖](docs/M25.md) · [可变图相干反馈](docs/M24.md) · [回退需要几位](docs/M23.md) · [IC 配对](docs/M22.md) · [自动提取局部结构](docs/M21.md) · [部署与回收](docs/M20.md) · [第二份报告](SECOND_REPORT.md)
 
+- 三输入、附带异或接口、各试 9,155 个候选时，可逆图可接续 75 张表，IC-S 为 32 张，IC-P 为 5 张。把 IC 搜索改成组合选择器并允许更多内部节点，两种编码都达到 140 张。只有在具体的材料、接口与预算下才能比较覆盖。
 - 输入是完整真值表且任务宽度不超过七位时，可以从局域门自动合成可回退的图。两类通用编译器覆盖本轮全部 75 个样本。只允许六个预制子图时覆盖 45 个。
 - 从训练电路自动提取三输入局部结构后，20 个新公式中有 12 个选序电路变短，44 张随机表没有变化。训练和全图变量选序另计。
 - 把学习库直接部署在另一组 32 张六输入表上，按前段预测保留片段。31 门位下的换新公式共用 80,821 单位工作，择短整图为 62,704。2,016 次命中全部来自普通节点。统一取反接口可以让学习片段也命中，计入接线和控制后仍多花 256。
@@ -71,6 +72,13 @@ python -m stlocal.lab clock --cells 0010 --gray --disconnect
 
 ```sh
 python -m stlocal.try_service 6 --prefix 0x00ffed12ffffffff --test 0x0000408000008040 --sites 31
+```
+
+用同一张表[重放不同生成器找到的程序](docs/M27.md)，或查看单独读出成功、接入下游后失败的例子。
+
+```sh
+python -m stlocal.native_probe 3 0xca --context xor --input 11111
+python -m stlocal.native_probe 2 0xc --mode direct --context and --input 0001
 ```
 
 想看一个实际的发现过程，可以重放 AND 的空程序与首个通过的候选。
