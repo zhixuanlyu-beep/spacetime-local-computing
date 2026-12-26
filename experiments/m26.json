@@ -1,0 +1,46 @@
+{
+  "stage": "M26",
+  "version": 1,
+  "question": "Do the subcircuits discovered in M21 still pay for resident deployment when jobs change? Distinguish a shorter compiled circuit, savings due to ordinary decision nodes, and savings due to retaining the learned replacements themselves.",
+  "source": "Reproduce M21 training and authenticate its archived test set with the M25 manifest. Use expanded M21 books unchanged. Prior results on different samples motivated this test. No new rule training.",
+  "cohorts": [
+    {
+      "name": "formula",
+      "seed": 26001
+    },
+    {
+      "name": "uniform",
+      "seed": 26002
+    }
+  ],
+  "draw": "Two independent sequential Python Random streams. Draw the prefix of each group with mining.fresh and M21 formula or getrandbits(64), then the suffix of each from the continued streams. Exclude inessential inputs and all source-permutation equivalents across these tasks, M21 training, M21 test and M17 challenge_bank. The compiler sees only width and truth. Commit a replayable forecast manifest before generating either new suffix.",
+  "limits": {
+    "width": 6,
+    "functions_per_half": 8,
+    "prefix": 64,
+    "test": 256,
+    "capacity": [
+      31,
+      62,
+      124
+    ],
+    "temporary_gate_sites": 512,
+    "period": 64,
+    "prices": [
+      0,
+      1,
+      4
+    ]
+  },
+  "programs": "Optimize BDD order without the book. For each book, M21 maximum-saving nonoverlapping cover. Run both the inlined circuit and one callable XOR graph for each covered region and each remaining BDD node. Normalize ordinary source sockets by first occurrence, fold the output flip into the final block. Deduplicate exact local programs within method and cohort. Uncompute all intermediate parent values by calling the same XOR programs in reverse block order. Require identical primitive counts by kind and correct zero-workspace restoration for all 128 rows per table. Two extra whole strategies choose min by gates then scratch then listed order from ANF, default order, optimized order, optionally adding the optimized order with learned replacements.",
+  "books": [
+    "no_book",
+    "fixed",
+    "21100",
+    "learned"
+  ],
+  "streams": "Within each half cycle tables in order, 8 prefix jobs per function and 32 test jobs per function. Test either the same functions or all new ones. For each stream use input and initial target from successive Random(seed).getrandbits(7), high six bits input. Seeds 26003 for prefix and 26004 for both suffixes, restarted per cohort. Actual M17 Shelf execution on each distinct set. No shared state between strategies. Independently verify events, hits, outputs, expiry and parent scratch. Diagnostics outside service work.",
+  "selection": "Cold prefix. M20 packed fixed preinstallation based solely on prefix call counts scaled by four. Skip any graph larger than capacity. Key order is first occurrence in table and forward block order. Minimize total including probe, rent, acquisition and retirement. Prefer smaller total occupied sites then lexicographically earlier key tuple. Check optimum independently. Score and charge the M20 selector on the prefix catalog only. Freeze IDs before extending the catalog. Include cold with zero selection fee. For learned blocks also prohibit retention of prefix keys used as macros as an ablation. Record all macro and ordinary calls separately, distinguishing productive forward hits on new tables and cleanup hits.",
+  "tariff": "M17 service + 2 per external parent scratch bit per job for preparation and final check + lambda times M20 selection proxy. Report suffix and prefix+suffix at lambda 0,1,4. Show standalone training from M21 training_effort(expanded, original) plus M21 replacement scan proxy per distinct compiled table versus a ready library. Keep common order search separate and never charge a second time for repeat functions. Provide a comparison against the cheaper of predicted and cold service for each competing method as a conservative hindsight bound. Separate test on retaining the learned macro keys versus the ablation.",
+  "decision": "For a cohort and capacity recommend learned resident segmentation only if the prefix-predicted policy strictly beats each available competing whole policy and no-book, fixed and random segmentation (including cold) at lambda=1 with and without prefix, has forward hits on new macro uses and improves on the macro prohibition. Report separately whether paying training and scanning at unit proxy prices preserves the result. Require all three capacities to call a win stable across budgets. Repeated functions are controls. No cross-engine speed claims or generalization from these finite cohorts."
+}
