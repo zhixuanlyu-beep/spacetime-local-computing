@@ -1,0 +1,56 @@
+{
+  "stage": "M27",
+  "version": 1,
+  "question": "Does the M22/M25 tie survive separate, small native generators? Compare finite encodings, not the full frameworks. Split an unaided target search from one given a clean XOR boundary. No common instruction grammar, candidate answers, source circuits or target-dependent pruning.",
+  "widths": [
+    2,
+    3
+  ],
+  "engines": [
+    "IC-S",
+    "IC-P",
+    "reversible"
+  ],
+  "modes": [
+    "direct",
+    "wrapped"
+  ],
+  "interface": "For every table f keep x and return y xor f(x) for both dirty y. Enumerate each native family in advance. Run every x,y for every candidate in both FIFO and LIFO, including failures. A candidate counts once only if both orders give the identical clean full map. Infer f from the run, then verify the entire contract. Group by table, count duplicates, preserve failures and all missing tasks.",
+  "ic": "Literal M9 IC-S or IC-P. Generate every ordered rooted tree with 0, 1, or 2 trivalent gamma/delta cells between named sources and a single output. Root orientation is the port facing the observer; children occupy the two other ports in increasing order, recursively. Endpoints are x columns, optionally y for direct, then literal zero and one. Repeated leaves use delta fanout, unused inputs use epsilon. Retain source x with explicit adapters. Leave symmetries, dummy inputs, redundant and malformed trees in the census. Length then root kind (G,D), orientation (0,1,2), size of left subtree, left tree then right. Direct decodes core as final y. Wrapped excludes y at the leaves and adds an IC selector/fanout XOR against y after the core. Report adapter cells including all source and output codecs. This is an acyclic open core limit, not enumeration of arbitrary IC nets.",
+  "reversible": "Use the M2 X,CX,CCX alphabet on n+1 lines. Empty word, then all words of one to three gates ordered by length and alphabet. Preserve syntactic redundancies. Direct acts on x,y. Wrapped computes on x plus a zero work bit, copies that work bit onto y with CX and uncomputes. Retain all named source outputs. The gate freedom, adapter costs, core size and even source alphabets differ, so a gain cannot rank the frameworks outside these strata.",
+  "limits": {
+    "core_cells": 2,
+    "core_gates": 3,
+    "per_probe_work": 512,
+    "per_probe_space": 512,
+    "service_work": 100000,
+    "service_space": 10000,
+    "budgets": {
+      "2": [
+        16,
+        64,
+        256,
+        1024,
+        1885
+      ],
+      "3": [
+        16,
+        64,
+        256,
+        1024,
+        4096,
+        9155
+      ]
+    },
+    "contexts": [
+      "alone",
+      "and",
+      "xor"
+    ],
+    "shuffles": 32,
+    "seed": 27001
+  },
+  "diagnostics": "Actual six-rule reduction for IC and local port-guarded net execution for the reversible graph. Count failed probe work via pair traces. Detect residual bare cycles, garbage or bad output, changed sources, violated target contract, cutoff and order sensitivity separately. Record native resource units, actual initial cells or wires and installed gates. Report exact ranks, covering sets and finite histograms. For fixed budgets also sample 32 full permutations of each measured sequence with independent Python Random(seed+i) shuffles for i=0..31. Preserve order-independent and order-sensitive evidence. Use an independent raw wiring enumerator and independent bit-plane checks where possible. Shuffle only discovery coverage. For service use the original rank sequence and its first witness only. Report shuffles as planning sensitivity, never as additional independent physical probes.",
+  "reuse": "For each first valid witness run an actual full batch alone and separately with AND and XOR downstream on y-prime and x0 into dirty z. Every input and target seed, both orders. Preserve physical adapter handling without host intermediate reads. Check restoration by actual reverse events for reversible devices and another IC computation applying inverse composition order. Preserve failures and report first-witness service coverage separately, do not replace failed witnesses. Count work, initial material and peaks in original units. Include deliberate wrong inverse order as a diagnostic.",
+  "decision": "Report covered and served tables at equal full-probe opportunities as well as the distinct exhausted domains. Require nondecreasing discovery and full-context reusable coverage with at least one strict improvement versus both IC encodings at the largest paired budgets, in each width and both boundary modes, for even a bounded recommendation. Analyze order sensitivity. Finite source privileges, unlike costs and unequal native spaces preclude a universal framework or speed claim. Time one isolated enumeration under a stated host as a separate observation only. Define nondecrease by covered table counts, also give the exact directional set differences. Bench timing is not part of deterministic evidence."
+}
