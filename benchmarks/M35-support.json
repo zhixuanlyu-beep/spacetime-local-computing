@@ -1,0 +1,257 @@
+{
+  "panels": {
+    "direct/IC-P": {
+      "active_actions": 48,
+      "active_peak": 50,
+      "different_reasons": 0,
+      "extensions": {
+        "5": {
+          "max_actions": 89,
+          "outcomes": "543cc4e1cedcbe81d2e888ca3b9aeae571b97fd522af6f5ff0a06991fa39eaf9",
+          "peak": 74,
+          "probes": 11136,
+          "projection": {
+            "reason_changes": 0,
+            "rejected": 85
+          },
+          "syntax_sample": 86,
+          "witnesses": 1
+        },
+        "7": {
+          "max_actions": 92,
+          "outcomes": "0dd6a9eff481230dfffbcedc59f6d2bd2f55d4c385b05c3a3ee3dc91a7c15d55",
+          "peak": 92,
+          "probes": 45568,
+          "projection": {
+            "reason_changes": 0,
+            "rejected": 87
+          },
+          "syntax_sample": 88,
+          "witnesses": 1
+        }
+      },
+      "idle": {
+        "runs": [
+          [
+            0,
+            "fifo",
+            5,
+            9
+          ],
+          [
+            0,
+            "lifo",
+            5,
+            9
+          ],
+          [
+            1,
+            "fifo",
+            5,
+            9
+          ],
+          [
+            1,
+            "lifo",
+            5,
+            9
+          ]
+        ],
+        "space": 9,
+        "work": 5
+      },
+      "safe_through": 54,
+      "width4_candidates": 24997
+    },
+    "direct/IC-S": {
+      "active_actions": 36,
+      "active_peak": 40,
+      "different_reasons": 0,
+      "extensions": {
+        "5": {
+          "max_actions": 59,
+          "outcomes": "dabfe4744a98a6e8aaf87211182a3a891cdc228b3b89a68e57a87e8518ecb800",
+          "peak": 58,
+          "probes": 11904,
+          "projection": {
+            "reason_changes": 0,
+            "rejected": 84
+          },
+          "syntax_sample": 86,
+          "witnesses": 7
+        },
+        "7": {
+          "max_actions": 66,
+          "outcomes": "979c8c067c71a4abb7e11de3b616a08468477d81556ef0786cb9d46024a227a6",
+          "peak": 74,
+          "probes": 49664,
+          "projection": {
+            "reason_changes": 0,
+            "rejected": 86
+          },
+          "syntax_sample": 88,
+          "witnesses": 9
+        }
+      },
+      "idle": {
+        "runs": [
+          [
+            0,
+            "fifo",
+            4,
+            7
+          ],
+          [
+            0,
+            "lifo",
+            4,
+            7
+          ],
+          [
+            1,
+            "fifo",
+            3,
+            7
+          ],
+          [
+            1,
+            "lifo",
+            3,
+            7
+          ]
+        ],
+        "space": 7,
+        "work": 4
+      },
+      "safe_through": 70,
+      "width4_candidates": 24997
+    },
+    "wrapped/IC-P": {
+      "active_actions": 92,
+      "active_peak": 80,
+      "different_reasons": 0,
+      "extensions": {
+        "5": {
+          "max_actions": 133,
+          "outcomes": "4d12bf5eeaf4bbd2fd3a25108de8ff74911d6ddbedf1ded4069cc5998d5e6d23",
+          "peak": 102,
+          "probes": 11776,
+          "projection": {
+            "reason_changes": 0,
+            "rejected": 76
+          },
+          "syntax_sample": 85,
+          "witnesses": 7
+        },
+        "7": {
+          "max_actions": 143,
+          "outcomes": "420652e03377ee5633da578bc2558b6b457c267861ee34a54a1d738879bfc971",
+          "peak": 118,
+          "probes": 49152,
+          "projection": {
+            "reason_changes": 0,
+            "rejected": 75
+          },
+          "syntax_sample": 87,
+          "witnesses": 9
+        }
+      },
+      "idle": {
+        "runs": [
+          [
+            0,
+            "fifo",
+            5,
+            9
+          ],
+          [
+            0,
+            "lifo",
+            5,
+            9
+          ],
+          [
+            1,
+            "fifo",
+            5,
+            9
+          ],
+          [
+            1,
+            "lifo",
+            5,
+            9
+          ]
+        ],
+        "space": 9,
+        "work": 5
+      },
+      "safe_through": 51,
+      "width4_candidates": 15774
+    },
+    "wrapped/IC-S": {
+      "active_actions": 56,
+      "active_peak": 54,
+      "different_reasons": 0,
+      "extensions": {
+        "5": {
+          "max_actions": 82,
+          "outcomes": "5354a619218ae0bca44859075acecfb55ae9c18323af21fe43312b8260037115",
+          "peak": 70,
+          "probes": 27776,
+          "projection": {
+            "reason_changes": 0,
+            "rejected": 68
+          },
+          "syntax_sample": 85,
+          "witnesses": 132
+        },
+        "7": {
+          "max_actions": 90,
+          "outcomes": "08f64e81af46afe8d5c15ec995f6f5dcefba798950bf4620756f4b06d3e58b73",
+          "peak": 84,
+          "probes": 224768,
+          "projection": {
+            "reason_changes": 0,
+            "rejected": 71
+          },
+          "syntax_sample": 87,
+          "witnesses": 352
+        }
+      },
+      "idle": {
+        "runs": [
+          [
+            0,
+            "fifo",
+            4,
+            7
+          ],
+          [
+            0,
+            "lifo",
+            4,
+            7
+          ],
+          [
+            1,
+            "fifo",
+            3,
+            7
+          ],
+          [
+            1,
+            "lifo",
+            3,
+            7
+          ]
+        ],
+        "space": 7,
+        "work": 4
+      },
+      "safe_through": 68,
+      "width4_candidates": 15774
+    }
+  },
+  "registration": "424731a5c2ae7eaf076c858b56ad1cdbe6ab991ee312805a746a747871ab5cb7"
+}

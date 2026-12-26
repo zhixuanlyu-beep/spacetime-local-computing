@@ -2,7 +2,9 @@
 
 **如果只给出输入、允许的观察和资源上限，能找到可以保存、组合和反复执行的局部结构吗？**
 
-**新实验**　[连续运行的局部相位反馈](docs/M34.md)在 18 个留出入口上都能改变光路接线。把临时读数改成永久留存，第三次可以从接线概率看出差别，第四次只看路径就够了。固定实验设置后，经典有限状态表也能精确预测任意长驱动的末次端口分布。
+**新实验**　[只改搜索顺序](docs/M35.md)，四输入附带异或接口的 IC-S 在前 64 个候选里能找到并接续 59 张表，原序为 6 张。给同样的探测交互预算仍有 58 张。完整两节点域只有 70 张，换成 IC-P 没有排序增益。
+
+[连续运行的局部相位反馈](docs/M34.md)在 18 个留出入口上都能改变光路接线。把临时读数改成永久留存，第三次可以从接线概率看出差别，第四次只看路径就够了。固定实验设置后，经典有限状态表也能精确预测任意长驱动的末次端口分布。
 
 [把粒子与灰链放回循环](docs/M33.md)后，可以从两段外弧的方向直接算出粒子的共同周期。36 组长程试验中粒子都能回到原位，完整名字却没有一次重复。只读黑站还有可能漏掉一整颗粒子。
 
@@ -15,6 +17,8 @@ python -m stlocal.mirror_probe 2 2 --hidden
 python -m stlocal.mirror_probe 2 2 --d 4 --free --high --cycles 14
 python -m stlocal.pulse_probe 3 8 --count 4
 python -m stlocal.observer_probe 100 --compare k1/0/keep/none
+python -m stlocal.rank_probe 4 0xf0cc
+python -m stlocal.rank_probe 2 0xc --mode direct --order original
 ```
 
 **研究入口**　[第四份综合报告](FOURTH_REPORT.md) · [下载离线实验手册](https://github.com/zhixuanlyu-beep/spacetime-local-computing/raw/refs/tags/M31/docs/fieldbook.html) · [手册用法和失败前缀](docs/M31.md) · [后续计划](FOLLOW_UP.md) · [阶段记录](PLAN.md)

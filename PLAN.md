@@ -1,6 +1,6 @@
 # 路线图
 
-M0 至 M34 已完成。[首轮报告](REPORT.md)、[第二份报告](SECOND_REPORT.md)、[第三份报告](THIRD_REPORT.md)和[第四份报告](FOURTH_REPORT.md)给出结论与反例。[后续计划](FOLLOW_UP.md)先研究不同区域间的方向流，再检验物质、相位、搜索顺序与分段调用。后文保留各轮原设计。每阶段先冻结问题、预算和失败判据，再做实验。完成后将提交和同名标签推送到[公开仓库](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags)。
+M0 至 M35 已完成。[首轮报告](REPORT.md)、[第二份报告](SECOND_REPORT.md)、[第三份报告](THIRD_REPORT.md)和[第四份报告](FOURTH_REPORT.md)给出结论与反例。[后续计划](FOLLOW_UP.md)先研究不同区域间的方向流，再检验物质、相位、搜索顺序与分段调用。后文保留各轮原设计。每阶段先冻结问题、预算和失败判据，再做实验。完成后将提交和同名标签推送到[公开仓库](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags)。
 
 | 阶段 | 交付和通过条件 | 状态 |
 |---|---|---|
@@ -39,6 +39,7 @@ M0 至 M34 已完成。[首轮报告](REPORT.md)、[第二份报告](SECOND_REPO
 | M32 | [镜像双柱的方向循环与同向冲突](docs/M32.md) | 544 个小环入口，8,704 组联合切面，保留 6 对同向冲突 |
 | M33 | [粒子回归、灰链上界和名字成本](docs/M33.md) | 36 组长程物理投影回归，完整具名状态回归 0 组 |
 | M34 | [局部相位反馈与经典可辨识性](docs/M34.md) | 留出 18 个入口的三段干预通过，72 种设置只给出 22 类联合端口行为 |
+| M35 | [端口排序与两节点覆盖上限](docs/M35.md) | 附带 IC-S 的四输入前 64 个候选从 6 张增至 59 张，同探测成本为 58 张。两节点域全程只有 70 张 |
 
 ## 第二轮顺序
 
