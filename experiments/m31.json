@@ -1,0 +1,48 @@
+{
+  "stage": "M31",
+  "version": 1,
+  "scope": "Fourth campaign synthesis and offline replication. Preserve M25 through M30, report all failures and separate prior and post-hoc interventions. No new success condition on historical data. Keep original IC search, reuse and clock claims separate.",
+  "checkpoints": {
+    "M25": {
+      "commit": "b7672f72df3aacabbf03728762c1f196062abeba",
+      "sha256": "f710189c2fe2f8d31a032319e700554116c314b84598f3778bfbeaf2d0b10511"
+    },
+    "M26": {
+      "commit": "39184063e6d743657169d612cd4baaab6f3456ae",
+      "sha256": "4c5d4893ca4e1c1e66ce5e24f52791455a0a0c38968a7a36f757dc7e217d3b4b"
+    },
+    "M27": {
+      "commit": "98a54acb78933eea333a9c8435a5f45d1a4a2f24",
+      "sha256": "993b524a7d209cf3bafe3163cdd3caa5b0e2e369dbfb57cf1929ac3e023449de"
+    },
+    "M28": {
+      "commit": "cdb6c13e86a22faf3cf43efe309b2826d498bea5",
+      "sha256": "1cc76afcf681848d8c05dbad7ada425fb5b372b5fd8a973301b98a8078c2245a"
+    },
+    "M29": {
+      "commit": "69dc27cb0367a649485fa35529863f1eca19dabb",
+      "sha256": "7322440fcfdec12149706101c7224ecb55116f8cf7c4c2f0163b15e14d3ea3ba"
+    },
+    "M30": {
+      "commit": "3a1ca5a4c29c483c630065962e964ec7131e3c07",
+      "sha256": "da16c723691c2d5a86fb2888b5425212331548d1bd08fd460308fd39763c0fb1"
+    }
+  },
+  "supplements": {
+    "M26-adapter.json": "285ed9cbf12e1ba305d9370ac4bf60a69a9fad607957f62494228e618d45e3ec",
+    "M27-selectors.json": "f92e74b1c1372e4575f698548d75630a809e7d3932d23b857b7d7a0031495a27",
+    "M27-selectors.json.gz": "3fbfa81b86c1603c312834413586052d32a95345f216f406ff59aebff26d4b62",
+    "M28-packing.json": "f2c07b38d61915eb9559926fb844e8e5b0ab7c8189d8e5a9cc9e7d4055243ee5",
+    "M29-boundary.json": "f744a3e700fadb639df1703d7e8eb1616cb40e9f8c3d70d178beca1a478cf0a0",
+    "M29-orders.json": "eadb20b7a3d220bf230b3dff9760fac643084dae5a8d1912627f0e3beed1ad25"
+  },
+  "reconstruction": "Use the frozen checkpoints with every primary raw hash verified, including the third report. Recompute the M27 selector supplement and M28 reversible packing. Check the remaining supplements against their recorded Git tags separately. One stable cumulative verification covers all older documents. Never use network services, credentials or a mutable branch to generate a local publication.",
+  "reader": {
+    "short_ring": "Preserve both actual schedules and rejected prefixes for all M30 exhaustive rows at radii 3 through 5. Expose the initial exterior directions, three target activities, step-by-step arrows, cut values, forecasts, event and failure locations. Distinguish partial progress from the last completed cut.",
+    "clocks": "M29 actual joint optical probabilities, conditional clock frequencies and active probabilities. Use no remote load, original seam, no gray and radius 8k+4. All ten scales, four carrier states, six controls, four analyzer phases. Recheck against the held-out predictions without mixing the pressure rows into them.",
+    "records": "All M28 raw and ranked origins, radius ambiguity, traffic and record timing. Bring back both later packing controls as separate circuits. Do not equate one multi-controlled gate to a microscopic rewrite.",
+    "discovery": "M27 first ranks and actual context membership at each paired prefix, including each one-selector endpoint. Compare the five failed IC-S witnesses and the supplemental selector ordering without extending the paired budget or silently equating component counts.",
+    "reuse": "M26 formula versus uniform tasks, repeat versus replacement, all three capacities, all three selector prices, three accounting boundaries. Preserve actual bills and hit criteria."
+  },
+  "decision": "Report an actionable comparison for the original research vision. Retain IC baselines. Distinguish direct evidence, contingent construction, and open hypotheses. Provide a follow-up plan with measurable conditions. Audit the generated standalone reader offline on desktop and narrow screens. Test complete orientation/activity controls against independent records. Parallel audit workers may change host completion order only; serialized evidence must match the default sequential runs."
+}
