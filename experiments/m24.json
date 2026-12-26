@@ -1,0 +1,55 @@
+{
+  "stage": "M24",
+  "version": 1,
+  "question": "Can the actual M18 changing directed graph, gray names and particles carry coherent feedback at a finite reversible boundary? Resolve two-port incidents from M23 without projection or choosing a preferred output.",
+  "prior": "M13 already checked two fixed matchings. M18 used only a definite first port. M23 found an injective augmented observation on a bounded family and non-injectivity if records are erased. These cases and their observed failures are calibration.",
+  "primary": {
+    "radius": 20,
+    "k": 2,
+    "locals": [
+      "0000",
+      "0010"
+    ],
+    "gray": [
+      0,
+      2,
+      2
+    ],
+    "source_subsets": 1024,
+    "record": "M23 paired, 10 bits. Both dormant bases crossed with every subset of the ten exterior sources at k=2. Distinguish full physical objects, never use a retained source index to undo a transition.",
+    "link": [
+      true,
+      false
+    ],
+    "phase": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "probe_phase": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "arms": [
+      "A",
+      "B"
+    ],
+    "basis": "For each admitted initial graph, the 10-bit record begins clean. Two packets each have path times 4-state clock times two-state environment = 16 modes. An independent mark qubit takes both input values. End basis = actual full labelled terminal graph, record, both packets, mark, with support selected by the surviving first output port. Each labelled image is computed, with disjoint images required for different starts at the same port. These are two indexed cuts, not the space of arbitrary graphs.",
+    "boundary": "Index primary entries by particle then source subset mask, physical outputs by observed first port, full terminal graph and actual record. Check an independently executed inverse on every graph branch, record clearance, all local guards, exact restoration, no collision, and both legal schedule preferences. Include a complete operational catalogue to regenerate every output. For the unconnected circuit use the same verified no-toggle map for either port.",
+    "microscopic": "Probe actual step guards and local inverses. At least one complete representative per carrier and control path must validate the full port DAG at every step, including gray-name and ownership rules. Compare repeated orders on every branch. Record physical occurrence ranges, dynamic changes of gray populations, direction changes and port shifts without treating alternate schedules as distinct physical paths.",
+    "factors": "First arming toggles real d edges using occupancy. Each packet: H, a clock shift on its own arm at each firing of -2 or 1, phase on path 1, H. First quarter in 0..3, second 0. The first outgoing path component toggles both d edges for a connected wire. Keep both components. Optionally use final active XOR mark. Full inverse obtains the old activity from the terminal port and surviving graph, peels M23 cuts, reverses every shift, phase, mixer and mark, and clears added records. No amplitude threshold, sampling or renormalization.",
+    "proof": "Exact Gaussian-integer numerators and known denominators. Check both Gram identities and the independently generated backwards operator on every distinct 512-dimensional optical block, then separately verify indexing bijections and equality of event-induced local clock permutations for every occurrence of those factors. Report reused blocks separately from covered dimension. Reject missing images, duplicate basis, malformed records, leaks, loss or nonrecovered graphs.",
+    "echo": "Prepare both clocks in the M18 eigenstate with initially blank environments. Measure first-port populations and visibility, active probabilities and clock shift counts. At the output apply a relative probe phase only on active wiring. Invert and compare four cases: coherent, dephase only active versus dormant, keep an independent marker unread, or reversibly unmark it. Report return with and without access to marker, plus fringe visibility from phase sweep. Preserve marginals. Demonstrate that a superposition of initial cuts carries coherence in the added record when the bare images coincide. Include a coherent mixture of both initial carrier values.",
+    "decision": "An isomorphism of these tested finite slices requires no leakage and both inverse identities. Claim graph-sensitive interference only if the connected balanced case has a nonconstant echo fringe, active dephasing or an unread mark removes that contrast and unmark restores it. Keep the disconnected, definite and duplicate-history controls even when no effect is observed."
+  },
+  "controls": {
+    "m13": "Rebuild the fixed matching visit by pulling physical rails back to actual packet arms. Compare all packet columns, independent opposite inverses and both matchings at track lengths (1,1) and (2,1), all four phases, clear tags, against M13 checked_visit.",
+    "m18": "Compare entire graphs, exact two-packet optical products and inverse on the k=2 primary entries at quarters 0 and 2 against the original M18 definite-port forward/backward, both link settings. Count unique graph transitions separately from repeated optical inputs.",
+    "m23": "Take every original two_ports failure from the arbitrary and scale sets. Require each full 512-mode block to accept both first ports. First try its M23 aperture, paired for scale and full for arbitrary. For predecessor escape only, retry the whole k=1 case with full ordinary interior directions on the registered k=2 aperture [-16,7] (20 bits) and the same k=1 readout. Report original status and retry status for each case separately, never drop an amplitude. No retry of non-boundary failures. These are individual slice isomorphisms, not a single Hilbert space formed by duplicating identical inputs.",
+    "interference": "Check full vector equality across schedules. Deliberately add equivalent schedules twice and report norm as an error control. Assess return after dephasing only the boundary record for an equal superposition of the 1024 active primary inputs with quarter 2, connected. At least two different inputs must have the same bare image for the record test.",
+    "limits": "Static typed arms, externally chosen cuts and optical gates. No derivation of quantum mechanics, general covariance, autonomous controller, dynamic matter law or gravity."
+  }
+}
