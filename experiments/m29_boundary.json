@@ -1,0 +1,8 @@
+{
+  "stage": "M29",
+  "version": 1,
+  "supplement": true,
+  "reason": "Post-hoc. Of 422 successful short branches, 238 disagree with unfolded site totals. Inspection showed 8 become equal when addresses are taken modulo the circumference, while 230 do not. The scheduler reports 112 cycles, 8 blockages and 2 gray overflows. A black-arrow check finds earlier cycles for the 8 blockages. Do not revise the primary classification.",
+  "comparisons": "Compare complete per-packet occupancy of all recorded successful paths with the periodic sum of the unfolded multiplicities, not just the totals. For every refusal attempt independent chord and black cycle detection at every step including large radii, for both priority directions. Report phase of failure and examples. For the two gray refusals keep the geometry and controls and vary only gray capacity in 16,32,64,128, verifying both priorities, full reversibility and actual maximum line length where possible. Retain each refusal.",
+  "limitation": "These are diagnostics on seen data. A new law for the exterior ring and a held-out geometry panel require separate registration."
+}
