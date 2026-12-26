@@ -28,9 +28,10 @@ def main():
     first = parse((ROOT/"experiments/checkpoints.json").read_bytes())
     second = spec("M19")["checkpoints"]
     third = spec("M25")["checkpoints"]
-    refs = first | second | third
-    require(len(refs) == len(first)+len(second)+len(third), "duplicated stage")
-    require(set(refs) == {f"M{i}" for i in range(25)}, "missing M0–M24 record")
+    fourth = spec("M31")["checkpoints"]
+    refs = first | second | third | fourth
+    require(len(refs) == len(first)+len(second)+len(third)+len(fourth), "duplicated stage")
+    require(set(refs) == {f"M{i}" for i in range(31)}, "missing M0–M30 record")
     raw_count = 0
     prior = None
     for i in range(len(refs)):
@@ -54,7 +55,14 @@ def main():
             raw_count += 1
         if i >= 8:
             require(released(key, "REPORT.md" if i == 8 else f"docs/{key}.md"), f"no page for {key}")
-    print(f"Verified {len(refs)} local tags and their ancestry, historical reports and {raw_count} raw files.")
+    supplements = spec("M31")["supplements"]
+    for name, expected in supplements.items():
+        path = f"benchmarks/{name}"
+        key = name.split("-")[0]
+        for blob in (released(key, path), (ROOT/path).read_bytes()):
+            data = gzip.decompress(blob) if name.endswith(".gz") else canonical(parse(blob))
+            require(sha256(data).hexdigest() == expected, f"altered diagnostic: {path}")
+    print(f"Verified {len(refs)} tags, ancestry, reports, {raw_count} raw files and {len(supplements)} supplements.")
 
 
 if __name__ == "__main__":

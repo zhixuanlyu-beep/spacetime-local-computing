@@ -1,0 +1,691 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>局域交互实验手册 · 第四轮 M26–M31</title>
+<style>
+:root {
+  --page:#f5f5ef; --card:#fffefa; --ink:#162e35; --dim:#50636b; --line:#d4dcd7;
+  --teal:#006c60; --violet:#594aa0; --rust:#a33414; --track:#e8ece7;
+  --accent:#e0f1eb; --tint:#f1edff; --warn:#fff0e4;
+  font:16px/1.55 system-ui,"Noto Sans CJK SC","Microsoft YaHei",sans-serif;
+  color:var(--ink); background:var(--page); font-variant-numeric:tabular-nums
+}
+@media(prefers-color-scheme:dark) {
+  :root {
+    --page:#10191c; --card:#17252a; --ink:#eef4f2; --dim:#b3c5c7; --line:#354b51;
+    --teal:#6bddc4; --violet:#c2aeff; --rust:#ffb391; --track:#314047;
+    --accent:#153e39; --tint:#322e46; --warn:#442c24
+  }
+}
+* {box-sizing:border-box; min-width:0}
+[hidden] {display:none!important}
+body {margin:0}
+main,header,footer {max-width:1180px; margin:auto; padding-inline:clamp(14px,4vw,44px)}
+header {padding-top:24px}
+h1,h2,h3,p,figure,dl,dd {margin:0}
+h1 {font-size:clamp(1.22rem,2.4vw,1.65rem); font-weight:680; letter-spacing:.025em}
+h2 {letter-spacing:.015em; font-size:clamp(1.45rem,3.5vw,2.05rem); line-height:1.35; margin:.12em 0 .25em}
+h3 {font-size:1rem; font-weight:650}
+small,.note,footer,summary {font-size:.875rem; color:var(--dim)}
+code,.mono {font-family:ui-monospace,Consolas,monospace; overflow-wrap:anywhere}
+a,summary {color:var(--teal)}
+a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible,input:focus-visible {outline:3px solid var(--violet); outline-offset:3px}
+.banner,.between {display:flex; gap:8px 16px; justify-content:space-between; flex-wrap:wrap; align-items:center}
+.edition,.tag {font:600 .82rem/1.5 ui-monospace,monospace; letter-spacing:.045em; color:var(--teal)}
+.edition {border:1px solid var(--line); padding:4px 10px; border-radius:24px}
+nav {display:flex; gap:clamp(10px,3.5vw,48px); margin:18px 0 0; border-bottom:1px solid var(--line)}
+nav a {display:inline-flex; justify-content:center; align-items:center; min-height:46px; color:var(--dim); text-decoration:none; border-bottom:3px solid transparent}
+nav a[aria-current] {border-color:var(--teal); color:var(--teal); font-weight:700}
+.intro {margin:25px 0 20px; max-width:61em}
+.intro h2,.intro p {text-wrap:balance}
+.intro p {color:var(--dim)}
+.grid {display:grid; grid-template-columns:minmax(285px,35%) 1fr; gap:clamp(16px,2.2vw,26px); align-items:start}
+.panel {border-radius:16px; background:var(--card); border:1px solid var(--line); padding:clamp(15px,2vw,24px)}
+.flow {display:grid; gap:18px}
+.group {display:grid; gap:9px}
+h3+.note {margin-top:1px}
+.pair {display:grid; grid-template-columns:1fr 1fr; gap:12px}
+label,.legend {display:grid; gap:6px; font-size:.92rem; color:var(--dim)}
+select,button {border-radius:8px; font:inherit; color:var(--ink); min-height:42px; background:var(--card); border:1px solid var(--line); padding:7px 10px; cursor:pointer}
+select {width:100%; font-size:1rem; padding-left:8px}
+button:hover:not(:disabled),select:hover {border-color:var(--teal)}
+button[aria-pressed=true],button.primary {background:var(--accent); color:var(--teal); border-color:var(--teal); font-weight:650}
+button:disabled {opacity:.48; cursor:default}
+.buttons {display:flex; align-items:center; gap:8px; flex-wrap:wrap}
+.buttons>* {flex:auto}
+input[type=range] {margin:0; width:100%; cursor:pointer; accent-color:var(--teal); height:28px}
+output {font-weight:650; color:var(--ink)}
+details {border-top:1px solid var(--line); padding-top:14px; font-size:.91rem}
+details p {margin-top:10px}
+summary {font-weight:600; cursor:pointer}
+.status {padding:13px 16px; background:var(--accent); border-radius:10px; font-size:.92rem; overflow-wrap:anywhere}
+.status strong {display:block; font-size:1.05rem; color:var(--teal); margin-bottom:3px}
+.status.warn {background:var(--warn)}
+.warn strong {color:var(--rust)}
+.stats {display:grid; grid-auto-columns:1fr; grid-auto-flow:column; gap:12px}
+.stats>div {border-left:2px solid var(--line); padding-left:10px}
+.stats small,.stats b {display:block; overflow-wrap:anywhere}
+.stats b {font-size:clamp(1.1rem,2.5vw,1.55rem); font-weight:640; line-height:1.45}
+.costs>div {display:flex; gap:8px; align-items:baseline; justify-content:space-between; padding:6px 0; border-bottom:1px solid var(--line)}
+dt {font-size:.9rem; color:var(--dim)}
+dd {font-weight:600; text-align:right}
+.edges,.truth,.digits {display:grid; grid-template-columns:repeat(var(--n,4),minmax(0,1fr)); gap:5px}
+.edges button,.truth button {display:grid; justify-items:center; line-height:1.15; gap:3px; font-size:1.15rem; padding:7px 0}
+.edges button small,.truth button small {font-size:.8rem}
+.edges button[aria-pressed=true] {color:var(--rust); border-color:var(--rust); background:var(--warn)}
+.digits {--n:20; gap:3px}
+.digits span {text-align:center; padding:4px 0; background:var(--accent); border-radius:4px; font:600 1rem/1.5 monospace}
+.digits .far {background:var(--track); color:var(--dim)}
+.digits .diff {color:var(--rust); background:var(--warn); text-decoration:underline}
+.trace {font: .93rem/1.85 ui-monospace,monospace; color:var(--dim); overflow-wrap:anywhere}
+.trace b {color:var(--teal)}
+.trace .reject {color:var(--rust)}
+#drawing svg {display:block; margin:auto; width:min(100%,335px)}
+.dial {display:grid; gap:16px; grid-template-columns:40% 1fr; align-items:center}
+.dial svg {max-width:198px; display:block; margin:auto; width:100%}
+.matrix {border-spacing:5px; width:100%; table-layout:fixed; font-size:.94rem; text-align:center}
+.matrix th {font-weight:500; color:var(--dim); font-size:.86rem}
+.matrix td {font-size:1.2rem; border-radius:8px; padding:10px 0; color:var(--dim); background:var(--track)}
+.matrix .nonzero {background:var(--accent); color:var(--teal); font-weight:700}
+.matrix .max {background:var(--teal); color:var(--card)}
+.bar {display:grid; gap:6px}
+.bar b {font-weight:640}
+.track {background:var(--track); height:11px; border-radius:4px; overflow:hidden}
+.track i {display:block; height:100%; background:var(--teal)}
+.track i.alt {background:var(--violet)}
+.track i.cost {background:var(--rust)}
+footer {padding-block:26px 32px}
+@media(max-width:950px) {.digits {--n:10} .truth {--n:4!important}}
+@media(max-width:810px) {
+  .grid {grid-template-columns:1fr}
+  .intro {margin:18px 0}
+  .flow {gap:15px}
+  nav {justify-content:space-between; gap:0}
+}
+@media(max-width:580px) {
+  header {padding-top:14px}
+  .edition {font-size:.72rem; padding:2px 6px}
+  nav {margin-top:8px}
+  nav a {font-size:.95rem}
+  nav .long {display:none}
+  .intro p,.bar,.costs {font-size:.93rem}
+  .stats {gap:7px}
+  .stats>div {padding-left:6px}
+  .stats small {font-size:.8rem}
+  .dial {grid-template-columns:1fr; gap:5px}
+  .matrix {border-spacing:4px}
+  .matrix th {font-size:.8rem}
+  .buttons {gap:6px}
+  .buttons button {padding-inline:7px}
+  .between {gap:3px 12px}
+  .pair {gap:7px}
+}
+@media(max-width:340px) {
+  .pair {grid-template-columns:1fr}
+  .edition {border:none; padding:0}
+  .matrix td {font-size:1.05rem}
+}
+@media(pointer:coarse) {button,select,input[type=range],summary {min-height:44px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="banner"><h1>局域交互实验手册</h1><span class="edition">M26 – M31</span></div>
+  <nav aria-label="选择实验">
+    <a href="#ring"><span class="long">有限</span>环路</a>
+    <a href="#clock"><span class="long">时钟与</span>相位</a>
+    <a href="#observer"><span class="long">局部</span>记录</a>
+    <a href="#native"><span class="long">程序</span>发现</a>
+    <a href="#fees"><span class="long">复用</span>成本</a>
+  </nav>
+</header>
+<noscript>请在浏览器中启用 JavaScript。所有计算和数据都在此文件内。</noscript>
+<main>
+<section id="ring">
+  <div class="intro">
+    <span class="tag">01 / M30 · 2,688 组短环</span>
+    <h2>这条环路还能接柱几次？</h2>
+    <p>柱是两条可接入的额外有向边。每完成一次接柱的中心返回，外弧就少一条反向边。试着翻转一条外边，或在两次接柱之间暂停。</p>
+  </div>
+  <div class="grid">
+    <div class="panel controls flow">
+      <div class="pair">
+        <label>环长<select id="radius"><option value="3">7 个站点</option><option value="4">9 个站点</option><option value="5">11 个站点</option></select></label>
+        <label>请求前驱<select id="priority"><option value="0">小编号优先</option><option value="1">大编号优先</option></select></label>
+      </div>
+      <div class="group">
+        <div class="between"><h3>外弧的初始方向</h3><span id="mask" class="mono"></span></div>
+        <div class="edges" id="edges" role="group" aria-label="按路径次序切换每条初始边的方向"></div>
+        <p class="note">从 1 沿编号递增方向，经接缝走到 −2。每格上方是先经过的站点，← 表示反向。</p>
+      </div>
+      <div class="group">
+        <h3>三次返回的目标状态</h3>
+        <div class="buttons" id="levels" role="group" aria-label="切换三次返回的接柱状态"><button></button><button></button><button></button></div>
+      </div>
+      <div class="buttons"><button id="stop-example">一条反向边</button><button id="pass-example">两条反向边</button><button id="plain">全程断开</button></div>
+      <details><summary>怎样得到预测？</summary>
+        <p>累计请求 b 次，其中接柱 h 次，初始反向边有 M 条。只有 h ≤ M 才能完成。断柱返回不消耗余量，也不补充余量。</p>
+        <p>从站点 1 到外弧某站有 P 条初始正向边，该站到 −2 有 Q 条初始反向边。该站累计至少触发 max(0, b−P, b+h−Q) 次。两端需要的同一个事件只算一次。</p>
+        <p>仅限当前单柱方向模型和必要前驱。开关序列已给定，未引入灰链容量或粒子控制。图中省略灰链、粒子、名字和回退寄存器。</p>
+      </details>
+    </div>
+    <div class="panel flow">
+      <div class="stats" id="ring-stats"></div>
+      <div class="status" id="ring-message" aria-live="polite"></div>
+      <figure>
+        <div id="drawing"></div>
+        <figcaption class="note" id="legend">实线为环边，虚线为柱。双圈标出本步站点，拒绝时用叉号标出未提交的候选。</figcaption>
+      </figure>
+      <div class="group">
+        <div class="between"><strong id="action" aria-live="polite"></strong><output id="moment" for="cursor"></output></div>
+        <input aria-label="查看实际记录的某一步" id="cursor" type="range" min="0" value="0">
+        <div class="buttons"><button id="back">上一步</button><button id="next" class="primary">下一步</button><button id="jump">下一切面</button><button id="end">看结尾</button></div>
+        <p id="cut" class="note"></p>
+      </div>
+      <div class="group">
+        <h3>按返回分段的完整实测顺序</h3>
+        <div class="trace" id="trace"></div>
+        <p class="note">设置开关单列为一步。滑块只回看档案。两种优先顺序均另外做过逐站计数回退，包括拒绝前已经发生的事件。</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="clock" hidden>
+  <div class="intro">
+    <span class="tag">02 / M29 · 960 组光学读数</span>
+    <h2>钟多走一圈，端口能看出来吗？</h2>
+    <p>第一轮两只钟随局部触发移位。波从哪个端口出来，决定下一轮是否切换接线。选择 k = 12，比较右移和左移粒子。</p>
+  </div>
+  <div class="grid">
+    <div class="panel controls flow">
+      <div class="pair">
+        <label>每轮返回数 k<select id="k"></select></label>
+        <label>中心粒子<select id="carrier"><option value="0">无</option><option value="1" selected>右移</option><option value="2">左移</option><option value="3">双向</option></select></label>
+      </div>
+      <label>连接或干预<select id="intervention">
+        <option value="connected">完整闭环</option><option value="cut_matter">切断粒子开关</option>
+        <option value="cut_clock">切断钟移位</option><option value="cut_feedback">切断端口反馈</option>
+        <option value="equal_inner">内侧钟口 −1 和 +1</option><option value="equal_outer">外侧钟口 −2 和 +2</option>
+      </select></label>
+      <label>第一轮分析相位<select id="q"><option value="0">0</option><option value="1">π / 2</option><option value="2">π</option><option value="3">3π / 2</option></select></label>
+      <div class="buttons"><button id="full-turn">整圈差</button><button id="half-turn">半圈差</button></div>
+      <p class="note" id="clock-scope"></p>
+      <details><summary>怎样读这张表？</summary>
+        <p>表中每个格子是先后两次端口的联合概率。每行相加得到第一轮边际概率。即使某行概率为零，图程序也检验对应的后继。</p>
+        <p>四态移位的本征值选为 i。以 π/2 为单位，第一轮相对相位为 q−d，d 是两钟的有效移位差。第二轮分析相位固定为零。不同相位由已给定的量子规则传播。</p>
+        <p>只取半径 8k+4、初始灰链空、接缝不翻转且无额外载荷的完整组合。k = 1、2、3 为已知尺度，其余七个为留出尺度。</p>
+      </details>
+    </div>
+    <div class="panel flow">
+      <div id="tickstats" class="stats"></div>
+      <div class="dial">
+        <div id="wheel"></div>
+        <table class="matrix" aria-label="两轮端口的联合概率"><thead><tr><th>首轮 ↓</th><th scope="col">次轮 0</th><th scope="col">次轮 1</th></tr></thead><tbody id="probability"></tbody></table>
+      </div>
+      <p id="clock-note" class="note"></p>
+      <div class="group"><h3>首轮端口概率与各自的下一轮</h3><div class="flow" id="branches"></div></div>
+      <div class="status" id="clock-message" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+<section id="observer" hidden>
+  <div class="intro">
+    <span class="tag">03 / M28 · 20,020 个入口</span>
+    <h2>回到哪个入口，还缺几位信息？</h2>
+    <p>这些入口经不同的局部历史到达相同的裸终态。改变事先能看到的范围，再比较记录方式和环境副本的代价。</p>
+  </div>
+  <div class="grid">
+    <div class="panel controls flow">
+      <label>已知的入口信息<select id="view"><option value="sensors">近端方向传感器</option><option value="incident">站点和两侧邻边</option></select></label>
+      <label for="reach"><span class="between">观察半径<output id="reach-value" for="reach"></output></span>
+        <input type="range" id="reach" min="0" max="16" value="14">
+      </label>
+      <label>完整记录方法<select id="codec"><option value="raw">直接保存方向</option><option value="ranked">提前连续编号</option><option value="dense">末尾连续编号 · 补测</option><option value="split" selected>末尾分臂编号 · 补测</option></select></label>
+      <label>不可见的环境<select id="mark"><option value="blank">不复制</option><option value="bit" selected>留下最低位</option><option value="all">留下所有记录位</option><option value="bit_uncopied">撤销最低位副本</option><option value="all_uncopied">撤销全字副本</option></select></label>
+      <details><summary>哪一项是信息下界？</summary>
+        <p>假设额外免费提供上面的近端信息。对仍然无法区分的最大一组 m 个入口，至少还要 ⌈log₂ m⌉ 位定长记录。这个下界不含后来从远端收到的消息。</p>
+        <p>下方成本对应完整仪器，独立于近端信息。回波是均匀相干输入和正交标记假设下，恢复后投回初态的概率。按环境类别的频率平方求和。</p>
+      </details>
+    </div>
+    <div class="panel flow">
+      <div id="near-stats" class="stats"></div>
+      <div id="pair" class="group"></div>
+      <div class="status" id="view-message" aria-live="polite"></div>
+      <div class="group">
+        <h3>完整记录的单程成本</h3>
+        <dl class="costs" id="record-costs"></dl>
+        <p class="note" id="codec-note"></p>
+      </div>
+      <div id="echo" class="status" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+<section id="native" hidden>
+  <div class="intro">
+    <span class="tag">04 / M27 · 4 组接口，5 种搜索</span>
+    <h2>换个枚举顺序，谁先找到程序？</h2>
+    <p>每个候选都要保留输入 x，把任意目标 y 更新为 y ⊕ f(x)。条形显示预算内能独立执行、接入 AND 和 XOR 并恢复输入的函数数。下面另列选中函数的首次命中名次。</p>
+  </div>
+  <div class="grid">
+    <div class="panel controls flow">
+      <div class="pair">
+        <label>输入数<select id="width"><option value="2">2 个输入</option><option value="3" selected>3 个输入</option></select></label>
+        <label>目标接口<select id="mode"><option value="wrapped">外层异或</option><option value="direct">直接更新</option></select></label>
+      </div>
+      <label>每种方法的候选预算<select id="limit"></select></label>
+      <div class="group">
+        <div class="between"><h3>点按改变输出位</h3><output id="table" class="mono"></output></div>
+        <div class="truth" id="truth" role="group" aria-label="真值表"></div>
+        <p class="note">上方是输入，从全零开始。第一格对应十六进制表的最低位。改变真值表只切换查询对象。</p>
+      </div>
+      <div class="buttons"><button id="mux">条件选择 0xca</button><button id="failed">接续失败 0x0c</button></div>
+      <details><summary>比较的边界</summary>
+        <p>主实验中的两种交互组合子编码 IC-S、IC-P 至多使用两个内部三端口节点。可逆图至多使用三道 X、CX、CCX 门。两者按候选机会配对。</p>
+        <p>补测优先枚举条件选择。IC-S 每层的单个选择器使用两个 γ，IC-P 使用三个 γ 和一个 ε。较大预算还允许嵌套。输入复制、接口和读出另计。</p>
+        <p>只检查首份独立命中的见证。找到了相同函数的另一种接线，不能抵消首份见证的接续失败。</p>
+      </details>
+    </div>
+    <div class="panel flow">
+      <div class="between"><h3>通过三种服务的函数数</h3><span id="functions" class="tag"></span></div>
+      <div class="flow" id="cover"></div>
+      <div class="status" id="rank-message" aria-live="polite"></div>
+      <p id="rank-note" class="note"></p>
+    </div>
+  </div>
+</section>
+<section id="fees" hidden>
+  <div class="intro">
+    <span class="tag">05 / M26 · 108 种计费条件</span>
+    <h2>留下学到的片段，能省下多少工作？</h2>
+    <p>前段用 64 个请求选择常驻子图。后段执行 256 个请求。切换任务和计费范围，观察账单与学习片段的实际命中次数。</p>
+  </div>
+  <div class="grid">
+    <div class="panel controls flow">
+      <div class="pair">
+        <label>任务族<select id="family"><option value="formula">公式</option><option value="uniform">均匀随机</option></select></label>
+        <label>后段任务<select id="change"><option value="unseen">全部换新</option><option value="repeat">重复前段</option></select></label>
+      </div>
+      <div class="pair">
+        <label>常驻门位<select id="cap"><option>31</option><option>62</option><option>124</option></select></label>
+        <label>选择工作单价<select id="price"><option>0</option><option selected>1</option><option>4</option></select></label>
+      </div>
+      <label>计费范围<select id="scope"><option value="test">仅后段</option><option value="all" selected>前段和后段</option><option value="from_scratch">含训练和区间扫描</option></select></label>
+      <div class="buttons"><button id="suffix">随机换新 · 后段</button><button id="both">加入前段</button></div>
+      <details><summary>怎样算通过？</summary>
+        <p>根据前段选择的学习分段，费用必须严格低于最省整图、其他分段及禁用学习片段常驻的对照，还必须发生正向学习片段常驻命中。</p>
+        <p>同门整图用于隔离分段成本。最省整图还可选择其他编译方案。各对照均保留本次登记的候选和策略。数值为模型工作量，不能直接换算成运行时间或能耗。</p>
+      </details>
+    </div>
+    <div class="panel flow">
+      <h3>实际账单 · 越短越省</h3>
+      <div class="flow" id="totals"></div>
+      <div id="fee-stats" class="stats"></div>
+      <div class="status" id="fee-message" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer>时空局域计算 · M31　/　所有读数随文件提供，离线可用。资料来自 M26 至 M30 的有限实验，补测单独标明。</footer>
+<script type="application/json" id="data">@@DATA@@</script>
+<script>
+"use strict";
+const data = JSON.parse(document.getElementById('data').textContent);
+const $ = id => document.getElementById(id);
+const val = id => $(id).value, number = id => Number(val(id));
+const put = (id,v) => {$(id).textContent = v};
+const markup = (id,v) => {$(id).innerHTML = v};
+const fmt = n => n.toLocaleString('en-US'), pct = q => 25*q+'%';
+const minus = n => String(n).replace('-', '−');
+const range = n => Array.from({length:n}, (_,i) => i);
+const on = (ids,fn,type='change') => ids.split(' ').forEach(id => $(id).addEventListener(type,fn));
+const selected = (button,yes) => button.setAttribute('aria-pressed',String(Boolean(yes)));
+const choices = (id,values,current) => {
+  $(id).replaceChildren(...values.map(v => new Option(fmt(v),String(v))));
+  $(id).value = String(current);
+};
+function message(id,title,description,warn=false){
+  $(id).classList.toggle('warn',warn);
+  const heading = document.createElement('strong');
+  heading.textContent = title;
+  $(id).replaceChildren(heading,description);
+}
+function stats(id,items){
+  markup(id,items.map(([name,n]) => '<div><small>'+name+'</small><b>'+n+'</b></div>').join(''));
+}
+function details(id,items){
+  markup(id,items.map(([name,n]) => '<div><dt>'+name+'</dt><dd>'+n+'</dd></div>').join(''));
+}
+function bar(name,n,label,total,style='',foot=''){
+  return '<div class="bar"><div class="between"><span>'+name+'</span><b>'+label+'</b></div>'+
+    '<div aria-hidden="true" class="track"><i class="'+style+'" style="width:'+100*n/total+'%"></i></div>'+
+    (foot?'<small>'+foot+'</small>':'')+'</div>';
+}
+function navigate(){
+  const active = ['ring','clock','observer','native','fees'].find(id => '#'+id===location.hash)||'ring';
+  document.querySelectorAll('main>section').forEach(el => el.hidden=el.id!==active);
+  document.querySelectorAll('nav a').forEach(link => {
+    if(link.hash==='#'+active)link.setAttribute('aria-current','page');
+    else link.removeAttribute('aria-current');
+  });
+  window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',navigate);
+
+let word=1, levels=5, frames=[], stops=[];
+function address(x,r){
+  return (x+r+2*r+1)%(2*r+1)-r;
+}
+function makeEdges(){
+  const r=number('radius');
+  $('edges').replaceChildren(...range(2*r-2).map(i=>{
+    const button=document.createElement('button');
+    button.onclick=()=>{word^=1<<i; rebuild()};
+    return button;
+  }));
+}
+function showControls(r){
+  put('mask','方向字 '+word);
+  [...$('edges').children].forEach((button,i)=>{
+    const reverse=word>>i&1;
+    const a=minus(address(i+1,r)), b=minus(address(i+2,r));
+    selected(button,reverse);
+    button.innerHTML='<small>'+a+'</small>'+(reverse?'←':'→');
+    button.setAttribute('aria-label','边 '+a+' 到 '+b+'，当前'+(reverse?'反向':'正向'));
+  });
+  [...$('levels').children].forEach((button,i)=>{
+    const mask=1<<(2-i), active=levels&mask;
+    selected(button,active);
+    button.textContent=(i+1)+' · '+(active?'接柱':'断开');
+    button.onclick=()=>{levels^=mask; rebuild()};
+  });
+}
+function rebuild(){
+  const r=number('radius'), n=2*r+1, priority=number('priority');
+  const bits=range(n-3).map(i=>word>>i&1), capacity=bits.reduce((x,y)=>x+y,0);
+  const sections=data.ring[r][8*word+levels][priority].split('.');
+  let b=[-1,...bits.map(t=>1-2*t),1,1], bridge=1, active=false;
+  let events=0, cut=0, used=0, attempt=0, requested=0, prediction=0;
+  frames=[]; stops=[]; showControls(r);
+  function save(kind,x=null){
+    frames.push({kind,x,b:b.slice(),bridge,active,events,cut,used,attempt});
+  }
+  save('start');
+  const rows=sections.map((code,i)=>{
+    attempt=i+1;
+    active=Boolean(levels>>(2-i)&1);
+    requested+=Number(active);
+    save('switch');
+    const [done,rejected]=code.split('!');
+    let line='<b>'+(i+1)+(active?' 接柱':' 断开')+'</b>　';
+    const decode=c=>c.charCodeAt(0)-65-r;
+    const xs=[...done].map(decode);
+    for(const x of xs){
+      const j=(x+n)%n;
+      b[(j+n-1)%n]*=-1; b[j]*=-1;
+      if(active && x===0)b[n-2]*=-1;
+      if(active && x>=-2 && x<=0)bridge*=-1;
+      events++;
+      if(x===0){cut++; used+=Number(active)}
+      save('fire',x);
+    }
+    line+=xs.map(minus).join(' › ');
+    if(rejected){
+      const x=decode(rejected);
+      save('reject',x);
+      line+=' <span class="reject">× '+minus(x)+' 拒绝</span>';
+      if(requested<=capacity)throw Error('拒绝位置与预测不符');
+    }else{
+      let left=0, right=capacity;
+      prediction=2*cut;
+      for(let j=0;j<=bits.length;j++){
+        prediction+=Math.max(0,cut-left,cut+used-right);
+        if(j<bits.length){left+=1-bits[j]; right-=bits[j]}
+      }
+      if(prediction!==events || requested>capacity)throw Error('触发总数与预测不符');
+    }
+    stops.push(frames.length-1);
+    return '<div>'+line+'</div>';
+  });
+  markup('trace',rows.join(''));
+  const blocked=frames.at(-1).kind==='reject';
+  stats('ring-stats',[['初始反向边',capacity],['整段完成数',cut+' / 3'],['末切面余量',capacity-used]]);
+  const title=blocked?'第 '+attempt+' 次返回受阻':'三次返回都完成';
+  const prefix=blocked?'第 '+attempt+' 次又执行 '+(events-prediction)+' 个事件。下一步会产生有向环。':'末态与另一种优先顺序一致。';
+  message('ring-message','序列结果 · '+title,'按方向预测，到最后完整切面需 '+prediction+' 个事件，实测 '+(blocked?frames[stops.at(-2)??0].events:events)+' 个。'+prefix,blocked);
+  $('cursor').max=frames.length-1;
+  show(0);
+}
+function draw(frame){
+  const r=number('radius'), n=2*r+1;
+  const at=x=>{
+    const t=Math.PI/2+2*Math.PI*(x+1)/n;
+    return [170+142*Math.cos(t),170+142*Math.sin(t)];
+  };
+  let svg='<svg viewBox="0 0 340 340" role="img" aria-label="环上各站方向和柱的接入状态" aria-describedby="legend">';
+  function link(a,b,sign,color,bend=0){
+    const [x0,y0]=at(sign>0?a:b), [x1,y1]=at(sign>0?b:a);
+    const len=Math.hypot(x1-x0,y1-y0), ux=(x1-x0)/len, uy=(y1-y0)/len;
+    const delta=sign*bend;
+    const start=[x0+ux*20-uy*delta,y0+uy*20+ux*delta];
+    const end=[x1-ux*21-uy*delta,y1-uy*21+ux*delta];
+    const head=(dx,dy)=>[end[0]-ux*dx-uy*dy,end[1]-uy*dx+ux*dy].join(',');
+    return '<g data-edge="'+a+','+b+'" data-dir="'+sign+'" style="color:var(--'+color+')">'+
+      '<path d="M'+start+' L'+end+'" stroke="currentColor" stroke-width="2.2" '+(bend?'stroke-dasharray="5 3"':'')+'/>'+
+      '<polygon points="'+head(0,0)+' '+head(11,-5)+' '+head(11,5)+'" fill="currentColor"/></g>';
+  }
+  for(let j=0;j<n;j++){
+    const outer=j>=1 && j<=n-3;
+    svg+=link(address(j,r),address(j+1,r),frame.b[j],outer && frame.b[j]<0?'rust':'dim');
+  }
+  if(frame.active)svg+=link(-2,0,frame.bridge,'violet',.02)+link(0,1,frame.b[0],'violet',-10);
+  for(let x=-r;x<=r;x++){
+    const [cx,cy]=at(x), focus=frame.x===x, bad=focus && frame.kind==='reject';
+    const color=bad?'rust':focus||x===0?'teal':'dim';
+    svg+='<g transform="translate('+cx+' '+cy+')" stroke="var(--'+color+')" stroke-width="2">';
+    if(focus)svg+='<circle r="21" fill="none"/>';
+    svg+='<circle r="16.5" fill="var(--'+(bad?'warn':focus||x===0?'accent':'card')+')"/>'+
+      '<text y="5" text-anchor="middle" stroke="none" fill="var(--ink)" font-size="15" font-weight="600">'+minus(x)+'</text>';
+    if(bad)svg+='<path d="M-12,-12 L12,12 M-12,12 L12,-12"/>';
+    svg+='</g>';
+  }
+  svg+='<text x="170" y="154" font-size="16" text-anchor="middle" fill="var(--ink)">'+frame.events+' 个事件</text>'+
+    '<text x="170" y="177" font-size="14" text-anchor="middle" fill="var(--'+(frame.active?'violet':'dim')+')">'+(frame.active?'柱已接入':'柱未接入')+'</text>';
+  markup('drawing',svg+'</svg>');
+}
+function show(index){
+  const f=frames[index], last=frames.length-1;
+  const label={start:'初始切面',switch:'设置为'+(f.active?'接柱':'断开'),fire:'触发站点 '+minus(f.x),reject:'拒绝站点 '+minus(f.x)}[f.kind];
+  $('cursor').value=index;
+  put('action',(f.attempt?'第 '+f.attempt+' 次 · ':'')+label);
+  put('moment',index+' / '+last+' 步');
+  const remaining=word.toString(2).replaceAll('0','').length-f.used;
+  const signed=f.b.slice(1,-2).map(d=>d>0?'+':'−').join('');
+  put('cut','当前外弧 '+signed+'。上个完整切面已返回 '+f.cut+' 次，余量 '+remaining+'。');
+  $('back').disabled=index===0;
+  for(const id of ['next','jump','end'])$(id).disabled=index===last;
+  draw(f);
+}
+function ringExample(w,l){
+  $('radius').value='3'; $('priority').value='0'; word=w; levels=l;
+  makeEdges(); rebuild();
+}
+on('radius',()=>{word&=(1<<(number('radius')*2-2))-1; makeEdges(); rebuild()});
+on('priority',rebuild);
+on('stop-example',()=>ringExample(1,5),'click');
+on('pass-example',()=>ringExample(3,5),'click');
+on('plain',()=>{levels=0; rebuild()},'click');
+on('cursor',()=>show(number('cursor')),'input');
+on('back',()=>show(number('cursor')-1),'click');
+on('next',()=>show(number('cursor')+1),'click');
+on('jump',()=>show(stops.find(index=>index>number('cursor'))),'click');
+on('end',()=>show(frames.length-1),'click');
+makeEdges(); rebuild();
+
+choices('k',[1,2,3,4,5,6,7,8,10,12],6);
+function clock(){
+  const k=number('k'), m=number('carrier'), setting=val('intervention'), q=number('q');
+  const row=data.clock[k+'/'+m+'/'+setting], joint=row.joint[q], [a,b]=row.ticks[0];
+  const d=setting==='cut_clock'?0:a-b, angle=(q-d%4+4)%4;
+  const phase=['0','π/2','π','3π/2'];
+  const weights=[joint[0]+joint[1], joint[2]+joint[3]];
+  const rate=weights.reduce((n,w,i)=>n+w*Number(row.active[i]),0);
+  const ports=setting==='equal_inner'?'−1、+1':setting==='equal_outer'?'−2、+2':'−2、+1';
+  put('clock-scope',(k<4?'已知尺度':'留出尺度')+'，半径 '+(8*k+4)+'。当前钟口在 '+ports+'。');
+  stats('tickstats',[['首轮 A 触发',a],['首轮 B 触发',b],['相对相位',phase[angle]]]);
+  let wheel='<svg viewBox="0 0 210 200" role="img" aria-label="第一轮相对相位 '+phase[angle]+'">'+
+    '<circle cx="105" cy="100" r="66" fill="none" stroke="var(--line)" stroke-width="2"/>';
+  for(let i=0;i<4;i++){
+    const x=[1,0,-1,0][i], y=[0,-1,0,1][i], focus=i===angle;
+    const color=focus?'teal':'dim';
+    wheel+='<path d="M105 100 l'+66*x+' '+66*y+'" stroke="var(--'+(focus?'teal':'line')+')" stroke-width="'+(focus?4:1)+'"/>'+
+      '<circle cx="'+(105+66*x)+'" cy="'+(100+66*y)+'" r="'+(focus?6:3)+'" fill="var(--'+color+')"/>'+
+      '<text x="'+(105+88*x)+'" y="'+(105+85*y)+'" text-anchor="middle" fill="var(--'+color+')" font-size="16">'+phase[i]+'</text>';
+  }
+  markup('wheel',wheel+'</svg>');
+  markup('probability',range(2).map(i=>'<tr><th scope="row">首轮 '+i+'</th>'+joint.slice(2*i,2*i+2).map(p=>
+    '<td class="'+(p===4?'max':p?'nonzero':'')+'">'+pct(p)+'</td>').join('')+'</tr>').join(''));
+  put('clock-note','圆盘显示首轮相对相位。两钟触发相差 '+(a-b)+' 次，有效移位差为 '+d+'。表中四项合计 100%。');
+  markup('branches',weights.map((p,i)=>{
+    const [u,v]=row.ticks[i+1];
+    return bar('端口 '+i,p,pct(p),4,i?'alt':'','次轮'+(row.active[i]?'接柱':'断开')+' · A 触发 '+u+' 次，B 触发 '+v+' 次'+(p?'':' · 零权重分支'));
+  }).join(''));
+  const desc=setting==='cut_feedback'?'控制线已断开，改变第一轮端口不会切换第二轮接线。':
+    setting==='cut_clock'?'触发仍在发生，钟移位已切断。第一轮端口只响应分析相位。':
+    d && d%4===0?'触发差恰为四的倍数。四态钟走完整圈，第一轮端口读数与零移位差相同。':
+    '第一轮端口 1 使下一轮切换，端口 0 保持接线。接柱概率按两条路径的实际权重相加。';
+  message('clock-message','第二轮接柱概率 '+pct(rate),desc);
+}
+on('k carrier intervention q',clock);
+on('full-turn half-turn',e=>{
+  $('k').value=e.target.id==='full-turn'?'12':'6'; $('carrier').value='1';
+  $('intervention').value='connected'; $('q').value='0'; clock();
+},'click');
+clock();
+
+function observe(){
+  const source=data.observer, view=val('view'), r=number('reach');
+  const {classes,largest,bits,witness}=source.views[view][r];
+  put('reach-value',r);
+  stats('near-stats',[['可区分组数',fmt(classes)],['最大组大小',fmt(largest)],['还需至少',bits+' 位']]);
+  const words=witness.map(i=>source.left[Math.floor(i/14)]|(source.right[i%14]<<14));
+  const cells=range(20).map(j=>j<14?j-16:j-12);
+  const diff=words.length===2?words[0]^words[1]:0, extra=Number(view==='incident');
+  const pair=witness.map((id,i)=>{
+    const values=cells.map((x,j)=>{
+      const visible=Math.abs(x)<=r+extra, mark=(diff>>j)&1;
+      const lo=(words[i]>>j)&1;
+      return '<span class="'+(mark?'diff':visible?'':'far')+'" aria-label="站点 '+minus(x)+' 方向位 '+lo+(mark?'，两入口不同':visible?'，可见':'，不可见')+'">'+lo+'</span>';
+    });
+    return '<small>入口 '+fmt(id)+'</small><div class="digits">'+values.join('')+'</div>';
+  });
+  markup('pair',pair.length?pair.join('')+'<p class="note">按传感器站点 −16 至 −3、+2 至 +7 排列。下划线标出两份原始记录中不同的方向位。</p>':'');
+  const positions=cells.filter((x,j)=>diff>>j&1).map(minus).join('、');
+  message('view-message',bits?'近端无法区分这两个入口':'该视图可以区分全部入口',bits?
+    '两者的已知信息和终态相同。方向位在站点 '+positions+' 有差别，恢复时还需要额外信息。':
+    '此处把入口视图作为已知信息。如何采集和保存这份视图，仍要单独计费。',Boolean(bits));
+}
+function record(){
+  const {costs,plans,echo}=data.observer, codec=val('codec'), mark=val('mark');
+  const plan=plans[codec], cost=costs[plan?'raw':codec];
+  const rows=[['切面留存位',plan?plan.retained:cost.retained],['仪器可写位',cost.mutable_layout],
+    ['传输跳数',fmt(cost.hops)],['仪器指令',fmt(cost.actions)]];
+  if(plan){
+    rows.push(['末尾另加多控翻转',fmt(plan.gates)],['串行地址另需',plan.serial_index_bits+' 位']);
+  }else{
+    rows.push(['记录可读的指令位置',cost.record_ready]);
+    if(cost.codec_flat_rom_bits)rows.push(['若用平铺编号表',fmt(cost.codec_flat_rom_bits)+' 位']);
+  }
+  details('record-costs',rows);
+  put('codec-note',plan?'末尾压缩复用原来的 20 条数据线，图操作结束后才可读。多控翻转与仪器指令分别计数。':
+    codec==='ranked'?'完成图操作前就能读到编号。与原始方案相比，多 15 个可写位，传输跳数不变。':
+    '固定令牌依次取数、分配、执行、清理。可写位不含物理图、波、只读程序或环境。');
+  const [a,b]=echo[codec==='raw'?'raw':'ranked'][mark], ratio=a===b?'1':a+' / '+fmt(b);
+  const desc=plan?'这是根据编号推得的回波。连续编号 14i+j 与分臂编号 16i+j 的最低位相同，两者都保留入口身份。':
+    '回波按不可见标记的分组推算。原始方向最低位和连续编号最低位，划分入口的方式不同。';
+  message('echo','相干回波概率 '+ratio,desc);
+}
+on('view',observe); on('reach',observe,'input'); on('codec mark',record);
+observe(); record();
+
+let truth=202;
+const engines=['可逆图','IC-S','IC-P','选择器 IC-S · 补测','选择器 IC-P · 补测'];
+const panel=()=>data.native[val('width')+'/'+val('mode')];
+function nativeControls(cap){
+  const n=number('width'), rows=1<<n;
+  truth&=(1<<rows)-1;
+  const p=panel();
+  choices('limit',p.budget,p.budget.includes(cap)?cap:p.budget.at(-1));
+  $('truth').style.setProperty('--n',rows);
+  $('truth').replaceChildren(...range(rows).map(j=>{
+    const button=document.createElement('button');
+    button.onclick=()=>{truth^=1<<j; cover()};
+    return button;
+  }));
+  cover();
+}
+function cover(){
+  const n=number('width'), cap=number('limit'), p=panel(), total=1<<(1<<n);
+  const table='0x'+truth.toString(16).padStart(2,'0');
+  put('table',table); put('functions','共 '+total+' 张表');
+  [...$('truth').children].forEach((button,j)=>{
+    const bit=truth>>j&1, input=j.toString(2).padStart(n,'0');
+    button.setAttribute('aria-label','输入 '+input+' 输出 '+bit);
+    button.innerHTML='<small>'+input+'</small>'+bit;
+    selected(button,bit);
+  });
+  let passed=0, failed=0;
+  markup('cover',p.rank.map((column,i)=>{
+    const count=column.filter(rank=>rank>0 && rank<=cap).length;
+    const rank=column[truth], place=Math.abs(rank), fits=place<=cap;
+    let result='档案中未找到';
+    if(rank){
+      result='首次命中第 '+fmt(place)+' 名';
+      if(!fits)result+=' · 超出预算';
+      if(rank<0)result+=' · 接续失败';
+      if(fits && rank>0){result+=' · 通过'; passed++}
+      if(fits && rank<0)failed++;
+    }
+    return bar(engines[i],count,count+' / '+total,total,i>=3?'alt':'',table+'　'+result);
+  }).join(''));
+  message('rank-message',table+' 在预算内有 '+passed+' 种方法通过',
+    failed?'有 '+failed+' 份首次命中只通过独立读出。接入下游时，程序未能对全部输入正确执行。':
+    '同一组预算下，总覆盖较高的方法仍可能漏掉这里选中的函数。名次从 1 开始。',Boolean(failed));
+  put('rank-note','单个选择器层止于第 '+fmt(p.single)+' 个候选。'+(cap<=p.single?
+    '此范围内选择器 IC-S 与原 IC-S 都至多用两个内部三端口节点。IC-P 的选择器另需更多节点。':
+    '本档已允许嵌套选择。覆盖的变化同时受枚举顺序与可用节点数影响。'));
+}
+on('width mode',()=>nativeControls()); on('limit',cover);
+on('mux failed',e=>{
+  const mux=e.target.id==='mux';
+  $('width').value=mux?'3':'2'; $('mode').value=mux?'wrapped':'direct';
+  truth=mux?202:12; nativeControls(mux?130:1885);
+},'click');
+nativeControls(130);
+
+const controls=['family','change','cap','price','scope'];
+function fees(){
+  const [learned,same,whole,other,hits,passes,ban]=data.fees[controls.map(val).join('/')];
+  const costs=[learned,same,whole,other,ban];
+  const names=['学习分段 · 前段预测','同门整图','最省整图','其他分段最低','禁用学习片段常驻'];
+  markup('totals',costs.map((n,i)=>bar(names[i],n,fmt(n),Math.max(...costs),i===0?'cost':i===2?'':'alt')).join(''));
+  const delta=learned-whole;
+  stats('fee-stats',[['学习片段正向命中',fmt(hits)],['常驻判据',passes?'通过':'未通过']]);
+  const lead=delta===0?'学习分段与最省整图持平':'学习分段比最省整图'+(delta>0?'多用 ':'少用 ')+fmt(Math.abs(delta));
+  const desc=hits?'还要与其他分段和禁用片段常驻的对照比较。':'学习片段没有正向常驻命中。普通节点命中也能降低装卸成本，不能把它算作学习收益。';
+  message('fee-message',lead,desc,!passes);
+}
+on(controls.join(' '),fees);
+on('suffix',()=>{
+  const example=['uniform','unseen','31','1','test'];
+  controls.forEach((key,i)=>$(key).value=example[i]); fees();
+},'click');
+on('both',()=>{$('scope').value='all'; fees()},'click');
+fees();
+navigate();
+</script>
+</body>
+</html>

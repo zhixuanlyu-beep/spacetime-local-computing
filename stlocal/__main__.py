@@ -1,25 +1,21 @@
 """Generate or verify finite experiments. Verification never rewrites the report."""
 import argparse
-from time import monotonic
-
-from .evidence import STAGES, verify, write
+from .batch import batch
+from .evidence import STAGES
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("mode", choices=["run", "verify"])
     parser.add_argument("stages", nargs="*", help="e.g. M1 M2 (default: all)")
-    args = parser.parse_args()
+    parser.add_argument("--workers", type=int, default=1, help="parallel host processes (default: one)")
+    args = parser.parse_intermixed_args()
+    if args.workers < 1:
+        parser.error("workers must be positive")
     for stage in args.stages or STAGES:
         if stage not in STAGES:
             parser.error(f"expected one of {STAGES}")
-    for stage in args.stages or STAGES:
-        start = monotonic()
-        if args.mode == "run":
-            write(stage)
-        else:
-            verify(stage)
-        print(f"{args.mode} {stage} OK ({monotonic() - start:.2f}s)", flush=True)
+    batch(args.mode, args.stages or STAGES, args.workers)
 
 
 if __name__ == "__main__":

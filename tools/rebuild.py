@@ -1,4 +1,5 @@
 """Rebuild all stages in isolation using only code, protocols and IC extract."""
+import argparse
 import gzip
 import json
 import os
@@ -20,6 +21,11 @@ def payload(path):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--workers", type=int, default=1)
+    args = parser.parse_args()
+    if args.workers < 1:
+        parser.error("workers must be positive")
     with TemporaryDirectory(prefix="stlocal-rebuild-", dir=ROOT) as directory:
         clean = Path(directory)
         for folder in ("stlocal", "experiments"):
@@ -28,13 +34,15 @@ def main():
         env = os.environ.copy()
         env.pop("PYTHONPATH", None)
         env["PYTHONDONTWRITEBYTECODE"] = "1"
-        subprocess.run([sys.executable, "-m", "stlocal", "run"], env=env, cwd=clean, check=True)
+        subprocess.run([sys.executable, "-m", "stlocal", "run", "--workers", str(args.workers)],
+                       env=env, cwd=clean, check=True)
         produced = {p.name for p in (clean / "results").iterdir()}
         archived = {p.name for p in (ROOT / "results").iterdir() if not p.name.startswith(".")}
         if produced != archived:
             raise ValueError(f"result inventory differs: {sorted(produced ^ archived)}")
         files = [Path("results") / name for name in sorted(produced)]
-        files.extend(Path("docs") / name for name in ("report.html", "explorer.html", "atlas.html"))
+        files.extend(Path("docs") / name
+                     for name in ("report.html", "explorer.html", "atlas.html", "fieldbook.html"))
         for file in files:
             if payload(clean / file) != payload(ROOT / file):
                 raise ValueError(f"rebuild differs: {file}")
