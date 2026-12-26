@@ -1,0 +1,69 @@
+{
+  "stage": "M30",
+  "version": 1,
+  "question": "For the one-bar ring with arbitrary exterior arrows, predict complete and impossible center returns without propagating particles. Do noninteracting arms double-count prerequisites on a short ring? Does pausing an active bar replenish the resource? Do equal numbers of negative arrows imply equal costs?",
+  "calibration": "All M29 pressure data were inspected. They motivate this analytic model. M29 alternates all exterior signs except the seam. Keep its retrospective classifications separate from the novel nonalternating words and carrier-driven sequences. No fits to unseen words. No claim of universal closure, natural gravity, or a general local method for predicting a remote exhaustion.",
+  "checkpoint": {
+    "stage": "M29",
+    "sha256": "7322440fcfdec12149706101c7224ecb55116f8cf7c4c2f0163b15e14d3ea3ba"
+  },
+  "coordinates": "Path points 1,2,...,r,-r,...,-2. Its L=2r-2 edges have signs + if pointing toward the next point. Bit j is 1 for a negative arrow on interval j, read from site 1. The entrance central b edges -2,-1,0 are +,+,-. Optional d edges switch only at a center return, including entry. All other transport and guard rules are M18 uniform.",
+  "prediction": "At cumulative b center returns let h count returns with d active, a=b+h. Let M be the initial number of negative exterior arrows. Predict h<=M as the condition for enough directional capacity. At every feasible return M_current=M-h. With P_i the number of initially positive edges to the left of path point i, and Q_i the number of initially negative edges on its right, predict n_i=max(0,b-P_i,a-Q_i), not the sum of the two nonnegative contributions. n_0=n_-1=b. Physical per-return counts are successive differences. Require the full exterior arrow word as obtained from edge balances and the entire central pattern. Test capacity separately from finite gray memory.",
+  "controls": "Also test the unclipped sum of the two clipped nonnegative contributions, M29's unfolded and periodically folded law, and a predictor using only initial M via the left-packed canonical word. Give at least one actual counterexample to each failed simplification if present. Compare actual stop locations to both a cumulative test and a consecutive-run test that resets after each idle return.",
+  "panels": {
+    "retrospective": "Use the 544 original pressure rows at their existing capacity. One cumulative itinerary has k copies of the first activity then k copies of the second. Compare counts and stop phase where available. Classify gray limits separately and rerun those two at 32, with the original material. Do not pool with the new trials.",
+    "exhaustive": {
+      "radii": [
+        3,
+        4,
+        5
+      ],
+      "runs": 3,
+      "inputs": "All exterior words and all 3-bit activity sequences, chronological most significant bit first. Vacuum, no gray input. Include prior alternating orientations but also report nonalternating separately."
+    },
+    "horizon": {
+      "radii": [
+        6,
+        8,
+        11,
+        17
+      ],
+      "negative": "distinct members of 0,1,2,L/2,L-1,L",
+      "words": "For each number M, left-packed and right-packed groups of M negative edges, plus positions j*s mod L for j=0,...,M-1 where s is the first odd integer >=3 coprime to L. Deduplicate full masks before running.",
+      "inputs": "Vacuum. Test 1 repeated M+1 times and (01) repeated M times followed by 001. Attempt through the last requested return. Waiting neither changes h nor replenishes M."
+    },
+    "matter": {
+      "radii": [
+        5,
+        7,
+        10,
+        14
+      ],
+      "m": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "gray": [
+        [],
+        [
+          0,
+          2,
+          2
+        ]
+      ],
+      "returns": 12,
+      "words": "All positive, all negative, negative at even interval indices, negative at the first L/2 positions, and negative at indices j for which (j*j+3*j+1) mod 7 < 3. Deduplicate masks.",
+      "inputs": "At noncentral x initialize particle bits (x*x+3*x+1) mod 4. Set center m. At every cut, including the entrance, let the current right-moving carrier at 0 toggle the d edges by XOR. No target activity tape. Condition the structural forecast on the actual trigger. Record switch words, repeated switching, counters, and all restoration failures. Do not claim to predict the free motion of the trigger."
+    }
+  },
+  "budget": {
+    "gray": 16,
+    "gray_retry": 64,
+    "site_bits": 8,
+    "max_events_per_return": 2048
+  },
+  "audits": "Two opposite ancestor priorities. Each attempted return uses the measured graph alone, never the exterior count predictor. Compare full successful graphs and per-site firings. For attempted firings check local inverse and reject any cyclic candidate before accepting it. Keep valid prefixes and require return to the exact input even on refusal. Runtime inverse may read per-site counts, public toggle instructions for externally driven panels and the recovered carrier bit in the matter arm. No forward tape as inverse control. Store event witnesses for independent verification. Retry each gray-capacity refusal at 64, preserving the first answer. Check short and new masks separately.",
+  "decision": "A site, sign, boundary, first unavailable return, priority, prefix restoration or inverse mismatch is material. Retain every row and report exact coverage per panel. Include a separate standard-library check by least fixed point of local edge inequalities. Distinguish a finite arrow result from a claim about matter-driven replenishment or a universal graph substrate."
+}
