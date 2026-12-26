@@ -1,0 +1,43 @@
+{
+  "stage": "M33",
+  "version": 1,
+  "prior": "M32, fixed active mirror pair, direction recurrence and a 2:1 frequency result. No prior result about transporting data for this geometry is assumed. M30's selective gray expansion is not a substitute for a bound on this geometry.",
+  "question": "Does material carried by the M11 uniform split/merge rule need unbounded auxiliary space on the M32 recurrent mirror geometry? Distinguish payload and direction recurrence from a return of named, time-tagged graphs.",
+  "model": "Keep the M32 direction guards. Attach the M11 Site, two particle channels and canonical dyadic gray subdivision to all edges. Reflect the entire local center rule at B, including half-cell exchange, chain order on the rim and local order of the names in the redistribution. Never erase the W cell when a center fires. Only two fixed active opposite bars are covered. Begin with fresh distinct root names at tag zero.",
+  "geometry": {
+    "arcs": [[2, 2], [2, 3], [3, 2], [3, 3], [2, 4], [4, 2]],
+    "words": "all M32 free exterior words",
+    "D": [1, 2, 4],
+    "fast_edges": "Every black edge except 0..s inclusive. In particular four internal F-W and W-C edges are fast.",
+    "slow_edges": "0..s inclusive, the path from one center to the other via both slow endpoints.",
+    "carrier_slots": "Black sites first in clockwise order from 0, then gray grid positions in increasing edge and increasing coordinate order. Two lanes per slot, least significant bit of each site first. Feed each position a unique channel label to determine the exact permutation, slot of origin at each final position."
+  },
+  "predictions": [
+    "If fast edges have at most D equal dyadic intervals and slow edges at most 2D, these bounds are invariant for every legal order. The projection has D*(2*s+t+5) two-bit slots, including black sites. Pad missing positions with zero for analysis only. Actual named physics uses the shortest canonical dyadic chains.",
+    "Each direction event acts by a permutation on the padded slots' individual lanes, preserving total occupation and both directional totals. One full constructed cycle gives the same permutation in both tie orders. At a free scheduler's first repeated direction, its period permutation agrees after conjugation by the transient. Check the actual equality, not only its cycle structure.",
+    "The black sites and middle slot of each slow line form the D=1 system at every scale. For each extra residue j=1..D-1 there is one copy of a gray-only subsystem with fast coordinate j and slow coordinates j and j+D. Both channel permutations can be distinct on the black sites. Test the full block factorization at D=4 using D=1 and D=2, predicting that the order at D=4 equals the order at D=2.",
+    "A nonempty forward direction period cannot restore the original full labeled graph: the center name shifts one tag per local center event. Bound the payload representation separately. No statement of bounded name memory follows from elementary particle conservation."
+  ],
+  "permutations": "All 68 entrances and all three scales. Both M32 closed orders and both free min/max schedules through the first direction repeat. Save the maps, transient and period orders, cycle lengths and exact order by least common multiple. Use an independent checker based on rational positions. Keep the first single particle, if any, hidden by observing black sites alone.",
+  "named": {
+    "profiles": ["empty", "full", "fast", "mixed"],
+    "full": "Every allocated lane occupied.",
+    "fast": "All black sites and fast lines full, slow lines empty. First try the strict uniform capacity D, preserving the prefix if refused, then run with the declared 2D bound.",
+    "mixed": "In the slot order declared above, occupy lane k iff (k*k+3*k+word+5*s+7*t) mod 11 < 4. k is a zero-based channel index.",
+    "basis": "Additionally run each individual lane as a named single particle at every D=1 entry and at all three resolutions for s=t=2. Save the output channel after one closed order and check explicit reversal using only the final named graph, per-station counts and reverse guards.",
+    "orders": "For all four profiles compare both closed orders and keep each full named output digest. Check exact local inverses and a counter-bounded inverse in a separately selected order, counting the counter width. Check names, incidence, capacity, channels and the crossing projections separately. Record a refusal instead of shortening an input.",
+    "long": {
+      "arcs": [[2, 2], [2, 3], [3, 2]],
+      "words": "zero and all ones",
+      "profile": "mixed",
+      "D": [1, 2, 4],
+      "orders": "Both free schedulers. Run the transient and as many pressure-tested periods as the exact permutation order requires. Compare the projected state to the cut at the end of the transient, not necessarily the original cut. Check rollback to the original full graph from charged counters.",
+      "max_periods": 256,
+      "max_events": 16000,
+      "max_name_depth": 160,
+      "max_atom_leaves": 1024,
+      "measure": "Per period record projected payload return, exact tagged return, tag-erased name-tree equality as a diagnostic, maximum depth, maximum path length, leaf count, live gray sites, dyadic intervals and a stated lossless name encoding cost. Stop upon the first declared pressure limit or violation and preserve the stop and successful prefix."
+    }
+  },
+  "decision": "Claim a finite representation for particle bits and gray occupancy only if the local permutation and uniform resolution arguments hold. Separate finite examples, actual named execution and general projection arguments. A time-tag mismatch is a result; never reset tags to manufacture a closed full graph. Distinguish fixed geometric wiring from endogenous feedback or emergent gravity."
+}
