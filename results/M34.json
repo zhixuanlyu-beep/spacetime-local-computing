@@ -1,0 +1,137 @@
+{
+  "format": 1,
+  "protocol": "91ee195b15261fdd5cf5005228368620d354134ee835668380831ef9b46038cb",
+  "raw_sha256": {
+    "M34-pulses.json.gz": "fafafac8430a5236e4e3269f8c33cc42c2c8e63b1612d0ecd76ad9c1170bc1e0"
+  },
+  "result": {
+    "calibration": {
+      "counts": {
+        "device_runs": 2592,
+        "different_global_cuts": 18,
+        "different_inverse": 36,
+        "drive_checks": 576,
+        "entries": 6,
+        "events": 6750,
+        "first_g_3": 18,
+        "first_joint_3": 18,
+        "first_p_4": 18,
+        "graph_runs": 36,
+        "inputs": 18,
+        "keep_q_returns": 18,
+        "port_checks": 41472,
+        "z_q_returns": 18
+      },
+      "peak": {
+        "counter_bits": 130,
+        "events": 212,
+        "fast": 2,
+        "gates": 224,
+        "gray": 18,
+        "leaves": 36,
+        "link_controls": 16,
+        "name_bits": 755,
+        "packet_wire_hops": 448,
+        "path": 8,
+        "peak_support": 32,
+        "readout_cnot": 64,
+        "slow": 4,
+        "tree_depth": 8
+      },
+      "response": {
+        "g_feedback": 0,
+        "g_none": 6,
+        "p_clock": 0,
+        "p_matter": 0,
+        "p_none": 6
+      }
+    },
+    "distinct_drives": 24,
+    "holdout": {
+      "counts": {
+        "device_runs": 7776,
+        "different_global_cuts": 54,
+        "different_inverse": 108,
+        "drive_checks": 1728,
+        "entries": 18,
+        "events": 59280,
+        "first_g_3": 54,
+        "first_joint_3": 54,
+        "first_p_4": 54,
+        "graph_runs": 108,
+        "inputs": 54,
+        "keep_q_returns": 54,
+        "port_checks": 124416,
+        "z_q_returns": 54
+      },
+      "peak": {
+        "counter_bits": 507,
+        "events": 946,
+        "fast": 2,
+        "gates": 224,
+        "gray": 73,
+        "leaves": 116,
+        "link_controls": 16,
+        "name_bits": 2549,
+        "packet_wire_hops": 448,
+        "path": 8,
+        "peak_support": 32,
+        "readout_cnot": 64,
+        "slow": 4,
+        "tree_depth": 8
+      },
+      "response": {
+        "g_feedback": 0,
+        "g_none": 18,
+        "p_clock": 0,
+        "p_matter": 0,
+        "p_none": 18
+      }
+    },
+    "pressure": {
+      "capacity_2_capacity": 24,
+      "capacity_2_completed_halves": 24,
+      "capacity_2_events": 11644,
+      "capacity_2_mixtures": 24,
+      "capacity_2_ok": 24,
+      "capacity_4_completed_halves": 48,
+      "capacity_4_events": 22408,
+      "capacity_4_mixtures": 24,
+      "capacity_4_ok": 48
+    },
+    "remote": [
+      {
+        "drive": 9,
+        "g": 10,
+        "p": 9,
+        "s": 3,
+        "t": [
+          8,
+          9
+        ]
+      },
+      {
+        "drive": 9,
+        "g": 10,
+        "p": 9,
+        "s": 3,
+        "t": [
+          9,
+          10
+        ]
+      },
+      {
+        "drive": 12,
+        "g": 13,
+        "p": 12,
+        "s": 6,
+        "t": [
+          9,
+          10
+        ]
+      }
+    ],
+    "settings": 72
+  },
+  "stage": "M34"
+}
