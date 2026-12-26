@@ -1,0 +1,943 @@
+{
+  "format": 1,
+  "protocol": "87f69b2a97455d050a608a5f2e68e64c9d35d362d3bb1b95b0db8527073f60aa",
+  "raw_sha256": {
+    "M29-scales.json.gz": "7efbf8f7da65027a60e92d78d3d166efbcc68d4c1dc6b953e984c04e9921cfae"
+  },
+  "result": {
+    "basis_per_map": 512,
+    "counter_bits_at_max_radius": 3408,
+    "event_sequences": 250,
+    "held": {
+      "branches": 1344,
+      "chambers_matched": 672,
+      "comparisons": {
+        "connected": {
+          "carrier": {
+            "0-1": {
+              "arm_changed": 112,
+              "first_changed": 192,
+              "inputs": 112,
+              "joint_changed": 256,
+              "phases": 448,
+              "second_active_changed": 224
+            },
+            "1-2": {
+              "arm_changed": 112,
+              "first_changed": 192,
+              "inputs": 112,
+              "joint_changed": 256,
+              "phases": 448,
+              "second_active_changed": 224
+            },
+            "1-3": {
+              "arm_changed": 0,
+              "first_changed": 0,
+              "inputs": 112,
+              "joint_changed": 0,
+              "phases": 448,
+              "second_active_changed": 0
+            }
+          },
+          "q_0_to_2_moved": 384,
+          "q_moved": 448,
+          "q_pairs": 896,
+          "two_ports": 896
+        },
+        "cut_clock": {
+          "carrier": {
+            "0-1": {
+              "arm_changed": 112,
+              "first_changed": 0,
+              "inputs": 112,
+              "joint_changed": 0,
+              "phases": 448,
+              "second_active_changed": 224
+            },
+            "1-2": {
+              "arm_changed": 112,
+              "first_changed": 0,
+              "inputs": 112,
+              "joint_changed": 0,
+              "phases": 448,
+              "second_active_changed": 224
+            },
+            "1-3": {
+              "arm_changed": 0,
+              "first_changed": 0,
+              "inputs": 112,
+              "joint_changed": 0,
+              "phases": 448,
+              "second_active_changed": 0
+            }
+          },
+          "q_0_to_2_moved": 448,
+          "q_moved": 448,
+          "q_pairs": 896,
+          "two_ports": 896
+        },
+        "cut_feedback": {
+          "carrier": {
+            "0-1": {
+              "arm_changed": 112,
+              "first_changed": 192,
+              "inputs": 112,
+              "joint_changed": 256,
+              "phases": 448,
+              "second_active_changed": 448
+            },
+            "1-2": {
+              "arm_changed": 112,
+              "first_changed": 192,
+              "inputs": 112,
+              "joint_changed": 256,
+              "phases": 448,
+              "second_active_changed": 448
+            },
+            "1-3": {
+              "arm_changed": 0,
+              "first_changed": 0,
+              "inputs": 112,
+              "joint_changed": 0,
+              "phases": 448,
+              "second_active_changed": 0
+            }
+          },
+          "q_0_to_2_moved": 0,
+          "q_moved": 0,
+          "q_pairs": 896,
+          "two_ports": 896
+        },
+        "cut_matter": {
+          "carrier": {
+            "0-1": {
+              "arm_changed": 0,
+              "first_changed": 0,
+              "inputs": 112,
+              "joint_changed": 0,
+              "phases": 448,
+              "second_active_changed": 0
+            },
+            "1-2": {
+              "arm_changed": 0,
+              "first_changed": 0,
+              "inputs": 112,
+              "joint_changed": 0,
+              "phases": 448,
+              "second_active_changed": 0
+            },
+            "1-3": {
+              "arm_changed": 0,
+              "first_changed": 0,
+              "inputs": 112,
+              "joint_changed": 0,
+              "phases": 448,
+              "second_active_changed": 0
+            }
+          },
+          "q_0_to_2_moved": 448,
+          "q_moved": 448,
+          "q_pairs": 896,
+          "two_ports": 896
+        },
+        "equal_inner": {
+          "carrier": {
+            "0-1": {
+              "arm_changed": 112,
+              "first_changed": 0,
+              "inputs": 112,
+              "joint_changed": 0,
+              "phases": 448,
+              "second_active_changed": 224
+            },
+            "1-2": {
+              "arm_changed": 112,
+              "first_changed": 0,
+              "inputs": 112,
+              "joint_changed": 0,
+              "phases": 448,
+              "second_active_changed": 224
+            },
+            "1-3": {
+              "arm_changed": 0,
+              "first_changed": 0,
+              "inputs": 112,
+              "joint_changed": 0,
+              "phases": 448,
+              "second_active_changed": 0
+            }
+          },
+          "q_0_to_2_moved": 448,
+          "q_moved": 448,
+          "q_pairs": 896,
+          "two_ports": 896
+        },
+        "equal_outer": {
+          "carrier": {
+            "0-1": {
+              "arm_changed": 112,
+              "first_changed": 192,
+              "inputs": 112,
+              "joint_changed": 256,
+              "phases": 448,
+              "second_active_changed": 224
+            },
+            "1-2": {
+              "arm_changed": 112,
+              "first_changed": 192,
+              "inputs": 112,
+              "joint_changed": 256,
+              "phases": 448,
+              "second_active_changed": 224
+            },
+            "1-3": {
+              "arm_changed": 0,
+              "first_changed": 0,
+              "inputs": 112,
+              "joint_changed": 0,
+              "phases": 448,
+              "second_active_changed": 0
+            }
+          },
+          "q_0_to_2_moved": 64,
+          "q_moved": 448,
+          "q_pairs": 896,
+          "two_ports": 896
+        }
+      },
+      "complete": 448,
+      "different_orders": 2016,
+      "exact_sites": 1344,
+      "failures": [],
+      "forward_events": 946560,
+      "inputs": 448,
+      "optical_cases": 10752,
+      "packets_max": 2184,
+      "segments": 2016,
+      "site_max": 24,
+      "trees": 672,
+      "wrong_phases": 0
+    },
+    "known": {
+      "branches": 576,
+      "chambers_matched": 288,
+      "comparisons": {
+        "connected": {
+          "carrier": {
+            "0-1": {
+              "arm_changed": 48,
+              "first_changed": 160,
+              "inputs": 48,
+              "joint_changed": 192,
+              "phases": 192,
+              "second_active_changed": 128
+            },
+            "1-2": {
+              "arm_changed": 48,
+              "first_changed": 160,
+              "inputs": 48,
+              "joint_changed": 192,
+              "phases": 192,
+              "second_active_changed": 128
+            },
+            "1-3": {
+              "arm_changed": 0,
+              "first_changed": 0,
+              "inputs": 48,
+              "joint_changed": 0,
+              "phases": 192,
+              "second_active_changed": 0
+            }
+          },
+          "q_0_to_2_moved": 128,
+          "q_moved": 192,
+          "q_pairs": 384,
+          "two_ports": 384
+        },
+        "cut_clock": {
+          "carrier": {
+            "0-1": {
+              "arm_changed": 48,
+              "first_changed": 0,
+              "inputs": 48,
+              "joint_changed": 0,
+              "phases": 192,
+              "second_active_changed": 96
+            },
+            "1-2": {
+              "arm_changed": 48,
+              "first_changed": 0,
+              "inputs": 48,
+              "joint_changed": 0,
+              "phases": 192,
+              "second_active_changed": 96
+            },
+            "1-3": {
+              "arm_changed": 0,
+              "first_changed": 0,
+              "inputs": 48,
+              "joint_changed": 0,
+              "phases": 192,
+              "second_active_changed": 0
+            }
+          },
+          "q_0_to_2_moved": 192,
+          "q_moved": 192,
+          "q_pairs": 384,
+          "two_ports": 384
+        },
+        "cut_feedback": {
+          "carrier": {
+            "0-1": {
+              "arm_changed": 48,
+              "first_changed": 160,
+              "inputs": 48,
+              "joint_changed": 192,
+              "phases": 192,
+              "second_active_changed": 192
+            },
+            "1-2": {
+              "arm_changed": 48,
+              "first_changed": 160,
+              "inputs": 48,
+              "joint_changed": 192,
+              "phases": 192,
+              "second_active_changed": 192
+            },
+            "1-3": {
+              "arm_changed": 0,
+              "first_changed": 0,
+              "inputs": 48,
+              "joint_changed": 0,
+              "phases": 192,
+              "second_active_changed": 0
+            }
+          },
+          "q_0_to_2_moved": 0,
+          "q_moved": 0,
+          "q_pairs": 384,
+          "two_ports": 384
+        },
+        "cut_matter": {
+          "carrier": {
+            "0-1": {
+              "arm_changed": 0,
+              "first_changed": 0,
+              "inputs": 48,
+              "joint_changed": 0,
+              "phases": 192,
+              "second_active_changed": 0
+            },
+            "1-2": {
+              "arm_changed": 0,
+              "first_changed": 0,
+              "inputs": 48,
+              "joint_changed": 0,
+              "phases": 192,
+              "second_active_changed": 0
+            },
+            "1-3": {
+              "arm_changed": 0,
+              "first_changed": 0,
+              "inputs": 48,
+              "joint_changed": 0,
+              "phases": 192,
+              "second_active_changed": 0
+            }
+          },
+          "q_0_to_2_moved": 192,
+          "q_moved": 192,
+          "q_pairs": 384,
+          "two_ports": 384
+        },
+        "equal_inner": {
+          "carrier": {
+            "0-1": {
+              "arm_changed": 48,
+              "first_changed": 0,
+              "inputs": 48,
+              "joint_changed": 0,
+              "phases": 192,
+              "second_active_changed": 96
+            },
+            "1-2": {
+              "arm_changed": 48,
+              "first_changed": 0,
+              "inputs": 48,
+              "joint_changed": 0,
+              "phases": 192,
+              "second_active_changed": 96
+            },
+            "1-3": {
+              "arm_changed": 0,
+              "first_changed": 0,
+              "inputs": 48,
+              "joint_changed": 0,
+              "phases": 192,
+              "second_active_changed": 0
+            }
+          },
+          "q_0_to_2_moved": 192,
+          "q_moved": 192,
+          "q_pairs": 384,
+          "two_ports": 384
+        },
+        "equal_outer": {
+          "carrier": {
+            "0-1": {
+              "arm_changed": 48,
+              "first_changed": 160,
+              "inputs": 48,
+              "joint_changed": 192,
+              "phases": 192,
+              "second_active_changed": 128
+            },
+            "1-2": {
+              "arm_changed": 48,
+              "first_changed": 160,
+              "inputs": 48,
+              "joint_changed": 192,
+              "phases": 192,
+              "second_active_changed": 128
+            },
+            "1-3": {
+              "arm_changed": 0,
+              "first_changed": 0,
+              "inputs": 48,
+              "joint_changed": 0,
+              "phases": 192,
+              "second_active_changed": 0
+            }
+          },
+          "q_0_to_2_moved": 64,
+          "q_moved": 192,
+          "q_pairs": 384,
+          "two_ports": 384
+        }
+      },
+      "complete": 192,
+      "different_orders": 864,
+      "exact_sites": 576,
+      "failures": [],
+      "forward_events": 33024,
+      "inputs": 192,
+      "optical_cases": 4608,
+      "packets_max": 141,
+      "segments": 864,
+      "site_max": 6,
+      "trees": 288,
+      "wrong_phases": 0
+    },
+    "near": {
+      "inputs": 48,
+      "passed": 48
+    },
+    "optical_maps": 120,
+    "pressure": {
+      "branches": 544,
+      "clock_only": 238,
+      "closed": 422,
+      "halo": 64,
+      "halo_exact": 64,
+      "matches": {
+        "sites": 184,
+        "sockets": 422,
+        "totals": 192
+      },
+      "outcomes": {
+        "changed": 238,
+        "continuation": 58,
+        "entrance": 64,
+        "exact": 184
+      },
+      "reasons": {
+        "directed cycle": 112,
+        "gray edge budget exceeded": 2,
+        "return blocked in the requested cone": 8
+      }
+    },
+    "scales": {
+      "1": {
+        "branches": 192,
+        "chambers_matched": 96,
+        "complete": 64,
+        "connected": {
+          "carrier": {
+            "0-1": {
+              "arm_changed": 16,
+              "first_changed": 64,
+              "inputs": 16,
+              "joint_changed": 64,
+              "phases": 64,
+              "second_active_changed": 64
+            },
+            "1-2": {
+              "arm_changed": 16,
+              "first_changed": 64,
+              "inputs": 16,
+              "joint_changed": 64,
+              "phases": 64,
+              "second_active_changed": 64
+            },
+            "1-3": {
+              "arm_changed": 0,
+              "first_changed": 0,
+              "inputs": 16,
+              "joint_changed": 0,
+              "phases": 64,
+              "second_active_changed": 0
+            }
+          },
+          "q_0_to_2_moved": 32,
+          "q_moved": 64,
+          "q_pairs": 128,
+          "two_ports": 128
+        },
+        "different_orders": 288,
+        "exact_sites": 192,
+        "failures": [],
+        "forward_events": 2688,
+        "inputs": 64,
+        "optical_cases": 1536,
+        "packets_max": 17,
+        "segments": 288,
+        "site_max": 2,
+        "trees": 96,
+        "wrong_phases": 0
+      },
+      "10": {
+        "branches": 192,
+        "chambers_matched": 96,
+        "complete": 64,
+        "connected": {
+          "carrier": {
+            "0-1": {
+              "arm_changed": 16,
+              "first_changed": 32,
+              "inputs": 16,
+              "joint_changed": 64,
+              "phases": 64,
+              "second_active_changed": 0
+            },
+            "1-2": {
+              "arm_changed": 16,
+              "first_changed": 32,
+              "inputs": 16,
+              "joint_changed": 64,
+              "phases": 64,
+              "second_active_changed": 0
+            },
+            "1-3": {
+              "arm_changed": 0,
+              "first_changed": 0,
+              "inputs": 16,
+              "joint_changed": 0,
+              "phases": 64,
+              "second_active_changed": 0
+            }
+          },
+          "q_0_to_2_moved": 64,
+          "q_moved": 64,
+          "q_pairs": 128,
+          "two_ports": 128
+        },
+        "different_orders": 288,
+        "exact_sites": 192,
+        "failures": [],
+        "forward_events": 216960,
+        "inputs": 64,
+        "optical_cases": 1536,
+        "packets_max": 1520,
+        "segments": 288,
+        "site_max": 20,
+        "trees": 96,
+        "wrong_phases": 0
+      },
+      "12": {
+        "branches": 192,
+        "chambers_matched": 96,
+        "complete": 64,
+        "connected": {
+          "carrier": {
+            "0-1": {
+              "arm_changed": 16,
+              "first_changed": 0,
+              "inputs": 16,
+              "joint_changed": 0,
+              "phases": 64,
+              "second_active_changed": 32
+            },
+            "1-2": {
+              "arm_changed": 16,
+              "first_changed": 0,
+              "inputs": 16,
+              "joint_changed": 0,
+              "phases": 64,
+              "second_active_changed": 32
+            },
+            "1-3": {
+              "arm_changed": 0,
+              "first_changed": 0,
+              "inputs": 16,
+              "joint_changed": 0,
+              "phases": 64,
+              "second_active_changed": 0
+            }
+          },
+          "q_0_to_2_moved": 64,
+          "q_moved": 64,
+          "q_pairs": 128,
+          "two_ports": 128
+        },
+        "different_orders": 288,
+        "exact_sites": 192,
+        "failures": [],
+        "forward_events": 311040,
+        "inputs": 64,
+        "optical_cases": 1536,
+        "packets_max": 2184,
+        "segments": 288,
+        "site_max": 24,
+        "trees": 96,
+        "wrong_phases": 0
+      },
+      "2": {
+        "branches": 192,
+        "chambers_matched": 96,
+        "complete": 64,
+        "connected": {
+          "carrier": {
+            "0-1": {
+              "arm_changed": 16,
+              "first_changed": 32,
+              "inputs": 16,
+              "joint_changed": 64,
+              "phases": 64,
+              "second_active_changed": 0
+            },
+            "1-2": {
+              "arm_changed": 16,
+              "first_changed": 32,
+              "inputs": 16,
+              "joint_changed": 64,
+              "phases": 64,
+              "second_active_changed": 0
+            },
+            "1-3": {
+              "arm_changed": 0,
+              "first_changed": 0,
+              "inputs": 16,
+              "joint_changed": 0,
+              "phases": 64,
+              "second_active_changed": 0
+            }
+          },
+          "q_0_to_2_moved": 64,
+          "q_moved": 64,
+          "q_pairs": 128,
+          "two_ports": 128
+        },
+        "different_orders": 288,
+        "exact_sites": 192,
+        "failures": [],
+        "forward_events": 9600,
+        "inputs": 64,
+        "optical_cases": 1536,
+        "packets_max": 64,
+        "segments": 288,
+        "site_max": 4,
+        "trees": 96,
+        "wrong_phases": 0
+      },
+      "3": {
+        "branches": 192,
+        "chambers_matched": 96,
+        "complete": 64,
+        "connected": {
+          "carrier": {
+            "0-1": {
+              "arm_changed": 16,
+              "first_changed": 64,
+              "inputs": 16,
+              "joint_changed": 64,
+              "phases": 64,
+              "second_active_changed": 64
+            },
+            "1-2": {
+              "arm_changed": 16,
+              "first_changed": 64,
+              "inputs": 16,
+              "joint_changed": 64,
+              "phases": 64,
+              "second_active_changed": 64
+            },
+            "1-3": {
+              "arm_changed": 0,
+              "first_changed": 0,
+              "inputs": 16,
+              "joint_changed": 0,
+              "phases": 64,
+              "second_active_changed": 0
+            }
+          },
+          "q_0_to_2_moved": 32,
+          "q_moved": 64,
+          "q_pairs": 128,
+          "two_ports": 128
+        },
+        "different_orders": 288,
+        "exact_sites": 192,
+        "failures": [],
+        "forward_events": 20736,
+        "inputs": 64,
+        "optical_cases": 1536,
+        "packets_max": 141,
+        "segments": 288,
+        "site_max": 6,
+        "trees": 96,
+        "wrong_phases": 0
+      },
+      "4": {
+        "branches": 192,
+        "chambers_matched": 96,
+        "complete": 64,
+        "connected": {
+          "carrier": {
+            "0-1": {
+              "arm_changed": 16,
+              "first_changed": 0,
+              "inputs": 16,
+              "joint_changed": 0,
+              "phases": 64,
+              "second_active_changed": 32
+            },
+            "1-2": {
+              "arm_changed": 16,
+              "first_changed": 0,
+              "inputs": 16,
+              "joint_changed": 0,
+              "phases": 64,
+              "second_active_changed": 32
+            },
+            "1-3": {
+              "arm_changed": 0,
+              "first_changed": 0,
+              "inputs": 16,
+              "joint_changed": 0,
+              "phases": 64,
+              "second_active_changed": 0
+            }
+          },
+          "q_0_to_2_moved": 64,
+          "q_moved": 64,
+          "q_pairs": 128,
+          "two_ports": 128
+        },
+        "different_orders": 288,
+        "exact_sites": 192,
+        "failures": [],
+        "forward_events": 36096,
+        "inputs": 64,
+        "optical_cases": 1536,
+        "packets_max": 248,
+        "segments": 288,
+        "site_max": 8,
+        "trees": 96,
+        "wrong_phases": 0
+      },
+      "5": {
+        "branches": 192,
+        "chambers_matched": 96,
+        "complete": 64,
+        "connected": {
+          "carrier": {
+            "0-1": {
+              "arm_changed": 16,
+              "first_changed": 64,
+              "inputs": 16,
+              "joint_changed": 64,
+              "phases": 64,
+              "second_active_changed": 64
+            },
+            "1-2": {
+              "arm_changed": 16,
+              "first_changed": 64,
+              "inputs": 16,
+              "joint_changed": 64,
+              "phases": 64,
+              "second_active_changed": 64
+            },
+            "1-3": {
+              "arm_changed": 0,
+              "first_changed": 0,
+              "inputs": 16,
+              "joint_changed": 0,
+              "phases": 64,
+              "second_active_changed": 0
+            }
+          },
+          "q_0_to_2_moved": 32,
+          "q_moved": 64,
+          "q_pairs": 128,
+          "two_ports": 128
+        },
+        "different_orders": 288,
+        "exact_sites": 192,
+        "failures": [],
+        "forward_events": 55680,
+        "inputs": 64,
+        "optical_cases": 1536,
+        "packets_max": 385,
+        "segments": 288,
+        "site_max": 10,
+        "trees": 96,
+        "wrong_phases": 0
+      },
+      "6": {
+        "branches": 192,
+        "chambers_matched": 96,
+        "complete": 64,
+        "connected": {
+          "carrier": {
+            "0-1": {
+              "arm_changed": 16,
+              "first_changed": 32,
+              "inputs": 16,
+              "joint_changed": 64,
+              "phases": 64,
+              "second_active_changed": 0
+            },
+            "1-2": {
+              "arm_changed": 16,
+              "first_changed": 32,
+              "inputs": 16,
+              "joint_changed": 64,
+              "phases": 64,
+              "second_active_changed": 0
+            },
+            "1-3": {
+              "arm_changed": 0,
+              "first_changed": 0,
+              "inputs": 16,
+              "joint_changed": 0,
+              "phases": 64,
+              "second_active_changed": 0
+            }
+          },
+          "q_0_to_2_moved": 64,
+          "q_moved": 64,
+          "q_pairs": 128,
+          "two_ports": 128
+        },
+        "different_orders": 288,
+        "exact_sites": 192,
+        "failures": [],
+        "forward_events": 79488,
+        "inputs": 64,
+        "optical_cases": 1536,
+        "packets_max": 552,
+        "segments": 288,
+        "site_max": 12,
+        "trees": 96,
+        "wrong_phases": 0
+      },
+      "7": {
+        "branches": 192,
+        "chambers_matched": 96,
+        "complete": 64,
+        "connected": {
+          "carrier": {
+            "0-1": {
+              "arm_changed": 16,
+              "first_changed": 64,
+              "inputs": 16,
+              "joint_changed": 64,
+              "phases": 64,
+              "second_active_changed": 64
+            },
+            "1-2": {
+              "arm_changed": 16,
+              "first_changed": 64,
+              "inputs": 16,
+              "joint_changed": 64,
+              "phases": 64,
+              "second_active_changed": 64
+            },
+            "1-3": {
+              "arm_changed": 0,
+              "first_changed": 0,
+              "inputs": 16,
+              "joint_changed": 0,
+              "phases": 64,
+              "second_active_changed": 0
+            }
+          },
+          "q_0_to_2_moved": 32,
+          "q_moved": 64,
+          "q_pairs": 128,
+          "two_ports": 128
+        },
+        "different_orders": 288,
+        "exact_sites": 192,
+        "failures": [],
+        "forward_events": 107520,
+        "inputs": 64,
+        "optical_cases": 1536,
+        "packets_max": 749,
+        "segments": 288,
+        "site_max": 14,
+        "trees": 96,
+        "wrong_phases": 0
+      },
+      "8": {
+        "branches": 192,
+        "chambers_matched": 96,
+        "complete": 64,
+        "connected": {
+          "carrier": {
+            "0-1": {
+              "arm_changed": 16,
+              "first_changed": 0,
+              "inputs": 16,
+              "joint_changed": 0,
+              "phases": 64,
+              "second_active_changed": 32
+            },
+            "1-2": {
+              "arm_changed": 16,
+              "first_changed": 0,
+              "inputs": 16,
+              "joint_changed": 0,
+              "phases": 64,
+              "second_active_changed": 32
+            },
+            "1-3": {
+              "arm_changed": 0,
+              "first_changed": 0,
+              "inputs": 16,
+              "joint_changed": 0,
+              "phases": 64,
+              "second_active_changed": 0
+            }
+          },
+          "q_0_to_2_moved": 64,
+          "q_moved": 64,
+          "q_pairs": 128,
+          "two_ports": 128
+        },
+        "different_orders": 288,
+        "exact_sites": 192,
+        "failures": [],
+        "forward_events": 139776,
+        "inputs": 64,
+        "optical_cases": 1536,
+        "packets_max": 976,
+        "segments": 288,
+        "site_max": 16,
+        "trees": 96,
+        "wrong_phases": 0
+      }
+    }
+  },
+  "stage": "M29"
+}

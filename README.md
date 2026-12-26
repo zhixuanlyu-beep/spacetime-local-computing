@@ -2,7 +2,7 @@
 
 **如果只给出输入、允许的观察和资源上限，能找到可以保存、组合和反复执行的局部结构吗？**
 
-**研究入口**　[观察者需要几位](docs/M28.md) · [原生搜索与反例](docs/M27.md) · [学习片段的实际部署](docs/M26.md) · [第三份综合报告](THIRD_REPORT.md) · [下载离线实验手册](https://github.com/zhixuanlyu-beep/spacetime-local-computing/raw/refs/tags/M25/docs/atlas.html) · [自己试一张表或一组粒子](docs/M19.md) · [后续计划](FOLLOW_UP.md) · [阶段记录](PLAN.md)
+**研究入口**　[尺度预测与短环反例](docs/M29.md) · [观察者需要几位](docs/M28.md) · [原生搜索与反例](docs/M27.md) · [学习片段的实际部署](docs/M26.md) · [第三份综合报告](THIRD_REPORT.md) · [下载离线实验手册](https://github.com/zhixuanlyu-beep/spacetime-local-computing/raw/refs/tags/M25/docs/atlas.html) · [自己试一张表或一组粒子](docs/M19.md) · [后续计划](FOLLOW_UP.md) · [阶段记录](PLAN.md)
 
 [四步覆盖](docs/M25.md) · [可变图相干反馈](docs/M24.md) · [回退需要几位](docs/M23.md) · [IC 配对](docs/M22.md) · [自动提取局部结构](docs/M21.md) · [部署与回收](docs/M20.md) · [第二份报告](SECOND_REPORT.md)
 
@@ -12,6 +12,7 @@
 - 把学习库直接部署在另一组 32 张六输入表上，按前段预测保留片段。31 门位下的换新公式共用 80,821 单位工作，择短整图为 62,704。2,016 次命中全部来自普通节点。统一取反接口可以让学习片段也命中，计入接线和控制后仍多花 256。
 - 先尝试保留整图。相同门位上限下，每组处理 256 个任务，择短整图在 15 个条件中的 13 个稳定少做工作。另两组的结果随槽位分配变化。更换任务但继续使用相同的两个小组件时，31 门位上预装组件能节省工作。计入选择的单价提高后，优势消失。
 - 在中心点自身两次返回之间，改变一个粒子位可以让钟口的真实触发数从 2∶2 变成 4∶2。改变分析相位后，接通反馈的 512 对样本全部改变第二轮接线，断线为 0 对。膨胀边规则、钟和光学操作由人指定。
+- 每轮中心返回 4、5、6、7、8、10、12 次时，七个留出尺度的 448 组大环输入全部符合逐站预测。缩短环后，230 组的钟口读数仍对，总事件数却变了。四态钟还会把相差整圈的更新隐藏起来。
 - 单看带时间标签的末态图和全部光场，仍可能有 20,020 个不同的起点。对这组有限切面，多保留 15 位恰好能全部恢复。用 `python -m stlocal.lab origin 0 20019 --ranked` 实际交换两个起点的记录。
 - 在这 20,020 个起点上，观察者逐站读回方向，无论保存 20 位还是压缩到 15 位，每程都要 1,136 跳。提早算编号增加 15 位工作空间。延后压缩可以复用原来的线，分臂方案需要 21,518 个多控翻转。
 - 同时保留两种接线后，300 个双端口设置都能继续，其中 126 个要扩大观察区。给接通分支加相位再倒放，可以区分相干与混合。试试 `python -m stlocal.lab echo --gray --quarter 1`。
@@ -87,6 +88,14 @@ python -m stlocal.native_probe 2 0xc --mode direct --context and --input 0001
 ```sh
 python -m stlocal.rail_probe --origin 0 --swap 20019
 python -m stlocal.rail_probe --mode raw --origin 14 --blocked 0
+```
+
+用同样的图[移动钟口或改变环长](docs/M29.md)。第二条显示周期坐标如何对齐，第三条展示钟相同而总事件数改变的短环。
+
+```sh
+python -m stlocal.scale_probe 6 --setting equal_inner
+python -m stlocal.scale_probe 2 --radius 13 --seam --quarter 2
+python -m stlocal.scale_probe 2 --radius 3 --center 0
 ```
 
 想看一个实际的发现过程，可以重放 AND 的空程序与首个通过的候选。
