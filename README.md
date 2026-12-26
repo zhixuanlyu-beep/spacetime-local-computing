@@ -2,9 +2,9 @@
 
 **如果只给出输入、允许的观察和资源上限，能找到可以保存、组合和反复执行的局部结构吗？**
 
-**最新研究**　[可变图相干反馈](docs/M24.md) · [回退需要几位](docs/M23.md) · [同源程序的 IC 配对](docs/M22.md) · [从训练电路提取局部结构](docs/M21.md) · [从实际部署拆开冲突与预知的收益](docs/M20.md) · [综合报告](SECOND_REPORT.md) · [下载离线交互版](https://github.com/zhixuanlyu-beep/spacetime-local-computing/raw/refs/tags/M19/docs/explorer.html) · [自己试一张表或一组粒子](docs/M19.md) · [下一轮计划](NEXT.md)
+**研究入口**　[第三份综合报告](THIRD_REPORT.md) · [下载离线实验手册](https://github.com/zhixuanlyu-beep/spacetime-local-computing/raw/refs/tags/M25/docs/atlas.html) · [自己试一张表或一组粒子](docs/M19.md) · [后续计划](FOLLOW_UP.md) · [阶段记录](PLAN.md)
 
-[同容量部署](docs/M17.md) · [由局部图事件驱动干涉](docs/M18.md) · [证据台账](docs/CLAIM_LEDGER.md) · [阶段记录](PLAN.md)
+[四步覆盖](docs/M25.md) · [可变图相干反馈](docs/M24.md) · [回退需要几位](docs/M23.md) · [IC 配对](docs/M22.md) · [自动提取局部结构](docs/M21.md) · [部署与回收](docs/M20.md) · [第二份报告](SECOND_REPORT.md)
 
 - 输入是完整真值表且任务宽度不超过七位时，可以从局域门自动合成可回退的图。两类通用编译器覆盖本轮全部 75 个样本。只允许六个预制子图时覆盖 45 个。
 - 从训练电路自动提取三输入局部结构后，20 个新公式中有 12 个选序电路变短，44 张随机表没有变化。训练和全图变量选序另计。
@@ -15,7 +15,7 @@
 
 首轮在有限可逆端口图上找到了 34 个组件，组成三个新任务。全加器连续处理 16 份输入时，一张驻留图只布置 20 个门，16 张并列图需要 320 个。两种方式都执行 320 次门事件。驻留图的因果深度更高。
 
-**建议保留可逆图与 IC 两条实验线。** 可逆图适合逐步回退、检查隐藏信息和计算复用成本。对相同的 3,520 个候选，IC 的两种编码与可逆图都找到了全部 16 张二输入表及 199 张三输入表，645 批接续服务全部成功。换规则在训练时减少了门数，三个留出组合的门数却都增加了。
+**建议保留可逆图与 IC 两条实验线。** 可逆图适合逐步回退、检查隐藏信息和计算复用成本。对相同的 3,520 个候选，IC 的两种编码与可逆图都找到了全部 16 张二输入表及 199 张三输入表。把共同语法从三条指令放宽到四条，剩下 57 张表全部补齐。每种实现合计通过 816 批服务。换规则在训练时减少了门数，三个留出组合的门数却都增加了。
 
 [首轮研究报告](REPORT.md) · [首轮离线版](https://github.com/zhixuanlyu-beep/spacetime-local-computing/raw/refs/tags/M8/docs/report.html) · [证据台账](docs/CLAIM_LEDGER.md) · [路线图](PLAN.md) · [持续集成](https://github.com/zhixuanlyu-beep/spacetime-local-computing/actions/workflows/audit.yml)
 
@@ -75,11 +75,11 @@ python -m stlocal.probe binary_08 10
 
 0 号候选在第七个探针失败。输入与目标为 `110`，应得 `111`，实际仍为 `110`。10 号候选使用一个 CCX，保留两个输入并按 AND 的结果翻转第三位。
 
-在浏览器打开 [docs/explorer.html](docs/explorer.html) 的本地副本，可以切换放置、逐门执行、逐事件回放图和移动路径记录。[首轮页面](docs/report.html) 保留 36 个任务与 19 组干涉对照。两份文件都可以离线使用。GitHub 文件页只显示源码。
+在浏览器打开 [docs/atlas.html](docs/atlas.html) 的本地副本，可以逐表查看最短程序、改变保留价格、回放切面编号和比较相干回波。[docs/explorer.html](docs/explorer.html) 的本地副本，可以切换放置、逐门执行、逐事件回放图和移动路径记录。[首轮页面](docs/report.html) 保留 36 个任务与 19 组干涉对照。三份文件都可以离线使用。GitHub 文件页只显示源码。
 
 ## 复核证据
 
 - [M0 实验协议](docs/PROTOCOL.md) 和[冻结清单](experiments/protocol.json) 给出输入、预算与判定准则。
 - `python -m stlocal verify` 重新计算全部已实现阶段，核对 JSON、解压后的原始记录与离线报告。`python -m stlocal run` 会重建这些文件。
 - [复现指南](docs/REPLICATION.md) 说明如何从三份原始 IC 档案重建精简表、检查个别阶段及验证浏览器读数。
-- [阶段标签](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags) 保留每一阶段的代码和证据。`M8` 对应首轮，`M19` 对应第二份综合报告，`main` 是最近已推送阶段。
+- [阶段标签](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags) 保留每一阶段的代码和证据。`M8` 对应首轮，`M19` 对应第二份综合报告，`M25` 对应第三份综合报告，`main` 是最近已推送阶段。

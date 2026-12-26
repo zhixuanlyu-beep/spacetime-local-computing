@@ -2,10 +2,10 @@
 
 ## 1　固定版本
 
-在有 Git 和 Python 3.11 或 3.12 的环境执行。也可下载 [M24 源码压缩包](https://github.com/zhixuanlyu-beep/spacetime-local-computing/archive/refs/tags/M24.zip)，解压后从创建虚拟环境开始。
+在有 Git 和 Python 3.11 或 3.12 的环境执行。也可下载 [M25 源码压缩包](https://github.com/zhixuanlyu-beep/spacetime-local-computing/archive/refs/tags/M25.zip)，解压后从创建虚拟环境开始。
 
 ```sh
-git clone --branch M24 --depth 1 https://github.com/zhixuanlyu-beep/spacetime-local-computing.git
+git clone --branch M25 --depth 1 https://github.com/zhixuanlyu-beep/spacetime-local-computing.git
 cd spacetime-local-computing
 python -m venv .venv
 . .venv/bin/activate
@@ -14,7 +14,7 @@ python -m unittest discover -s tests -v
 python -m stlocal verify
 ```
 
-Windows PowerShell 可用 `.venv\Scripts\Activate.ps1` 激活。安装阶段需能取得 [固定依赖](../requirements.txt)。标准验证既不读取 Git 历史，也不访问网络。M0 的协议在每次构建前校验，M1 至 M24 逐一重算。只复现首轮可选择 `M8` 标签。发现不一致会抛出异常并以非零返回码退出。
+Windows PowerShell 可用 `.venv\Scripts\Activate.ps1` 激活。安装阶段需能取得 [固定依赖](../requirements.txt)。标准验证既不读取 Git 历史，也不访问网络。M0 的协议在每次构建前校验，M1 至 M25 逐一重算。只复现首轮可选择 `M8` 标签。发现不一致会抛出异常并以非零返回码退出。
 
 ## 2　分开重放各层
 
@@ -34,12 +34,13 @@ Windows PowerShell 可用 `.venv\Scripts\Activate.ps1` 激活。安装阶段需�
 | [同源程序的 IC 配对](M22.md) | `python -m stlocal verify M22`，单机计时 `python tools/bench_paired.py` |
 | [回退的最小切面记录](M23.md) | `python -m stlocal verify M23`，现场交换记录 `python -m stlocal.lab origin 0 1` |
 | [可变图上的相干反馈](M24.md) | `python -m stlocal verify M24`，切换相位 `python -m stlocal.lab echo --gray --quarter 1` |
+| [四步覆盖、逐表证书与第三份报告](M25.md) | `python -m stlocal verify M25`，独立枚举 `python tools/check_horizon.py` |
 | 重建所有实验结果和页面 | `python -m stlocal run` |
 | 隔离重建并比较，不覆盖当前结果 | `python tools/rebuild.py` |
 
-`verify` 是只读操作。`run` 会改写指定结果，建议在独立副本运行。M3、M4、M5 读取冻结的 M2，M7 需要 M6 的路由轨迹。M8 读取 M1 至 M7 的既有归档并重新计算汇总。M19 再核对 M8 与 M9 至 M18 的既有证据及其交叉引用。单独核对汇总阶段不会重跑全部前置实验。需要从空的 `results` 重建时，按默认顺序运行全部阶段。
+`verify` 是只读操作。`run` 会改写指定结果，建议在独立副本运行。M3、M4、M5 读取冻结的 M2，M7 需要 M6 的路由轨迹。M8 读取 M1 至 M7 的既有归档并重新计算汇总。M19 再核对 M8 与 M9 至 M18 的既有证据及其交叉引用。M25 核对 M19 至 M24 的记录，重做最短长度搜索和新增见证的服务测试，生成第三份离线手册。单独核对汇总阶段不会重跑全部前置实验。需要从空的 `results` 重建时，按默认顺序运行全部阶段。
 
-[隔离重建脚本](../tools/rebuild.py) 创建临时目录，只带入 `stlocal` 和 `experiments`。脚本从没有结果的状态运行整个流程，逐项比较 24 份 JSON、24 份解压证据和 2 个离线页面。Python 3.12 的 CI 额外执行此检查。
+[隔离重建脚本](../tools/rebuild.py) 创建临时目录，只带入 `stlocal` 和 `experiments`。脚本从没有结果的状态运行整个流程，逐项比较 25 份 JSON、25 份解压证据和 3 个离线页面。Python 3.12 的 CI 额外执行此检查。
 
 ## 3　复核 IC 原始档案
 
@@ -54,7 +55,7 @@ python -m stlocal.baseline --directory /path/to/archives
 
 ## 4　数据格式
 
-[检查点清单](../experiments/checkpoints.json) 记录 M0 至 M7 各标签的提交及摘要。[M19 清单](../experiments/m19.json) 接续固定 M8 至 M18。M0 对协议原始字节计算摘要，各阶段结果对规范 JSON 计算。规范 JSON 采用 UTF-8、键排序、紧凑分隔符、有限数字，不接受重复键。每份 JSON 中的 `raw_sha256` 针对解压后的字节，不依赖 gzip 时间戳或压缩库版本。验证还会比较重算的原始字节和归档。
+[检查点清单](../experiments/checkpoints.json) 记录 M0 至 M7 各标签的提交及摘要。[M19 清单](../experiments/m19.json) 接续固定 M8 至 M18，[M25 清单](../experiments/m25.json)接续固定 M19 至 M24。M0 对协议原始字节计算摘要，各阶段结果对规范 JSON 计算。规范 JSON 采用 UTF-8、键排序、紧凑分隔符、有限数字，不接受重复键。每份 JSON 中的 `raw_sha256` 针对解压后的字节，不依赖 gzip 时间戳或压缩库版本。验证还会比较重算的原始字节和归档。
 
 | 原始文件 | 索引或内容 |
 |---|---|
@@ -83,6 +84,8 @@ print(case["runs"]["fifo"]["ticks"])        # [4, 2]
 
 ## 5　离线交互版
 
+下载 [docs/atlas.html](atlas.html) 查看第三份报告的发现、复用、回退与干涉实验。`python -m stlocal verify M25` 核对结果和网页字节。可另用 `python tools/check_atlas.py --browser /path/to/chromium` 运行[浏览器复核](../tools/check_atlas.py)。脚本遍历所有控件状态和十种窗口宽度，需要 Playwright 与本地 Chromium。具体范围见[读数说明](M25.md)。
+
 下载 [docs/explorer.html](explorer.html) 可复查第二份报告。对应[模板](../stlocal/explorer.template.html)和[浏览器脚本](../tools/check_explorer.py)独立于首轮。下面最后一条命令需要额外安装 Playwright 并提供本地 Chromium，验证 30 组部署、270 条电路的起点与终点、16 组图事件的全部切面和 202 种光学条件，在六种宽度下分别检查明暗主题。
 
 ```sh
@@ -98,4 +101,4 @@ python tools/check_explorer.py --browser /path/to/chromium
 
 ## 6　核对历史标签
 
-标签审计是可选步骤。在包含全部历史和标签的 Git 克隆中运行 `python tools/check_releases.py`。[脚本](../tools/check_releases.py) 检查 M0 至 M18 的提交、祖先关系、各标签原始结果、19 个解压数据文件以及交互版引用的历史说明。它不连接远端。浅克隆和源码压缩包没有完整的 Git 历史，可以直接做前五节的复核。
+标签审计是可选步骤。在包含全部历史和标签的 Git 克隆中运行 `python tools/check_releases.py`。[脚本](../tools/check_releases.py) 检查 M0 至 M24 的提交、祖先关系、各标签原始结果、24 个解压数据文件以及交互版引用的历史说明。它不连接远端。浅克隆和源码压缩包没有完整的 Git 历史，可以直接做前五节的复核。

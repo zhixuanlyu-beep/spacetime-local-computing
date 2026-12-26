@@ -34,7 +34,7 @@ def main():
         if produced != archived:
             raise ValueError(f"result inventory differs: {sorted(produced ^ archived)}")
         files = [Path("results") / name for name in sorted(produced)]
-        files.extend(Path("docs") / name for name in ("report.html", "explorer.html"))
+        files.extend(Path("docs") / name for name in ("report.html", "explorer.html", "atlas.html"))
         for file in files:
             if payload(clean / file) != payload(ROOT / file):
                 raise ValueError(f"rebuild differs: {file}")

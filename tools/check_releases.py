@@ -27,9 +27,10 @@ def require(same, message):
 def main():
     first = parse((ROOT/"experiments/checkpoints.json").read_bytes())
     second = spec("M19")["checkpoints"]
-    require(not first.keys() & second.keys(), "duplicated stage")
-    refs = first | second
-    require(set(refs) == {f"M{i}" for i in range(19)}, "missing M0–M18 record")
+    third = spec("M25")["checkpoints"]
+    refs = first | second | third
+    require(len(refs) == len(first)+len(second)+len(third), "duplicated stage")
+    require(set(refs) == {f"M{i}" for i in range(25)}, "missing M0–M24 record")
     raw_count = 0
     prior = None
     for i in range(len(refs)):
