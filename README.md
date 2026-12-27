@@ -2,7 +2,31 @@
 
 **如果只给出输入、允许的观察和资源上限，能找到可以保存、组合和反复执行的局部结构吗？**
 
-**新实验**　[让相位反馈控制快站到中心的连接](docs/M43.md)。320 次连续运行都能从未对齐的切面换序回退，其中 276 次改变了接弦先后。相干叠加只在成对边界验证。长期 3∶2 来自人为安排的补偿。
+[第五份报告](FIFTH_REPORT.md) · [下载单页实验室](https://github.com/zhixuanlyu-beep/spacetime-local-computing/raw/refs/tags/M44/docs/laboratory.html) · [复现说明](docs/REPLICATION.md) · [后续计划](FOLLOW_UP.md) · [全部阶段](PLAN.md)
+
+**结论取决于任务。** 当任务需要从观测学习、保留隐藏信息并逐步回退时，可逆局域图有明确价值。在原生程序发现与跨任务复用上，应同时保留 IC 和整图对照。现有数据不足以支持全面替换原项目。
+
+| 可以自己检验的问题 | 结果与范围 |
+|---|---|
+| 粒子能否改变哪个站先触发 | [真实接弦](docs/M43.md)的 320 次连续运行都可从未对齐切面恢复，276 次改变接弦顺序。开关叠加时只验证了成对边界 |
+| 只读末端概率能否学出可回退程序 | [追问线性依赖](docs/M41.md)后 36 个接口都能精确预测。[改用换线](docs/M42.md)后全部能在预算内执行，最多 2,772 个门、168 根线 |
+| 哪种候选应先试 | [四输入附带异或的 IC-S](docs/M35.md)在前 64 个候选里可接续的表从 6 张增至 59 张。相同探测预算下是 58 张 |
+| 经常复用的程序是否更省 | [多输出分组](docs/M36.md)在 9 个换新条件都命中，0 个省过整图。即使知道未来并放开静态容量，原价下至少多用 3,889 单位工作 |
+
+先用[离线实验室](docs/M44.md)试着移动粒子、更改相位、倒放门图或调整规划费用。页面内含四组实验所需的数据，无需联网。安装 Python 依赖后也能重放以下例子。
+
+```sh
+python -m stlocal.chamber_probe 5 6 --load first
+python -m stlocal.chamber_probe 5 6 --load other
+python -m stlocal.switch_probe z/01/keep/none joint --word 1000 --track 5
+python -m stlocal.rank_probe 4 0xf0cc --order ports --actions 190656
+python -m stlocal.group_probe formula 62 --task 3
+```
+
+<details>
+<summary>第五轮的阶段结果与更多命令</summary>
+
+[让相位反馈控制快站到中心的连接](docs/M43.md)。320 次连续运行都能从未对齐的切面换序回退，其中 276 次改变了接弦先后。相干叠加只在成对边界验证。长期 3∶2 来自人为安排的补偿。
 
 [从混合读数找出可逆换线](docs/M42.md)。在原 20 万门预算内，36 个接口全部可以运行。原来超限的四个模型最多用 2,772 门、168 根线。对原有算术电路，门数与线数都下降。对能够分开制备钟模式的观察者，仍需在门和线之间选择。
 
@@ -49,6 +73,11 @@ python -m stlocal.chamber_probe 5 6
 python -m stlocal.chamber_probe 5 6 --permanent
 ```
 
+</details>
+
+<details>
+<summary>前四轮报告与已知限制</summary>
+
 **研究入口**　[第四份综合报告](FOURTH_REPORT.md) · [下载离线实验手册](https://github.com/zhixuanlyu-beep/spacetime-local-computing/raw/refs/tags/M31/docs/fieldbook.html) · [手册用法和失败前缀](docs/M31.md) · [后续计划](FOLLOW_UP.md) · [阶段记录](PLAN.md)
 
 [有限环的方向余量](docs/M30.md) · [尺度预测与短环反例](docs/M29.md) · [观察者需要几位](docs/M28.md) · [原生搜索与反例](docs/M27.md) · [学习片段的实际部署](docs/M26.md) · [第三份综合报告](THIRD_REPORT.md) · [自己试一张表或一组粒子](docs/M19.md)
@@ -72,6 +101,8 @@ python -m stlocal.chamber_probe 5 6 --permanent
 **建议保留可逆图与 IC 两条实验线。** 可逆图适合逐步回退、检查隐藏信息和计算复用成本。对相同的 3,520 个候选，IC 的两种编码与可逆图都找到了全部 16 张二输入表及 199 张三输入表。把共同语法从三条指令放宽到四条，剩下 57 张表全部补齐。每种实现合计通过 816 批服务。换规则在训练时减少了门数，三个留出组合的门数却都增加了。
 
 [首轮研究报告](REPORT.md) · [首轮离线版](https://github.com/zhixuanlyu-beep/spacetime-local-computing/raw/refs/tags/M8/docs/report.html) · [证据台账](docs/CLAIM_LEDGER.md) · [路线图](PLAN.md) · [持续集成](https://github.com/zhixuanlyu-beep/spacetime-local-computing/actions/workflows/audit.yml)
+
+</details>
 
 ## 从原项目延续什么
 
@@ -164,8 +195,9 @@ python -m stlocal.probe binary_08 10
 
 0 号候选在第七个探针失败。输入与目标为 `110`，应得 `111`，实际仍为 `110`。10 号候选使用一个 CCX，保留两个输入并按 AND 的结果翻转第三位。
 
-四份手册都能下载后用浏览器离线打开。GitHub 的文件页只显示源码。
+五份手册都能下载后用浏览器离线打开。GitHub 的文件页只显示源码。
 
+- [第五轮](docs/laboratory.html) 可以对照物质、接弦与相位，实际运行可逆预测器，检查搜索前缀与部署成本。
 - [第四轮](docs/fieldbook.html) 可以翻转短环外边、逐步查看受阻位置、调节钟口、比较记录和查询每一笔部署成本。
 - [第三轮](docs/atlas.html) 可以逐表查看最短程序、改变保留价格、回放切面编号和比较相干回波。
 - [第二轮](docs/explorer.html) 可以切换放置、逐门执行、逐事件回放图和移动路径记录。
@@ -176,4 +208,4 @@ python -m stlocal.probe binary_08 10
 - [M0 实验协议](docs/PROTOCOL.md) 和[冻结清单](experiments/protocol.json) 给出输入、预算与判定准则。
 - `python -m stlocal verify` 重新计算全部已实现阶段，核对 JSON、解压后的原始记录与离线报告。`python -m stlocal run` 会重建这些文件。
 - [复现指南](docs/REPLICATION.md) 说明如何从三份原始 IC 档案重建精简表、检查个别阶段及验证浏览器读数。
-- [阶段标签](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags) 保留每阶段的代码和证据。四份综合报告分别对应 `M8`、`M19`、`M25`、`M31`，`main` 是最近已推送阶段。
+- [阶段标签](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags) 保留每阶段的代码和证据。五份综合报告分别对应 `M8`、`M19`、`M25`、`M31`、`M44`，`main` 是最近已推送阶段。

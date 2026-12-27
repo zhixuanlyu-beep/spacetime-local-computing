@@ -2,10 +2,10 @@
 
 ## 1　固定版本
 
-在有 Git 和 Python 3.11 或 3.12 的环境执行。也可下载 [M43 源码压缩包](https://github.com/zhixuanlyu-beep/spacetime-local-computing/archive/refs/tags/M43.zip)，解压后从创建虚拟环境开始。
+在有 Git 和 Python 3.11 或 3.12 的环境执行。也可下载 [M44 源码压缩包](https://github.com/zhixuanlyu-beep/spacetime-local-computing/archive/refs/tags/M44.zip)，解压后从创建虚拟环境开始。
 
 ```sh
-git clone --branch M43 --depth 1 https://github.com/zhixuanlyu-beep/spacetime-local-computing.git
+git clone --branch M44 --depth 1 https://github.com/zhixuanlyu-beep/spacetime-local-computing.git
 cd spacetime-local-computing
 python -m venv .venv
 . .venv/bin/activate
@@ -14,7 +14,7 @@ python -m unittest discover -s tests -v
 python -m stlocal verify
 ```
 
-Windows PowerShell 可用 `.venv\Scripts\Activate.ps1` 激活。安装阶段需能取得 [固定依赖](../requirements.txt)。标准验证既不读取 Git 历史，也不访问网络。M0 的协议在每次构建前校验，M1 至 M43 逐一重算。只复现首轮可选择 `M8` 标签。发现不一致会抛出异常并以非零返回码退出。
+Windows PowerShell 可用 `.venv\Scripts\Activate.ps1` 激活。安装阶段需能取得 [固定依赖](../requirements.txt)。标准验证既不读取 Git 历史，也不访问网络。M0 的协议在每次构建前校验，M1 至 M44 逐一重算。只复现首轮可选择 `M8` 标签。发现不一致会抛出异常并以非零返回码退出。
 
 ## 2　分开重放各层
 
@@ -53,12 +53,13 @@ Windows PowerShell 可用 `.venv\Scripts\Activate.ps1` 激活。安装阶段需�
 | [追问消失的线性区别](M41.md) | `python -m stlocal verify M41`，`python tools/check_dependence.py` |
 | [从混合读数提取带符号的可逆换线](M42.md) | `python -m stlocal verify M42`，`python tools/check_switches.py` |
 | [使相位反馈控制实际接弦](M43.md) | `python -m stlocal verify M43`，`python tools/check_chambers.py` |
+| [第五轮复核与离线实验室](M44.md) | `python -m stlocal verify M44`，`python tools/check_releases.py`（完整克隆） |
 | 重建所有实验结果和页面 | `python -m stlocal run` |
 | 隔离重建并比较，不覆盖当前结果 | `python tools/rebuild.py` |
 
-`verify` 是只读操作。`run` 会改写指定结果，建议在独立副本运行。M3、M4、M5 读取冻结的 M2，M7 需要 M6 的路由轨迹。M8 读取 M1 至 M7 的既有归档并重新计算汇总。M19 再核对 M8 与 M9 至 M18 的既有证据及其交叉引用。M25 核对 M19 至 M24 的记录，重做最短长度搜索和新增见证的服务测试，生成第三份离线手册。M31 核对 M25 至 M30，并重算选择器与末尾压缩两项补测。单独核对汇总阶段不会重跑全部前置实验。需要从空的 `results` 重建时，运行全部阶段。默认单进程，若有空余核心可用 `python -m stlocal verify --workers 3` 或 `python tools/rebuild.py --workers 3`。并行任务等待同批次的依赖完成。单独点名的少数阶段仍需要已经存在的前置证据。
+`verify` 是只读操作。`run` 会改写指定结果，建议在独立副本运行。M3、M4、M5 读取冻结的 M2，M7 需要 M6 的路由轨迹。M8 读取 M1 至 M7 的既有归档并重新计算汇总。M19 再核对 M8 与 M9 至 M18 的既有证据及其交叉引用。M25 核对 M19 至 M24 的记录，重做最短长度搜索和新增见证的服务测试，生成第三份离线手册。M31 核对 M25 至 M30，并重算选择器与末尾压缩两项补测。M44 从 M31 至 M43 的档案重建实验室，重新验证 M31、混合读数门图的指定输入、接弦记录、搜索前缀和部署计价。单独核对汇总阶段不会重跑全部前置实验。需要从空的 `results` 重建时，运行全部阶段。默认单进程，若有空余核心可用 `python -m stlocal verify --workers 3` 或 `python tools/rebuild.py --workers 3`。并行任务等待同批次的依赖完成。单独点名的少数阶段仍需要已经存在的前置证据。
 
-[隔离重建脚本](../tools/rebuild.py) 创建临时目录，只带入 `stlocal` 和 `experiments`。脚本从没有结果的状态运行整个流程，逐项比较 43 份 JSON、43 份解压证据和 4 个离线页面。Python 3.12 的 CI 额外执行此检查。M29 的边界补测与依赖图核对见 [M29](M29.md)，第三种顺序的完整图重放另行运行。M28 单独核对固定的 M23 档案，另用 `test_rail.py` 重建原地压缩补测。M27 的选择器补测也可单独运行，完整命令见 [M27](M27.md)。M26 的事后接口干预在 `benchmarks`，由 `test_service.py` 单独重算。
+[隔离重建脚本](../tools/rebuild.py) 创建临时目录，只带入 `stlocal` 和 `experiments`。脚本从没有结果的状态运行整个流程，逐项比较 44 份 JSON、44 份解压证据和 5 个离线页面。Python 3.12 的 CI 额外执行此检查。M29 的边界补测与依赖图核对见 [M29](M29.md)，第三种顺序的完整图重放另行运行。M28 单独核对固定的 M23 档案，另用 `test_rail.py` 重建原地压缩补测。M27 的选择器补测也可单独运行，完整命令见 [M27](M27.md)。M26 的事后接口干预在 `benchmarks`，由 `test_service.py` 单独重算。
 
 ## 3　复核 IC 原始档案
 
@@ -73,14 +74,23 @@ python -m stlocal.baseline --directory /path/to/archives
 
 ## 4　数据格式
 
-[检查点清单](../experiments/checkpoints.json) 记录 M0 至 M7 各标签的提交及摘要。[M19 清单](../experiments/m19.json) 接续固定 M8 至 M18，[M25 清单](../experiments/m25.json)接续固定 M19 至 M24，[M31 清单](../experiments/m31.json)固定 M25 至 M30 和六份补测文件。M0 对协议原始字节计算摘要，各阶段结果对规范 JSON 计算。规范 JSON 采用 UTF-8、键排序、紧凑分隔符、有限数字，不接受重复键。每份 JSON 中的 `raw_sha256` 针对解压后的字节，不依赖 gzip 时间戳或压缩库版本。验证还会比较重算的原始字节和归档。
+[检查点清单](../experiments/checkpoints.json) 记录 M0 至 M7 各标签的提交及摘要。[M19 清单](../experiments/m19.json) 接续固定 M8 至 M18，[M25 清单](../experiments/m25.json)接续固定 M19 至 M24，[M31 清单](../experiments/m31.json)固定 M25 至 M30 和六份补测文件。[M44 清单](../experiments/m44.json)固定 M31 至 M43，并补上 16 份诊断与计时及 25 份登记输入。M0 对协议原始字节计算摘要，各阶段结果对规范 JSON 计算。规范 JSON 采用 UTF-8、键排序、紧凑分隔符、有限数字，不接受重复键。每份 JSON 中的 `raw_sha256` 针对解压后的字节，不依赖 gzip 时间戳或压缩库版本。验证还会比较重算的原始字节和归档。
 
 | 原始文件 | 索引或内容 |
 |---|---|
+| `M44-audit.json.gz` | 局部边缘概率对照的摘要、指定重放词的分子、首解和逐项费用。字段索引见 [M44](M44.md) |
+| `M43-chambers.json.gz` | 方向、控制矩阵、物质位串、位置叠加、断路和连续运行的两种顺序，见 [M43](M43.md) |
+| `M42-switches.json.gz` | `cases` 中有轨道、变号和账单，`programs` 存实际可逆门图，见 [M42](M42.md) |
+| `M41-dependency.json.gz` | 四种策略、线性冲突修复与新门图。学习批次为 `experiments/m41_guesses.json.gz`，见 [M41](M41.md) |
+| `M40-predictors.json.gz` | 混合读数模型、秩下界和算术门图。学习批次为 `experiments/m40_guesses.json.gz`，见 [M40](M40.md) |
+| `M39-bundles.json.gz` | 分模式小表、寄存器、合并程序和代价。学习批次为 `experiments/m39_guesses.json.gz`，见 [M39](M39.md) |
 | `M38-active.json.gz` | 主验证的状态表、成败与门图，学习批次在 `experiments/m38_guesses.json.gz`。独立复核与下界见 [M38](M38.md) |
 | `M37-circuits.json.gz` | `views` 包含每个接口类别的双射、编号、逐门接线和验收，`campaign` 含 24 个驱动词上的实跑。末端学习为[单独补测](M37.md) |
 | `M36-groups.json.gz` | `formula`、`routed`、`uniform` 各含前段、换新任务和调用记录。两项事后优化有各自的结果与证书，见 [M36](M36.md) |
 | `M35-orders.json.gz` | `宽度/接口/引擎` 下有排序、首解、工作预算和接续。只有四输入附带新探测行，二、三输入取 M27 的原始档案 |
+| `M34-pulses.json.gz` | [M34](M34.md) 的光学匹配、相位、后续接线和压力测试 |
+| `M33-material.json.gz` | [M33](M33.md) 的粒子通道、灰链、名字和单独的回归记录 |
+| `M32-directions.json.gz` | [M32](M32.md) 的两柱方向循环和同向反例 |
 | [M2-probes.bin.gz](../results/M2-probes.bin.gz) | 各任务 `offset` 和 `count` 定位一字节一候选。零表示相容，正值是首个失败探针的一基编号 |
 | [M3-traces.json.gz](../results/M3-traces.json.gz) | 单次迁移及连续任务的位、游标事件、逆序选择与读出时点 |
 | [M4-orders.json.gz](../results/M4-orders.json.gz) | 因子链按长度、变换、调度保存实际门顺序 |
@@ -106,6 +116,8 @@ print(case["runs"]["fifo"]["ticks"])        # [4, 2]
 
 ## 5　离线交互版
 
+下载 [docs/laboratory.html](laboratory.html) 查看第五轮的接弦、门图、搜索和复用。`python -m stlocal verify M44` 检查结果与网页。可另用 `python tools/check_laboratory.py --browser /path/to/chromium` 运行[浏览器复核](../tools/check_laboratory.py)。范围和数据结构见 [M44](M44.md)。
+
 下载 [docs/fieldbook.html](fieldbook.html) 查看有限环、局部钟、观察者、原生发现与复用的账单。运行 `python -m stlocal verify M31` 验证归档和页面，另可用 `python tools/check_fieldbook.py --browser /path/to/chromium` 核对浏览器读数与宽度。范围见 [M31](M31.md)。
 
 下载 [docs/atlas.html](atlas.html) 查看第三份报告的发现、复用、回退与干涉实验。`python -m stlocal verify M25` 核对结果和网页字节。可另用 `python tools/check_atlas.py --browser /path/to/chromium` 运行[浏览器复核](../tools/check_atlas.py)。脚本遍历所有控件状态和十种窗口宽度，需要 Playwright 与本地 Chromium。具体范围见[读数说明](M25.md)。
@@ -125,4 +137,4 @@ python tools/check_explorer.py --browser /path/to/chromium
 
 ## 6　核对历史标签
 
-标签审计是可选步骤。在包含全部历史和标签的 Git 克隆中运行 `python tools/check_releases.py`。[脚本](../tools/check_releases.py) 检查 M0 至 M30 的提交、祖先关系、各标签原始结果、30 个解压数据文件、6 份补测文件以及交互版引用的历史说明。它不连接远端。浅克隆和源码压缩包没有完整的 Git 历史，可以直接做前五节的复核。
+标签审计是可选步骤。在包含全部历史和标签的 Git 克隆中运行 `python tools/check_releases.py`。[脚本](../tools/check_releases.py) 检查 M0 至 M43 的提交、祖先关系、各标签原始结果、43 个解压数据文件、22 份补测与计时和 25 份登记输入。它另查前段决策与预测批次的提交先后，不能据此证明首次运行时间。它不连接远端。浅克隆和源码压缩包没有完整的 Git 历史，可以直接做前五节的复核。

@@ -1,6 +1,6 @@
 # 路线图
 
-M0 至 M43 已完成。[首轮报告](REPORT.md)、[第二份报告](SECOND_REPORT.md)、[第三份报告](THIRD_REPORT.md)和[第四份报告](FOURTH_REPORT.md)给出结论与反例。[后续计划](FOLLOW_UP.md)先研究不同区域间的方向流，再检验物质、相位、搜索顺序与分段调用。后文保留各轮原设计。每阶段先冻结问题、预算和失败判据，再做实验。完成后将提交和同名标签推送到[公开仓库](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags)。
+M0 至 M44 已完成。[首轮报告](REPORT.md)、[第二份报告](SECOND_REPORT.md)、[第三份报告](THIRD_REPORT.md)、[第四份报告](FOURTH_REPORT.md)和[第五份报告](FIFTH_REPORT.md)给出结论与反例。[后续计划](FOLLOW_UP.md)先检验相干物质读出和控制，再检查预测器的迁移、成本与实际复用。后文保留各轮原设计。每阶段先冻结问题、预算和失败判据，再做实验。完成后将提交和同名标签推送到[公开仓库](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags)。
 
 | 阶段 | 交付和通过条件 | 状态 |
 |---|---|---|
@@ -48,6 +48,7 @@ M0 至 M43 已完成。[首轮报告](REPORT.md)、[第二份报告](SECOND_REPO
 | M41 | [追问消失的线性区别](docs/M41.md) | 36/36 精确，32 个在原预算内可执行，另 4 个超出门数。 |
 | M42 | [从混合读数提取带符号的可逆换线](docs/M42.md) | 36 项全可部署，原 4 个超限接口最多 2,772 门、168 根线。 |
 | M43 | [使相位反馈控制实际接弦](docs/M43.md) | 320 次连续运行可回退，276 次改变接弦时序。任意叠加仅验证成对边界。 |
+| M44 | [第五轮复核与离线实验室](docs/M44.md) | 四组实验可重放，36 个接口和 216 份账单已核对，保留局部观察的限制。 |
 
 ## 第二轮顺序
 
