@@ -1,0 +1,30 @@
+{
+  "stage": "M46",
+  "version": 1,
+  "question": "Can a local act move one component of an indefinite switch while another waits, preserve inner products at unequal progress and restore interference? What data are still outside the state?",
+  "prior": "Keep the connected M43 mirror ring, material transport, path exchange and feedback. No ordinary marker. q=0,1,2,3. M43 had coherent aligned pairs and definite unaligned streams separately.",
+  "rule": "Exchange the legal forward and backward sectors of a station with the M43 move and its adjoint, fixing everything outside both. No clock, rank, measurement or global scan in a pulse. At A share the opening F and last C. For each intermediate act use a pulse controlled on one g value, with the other waiting. No g controls outside A.",
+  "order": "Use the union of the two M43 event orders. Share non-A occurrences and A opening and closing. Split five interior occurrences by h. Join successive pairs only by same-site, triangle and incident edge order. Never sample a branch or add schedules as amplitudes. Compare with the separate branch counts.",
+  "configurations": "Use all M43 entrances, both values of B. On small cases exhaust all ideals of one pair to the per-entrance limit. Check directed graph, common exterior permutation on variable occupations, sample source, local inverse, uniqueness per ideal and all simultaneous exchanges. Count unequal progress, mismatched half bits, conditional waits and schedules. Use priority streams for larger cases.",
+  "ideal_limit": 100000,
+  "inner_products": "Check pulse and adjoint on the 32 field values and local patch types. With both drives and every q test exact Gram matrices at both ends and at all 36 ordered internal progress pairs, with h still in g. Compare completion to M43 tick formula. Explain material superpositions and the distinction between orthogonality and erasure.",
+  "negative": "Find a smallest allowed ring and different predecessors merged by advancing when enabled and waiting otherwise. Compare sums and differences, keeping a progress bit, deleting it, and an unflagged two-way pulse.",
+  "interference": "Smallest ring, empty material, path 0, Fourier clock k=1, equal coherent g with relative amplitude i^l. For q,l from 0 to 3 copy which component advanced at W for h=1 to a clean bit. Keep it, uncompute before the last C, or omit it. Read p and g after H on g. Vary order and reverse. Retaining the bit must kill the relative-phase fringe and clearing it must restore the full unmarked state.",
+  "stream": {
+    "pairs": 12,
+    "preparations": [
+      [
+        "k1",
+        0
+      ],
+      [
+        "z",
+        1
+      ]
+    ],
+    "material": "Equal coherent single particles at the first sampled source and its cyclic successor with relative amplitude i. Start p=0, g=plus, marker zero.",
+    "orders": "Smallest and largest ready site. Stop after A closure 12 without requiring exterior alignment. Reverse the reached ideal with opposite priority. No forward field, sampled controls, particle samples or execution trace as inverse data."
+  },
+  "stream_test": "Use padding only for enumerating issuer choices. Check every A return, including both material components and relative phase, against the independent controlled formula and permutation. Verify no end-of-window truncation. Report work and different exterior cuts. Make classical issuer size and input data explicit.",
+  "decision": "Require a real wait, phase contrast without a lasting record for some readout, no lost norm or branch multiplicity, exact reversals. Limit positive claims to tested inputs and causal restrictions. Keep all failures. Do not claim autonomous asynchronous updating of arbitrary graph superpositions."
+}
