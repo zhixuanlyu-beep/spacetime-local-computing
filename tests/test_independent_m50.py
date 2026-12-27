@@ -16,7 +16,7 @@ class TestOnlineResidency(unittest.TestCase):
 
     @unittest.skipUnless(shutil.which("node"), "Node.js 18+ required for resident graph replay")
     def test_service(self):
-        for script in ("runs", "analysis"):
+        for script in ("runs", "analysis", "frontier"):
             with self.subTest(script=script):
                 subprocess.run(["node", str(LAB / (script + ".cjs"))],
                                cwd=ROOT, check=True, timeout=1200)
