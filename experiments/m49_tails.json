@@ -1,0 +1,11 @@
+{
+  "stage": "M49-tails",
+  "version": 1,
+  "M35_archive": "2edb0f87836205885df9b796755febd78ec83b3acada90b8b7d492efa0014245",
+  "M49_archive": "03f28f12d58d0757a84f9cd601314c4d1307d1939bec0dc00bed1443da7b98e2",
+  "context": "Known prefix result: all 1333 first IDs reached terminal recovery. The full M35 census contains 2740 successful standalone raw IC candidates at width 4. Among the old four-context firsts 18 failed a downstream link. None of the unseen M49 continuation trials for the remaining tail have been evaluated.",
+  "question": "Is passing the new single application a sufficient empirical screen for four-step use? Can a single extra selector repair unsafe raw candidates while retaining that same core? Bound any statement by the tested trajectories.",
+  "population": "Read all isolated successes, not just first hits, of the M35 4-input raw IC-S and IC-P domains, direct and wrapped. Preserve every ID and truth. No replacement or merged semantic duplicates. Compare old continuation checks on their intersection, as well as the first M49 prefixes.",
+  "trial": "Use the same M49 successor, all 128 fresh seeds per order and all 32 four-address cases per order. Run both even if the single fails. Record all failed indices, one counterexample per order, unavailable inverses, bad reverse results, interactions including failures, and material. For the unchanged raw cores also give conditional stream success separately among single passes, all raw candidates, and M35 continuation rejections.",
+  "intervention": "Only for cores that failed either test, insert one selector with literal one and zero around the raw core, before any wrapped XOR, via the native M27 S or P motif. Change neither leaves, terminals, initial values, external interface, schedules, limits nor continuation. Check isolation again on both orders. Always run both successor tests even if isolated normalization is wrong. Recovery requires all three to pass. Count every extra cell and interaction, never recategorize the M49 prefix or imply optimality. Whenever available retest at least one actual failure independently using the alternate IC reducer."
+}
