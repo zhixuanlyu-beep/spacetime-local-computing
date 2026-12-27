@@ -1,0 +1,273 @@
+{
+  "format": 1,
+  "protocol": "076b67f9ee8c20a9def207b9b3ffd16ba1ecee75ddaf28f4f95ad3d8aba6d47d",
+  "raw_sha256": {
+    "M39-bundles.json.gz": "9731af25966a3f06e18ae664addd9ee1abb6312dbb933f70f091eac308c81fae"
+  },
+  "result": {
+    "distinct_units": 86,
+    "failures": {},
+    "frozen": "b756cdba39ddce21ae9da0bae90c6bb4ff594d22b135500607bb7d94a4638f0c",
+    "groups": {
+      "all": {
+        "acquisition": {
+          "queries": 102666,
+          "requests": 447916,
+          "symbols": 992330
+        },
+        "cache": {
+          "accumulator": 432,
+          "cache": 960,
+          "contacts": 449681,
+          "cursor_bits": 14569,
+          "depth": 145731,
+          "dirty_round_trips": 144,
+          "gates": 157328,
+          "graphs": 36,
+          "preparation_x": 180,
+          "rows_per_order": 713824,
+          "settings": 36,
+          "state": 660,
+          "temporary": 358,
+          "wires": 2446
+        },
+        "cache_less_work": 36,
+        "cache_more_wires": 36,
+        "direct": {
+          "accumulator": 88,
+          "cache": 0,
+          "contacts": 30170,
+          "cursor_bits": 1423,
+          "depth": 9622,
+          "dirty_round_trips": 72,
+          "gates": 10225,
+          "graphs": 6,
+          "preparation_x": 8,
+          "rows_per_order": 1088,
+          "settings": 8,
+          "state": 46,
+          "temporary": 84,
+          "wires": 226
+        },
+        "distinct": 23,
+        "max_part": 96,
+        "recompute": {
+          "accumulator": 432,
+          "cache": 0,
+          "contacts": 880247,
+          "cursor_bits": 14099,
+          "depth": 277318,
+          "dirty_round_trips": 144,
+          "gates": 305900,
+          "graphs": 36,
+          "preparation_x": 36,
+          "rows_per_order": 713824,
+          "settings": 36,
+          "state": 660,
+          "temporary": 812,
+          "wires": 1940
+        },
+        "settings": 36,
+        "sum_minimal": 339584,
+        "sum_parts": 4912,
+        "sum_tuples": 356912,
+        "z_acquisition": {
+          "queries": 198378,
+          "requests": 581730,
+          "symbols": 2583853
+        },
+        "z_limits": 20
+      },
+      "large": {
+        "acquisition": {
+          "queries": 88254,
+          "requests": 418034,
+          "symbols": 894796
+        },
+        "cache": {
+          "accumulator": 256,
+          "cache": 576,
+          "contacts": 376363,
+          "cursor_bits": 9780,
+          "depth": 122340,
+          "dirty_round_trips": 80,
+          "gates": 130146,
+          "graphs": 20,
+          "preparation_x": 100,
+          "rows_per_order": 700416,
+          "settings": 20,
+          "state": 440,
+          "temporary": 228,
+          "wires": 1520
+        },
+        "cache_less_work": 20,
+        "cache_more_wires": 20,
+        "distinct": 12,
+        "max_part": 96,
+        "recompute": {
+          "accumulator": 256,
+          "cache": 0,
+          "contacts": 758698,
+          "cursor_bits": 9373,
+          "depth": 240324,
+          "dirty_round_trips": 80,
+          "gates": 260992,
+          "graphs": 20,
+          "preparation_x": 20,
+          "rows_per_order": 700416,
+          "settings": 20,
+          "state": 440,
+          "temporary": 488,
+          "wires": 1204
+        },
+        "settings": 20,
+        "sum_minimal": 336384,
+        "sum_parts": 4096,
+        "sum_tuples": 350208,
+        "z_acquisition": {
+          "queries": 133530,
+          "requests": 376396,
+          "symbols": 1610576
+        },
+        "z_limits": 20
+      },
+      "medium": {
+        "acquisition": {
+          "queries": 7648,
+          "requests": 13920,
+          "symbols": 49968
+        },
+        "cache": {
+          "accumulator": 88,
+          "cache": 192,
+          "contacts": 40570,
+          "cursor_bits": 2526,
+          "depth": 12935,
+          "dirty_round_trips": 32,
+          "gates": 14914,
+          "graphs": 8,
+          "preparation_x": 40,
+          "rows_per_order": 12288,
+          "settings": 8,
+          "state": 120,
+          "temporary": 68,
+          "wires": 476
+        },
+        "cache_less_work": 8,
+        "cache_more_wires": 8,
+        "distinct": 5,
+        "max_part": 24,
+        "recompute": {
+          "accumulator": 88,
+          "cache": 0,
+          "contacts": 67003,
+          "cursor_bits": 2488,
+          "depth": 20400,
+          "dirty_round_trips": 32,
+          "gates": 24578,
+          "graphs": 8,
+          "preparation_x": 8,
+          "rows_per_order": 12288,
+          "settings": 8,
+          "state": 120,
+          "temporary": 162,
+          "wires": 378
+        },
+        "settings": 8,
+        "sum_minimal": 2688,
+        "sum_parts": 448,
+        "sum_tuples": 6144,
+        "z_acquisition": {
+          "queries": 55201,
+          "requests": 177709,
+          "symbols": 873630
+        },
+        "z_limits": 0
+      },
+      "small": {
+        "acquisition": {
+          "queries": 6764,
+          "requests": 15962,
+          "symbols": 47566
+        },
+        "cache": {
+          "accumulator": 88,
+          "cache": 192,
+          "contacts": 32748,
+          "cursor_bits": 2263,
+          "depth": 10456,
+          "dirty_round_trips": 32,
+          "gates": 12268,
+          "graphs": 8,
+          "preparation_x": 40,
+          "rows_per_order": 1120,
+          "settings": 8,
+          "state": 100,
+          "temporary": 62,
+          "wires": 450
+        },
+        "cache_less_work": 8,
+        "cache_more_wires": 8,
+        "direct": {
+          "accumulator": 88,
+          "cache": 0,
+          "contacts": 30170,
+          "cursor_bits": 1423,
+          "depth": 9622,
+          "dirty_round_trips": 72,
+          "gates": 10225,
+          "graphs": 6,
+          "preparation_x": 8,
+          "rows_per_order": 1088,
+          "settings": 8,
+          "state": 46,
+          "temporary": 84,
+          "wires": 226
+        },
+        "distinct": 6,
+        "max_part": 32,
+        "recompute": {
+          "accumulator": 88,
+          "cache": 0,
+          "contacts": 54546,
+          "cursor_bits": 2238,
+          "depth": 16594,
+          "dirty_round_trips": 32,
+          "gates": 20330,
+          "graphs": 8,
+          "preparation_x": 8,
+          "rows_per_order": 1120,
+          "settings": 8,
+          "state": 100,
+          "temporary": 162,
+          "wires": 358
+        },
+        "settings": 8,
+        "sum_minimal": 512,
+        "sum_parts": 368,
+        "sum_tuples": 560,
+        "wins": {
+          "cache": 0,
+          "recompute": 0
+        },
+        "z_acquisition": {
+          "queries": 9647,
+          "requests": 27625,
+          "symbols": 99647
+        },
+        "z_limits": 0
+      }
+    },
+    "large_pass": true,
+    "medium_pass": true,
+    "modes": {
+      "exact": 144
+    },
+    "programs": 78,
+    "replace_small": {
+      "cache": false,
+      "recompute": false
+    }
+  },
+  "stage": "M39"
+}

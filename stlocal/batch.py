@@ -12,7 +12,7 @@ REQUIRES = {
     14: (2,), 15: (2,), 16: (2, 15), 17: (2,), 19: tuple(range(1, 19)),
     20: (2, 17), 21: (2,), 22: (2,), 24: (23,), 25: tuple(range(1, 25)),
     26: (2, 21), 28: (23,), 30: (29,), 31: tuple(range(1, 31)),
-    35: (27,), 36: (2, 21, 26), 37: (2, 34), 38: (2,),
+    35: (27,), 36: (2, 21, 26), 37: (2, 34), 38: (2,), 39: (2,),
 }
 
 
@@ -38,7 +38,7 @@ def batch(mode, stages, workers):
             print(task(mode, stage), flush=True)
         return
     # Start long independent branches early. No timing enters any evidence.
-    order = tuple(dict.fromkeys(("M2", "M27", "M35", "M23", "M38", "M29", "M28",
+    order = tuple(dict.fromkeys(("M2", "M27", "M35", "M23", "M38", "M39", "M29", "M28",
                                 "M17", "M20", "M21", *stages)))
     pending = {s for s in stages}
     active = {}
