@@ -1,0 +1,168 @@
+{
+  "format": 1,
+  "protocol": "e90f599878ed6a9b0257a8e058360966ee95e0fd66cc2e8360f874b793e627e6",
+  "raw_sha256": {
+    "M43-chambers.json.gz": "7e71f9bb4309c0a5699f767c3388b1e5cdac9a242a73a9263c37ca93ebefcc5a"
+  },
+  "result": {
+    "codes": [
+      [
+        [
+          0,
+          "F"
+        ],
+        [
+          0,
+          "W"
+        ],
+        [
+          0,
+          "C"
+        ],
+        [
+          1,
+          "F"
+        ],
+        [
+          1,
+          "W"
+        ],
+        [
+          1,
+          "F"
+        ],
+        [
+          1,
+          "C"
+        ]
+      ],
+      [
+        [
+          0,
+          "F"
+        ],
+        [
+          0,
+          "W"
+        ],
+        [
+          0,
+          "F"
+        ],
+        [
+          0,
+          "C"
+        ],
+        [
+          1,
+          "F"
+        ],
+        [
+          1,
+          "W"
+        ],
+        [
+          1,
+          "C"
+        ]
+      ]
+    ],
+    "field": {
+      "columns_per_direction": 4608,
+      "contrasts": {
+        "clock": {
+          "analyzer_changed_next_chord": 0,
+          "matter_changed_path": 0
+        },
+        "feedback": {
+          "analyzer_changed_next_chord": 0,
+          "matter_changed_path": 20
+        },
+        "matter": {
+          "analyzer_changed_next_chord": 20,
+          "matter_changed_path": 0
+        },
+        "none": {
+          "analyzer_changed_next_chord": 20,
+          "matter_changed_path": 20
+        },
+        "shape": {
+          "analyzer_changed_next_chord": 0,
+          "matter_changed_path": 0
+        },
+        "straight": {
+          "analyzer_changed_next_chord": 20,
+          "matter_changed_path": 0
+        }
+      },
+      "material_runs": 11520,
+      "operators": 144,
+      "pair_returns": 155520,
+      "pass": true,
+      "settings": 20,
+      "superpositions": 1440
+    },
+    "geometry": {
+      "larger": {
+        "branches": 80,
+        "different_work": 40,
+        "entrances": 20,
+        "forward": 8736,
+        "free_events": 109266,
+        "free_outside": 160,
+        "free_runs": 160,
+        "other_inverse": 155
+      },
+      "small": {
+        "already_enabled_outside": 38968,
+        "arcs": 826344,
+        "branches": 784,
+        "diamonds": 827532,
+        "entrances": 196,
+        "forward": 39424,
+        "ideals": 303073,
+        "max_ideals": 878,
+        "orders": 4103127227208610,
+        "other_inverse": 1559
+      }
+    },
+    "periods": [
+      [
+        1,
+        140
+      ],
+      [
+        2,
+        60
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        16,
+        4
+      ]
+    ],
+    "stream": {
+      "changed": 276,
+      "changes": 1680,
+      "different_work": 96,
+      "events": 218452,
+      "other_inverse": 320,
+      "outside": 320,
+      "returns": 3840,
+      "runs": 320
+    },
+    "stream_protocol": "b2bb9c24b041962c877727469ea3b30ea08e04c05c4201727ba8d5f2bbe7b4a2"
+  },
+  "stage": "M43"
+}

@@ -2,7 +2,9 @@
 
 **如果只给出输入、允许的观察和资源上限，能找到可以保存、组合和反复执行的局部结构吗？**
 
-**新实验**　[从混合读数找出可逆换线](docs/M42.md)。在原 20 万门预算内，36 个接口全部可以运行。原来超限的四个模型最多用 2,772 门、168 根线。对原有算术电路，门数与线数都下降。对能够分开制备钟模式的观察者，仍需在门和线之间选择。
+**新实验**　[让相位反馈控制快站到中心的连接](docs/M43.md)。320 次连续运行都能从未对齐的切面换序回退，其中 276 次改变了接弦先后。相干叠加只在成对边界验证。长期 3∶2 来自人为安排的补偿。
+
+[从混合读数找出可逆换线](docs/M42.md)。在原 20 万门预算内，36 个接口全部可以运行。原来超限的四个模型最多用 2,772 门、168 根线。对原有算术电路，门数与线数都下降。对能够分开制备钟模式的观察者，仍需在门和线之间选择。
 
 [追问消失的线性区别](docs/M41.md)。只给混合末端读数，独立修正后 36 个接口都能精确预测。其中 32 个能在预算内执行，4 个 69 维模型仍超过 20 万门。
 
@@ -43,6 +45,8 @@ python -m stlocal.factor_probe z/01/keep/none joint --word 1000
 python -m stlocal.predictive_probe z/01/keep/none g --gates
 python -m stlocal.dependence_probe z/02/keep/none g --gates
 python -m stlocal.switch_probe z/01/keep/none joint --track 5 --word 1000
+python -m stlocal.chamber_probe 5 6
+python -m stlocal.chamber_probe 5 6 --permanent
 ```
 
 **研究入口**　[第四份综合报告](FOURTH_REPORT.md) · [下载离线实验手册](https://github.com/zhixuanlyu-beep/spacetime-local-computing/raw/refs/tags/M31/docs/fieldbook.html) · [手册用法和失败前缀](docs/M31.md) · [后续计划](FOLLOW_UP.md) · [阶段记录](PLAN.md)
