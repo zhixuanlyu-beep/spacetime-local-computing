@@ -1,0 +1,166 @@
+{
+  "checks": {
+    "closed_after_limit": 12,
+    "graphs": 95,
+    "learners": 1728,
+    "lower_bounds": 112,
+    "primary_matches": 276,
+    "queries": 2198994
+  },
+  "details": "04b2169dfc2b88fb590bc3bbc7f2cff051a2ecc50cc79f00383f872bba813aac",
+  "groups": {
+    "held": {
+      "count": 72,
+      "passes": true,
+      "strategies": {
+        "adaptive0": {
+          "exact": 51,
+          "limit": 20,
+          "permutation_misses": 1,
+          "queries": 214027,
+          "symbols": 3311262,
+          "wrong": 1
+        },
+        "adaptive1": {
+          "exact": 52,
+          "limit": 20,
+          "permutation_misses": 0,
+          "queries": 197161,
+          "symbols": 2828907
+        },
+        "adaptive3": {
+          "exact": 52,
+          "limit": 20,
+          "permutation_misses": 0,
+          "queries": 234700,
+          "symbols": 2956473
+        },
+        "fixed3": {
+          "exact": 31,
+          "limit": 16,
+          "permutation_misses": 0,
+          "queries": 144376,
+          "symbols": 1572576,
+          "wrong": 25
+        },
+        "fixed5": {
+          "exact": 44,
+          "limit": 20,
+          "permutation_misses": 0,
+          "queries": 667320,
+          "symbols": 8779408,
+          "wrong": 8
+        },
+        "matched": {
+          "exact": 36,
+          "limit": 16,
+          "permutation_misses": 0,
+          "queries": 189967,
+          "symbols": 2182470,
+          "wrong": 20
+        }
+      }
+    },
+    "known": {
+      "count": 216,
+      "passes": true,
+      "strategies": {
+        "adaptive0": {
+          "exact": 194,
+          "permutation_misses": 22,
+          "queries": 30560,
+          "symbols": 421315,
+          "wrong": 22
+        },
+        "adaptive1": {
+          "exact": 212,
+          "permutation_misses": 4,
+          "queries": 35429,
+          "symbols": 465806,
+          "wrong": 4
+        },
+        "adaptive3": {
+          "exact": 216,
+          "permutation_misses": 0,
+          "queries": 84226,
+          "symbols": 1106922
+        },
+        "fixed3": {
+          "exact": 192,
+          "permutation_misses": 0,
+          "queries": 53752,
+          "symbols": 544272,
+          "wrong": 24
+        },
+        "fixed5": {
+          "exact": 204,
+          "permutation_misses": 0,
+          "queries": 282344,
+          "symbols": 4004784,
+          "wrong": 12
+        },
+        "matched": {
+          "exact": 192,
+          "permutation_misses": 0,
+          "queries": 65132,
+          "symbols": 726672,
+          "wrong": 24
+        }
+      }
+    },
+    "novel": {
+      "count": 58,
+      "passes": true,
+      "strategies": {
+        "adaptive0": {
+          "exact": 45,
+          "limit": 12,
+          "permutation_misses": 1,
+          "queries": 135014,
+          "symbols": 2000902,
+          "wrong": 1
+        },
+        "adaptive1": {
+          "exact": 46,
+          "limit": 12,
+          "permutation_misses": 0,
+          "queries": 125056,
+          "symbols": 1727982
+        },
+        "adaptive3": {
+          "exact": 46,
+          "limit": 12,
+          "permutation_misses": 0,
+          "queries": 154707,
+          "symbols": 1874427
+        },
+        "fixed3": {
+          "exact": 28,
+          "limit": 10,
+          "permutation_misses": 0,
+          "queries": 98014,
+          "symbols": 1035076,
+          "wrong": 20
+        },
+        "fixed5": {
+          "exact": 39,
+          "limit": 12,
+          "permutation_misses": 0,
+          "queries": 449606,
+          "symbols": 5740148,
+          "wrong": 7
+        },
+        "matched": {
+          "exact": 33,
+          "limit": 10,
+          "permutation_misses": 0,
+          "queries": 125823,
+          "symbols": 1394320,
+          "wrong": 15
+        }
+      }
+    }
+  },
+  "open": [],
+  "protocol": "6a50fcdddb454a31d52dcb008e9eea7171de6cedef165618eb39579c2707e542"
+}

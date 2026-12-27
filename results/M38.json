@@ -1,0 +1,1791 @@
+{
+  "format": 1,
+  "protocol": "1117a64c702ccfb45ef3ff88b6ac5525cc524b55d3d76c11879e5056ce3738b4",
+  "raw_sha256": {
+    "M38-active.json.gz": "0d5b62d04f4d088b0871848f6b5890ec6fbabc319511a5fe11c0c111526bb601"
+  },
+  "result": {
+    "compilation": {
+      "compiled": 260,
+      "dirty_round_trips": 896,
+      "gates": 71432,
+      "graphs": 95,
+      "rows_per_order": 7350,
+      "size": 8,
+      "unverified": 20
+    },
+    "frozen": "7d762931515f6597a775b11cf102f083b709fdc7f7d2557a9c8df56f0dc6551d",
+    "groups": {
+      "held": {
+        "by_view": {
+          "g": {
+            "changes": {
+              "adaptive0": {
+                "gained": [],
+                "lost": []
+              },
+              "adaptive1": {
+                "gained": [],
+                "lost": []
+              },
+              "fixed3": {
+                "gained": [
+                  "k1/01/keep/none/g",
+                  "k1/02/keep/none/g",
+                  "k1/03/keep/none/g",
+                  "k1/10/keep/none/g",
+                  "k1/12/keep/none/g",
+                  "z/02/keep/none/g",
+                  "z/02/off/none/g",
+                  "z/13/keep/none/g",
+                  "z/13/off/none/g"
+                ],
+                "lost": []
+              },
+              "fixed5": {
+                "gained": [
+                  "k1/02/keep/none/g",
+                  "z/02/keep/none/g",
+                  "z/13/keep/none/g",
+                  "z/13/off/none/g"
+                ],
+                "lost": []
+              },
+              "matched": {
+                "gained": [
+                  "k1/02/keep/none/g",
+                  "z/02/keep/none/g",
+                  "z/13/keep/none/g",
+                  "z/13/off/none/g"
+                ],
+                "lost": []
+              }
+            },
+            "count": 24,
+            "methods": {
+              "adaptive0": {
+                "attempts": 24,
+                "budget_hits": 8,
+                "collisions": 121,
+                "exact": 16,
+                "limit": 4,
+                "longest": 54,
+                "open": 4,
+                "permutation_misses": 0,
+                "queries": 72028,
+                "requests": 240517,
+                "symbols": 1179153,
+                "training_misses": 0
+              },
+              "adaptive1": {
+                "attempts": 24,
+                "budget_hits": 8,
+                "collisions": 83,
+                "exact": 16,
+                "limit": 4,
+                "longest": 35,
+                "open": 4,
+                "permutation_misses": 0,
+                "queries": 61242,
+                "requests": 191474,
+                "symbols": 843124,
+                "training_misses": 0
+              },
+              "adaptive3": {
+                "attempts": 24,
+                "budget_hits": 8,
+                "collisions": 18,
+                "exact": 16,
+                "limit": 4,
+                "longest": 35,
+                "open": 4,
+                "permutation_misses": 0,
+                "queries": 72648,
+                "requests": 182387,
+                "symbols": 893827,
+                "training_misses": 0
+              },
+              "fixed3": {
+                "attempts": 24,
+                "budget_hits": 8,
+                "collisions": 0,
+                "exact": 7,
+                "limit": 4,
+                "longest": 13,
+                "open": 4,
+                "permutation_misses": 0,
+                "queries": 52328,
+                "requests": 97800,
+                "symbols": 532608,
+                "training_misses": 0,
+                "wrong": 9
+              },
+              "fixed5": {
+                "attempts": 24,
+                "budget_hits": 8,
+                "collisions": 0,
+                "exact": 12,
+                "limit": 4,
+                "longest": 31,
+                "open": 4,
+                "permutation_misses": 0,
+                "queries": 219272,
+                "requests": 430227,
+                "symbols": 2847216,
+                "training_misses": 0,
+                "wrong": 4
+              },
+              "matched": {
+                "attempts": 24,
+                "budget_hits": 8,
+                "collisions": 0,
+                "exact": 12,
+                "limit": 4,
+                "longest": 21,
+                "open": 4,
+                "permutation_misses": 0,
+                "queries": 62103,
+                "requests": 116733,
+                "symbols": 656462,
+                "training_misses": 0,
+                "wrong": 4
+              }
+            },
+            "passes": false
+          },
+          "joint": {
+            "changes": {
+              "adaptive0": {
+                "gained": [],
+                "lost": []
+              },
+              "adaptive1": {
+                "gained": [],
+                "lost": []
+              },
+              "fixed3": {
+                "gained": [
+                  "k1/02/keep/none/joint",
+                  "z/02/keep/none/joint",
+                  "z/13/keep/none/joint",
+                  "z/13/off/none/joint"
+                ],
+                "lost": []
+              },
+              "fixed5": {
+                "gained": [],
+                "lost": []
+              },
+              "matched": {
+                "gained": [
+                  "k1/02/keep/none/joint",
+                  "z/02/keep/none/joint",
+                  "z/13/keep/none/joint",
+                  "z/13/off/none/joint"
+                ],
+                "lost": []
+              }
+            },
+            "count": 24,
+            "methods": {
+              "adaptive0": {
+                "attempts": 24,
+                "budget_hits": 8,
+                "collisions": 78,
+                "exact": 16,
+                "limit": 4,
+                "longest": 34,
+                "open": 4,
+                "permutation_misses": 0,
+                "queries": 41715,
+                "requests": 111574,
+                "symbols": 583286,
+                "training_misses": 0
+              },
+              "adaptive1": {
+                "attempts": 24,
+                "budget_hits": 8,
+                "collisions": 48,
+                "exact": 16,
+                "limit": 4,
+                "longest": 33,
+                "open": 4,
+                "permutation_misses": 0,
+                "queries": 35417,
+                "requests": 94280,
+                "symbols": 451092,
+                "training_misses": 0
+              },
+              "adaptive3": {
+                "attempts": 24,
+                "budget_hits": 8,
+                "collisions": 4,
+                "exact": 16,
+                "limit": 4,
+                "longest": 33,
+                "open": 4,
+                "permutation_misses": 0,
+                "queries": 62352,
+                "requests": 141280,
+                "symbols": 744644,
+                "training_misses": 0
+              },
+              "fixed3": {
+                "attempts": 24,
+                "budget_hits": 8,
+                "collisions": 0,
+                "exact": 12,
+                "limit": 4,
+                "longest": 30,
+                "open": 4,
+                "permutation_misses": 0,
+                "queries": 58632,
+                "requests": 109620,
+                "symbols": 669504,
+                "training_misses": 0,
+                "wrong": 4
+              },
+              "fixed5": {
+                "attempts": 24,
+                "budget_hits": 8,
+                "collisions": 0,
+                "exact": 16,
+                "limit": 4,
+                "longest": 33,
+                "open": 4,
+                "permutation_misses": 0,
+                "queries": 237640,
+                "requests": 466389,
+                "symbols": 3253040,
+                "training_misses": 0
+              },
+              "matched": {
+                "attempts": 24,
+                "budget_hits": 8,
+                "collisions": 0,
+                "exact": 12,
+                "limit": 4,
+                "longest": 32,
+                "open": 4,
+                "permutation_misses": 0,
+                "queries": 61308,
+                "requests": 114848,
+                "symbols": 722240,
+                "training_misses": 0,
+                "wrong": 4
+              }
+            },
+            "passes": false
+          },
+          "p": {
+            "changes": {
+              "adaptive0": {
+                "gained": [
+                  "k1/13/off/none/p"
+                ],
+                "lost": []
+              },
+              "adaptive1": {
+                "gained": [],
+                "lost": []
+              },
+              "fixed3": {
+                "gained": [
+                  "k1/01/keep/none/p",
+                  "k1/03/keep/none/p",
+                  "k1/10/keep/none/p",
+                  "k1/12/keep/none/p",
+                  "z/01/off/none/p",
+                  "z/03/off/none/p",
+                  "z/10/off/none/p",
+                  "z/12/off/none/p"
+                ],
+                "lost": []
+              },
+              "fixed5": {
+                "gained": [
+                  "k1/01/keep/none/p",
+                  "k1/03/keep/none/p",
+                  "k1/10/keep/none/p",
+                  "k1/12/keep/none/p"
+                ],
+                "lost": []
+              },
+              "matched": {
+                "gained": [
+                  "k1/01/keep/none/p",
+                  "k1/03/keep/none/p",
+                  "k1/10/keep/none/p",
+                  "k1/12/keep/none/p",
+                  "z/01/off/none/p",
+                  "z/03/off/none/p",
+                  "z/10/off/none/p",
+                  "z/12/off/none/p"
+                ],
+                "lost": []
+              }
+            },
+            "count": 24,
+            "methods": {
+              "adaptive0": {
+                "attempts": 24,
+                "budget_hits": 4,
+                "collisions": 160,
+                "exact": 19,
+                "longest": 45,
+                "open": 4,
+                "permutation_misses": 1,
+                "queries": 100284,
+                "requests": 462584,
+                "symbols": 1548823,
+                "training_misses": 0,
+                "wrong": 1
+              },
+              "adaptive1": {
+                "attempts": 24,
+                "budget_hits": 4,
+                "collisions": 124,
+                "exact": 20,
+                "longest": 39,
+                "open": 4,
+                "permutation_misses": 0,
+                "queries": 100502,
+                "requests": 456321,
+                "symbols": 1534691,
+                "training_misses": 0
+              },
+              "adaptive3": {
+                "attempts": 24,
+                "budget_hits": 4,
+                "collisions": 50,
+                "exact": 20,
+                "longest": 25,
+                "open": 4,
+                "permutation_misses": 0,
+                "queries": 99700,
+                "requests": 448991,
+                "symbols": 1318002,
+                "training_misses": 0
+              },
+              "fixed3": {
+                "attempts": 24,
+                "budget_hits": 0,
+                "collisions": 0,
+                "exact": 12,
+                "longest": 23,
+                "open": 4,
+                "permutation_misses": 0,
+                "queries": 33416,
+                "requests": 62340,
+                "symbols": 370464,
+                "training_misses": 0,
+                "wrong": 8
+              },
+              "fixed5": {
+                "attempts": 24,
+                "budget_hits": 4,
+                "collisions": 0,
+                "exact": 16,
+                "longest": 20,
+                "open": 4,
+                "permutation_misses": 0,
+                "queries": 210408,
+                "requests": 412776,
+                "symbols": 2679152,
+                "training_misses": 0,
+                "wrong": 4
+              },
+              "matched": {
+                "attempts": 24,
+                "budget_hits": 0,
+                "collisions": 0,
+                "exact": 12,
+                "longest": 19,
+                "open": 4,
+                "permutation_misses": 0,
+                "queries": 66556,
+                "requests": 126508,
+                "symbols": 803768,
+                "training_misses": 0,
+                "wrong": 8
+              }
+            },
+            "passes": false
+          }
+        },
+        "changes": {
+          "adaptive0": {
+            "gained": [
+              "k1/13/off/none/p"
+            ],
+            "lost": []
+          },
+          "adaptive1": {
+            "gained": [],
+            "lost": []
+          },
+          "fixed3": {
+            "gained": [
+              "k1/01/keep/none/g",
+              "k1/01/keep/none/p",
+              "k1/02/keep/none/g",
+              "k1/02/keep/none/joint",
+              "k1/03/keep/none/g",
+              "k1/03/keep/none/p",
+              "k1/10/keep/none/g",
+              "k1/10/keep/none/p",
+              "k1/12/keep/none/g",
+              "k1/12/keep/none/p",
+              "z/01/off/none/p",
+              "z/02/keep/none/g",
+              "z/02/keep/none/joint",
+              "z/02/off/none/g",
+              "z/03/off/none/p",
+              "z/10/off/none/p",
+              "z/12/off/none/p",
+              "z/13/keep/none/g",
+              "z/13/keep/none/joint",
+              "z/13/off/none/g",
+              "z/13/off/none/joint"
+            ],
+            "lost": []
+          },
+          "fixed5": {
+            "gained": [
+              "k1/01/keep/none/p",
+              "k1/02/keep/none/g",
+              "k1/03/keep/none/p",
+              "k1/10/keep/none/p",
+              "k1/12/keep/none/p",
+              "z/02/keep/none/g",
+              "z/13/keep/none/g",
+              "z/13/off/none/g"
+            ],
+            "lost": []
+          },
+          "matched": {
+            "gained": [
+              "k1/01/keep/none/p",
+              "k1/02/keep/none/g",
+              "k1/02/keep/none/joint",
+              "k1/03/keep/none/p",
+              "k1/10/keep/none/p",
+              "k1/12/keep/none/p",
+              "z/01/off/none/p",
+              "z/02/keep/none/g",
+              "z/02/keep/none/joint",
+              "z/03/off/none/p",
+              "z/10/off/none/p",
+              "z/12/off/none/p",
+              "z/13/keep/none/g",
+              "z/13/keep/none/joint",
+              "z/13/off/none/g",
+              "z/13/off/none/joint"
+            ],
+            "lost": []
+          }
+        },
+        "count": 72,
+        "distinct": 52,
+        "methods": {
+          "adaptive0": {
+            "attempts": 72,
+            "budget_hits": 20,
+            "collisions": 359,
+            "exact": 51,
+            "limit": 8,
+            "longest": 54,
+            "open": 12,
+            "permutation_misses": 1,
+            "queries": 214027,
+            "requests": 814675,
+            "symbols": 3311262,
+            "training_misses": 0,
+            "wrong": 1
+          },
+          "adaptive1": {
+            "attempts": 72,
+            "budget_hits": 20,
+            "collisions": 255,
+            "exact": 52,
+            "limit": 8,
+            "longest": 39,
+            "open": 12,
+            "permutation_misses": 0,
+            "queries": 197161,
+            "requests": 742075,
+            "symbols": 2828907,
+            "training_misses": 0
+          },
+          "adaptive3": {
+            "attempts": 72,
+            "budget_hits": 20,
+            "collisions": 72,
+            "exact": 52,
+            "limit": 8,
+            "longest": 35,
+            "open": 12,
+            "permutation_misses": 0,
+            "queries": 234700,
+            "requests": 772658,
+            "symbols": 2956473,
+            "training_misses": 0
+          },
+          "fixed3": {
+            "attempts": 72,
+            "budget_hits": 16,
+            "collisions": 0,
+            "exact": 31,
+            "limit": 8,
+            "longest": 30,
+            "open": 12,
+            "permutation_misses": 0,
+            "queries": 144376,
+            "requests": 269760,
+            "symbols": 1572576,
+            "training_misses": 0,
+            "wrong": 21
+          },
+          "fixed5": {
+            "attempts": 72,
+            "budget_hits": 20,
+            "collisions": 0,
+            "exact": 44,
+            "limit": 8,
+            "longest": 33,
+            "open": 12,
+            "permutation_misses": 0,
+            "queries": 667320,
+            "requests": 1309392,
+            "symbols": 8779408,
+            "training_misses": 0,
+            "wrong": 8
+          },
+          "matched": {
+            "attempts": 72,
+            "budget_hits": 16,
+            "collisions": 0,
+            "exact": 36,
+            "limit": 8,
+            "longest": 32,
+            "open": 12,
+            "permutation_misses": 0,
+            "queries": 189967,
+            "requests": 358089,
+            "symbols": 2182470,
+            "training_misses": 0,
+            "wrong": 16
+          }
+        },
+        "passes": false
+      },
+      "known": {
+        "by_view": {
+          "g": {
+            "changes": {
+              "adaptive0": {
+                "gained": [
+                  "k1/1/erase/none/g",
+                  "k1/1/keep/none/g",
+                  "k1/1/off/none/g",
+                  "k1/2/erase/none/g",
+                  "k1/2/off/none/g",
+                  "k1/3/erase/none/g",
+                  "k1/3/keep/none/g",
+                  "k1/3/off/matter/g",
+                  "k1/3/off/none/g",
+                  "k3/1/erase/none/g",
+                  "k3/1/keep/none/g",
+                  "k3/1/off/none/g",
+                  "k3/2/erase/none/g",
+                  "k3/2/off/none/g",
+                  "k3/3/erase/none/g",
+                  "k3/3/keep/none/g",
+                  "k3/3/off/none/g"
+                ],
+                "lost": []
+              },
+              "adaptive1": {
+                "gained": [
+                  "k1/2/erase/none/g",
+                  "k1/2/off/none/g",
+                  "k3/2/erase/none/g",
+                  "k3/2/off/none/g"
+                ],
+                "lost": []
+              },
+              "fixed3": {
+                "gained": [
+                  "k1/0/keep/none/g",
+                  "k1/2/keep/none/g",
+                  "k3/0/keep/none/g",
+                  "k3/2/keep/none/g",
+                  "z/0/keep/none/g",
+                  "z/1/erase/none/g",
+                  "z/1/keep/none/g",
+                  "z/1/off/none/g",
+                  "z/2/keep/none/g",
+                  "z/3/erase/none/g",
+                  "z/3/keep/none/g",
+                  "z/3/off/none/g"
+                ],
+                "lost": []
+              },
+              "fixed5": {
+                "gained": [
+                  "k1/0/keep/none/g",
+                  "k1/2/keep/none/g",
+                  "k3/0/keep/none/g",
+                  "k3/2/keep/none/g",
+                  "z/0/keep/none/g",
+                  "z/1/erase/none/g",
+                  "z/1/keep/none/g",
+                  "z/1/off/none/g",
+                  "z/2/keep/none/g",
+                  "z/3/erase/none/g",
+                  "z/3/keep/none/g",
+                  "z/3/off/none/g"
+                ],
+                "lost": []
+              },
+              "matched": {
+                "gained": [
+                  "k1/0/keep/none/g",
+                  "k1/2/keep/none/g",
+                  "k3/0/keep/none/g",
+                  "k3/2/keep/none/g",
+                  "z/0/keep/none/g",
+                  "z/1/erase/none/g",
+                  "z/1/keep/none/g",
+                  "z/1/off/none/g",
+                  "z/2/keep/none/g",
+                  "z/3/erase/none/g",
+                  "z/3/keep/none/g",
+                  "z/3/off/none/g"
+                ],
+                "lost": []
+              }
+            },
+            "count": 72,
+            "methods": {
+              "adaptive0": {
+                "attempts": 72,
+                "budget_hits": 0,
+                "collisions": 128,
+                "exact": 55,
+                "longest": 34,
+                "permutation_misses": 17,
+                "queries": 15762,
+                "requests": 56139,
+                "symbols": 234755,
+                "training_misses": 0,
+                "wrong": 17
+              },
+              "adaptive1": {
+                "attempts": 72,
+                "budget_hits": 0,
+                "collisions": 81,
+                "exact": 68,
+                "longest": 33,
+                "permutation_misses": 4,
+                "queries": 17935,
+                "requests": 47626,
+                "symbols": 252300,
+                "training_misses": 0,
+                "wrong": 4
+              },
+              "adaptive3": {
+                "attempts": 72,
+                "budget_hits": 0,
+                "collisions": 22,
+                "exact": 72,
+                "longest": 33,
+                "permutation_misses": 0,
+                "queries": 40682,
+                "requests": 103374,
+                "symbols": 577310,
+                "training_misses": 0
+              },
+              "fixed3": {
+                "attempts": 72,
+                "budget_hits": 0,
+                "collisions": 0,
+                "exact": 60,
+                "longest": 12,
+                "permutation_misses": 0,
+                "queries": 15864,
+                "requests": 28800,
+                "symbols": 114096,
+                "training_misses": 0,
+                "wrong": 12
+              },
+              "fixed5": {
+                "attempts": 72,
+                "budget_hits": 0,
+                "collisions": 0,
+                "exact": 60,
+                "longest": 32,
+                "permutation_misses": 0,
+                "queries": 119096,
+                "requests": 230076,
+                "symbols": 1770256,
+                "training_misses": 0,
+                "wrong": 12
+              },
+              "matched": {
+                "attempts": 72,
+                "budget_hits": 0,
+                "collisions": 0,
+                "exact": 60,
+                "longest": 21,
+                "permutation_misses": 0,
+                "queries": 23316,
+                "requests": 43014,
+                "symbols": 231264,
+                "training_misses": 0,
+                "wrong": 12
+              }
+            },
+            "passes": true
+          },
+          "joint": {
+            "changes": {
+              "adaptive0": {
+                "gained": [],
+                "lost": []
+              },
+              "adaptive1": {
+                "gained": [],
+                "lost": []
+              },
+              "fixed3": {
+                "gained": [
+                  "k1/0/keep/none/joint",
+                  "k1/2/keep/none/joint",
+                  "k3/0/keep/none/joint",
+                  "k3/2/keep/none/joint",
+                  "z/0/keep/none/joint",
+                  "z/1/erase/none/joint",
+                  "z/1/keep/none/joint",
+                  "z/1/off/none/joint",
+                  "z/2/keep/none/joint",
+                  "z/3/erase/none/joint",
+                  "z/3/keep/none/joint",
+                  "z/3/off/none/joint"
+                ],
+                "lost": []
+              },
+              "fixed5": {
+                "gained": [],
+                "lost": []
+              },
+              "matched": {
+                "gained": [
+                  "k1/0/keep/none/joint",
+                  "k1/2/keep/none/joint",
+                  "k3/0/keep/none/joint",
+                  "k3/2/keep/none/joint",
+                  "z/0/keep/none/joint",
+                  "z/1/erase/none/joint",
+                  "z/1/keep/none/joint",
+                  "z/1/off/none/joint",
+                  "z/2/keep/none/joint",
+                  "z/3/erase/none/joint",
+                  "z/3/keep/none/joint",
+                  "z/3/off/none/joint"
+                ],
+                "lost": []
+              }
+            },
+            "count": 72,
+            "methods": {
+              "adaptive0": {
+                "attempts": 72,
+                "budget_hits": 0,
+                "collisions": 79,
+                "exact": 72,
+                "longest": 32,
+                "permutation_misses": 0,
+                "queries": 12245,
+                "requests": 29392,
+                "symbols": 168973,
+                "training_misses": 0
+              },
+              "adaptive1": {
+                "attempts": 72,
+                "budget_hits": 0,
+                "collisions": 34,
+                "exact": 72,
+                "longest": 32,
+                "permutation_misses": 0,
+                "queries": 14514,
+                "requests": 36678,
+                "symbols": 195154,
+                "training_misses": 0
+              },
+              "adaptive3": {
+                "attempts": 72,
+                "budget_hits": 0,
+                "collisions": 12,
+                "exact": 72,
+                "longest": 32,
+                "permutation_misses": 0,
+                "queries": 35248,
+                "requests": 102736,
+                "symbols": 474156,
+                "training_misses": 0
+              },
+              "fixed3": {
+                "attempts": 72,
+                "budget_hits": 0,
+                "collisions": 0,
+                "exact": 60,
+                "longest": 29,
+                "permutation_misses": 0,
+                "queries": 29592,
+                "requests": 54540,
+                "symbols": 374720,
+                "training_misses": 0,
+                "wrong": 12
+              },
+              "fixed5": {
+                "attempts": 72,
+                "budget_hits": 0,
+                "collisions": 0,
+                "exact": 72,
+                "longest": 32,
+                "permutation_misses": 0,
+                "queries": 129848,
+                "requests": 251244,
+                "symbols": 1946192,
+                "training_misses": 0
+              },
+              "matched": {
+                "attempts": 72,
+                "budget_hits": 0,
+                "collisions": 0,
+                "exact": 60,
+                "longest": 30,
+                "permutation_misses": 0,
+                "queries": 33520,
+                "requests": 62212,
+                "symbols": 439952,
+                "training_misses": 0,
+                "wrong": 12
+              }
+            },
+            "passes": true
+          },
+          "p": {
+            "changes": {
+              "adaptive0": {
+                "gained": [
+                  "k1/1/erase/none/p",
+                  "k1/1/off/none/p",
+                  "k1/3/off/feedback/p",
+                  "k3/3/erase/none/p",
+                  "k3/3/off/none/p"
+                ],
+                "lost": []
+              },
+              "adaptive1": {
+                "gained": [],
+                "lost": []
+              },
+              "fixed3": {
+                "gained": [],
+                "lost": []
+              },
+              "fixed5": {
+                "gained": [],
+                "lost": []
+              },
+              "matched": {
+                "gained": [],
+                "lost": []
+              }
+            },
+            "count": 72,
+            "methods": {
+              "adaptive0": {
+                "attempts": 72,
+                "budget_hits": 0,
+                "collisions": 92,
+                "exact": 67,
+                "longest": 18,
+                "permutation_misses": 5,
+                "queries": 2553,
+                "requests": 6864,
+                "symbols": 17587,
+                "training_misses": 0,
+                "wrong": 5
+              },
+              "adaptive1": {
+                "attempts": 72,
+                "budget_hits": 0,
+                "collisions": 62,
+                "exact": 72,
+                "longest": 17,
+                "permutation_misses": 0,
+                "queries": 2980,
+                "requests": 7338,
+                "symbols": 18352,
+                "training_misses": 0
+              },
+              "adaptive3": {
+                "attempts": 72,
+                "budget_hits": 0,
+                "collisions": 0,
+                "exact": 72,
+                "longest": 17,
+                "permutation_misses": 0,
+                "queries": 8296,
+                "requests": 14610,
+                "symbols": 55456,
+                "training_misses": 0
+              },
+              "fixed3": {
+                "attempts": 72,
+                "budget_hits": 0,
+                "collisions": 0,
+                "exact": 72,
+                "longest": 17,
+                "permutation_misses": 0,
+                "queries": 8296,
+                "requests": 14610,
+                "symbols": 55456,
+                "training_misses": 0
+              },
+              "fixed5": {
+                "attempts": 72,
+                "budget_hits": 0,
+                "collisions": 0,
+                "exact": 72,
+                "longest": 19,
+                "permutation_misses": 0,
+                "queries": 33400,
+                "requests": 61362,
+                "symbols": 288336,
+                "training_misses": 0
+              },
+              "matched": {
+                "attempts": 72,
+                "budget_hits": 0,
+                "collisions": 0,
+                "exact": 72,
+                "longest": 17,
+                "permutation_misses": 0,
+                "queries": 8296,
+                "requests": 14610,
+                "symbols": 55456,
+                "training_misses": 0
+              }
+            },
+            "passes": false
+          }
+        },
+        "changes": {
+          "adaptive0": {
+            "gained": [
+              "k1/1/erase/none/g",
+              "k1/1/erase/none/p",
+              "k1/1/keep/none/g",
+              "k1/1/off/none/g",
+              "k1/1/off/none/p",
+              "k1/2/erase/none/g",
+              "k1/2/off/none/g",
+              "k1/3/erase/none/g",
+              "k1/3/keep/none/g",
+              "k1/3/off/feedback/p",
+              "k1/3/off/matter/g",
+              "k1/3/off/none/g",
+              "k3/1/erase/none/g",
+              "k3/1/keep/none/g",
+              "k3/1/off/none/g",
+              "k3/2/erase/none/g",
+              "k3/2/off/none/g",
+              "k3/3/erase/none/g",
+              "k3/3/erase/none/p",
+              "k3/3/keep/none/g",
+              "k3/3/off/none/g",
+              "k3/3/off/none/p"
+            ],
+            "lost": []
+          },
+          "adaptive1": {
+            "gained": [
+              "k1/2/erase/none/g",
+              "k1/2/off/none/g",
+              "k3/2/erase/none/g",
+              "k3/2/off/none/g"
+            ],
+            "lost": []
+          },
+          "fixed3": {
+            "gained": [
+              "k1/0/keep/none/g",
+              "k1/0/keep/none/joint",
+              "k1/2/keep/none/g",
+              "k1/2/keep/none/joint",
+              "k3/0/keep/none/g",
+              "k3/0/keep/none/joint",
+              "k3/2/keep/none/g",
+              "k3/2/keep/none/joint",
+              "z/0/keep/none/g",
+              "z/0/keep/none/joint",
+              "z/1/erase/none/g",
+              "z/1/erase/none/joint",
+              "z/1/keep/none/g",
+              "z/1/keep/none/joint",
+              "z/1/off/none/g",
+              "z/1/off/none/joint",
+              "z/2/keep/none/g",
+              "z/2/keep/none/joint",
+              "z/3/erase/none/g",
+              "z/3/erase/none/joint",
+              "z/3/keep/none/g",
+              "z/3/keep/none/joint",
+              "z/3/off/none/g",
+              "z/3/off/none/joint"
+            ],
+            "lost": []
+          },
+          "fixed5": {
+            "gained": [
+              "k1/0/keep/none/g",
+              "k1/2/keep/none/g",
+              "k3/0/keep/none/g",
+              "k3/2/keep/none/g",
+              "z/0/keep/none/g",
+              "z/1/erase/none/g",
+              "z/1/keep/none/g",
+              "z/1/off/none/g",
+              "z/2/keep/none/g",
+              "z/3/erase/none/g",
+              "z/3/keep/none/g",
+              "z/3/off/none/g"
+            ],
+            "lost": []
+          },
+          "matched": {
+            "gained": [
+              "k1/0/keep/none/g",
+              "k1/0/keep/none/joint",
+              "k1/2/keep/none/g",
+              "k1/2/keep/none/joint",
+              "k3/0/keep/none/g",
+              "k3/0/keep/none/joint",
+              "k3/2/keep/none/g",
+              "k3/2/keep/none/joint",
+              "z/0/keep/none/g",
+              "z/0/keep/none/joint",
+              "z/1/erase/none/g",
+              "z/1/erase/none/joint",
+              "z/1/keep/none/g",
+              "z/1/keep/none/joint",
+              "z/1/off/none/g",
+              "z/1/off/none/joint",
+              "z/2/keep/none/g",
+              "z/2/keep/none/joint",
+              "z/3/erase/none/g",
+              "z/3/erase/none/joint",
+              "z/3/keep/none/g",
+              "z/3/keep/none/joint",
+              "z/3/off/none/g",
+              "z/3/off/none/joint"
+            ],
+            "lost": []
+          }
+        },
+        "count": 216,
+        "distinct": 54,
+        "methods": {
+          "adaptive0": {
+            "attempts": 216,
+            "budget_hits": 0,
+            "collisions": 299,
+            "exact": 194,
+            "longest": 34,
+            "permutation_misses": 22,
+            "queries": 30560,
+            "requests": 92395,
+            "symbols": 421315,
+            "training_misses": 0,
+            "wrong": 22
+          },
+          "adaptive1": {
+            "attempts": 216,
+            "budget_hits": 0,
+            "collisions": 177,
+            "exact": 212,
+            "longest": 33,
+            "permutation_misses": 4,
+            "queries": 35429,
+            "requests": 91642,
+            "symbols": 465806,
+            "training_misses": 0,
+            "wrong": 4
+          },
+          "adaptive3": {
+            "attempts": 216,
+            "budget_hits": 0,
+            "collisions": 34,
+            "exact": 216,
+            "longest": 33,
+            "permutation_misses": 0,
+            "queries": 84226,
+            "requests": 220720,
+            "symbols": 1106922,
+            "training_misses": 0
+          },
+          "fixed3": {
+            "attempts": 216,
+            "budget_hits": 0,
+            "collisions": 0,
+            "exact": 192,
+            "longest": 29,
+            "permutation_misses": 0,
+            "queries": 53752,
+            "requests": 97950,
+            "symbols": 544272,
+            "training_misses": 0,
+            "wrong": 24
+          },
+          "fixed5": {
+            "attempts": 216,
+            "budget_hits": 0,
+            "collisions": 0,
+            "exact": 204,
+            "longest": 32,
+            "permutation_misses": 0,
+            "queries": 282344,
+            "requests": 542682,
+            "symbols": 4004784,
+            "training_misses": 0,
+            "wrong": 12
+          },
+          "matched": {
+            "attempts": 216,
+            "budget_hits": 0,
+            "collisions": 0,
+            "exact": 192,
+            "longest": 30,
+            "permutation_misses": 0,
+            "queries": 65132,
+            "requests": 119836,
+            "symbols": 726672,
+            "training_misses": 0,
+            "wrong": 24
+          }
+        },
+        "passes": true
+      },
+      "novel": {
+        "by_view": {
+          "g": {
+            "changes": {
+              "adaptive0": {
+                "gained": [],
+                "lost": []
+              },
+              "adaptive1": {
+                "gained": [],
+                "lost": []
+              },
+              "fixed3": {
+                "gained": [
+                  "k1/01/keep/none/g",
+                  "k1/02/keep/none/g",
+                  "k1/03/keep/none/g",
+                  "k1/10/keep/none/g",
+                  "k1/12/keep/none/g",
+                  "z/02/keep/none/g",
+                  "z/02/off/none/g",
+                  "z/13/keep/none/g"
+                ],
+                "lost": []
+              },
+              "fixed5": {
+                "gained": [
+                  "k1/02/keep/none/g",
+                  "z/02/keep/none/g",
+                  "z/13/keep/none/g"
+                ],
+                "lost": []
+              },
+              "matched": {
+                "gained": [
+                  "k1/02/keep/none/g",
+                  "z/02/keep/none/g",
+                  "z/13/keep/none/g"
+                ],
+                "lost": []
+              }
+            },
+            "count": 18,
+            "methods": {
+              "adaptive0": {
+                "attempts": 18,
+                "budget_hits": 3,
+                "collisions": 86,
+                "exact": 15,
+                "limit": 3,
+                "longest": 38,
+                "permutation_misses": 0,
+                "queries": 32333,
+                "requests": 123295,
+                "symbols": 450634,
+                "training_misses": 0
+              },
+              "adaptive1": {
+                "attempts": 18,
+                "budget_hits": 3,
+                "collisions": 63,
+                "exact": 15,
+                "limit": 3,
+                "longest": 35,
+                "permutation_misses": 0,
+                "queries": 30553,
+                "requests": 120703,
+                "symbols": 408485,
+                "training_misses": 0
+              },
+              "adaptive3": {
+                "attempts": 18,
+                "budget_hits": 3,
+                "collisions": 17,
+                "exact": 15,
+                "limit": 3,
+                "longest": 35,
+                "permutation_misses": 0,
+                "queries": 39106,
+                "requests": 117467,
+                "symbols": 471777,
+                "training_misses": 0
+              },
+              "fixed3": {
+                "attempts": 18,
+                "budget_hits": 3,
+                "collisions": 0,
+                "exact": 7,
+                "limit": 3,
+                "longest": 13,
+                "permutation_misses": 0,
+                "queries": 25462,
+                "requests": 47505,
+                "symbols": 248884,
+                "training_misses": 0,
+                "wrong": 8
+              },
+              "fixed5": {
+                "attempts": 18,
+                "budget_hits": 3,
+                "collisions": 0,
+                "exact": 12,
+                "limit": 3,
+                "longest": 31,
+                "permutation_misses": 0,
+                "queries": 116558,
+                "requests": 228375,
+                "symbols": 1480420,
+                "training_misses": 0,
+                "wrong": 3
+              },
+              "matched": {
+                "attempts": 18,
+                "budget_hits": 3,
+                "collisions": 0,
+                "exact": 12,
+                "limit": 3,
+                "longest": 21,
+                "permutation_misses": 0,
+                "queries": 33021,
+                "requests": 62206,
+                "symbols": 339266,
+                "training_misses": 0,
+                "wrong": 3
+              }
+            },
+            "passes": true
+          },
+          "joint": {
+            "changes": {
+              "adaptive0": {
+                "gained": [],
+                "lost": []
+              },
+              "adaptive1": {
+                "gained": [],
+                "lost": []
+              },
+              "fixed3": {
+                "gained": [
+                  "k1/02/keep/none/joint",
+                  "z/02/keep/none/joint",
+                  "z/13/keep/none/joint"
+                ],
+                "lost": []
+              },
+              "fixed5": {
+                "gained": [],
+                "lost": []
+              },
+              "matched": {
+                "gained": [
+                  "k1/02/keep/none/joint",
+                  "z/02/keep/none/joint",
+                  "z/13/keep/none/joint"
+                ],
+                "lost": []
+              }
+            },
+            "count": 18,
+            "methods": {
+              "adaptive0": {
+                "attempts": 18,
+                "budget_hits": 3,
+                "collisions": 60,
+                "exact": 15,
+                "limit": 3,
+                "longest": 33,
+                "permutation_misses": 0,
+                "queries": 18802,
+                "requests": 58769,
+                "symbols": 234277,
+                "training_misses": 0
+              },
+              "adaptive1": {
+                "attempts": 18,
+                "budget_hits": 3,
+                "collisions": 38,
+                "exact": 15,
+                "limit": 3,
+                "longest": 33,
+                "permutation_misses": 0,
+                "queries": 17179,
+                "requests": 53228,
+                "symbols": 195057,
+                "training_misses": 0
+              },
+              "adaptive3": {
+                "attempts": 18,
+                "budget_hits": 3,
+                "collisions": 3,
+                "exact": 15,
+                "limit": 3,
+                "longest": 33,
+                "permutation_misses": 0,
+                "queries": 33244,
+                "requests": 76582,
+                "symbols": 387487,
+                "training_misses": 0
+              },
+              "fixed3": {
+                "attempts": 18,
+                "budget_hits": 3,
+                "collisions": 0,
+                "exact": 12,
+                "limit": 3,
+                "longest": 30,
+                "permutation_misses": 0,
+                "queries": 31062,
+                "requests": 58005,
+                "symbols": 345812,
+                "training_misses": 0,
+                "wrong": 3
+              },
+              "fixed5": {
+                "attempts": 18,
+                "budget_hits": 3,
+                "collisions": 0,
+                "exact": 15,
+                "limit": 3,
+                "longest": 33,
+                "permutation_misses": 0,
+                "queries": 127246,
+                "requests": 249417,
+                "symbols": 1705764,
+                "training_misses": 0
+              },
+              "matched": {
+                "attempts": 18,
+                "budget_hits": 3,
+                "collisions": 0,
+                "exact": 12,
+                "limit": 3,
+                "longest": 32,
+                "permutation_misses": 0,
+                "queries": 32632,
+                "requests": 61071,
+                "symbols": 375068,
+                "training_misses": 0,
+                "wrong": 3
+              }
+            },
+            "passes": true
+          },
+          "p": {
+            "changes": {
+              "adaptive0": {
+                "gained": [
+                  "k1/13/off/none/p"
+                ],
+                "lost": []
+              },
+              "adaptive1": {
+                "gained": [],
+                "lost": []
+              },
+              "fixed3": {
+                "gained": [
+                  "k1/01/keep/none/p",
+                  "k1/03/keep/none/p",
+                  "k1/10/keep/none/p",
+                  "k1/12/keep/none/p",
+                  "z/01/off/none/p",
+                  "z/10/off/none/p",
+                  "z/12/off/none/p"
+                ],
+                "lost": []
+              },
+              "fixed5": {
+                "gained": [
+                  "k1/01/keep/none/p",
+                  "k1/03/keep/none/p",
+                  "k1/10/keep/none/p",
+                  "k1/12/keep/none/p"
+                ],
+                "lost": []
+              },
+              "matched": {
+                "gained": [
+                  "k1/01/keep/none/p",
+                  "k1/03/keep/none/p",
+                  "k1/10/keep/none/p",
+                  "k1/12/keep/none/p",
+                  "z/01/off/none/p",
+                  "z/10/off/none/p",
+                  "z/12/off/none/p"
+                ],
+                "lost": []
+              }
+            },
+            "count": 16,
+            "methods": {
+              "adaptive0": {
+                "attempts": 16,
+                "budget_hits": 0,
+                "collisions": 103,
+                "exact": 15,
+                "longest": 24,
+                "permutation_misses": 1,
+                "queries": 27898,
+                "requests": 168069,
+                "symbols": 355670,
+                "training_misses": 0,
+                "wrong": 1
+              },
+              "adaptive1": {
+                "attempts": 16,
+                "budget_hits": 0,
+                "collisions": 81,
+                "exact": 16,
+                "longest": 23,
+                "permutation_misses": 0,
+                "queries": 28380,
+                "requests": 179581,
+                "symbols": 363339,
+                "training_misses": 0
+              },
+              "adaptive3": {
+                "attempts": 16,
+                "budget_hits": 0,
+                "collisions": 34,
+                "exact": 16,
+                "longest": 23,
+                "permutation_misses": 0,
+                "queries": 34932,
+                "requests": 186922,
+                "symbols": 412843,
+                "training_misses": 0
+              },
+              "fixed3": {
+                "attempts": 16,
+                "budget_hits": 0,
+                "collisions": 0,
+                "exact": 9,
+                "longest": 18,
+                "permutation_misses": 0,
+                "queries": 16064,
+                "requests": 29910,
+                "symbols": 162608,
+                "training_misses": 0,
+                "wrong": 7
+              },
+              "fixed5": {
+                "attempts": 16,
+                "budget_hits": 0,
+                "collisions": 0,
+                "exact": 12,
+                "longest": 20,
+                "permutation_misses": 0,
+                "queries": 89584,
+                "requests": 175392,
+                "symbols": 1097056,
+                "training_misses": 0,
+                "wrong": 4
+              },
+              "matched": {
+                "attempts": 16,
+                "budget_hits": 0,
+                "collisions": 0,
+                "exact": 9,
+                "longest": 18,
+                "permutation_misses": 0,
+                "queries": 22706,
+                "requests": 42970,
+                "symbols": 239518,
+                "training_misses": 0,
+                "wrong": 7
+              }
+            },
+            "passes": true
+          }
+        },
+        "changes": {
+          "adaptive0": {
+            "gained": [
+              "k1/13/off/none/p"
+            ],
+            "lost": []
+          },
+          "adaptive1": {
+            "gained": [],
+            "lost": []
+          },
+          "fixed3": {
+            "gained": [
+              "k1/01/keep/none/g",
+              "k1/01/keep/none/p",
+              "k1/02/keep/none/g",
+              "k1/02/keep/none/joint",
+              "k1/03/keep/none/g",
+              "k1/03/keep/none/p",
+              "k1/10/keep/none/g",
+              "k1/10/keep/none/p",
+              "k1/12/keep/none/g",
+              "k1/12/keep/none/p",
+              "z/01/off/none/p",
+              "z/02/keep/none/g",
+              "z/02/keep/none/joint",
+              "z/02/off/none/g",
+              "z/10/off/none/p",
+              "z/12/off/none/p",
+              "z/13/keep/none/g",
+              "z/13/keep/none/joint"
+            ],
+            "lost": []
+          },
+          "fixed5": {
+            "gained": [
+              "k1/01/keep/none/p",
+              "k1/02/keep/none/g",
+              "k1/03/keep/none/p",
+              "k1/10/keep/none/p",
+              "k1/12/keep/none/p",
+              "z/02/keep/none/g",
+              "z/13/keep/none/g"
+            ],
+            "lost": []
+          },
+          "matched": {
+            "gained": [
+              "k1/01/keep/none/p",
+              "k1/02/keep/none/g",
+              "k1/02/keep/none/joint",
+              "k1/03/keep/none/p",
+              "k1/10/keep/none/p",
+              "k1/12/keep/none/p",
+              "z/01/off/none/p",
+              "z/02/keep/none/g",
+              "z/02/keep/none/joint",
+              "z/10/off/none/p",
+              "z/12/off/none/p",
+              "z/13/keep/none/g",
+              "z/13/keep/none/joint"
+            ],
+            "lost": []
+          }
+        },
+        "count": 52,
+        "distinct": 52,
+        "methods": {
+          "adaptive0": {
+            "attempts": 52,
+            "budget_hits": 6,
+            "collisions": 249,
+            "exact": 45,
+            "limit": 6,
+            "longest": 38,
+            "permutation_misses": 1,
+            "queries": 79033,
+            "requests": 350133,
+            "symbols": 1040581,
+            "training_misses": 0,
+            "wrong": 1
+          },
+          "adaptive1": {
+            "attempts": 52,
+            "budget_hits": 6,
+            "collisions": 182,
+            "exact": 46,
+            "limit": 6,
+            "longest": 35,
+            "permutation_misses": 0,
+            "queries": 76112,
+            "requests": 353512,
+            "symbols": 966881,
+            "training_misses": 0
+          },
+          "adaptive3": {
+            "attempts": 52,
+            "budget_hits": 6,
+            "collisions": 54,
+            "exact": 46,
+            "limit": 6,
+            "longest": 35,
+            "permutation_misses": 0,
+            "queries": 107282,
+            "requests": 380971,
+            "symbols": 1272107,
+            "training_misses": 0
+          },
+          "fixed3": {
+            "attempts": 52,
+            "budget_hits": 6,
+            "collisions": 0,
+            "exact": 28,
+            "limit": 6,
+            "longest": 30,
+            "permutation_misses": 0,
+            "queries": 72588,
+            "requests": 135420,
+            "symbols": 757304,
+            "training_misses": 0,
+            "wrong": 18
+          },
+          "fixed5": {
+            "attempts": 52,
+            "budget_hits": 6,
+            "collisions": 0,
+            "exact": 39,
+            "limit": 6,
+            "longest": 33,
+            "permutation_misses": 0,
+            "queries": 333388,
+            "requests": 653184,
+            "symbols": 4283240,
+            "training_misses": 0,
+            "wrong": 7
+          },
+          "matched": {
+            "attempts": 52,
+            "budget_hits": 6,
+            "collisions": 0,
+            "exact": 33,
+            "limit": 6,
+            "longest": 32,
+            "permutation_misses": 0,
+            "queries": 88359,
+            "requests": 166247,
+            "symbols": 953852,
+            "training_misses": 0,
+            "wrong": 13
+          }
+        },
+        "passes": true
+      }
+    },
+    "open": [
+      "z/01/keep/none",
+      "z/03/keep/none",
+      "z/10/keep/none",
+      "z/12/keep/none"
+    ],
+    "state_histogram": [
+      [
+        1,
+        8
+      ],
+      [
+        2,
+        23
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        4,
+        61
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        8,
+        60
+      ],
+      [
+        12,
+        10
+      ],
+      [
+        16,
+        20
+      ],
+      [
+        24,
+        18
+      ],
+      [
+        32,
+        18
+      ],
+      [
+        48,
+        2
+      ],
+      [
+        64,
+        6
+      ],
+      [
+        96,
+        12
+      ],
+      [
+        128,
+        2
+      ],
+      [
+        192,
+        12
+      ],
+      [
+        288,
+        4
+      ],
+      [
+        384,
+        4
+      ],
+      [
+        4608,
+        8
+      ]
+    ]
+  },
+  "stage": "M38"
+}

@@ -2,7 +2,9 @@
 
 **如果只给出输入、允许的观察和资源上限，能找到可以保存、组合和反复执行的局部结构吗？**
 
-**新实验**　[把局部观察者编译成门图](docs/M37.md)，54 类末端分布可以用 M2 的可逆材料精确写出。合取共享把合计门数从 63,008 降到 18,392。隐藏内部表后，观察深度 3 时，216 个接口有 192 个能从查询找回完整转移。
+**新实验**　[根据可逆性冲突选择查询](docs/M38.md)，同样从深度 3 开始，原来的 216 个接口全部找回。加入输入能选择分析相位的装置，又找回 52/72 个接口。余下 20 个都超出 512 个状态的预算，可现场比较证明下界的任意两个前缀。
+
+[把局部观察者编译成门图](docs/M37.md)，54 类末端分布可以用 M2 的可逆材料精确写出。合取共享把合计门数从 63,008 降到 18,392。隐藏内部表后，观察深度 3 时，216 个接口有 192 个能从查询找回完整转移。
 
 [多输出分组](docs/M36.md)在 9 个换新条件中都命中了可复用的程序，却没有省过整图。即使提前知道下一批任务并允许保留前段任意合法片段，原计价下仍多用至少 3,889 单位工作。能否省下来还取决于留存价格和选择方法。
 
@@ -27,6 +29,8 @@ python -m stlocal.group_probe formula 62 --task 3
 python -m stlocal.rent_probe formula 62 1/2
 python -m stlocal.compiled_probe --ring 3 8 --count 4
 python -m stlocal.discover_probe k1/1/erase/none g 0 --material
+python -m stlocal.active_probe k1/0/keep/none g
+python -m stlocal.active_probe z/01/keep/none joint --pair 0 512
 ```
 
 **研究入口**　[第四份综合报告](FOURTH_REPORT.md) · [下载离线实验手册](https://github.com/zhixuanlyu-beep/spacetime-local-computing/raw/refs/tags/M31/docs/fieldbook.html) · [手册用法和失败前缀](docs/M31.md) · [后续计划](FOLLOW_UP.md) · [阶段记录](PLAN.md)
