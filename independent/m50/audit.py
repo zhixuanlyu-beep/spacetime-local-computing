@@ -146,6 +146,18 @@ def tasks(archive, prefix, name):
 
 def stream(kind):
     a, b = list(range(8)), list(range(8, 16))
+    if kind == "shuffled":
+        x, order = 50201, a*8
+        for _ in range(32):
+            ids = b.copy()
+            for j in range(7, 0, -1):
+                x = (1664525*x+1013904223) & 0xffffffff
+                k = x*(j+1) >> 32
+                ids[j], ids[k] = ids[k], ids[j]
+            order.extend(ids)
+        return order
+    if kind == "revisit":
+        return a*8 + (b*8+a*8)*2
     if kind == "blocks":
         return a*8 + [v for v in b for _ in range(8)]*4
     return a*8 + (a if kind == "repeat" else b)*32
@@ -206,7 +218,7 @@ def replay(row, kind, stock, tables, memo):
     execution = returns = layout = scans = 0
     fees = dict(request=0, update=0, victim=0, history=0, expiry=0)
     suffix = {k: [0]*8 for k in ("macro", "node", "bundle", "whole")}
-    held, past, planned, seq = {}, {}, {}, []
+    held, past, planned, seq, deadline = {}, {}, {}, [], {}
 
     def used():
         return sum(stock.size[k] for k in held)
@@ -226,6 +238,9 @@ def replay(row, kind, stock, tables, memo):
                 fees["expiry"] += len(held)
                 held = {j: use for j, use in held.items()
                         if 2*(now-use[0]) <= stock.build[j]-2}
+            if policy == "gap":
+                fees["expiry"] += len(held)
+                held = {j: use for j, use in held.items() if now <= deadline[j]}
             rent += len(held)
             probes += bool(held)
             eligible = policy != "cold" and b.role != ban and stock.size[k] <= cap
@@ -238,6 +253,14 @@ def replay(row, kind, stock, tables, memo):
                 fees["history"] += 1
                 take = (take and prior is not None and prior[1] != job
                         and now-prior[0]+3 < stock.build[k])
+            if policy == "gap" and eligible:
+                fees["history"] += 1
+                if prior is not None and prior[1] != job:
+                    d = now-prior[0]
+                    deadline[k] = now + min(stock.build[k]-3, 2*d)
+                    take = take and d+3 < stock.build[k] and used()+stock.size[k] <= cap
+                else:
+                    take = False
             if policy == "first" and used()+stock.size[k] > cap:
                 take = False
             if job >= 64:
@@ -301,11 +324,16 @@ def check_inputs(raw):
 
 def main():
     archive, prefix = load()
-    total = Counter()
+    total, more = Counter(), Counter()
     for cohort in CFG["cohorts"]:
         raw = archive[cohort]
         check_inputs(raw)
         panels = {w: read(cohort + "-" + w) for w in CFG["workloads"]}
+        extra = read("extra-"+cohort)
+        for w, items in panels.items():
+            items.extend(extra[w])
+        for w in ("shuffled", "revisit"):
+            panels[w] = extra[w]
         for name in CFG["layouts"]:
             stock, tables = tasks(raw, prefix["prefix"][cohort], name)
             memo = {}
@@ -320,15 +348,18 @@ def main():
                     check(key not in observed, "duplicate run")
                     observed.add(key)
                     check(fronts.setdefault(key, row["front"]) == row["front"], "prefix")
-                    total["runs"] += 1
-                    total["calls"] += row["calls"]
-                    total["hits"] += row["hits"]
-                    total["gates"] += row["execution"]
+                    counts = more if row["rule"] == "gap" or w not in CFG["workloads"] else total
+                    counts["runs"] += 1
+                    counts["calls"] += row["calls"]
+                    counts["hits"] += row["hits"]
+                    counts["gates"] += row["execution"]
                 check(len(observed) == len(fronts), "missing run")
         print("verified", cohort, flush=True)
     expected = read("results")["totals"]
     check(all(total[k] == expected[k] for k in total) and total["runs"] == 1998, total)
-    print(dict(total))
+    expected2 = read("extra-results")["extra"]
+    check(all(more[k] == expected2[k] for k in more) and more["runs"] == 2052, more)
+    print(dict(total), dict(more))
 
 
 if __name__ == "__main__":
