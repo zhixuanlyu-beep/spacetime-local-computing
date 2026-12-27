@@ -4,6 +4,13 @@
 
 [第五份报告](FIFTH_REPORT.md) · [下载单页实验室](https://github.com/zhixuanlyu-beep/spacetime-local-computing/raw/refs/tags/M44/docs/laboratory.html) · [复现说明](docs/REPLICATION.md) · [后续计划](FOLLOW_UP.md) · [全部阶段](PLAN.md)
 
+**第六轮进展**　[把两种物质位置送到同一台局部分束器](docs/M45.md)。保留位置记录会遮住条纹，沿相邻边传回记录并撤销可以恢复。72 种固定装置下，任意两条等长输入的场重叠只可能取 −1、−1/2、0、1/2、1。长度不同有反例。
+
+```sh
+python -m stlocal.mixer_probe 5 6 --pair 4
+python -m stlocal.matter_overlap --compare z/1/off/none 0000 1001
+```
+
 **结论取决于任务。** 当任务需要从观测学习、保留隐藏信息并逐步回退时，可逆局域图有明确价值。在原生程序发现与跨任务复用上，应同时保留 IC 和整图对照。现有数据不足以支持全面替换原项目。
 
 | 可以自己检验的问题 | 结果与范围 |
