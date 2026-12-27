@@ -1,0 +1,570 @@
+{
+  "format": 1,
+  "protocol": "47f9f55fd6b6173a53ec436344a2d76ece40d66c62b94e167356d4da756d5bca",
+  "raw_sha256": {
+    "M37-circuits.json.gz": "353020215acee3c0f8c0e4664e40d92ce6463fa6b71ef560c7504498ad646308"
+  },
+  "result": {
+    "campaign": {
+      "k1/0/off/none": {
+        "cuts": 384,
+        "gates": 124416,
+        "returns": 10752,
+        "reverse_events": 135168,
+        "words": 24,
+        "wrong_drive_restored": 0
+      },
+      "k1/1/off/none": {
+        "cuts": 384,
+        "gates": 11136,
+        "returns": 8448,
+        "reverse_events": 19584,
+        "words": 24,
+        "wrong_drive_restored": 0
+      },
+      "z/1/keep/none": {
+        "cuts": 384,
+        "gates": 2101248,
+        "returns": 15360,
+        "reverse_events": 2116608,
+        "words": 24,
+        "wrong_drive_restored": 0
+      }
+    },
+    "shared_gate_criterion": true,
+    "views": {
+      "g": {
+        "classes": 18,
+        "comparisons": {
+          "bfs/shared-bfs/plain": {
+            "gate_difference": {
+              "k0/0/keep/none": -2,
+              "k0/0/off/none": 0,
+              "k0/1/off/none": -2,
+              "k1/0/keep/none": -518,
+              "k1/0/off/matter": 0,
+              "k1/0/off/none": -100,
+              "k1/1/keep/none": -122,
+              "k1/1/off/matter": 0,
+              "k1/1/off/none": 0,
+              "k1/2/off/matter": 0,
+              "k1/2/off/none": -110,
+              "k1/3/off/matter": 0,
+              "k2/0/off/none": 0,
+              "k3/1/off/none": 0,
+              "z/0/keep/none": -2116,
+              "z/0/off/none": -718,
+              "z/1/off/none": -12146,
+              "z/2/off/none": -740
+            },
+            "larger": 0,
+            "smaller": 10,
+            "tied": 8
+          },
+          "bfs/shared-bfs/separate": {
+            "gate_difference": {
+              "k0/0/keep/none": -9,
+              "k0/0/off/none": -4,
+              "k0/1/off/none": -13,
+              "k1/0/keep/none": -116,
+              "k1/0/off/matter": -16,
+              "k1/0/off/none": -44,
+              "k1/1/keep/none": -24,
+              "k1/1/off/matter": -2,
+              "k1/1/off/none": -4,
+              "k1/2/off/matter": -8,
+              "k1/2/off/none": -40,
+              "k1/3/off/matter": -4,
+              "k2/0/off/none": 2,
+              "k3/1/off/none": -6,
+              "z/0/keep/none": -155,
+              "z/0/off/none": -61,
+              "z/1/off/none": -834,
+              "z/2/off/none": -55
+            },
+            "larger": 1,
+            "smaller": 17,
+            "tied": 0
+          },
+          "cycle/separate-bfs/separate": {
+            "gate_difference": {
+              "k0/0/keep/none": -12,
+              "k0/0/off/none": 0,
+              "k0/1/off/none": -15,
+              "k1/0/keep/none": -223,
+              "k1/0/off/matter": 0,
+              "k1/0/off/none": -143,
+              "k1/1/keep/none": 20,
+              "k1/1/off/matter": 0,
+              "k1/1/off/none": 0,
+              "k1/2/off/matter": 0,
+              "k1/2/off/none": -55,
+              "k1/3/off/matter": 0,
+              "k2/0/off/none": 5,
+              "k3/1/off/none": -5,
+              "z/0/keep/none": -395,
+              "z/0/off/none": -271,
+              "z/1/off/none": 1208,
+              "z/2/off/none": -123
+            },
+            "larger": 3,
+            "smaller": 9,
+            "tied": 6
+          },
+          "cycle/shared-bfs/shared": {
+            "gate_difference": {
+              "k0/0/keep/none": -16,
+              "k0/0/off/none": 0,
+              "k0/1/off/none": -16,
+              "k1/0/keep/none": -223,
+              "k1/0/off/matter": 0,
+              "k1/0/off/none": -125,
+              "k1/1/keep/none": 0,
+              "k1/1/off/matter": 0,
+              "k1/1/off/none": 0,
+              "k1/2/off/matter": 0,
+              "k1/2/off/none": -61,
+              "k1/3/off/matter": 0,
+              "k2/0/off/none": -1,
+              "k3/1/off/none": -1,
+              "z/0/keep/none": -453,
+              "z/0/off/none": -280,
+              "z/1/off/none": 1072,
+              "z/2/off/none": -148
+            },
+            "larger": 1,
+            "smaller": 10,
+            "tied": 7
+          }
+        },
+        "sizes": {
+          "bfs/plain": {
+            "depth_sum": 22807,
+            "dirty_round_trips": 152,
+            "gates": 23498,
+            "peak": {
+              "contacts": 47329,
+              "cursor_bits": 284,
+              "depth": 15638,
+              "gates": 15806,
+              "temporary": 15,
+              "wires": 30
+            },
+            "rows_per_order": 1022
+          },
+          "bfs/separate": {
+            "depth_sum": 7589,
+            "dirty_round_trips": 152,
+            "gates": 8317,
+            "peak": {
+              "contacts": 13365,
+              "cursor_bits": 253,
+              "depth": 4338,
+              "gates": 4494,
+              "temporary": 15,
+              "wires": 30
+            },
+            "rows_per_order": 1022
+          },
+          "bfs/shared": {
+            "depth_sum": 6360,
+            "dirty_round_trips": 152,
+            "gates": 6924,
+            "peak": {
+              "contacts": 10891,
+              "cursor_bits": 246,
+              "depth": 3542,
+              "gates": 3660,
+              "temporary": 15,
+              "wires": 30
+            },
+            "rows_per_order": 1022
+          },
+          "cycle/separate": {
+            "depth_sum": 7607,
+            "dirty_round_trips": 152,
+            "gates": 8308,
+            "peak": {
+              "contacts": 17012,
+              "cursor_bits": 267,
+              "depth": 5563,
+              "gates": 5702,
+              "temporary": 15,
+              "wires": 30
+            },
+            "rows_per_order": 1022
+          },
+          "cycle/shared": {
+            "depth_sum": 6174,
+            "dirty_round_trips": 152,
+            "gates": 6672,
+            "peak": {
+              "contacts": 14124,
+              "cursor_bits": 256,
+              "depth": 4642,
+              "gates": 4732,
+              "temporary": 15,
+              "wires": 30
+            },
+            "rows_per_order": 1022
+          }
+        }
+      },
+      "joint": {
+        "classes": 22,
+        "comparisons": {
+          "bfs/shared-bfs/plain": {
+            "gate_difference": {
+              "k0/0/keep/none": -4,
+              "k0/0/off/none": 0,
+              "k0/1/off/none": -4,
+              "k1/0/keep/none": -1016,
+              "k1/0/off/feedback": -20,
+              "k1/0/off/matter": 0,
+              "k1/0/off/none": -248,
+              "k1/1/keep/none": -238,
+              "k1/1/off/feedback": 0,
+              "k1/1/off/matter": 0,
+              "k1/1/off/none": 0,
+              "k1/2/off/matter": 0,
+              "k1/2/off/none": -248,
+              "k1/3/off/feedback": 0,
+              "k1/3/off/matter": 0,
+              "k2/0/off/none": 0,
+              "k2/1/off/none": -4,
+              "k3/1/off/none": 0,
+              "z/0/keep/none": -3598,
+              "z/0/off/none": -1094,
+              "z/1/off/none": -20030,
+              "z/2/off/none": -1098
+            },
+            "larger": 0,
+            "smaller": 12,
+            "tied": 10
+          },
+          "bfs/shared-bfs/separate": {
+            "gate_difference": {
+              "k0/0/keep/none": -13,
+              "k0/0/off/none": -4,
+              "k0/1/off/none": -17,
+              "k1/0/keep/none": 4,
+              "k1/0/off/feedback": -7,
+              "k1/0/off/matter": -33,
+              "k1/0/off/none": 12,
+              "k1/1/keep/none": -20,
+              "k1/1/off/feedback": -8,
+              "k1/1/off/matter": -2,
+              "k1/1/off/none": -4,
+              "k1/2/off/matter": -17,
+              "k1/2/off/none": 12,
+              "k1/3/off/feedback": -8,
+              "k1/3/off/matter": -10,
+              "k2/0/off/none": -2,
+              "k2/1/off/none": -17,
+              "k3/1/off/none": -6,
+              "z/0/keep/none": -50,
+              "z/0/off/none": -12,
+              "z/1/off/none": -1346,
+              "z/2/off/none": 20
+            },
+            "larger": 4,
+            "smaller": 18,
+            "tied": 0
+          },
+          "cycle/separate-bfs/separate": {
+            "gate_difference": {
+              "k0/0/keep/none": -12,
+              "k0/0/off/none": 0,
+              "k0/1/off/none": -33,
+              "k1/0/keep/none": -203,
+              "k1/0/off/feedback": -38,
+              "k1/0/off/matter": 0,
+              "k1/0/off/none": -131,
+              "k1/1/keep/none": -4,
+              "k1/1/off/feedback": 0,
+              "k1/1/off/matter": 0,
+              "k1/1/off/none": 0,
+              "k1/2/off/matter": 0,
+              "k1/2/off/none": -19,
+              "k1/3/off/feedback": 0,
+              "k1/3/off/matter": 0,
+              "k2/0/off/none": 1,
+              "k2/1/off/none": -12,
+              "k3/1/off/none": -1,
+              "z/0/keep/none": -407,
+              "z/0/off/none": -275,
+              "z/1/off/none": 520,
+              "z/2/off/none": -15
+            },
+            "larger": 2,
+            "smaller": 12,
+            "tied": 8
+          },
+          "cycle/shared-bfs/shared": {
+            "gate_difference": {
+              "k0/0/keep/none": -12,
+              "k0/0/off/none": 0,
+              "k0/1/off/none": -37,
+              "k1/0/keep/none": -273,
+              "k1/0/off/feedback": -28,
+              "k1/0/off/matter": 0,
+              "k1/0/off/none": -171,
+              "k1/1/keep/none": -4,
+              "k1/1/off/feedback": 0,
+              "k1/1/off/matter": 0,
+              "k1/1/off/none": 0,
+              "k1/2/off/matter": 0,
+              "k1/2/off/none": -67,
+              "k1/3/off/feedback": 0,
+              "k1/3/off/matter": 0,
+              "k2/0/off/none": -1,
+              "k2/1/off/none": -20,
+              "k3/1/off/none": 3,
+              "z/0/keep/none": -499,
+              "z/0/off/none": -325,
+              "z/1/off/none": 904,
+              "z/2/off/none": -167
+            },
+            "larger": 2,
+            "smaller": 12,
+            "tied": 8
+          }
+        },
+        "sizes": {
+          "bfs/plain": {
+            "depth_sum": 37258,
+            "dirty_round_trips": 184,
+            "gates": 38251,
+            "peak": {
+              "contacts": 76386,
+              "cursor_bits": 365,
+              "depth": 25273,
+              "gates": 25502,
+              "temporary": 15,
+              "wires": 40
+            },
+            "rows_per_order": 1070
+          },
+          "bfs/separate": {
+            "depth_sum": 11212,
+            "dirty_round_trips": 184,
+            "gates": 12177,
+            "peak": {
+              "contacts": 20319,
+              "cursor_bits": 336,
+              "depth": 6610,
+              "gates": 6818,
+              "temporary": 15,
+              "wires": 40
+            },
+            "rows_per_order": 1070
+          },
+          "bfs/shared": {
+            "depth_sum": 9810,
+            "dirty_round_trips": 184,
+            "gates": 10649,
+            "peak": {
+              "contacts": 16296,
+              "cursor_bits": 324,
+              "depth": 5329,
+              "gates": 5472,
+              "temporary": 15,
+              "wires": 40
+            },
+            "rows_per_order": 1070
+          },
+          "cycle/separate": {
+            "depth_sum": 10618,
+            "dirty_round_trips": 184,
+            "gates": 11548,
+            "peak": {
+              "contacts": 21904,
+              "cursor_bits": 335,
+              "depth": 7152,
+              "gates": 7338,
+              "temporary": 15,
+              "wires": 40
+            },
+            "rows_per_order": 1070
+          },
+          "cycle/shared": {
+            "depth_sum": 9145,
+            "dirty_round_trips": 184,
+            "gates": 9952,
+            "peak": {
+              "contacts": 19037,
+              "cursor_bits": 322,
+              "depth": 6260,
+              "gates": 6376,
+              "temporary": 15,
+              "wires": 40
+            },
+            "rows_per_order": 1070
+          }
+        }
+      },
+      "p": {
+        "classes": 14,
+        "comparisons": {
+          "bfs/shared-bfs/plain": {
+            "gate_difference": {
+              "k0/0/keep/none": 0,
+              "k0/0/off/none": 0,
+              "k1/0/off/feedback": 0,
+              "k1/0/off/matter": 0,
+              "k1/0/off/none": -8,
+              "k1/1/keep/none": -4,
+              "k1/1/off/feedback": 0,
+              "k1/1/off/none": 0,
+              "k1/3/off/feedback": 0,
+              "k1/3/off/matter": 0,
+              "k2/0/off/none": 0,
+              "k3/1/off/none": 0,
+              "z/0/off/none": -10,
+              "z/1/off/none": -418
+            },
+            "larger": 0,
+            "smaller": 4,
+            "tied": 10
+          },
+          "bfs/shared-bfs/separate": {
+            "gate_difference": {
+              "k0/0/keep/none": -5,
+              "k0/0/off/none": -2,
+              "k1/0/off/feedback": -7,
+              "k1/0/off/matter": -11,
+              "k1/0/off/none": -22,
+              "k1/1/keep/none": -24,
+              "k1/1/off/feedback": 0,
+              "k1/1/off/none": -6,
+              "k1/3/off/feedback": 0,
+              "k1/3/off/matter": -8,
+              "k2/0/off/none": -4,
+              "k3/1/off/none": 2,
+              "z/0/off/none": -25,
+              "z/1/off/none": -116
+            },
+            "larger": 1,
+            "smaller": 11,
+            "tied": 2
+          },
+          "cycle/separate-bfs/separate": {
+            "gate_difference": {
+              "k0/0/keep/none": 0,
+              "k0/0/off/none": 0,
+              "k1/0/off/feedback": 0,
+              "k1/0/off/matter": 0,
+              "k1/0/off/none": -32,
+              "k1/1/keep/none": 0,
+              "k1/1/off/feedback": 0,
+              "k1/1/off/none": 0,
+              "k1/3/off/feedback": 0,
+              "k1/3/off/matter": 0,
+              "k2/0/off/none": 0,
+              "k3/1/off/none": 3,
+              "z/0/off/none": -28,
+              "z/1/off/none": -26
+            },
+            "larger": 1,
+            "smaller": 3,
+            "tied": 10
+          },
+          "cycle/shared-bfs/shared": {
+            "gate_difference": {
+              "k0/0/keep/none": 0,
+              "k0/0/off/none": 0,
+              "k1/0/off/feedback": 0,
+              "k1/0/off/matter": 0,
+              "k1/0/off/none": -30,
+              "k1/1/keep/none": 0,
+              "k1/1/off/feedback": 0,
+              "k1/1/off/none": 0,
+              "k1/3/off/feedback": 0,
+              "k1/3/off/matter": 0,
+              "k2/0/off/none": 0,
+              "k3/1/off/none": -3,
+              "z/0/off/none": -28,
+              "z/1/off/none": -22
+            },
+            "larger": 0,
+            "smaller": 4,
+            "tied": 10
+          }
+        },
+        "sizes": {
+          "bfs/plain": {
+            "depth_sum": 1070,
+            "dirty_round_trips": 120,
+            "gates": 1259,
+            "peak": {
+              "contacts": 2436,
+              "cursor_bits": 127,
+              "depth": 776,
+              "gates": 829,
+              "temporary": 9,
+              "wires": 21
+            },
+            "rows_per_order": 178
+          },
+          "bfs/separate": {
+            "depth_sum": 806,
+            "dirty_round_trips": 120,
+            "gates": 1047,
+            "peak": {
+              "contacts": 1516,
+              "cursor_bits": 126,
+              "depth": 450,
+              "gates": 527,
+              "temporary": 9,
+              "wires": 21
+            },
+            "rows_per_order": 178
+          },
+          "bfs/shared": {
+            "depth_sum": 621,
+            "dirty_round_trips": 120,
+            "gates": 819,
+            "peak": {
+              "contacts": 1182,
+              "cursor_bits": 116,
+              "depth": 349,
+              "gates": 411,
+              "temporary": 9,
+              "wires": 21
+            },
+            "rows_per_order": 178
+          },
+          "cycle/separate": {
+            "depth_sum": 726,
+            "dirty_round_trips": 120,
+            "gates": 964,
+            "peak": {
+              "contacts": 1442,
+              "cursor_bits": 123,
+              "depth": 424,
+              "gates": 501,
+              "temporary": 9,
+              "wires": 21
+            },
+            "rows_per_order": 178
+          },
+          "cycle/shared": {
+            "depth_sum": 549,
+            "dirty_round_trips": 120,
+            "gates": 736,
+            "peak": {
+              "contacts": 1122,
+              "cursor_bits": 114,
+              "depth": 337,
+              "gates": 389,
+              "temporary": 9,
+              "wires": 21
+            },
+            "rows_per_order": 178
+          }
+        }
+      }
+    }
+  },
+  "stage": "M37"
+}
