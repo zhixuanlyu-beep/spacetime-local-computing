@@ -102,7 +102,7 @@ function support(truth) {
   return n;
 }
 
-function population(rep,direct,reduce) {
+function population(rep,direct,reduce,replayMiss=null) {
   const m=direct?7:6, bindings=[];
   for (let i=0;i<m**4;++i) {
     const slots=Array.from({length:4},(_,j)=>Math.floor(i/m**(3-j))%m);
@@ -127,7 +127,9 @@ function population(rep,direct,reduce) {
       if (!(v.mask&3)) {
         ++missed;
         lost.add(v.truth);
-        if (!witness) witness={program:programs,tree:mapTree(skeleton,j=>slots[j]),...v};
+        const item={program:programs,tree:mapTree(skeleton,j=>slots[j]),...v};
+        if (!witness) witness=item;
+        if (replayMiss) replayMiss(item);
       }
     }
   }
