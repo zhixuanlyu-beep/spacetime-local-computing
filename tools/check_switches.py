@@ -154,7 +154,12 @@ def check_values(basis, table, model):
             require(sum(c*v for c, v in zip(coeff, row)) == Fraction(d*ref[i], den),
                     "observation coordinate")
         minor.append(ref)
-    require(det(minor) != 0, "singular signed images")
+    if nrows := len(minor):
+        # An unsplit representation can have more columns than its rank.
+        require(nrows == basis["rank"] <= len(minor[0]), "signed dimensions")
+        if nrows < len(minor[0]):
+            minor = [[sum(a*b for a, b in zip(x, y, strict=True)) for x in minor] for y in minor]
+    require(minor and det(minor) != 0, "singular signed images")
     cells = []
     for j, (unit, width) in enumerate(units):
         for sign in (1, -1):

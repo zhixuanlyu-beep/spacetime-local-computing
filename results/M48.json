@@ -1,0 +1,1022 @@
+{
+  "format": 1,
+  "protocol": "bc9e8051d6a74fd7a0ab8f40b958943d311f458dba63f8d15d54f8170675b9d4",
+  "raw_sha256": {
+    "M48-transfer.json.gz": "fe2aca5871ff206729d98d7ed3a17d36944327613a2517f568e3ba33d17d47e2"
+  },
+  "result": {
+    "challenge": {
+      "first_over": 4,
+      "zeros": [
+        [
+          1,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          9,
+          16
+        ],
+        [
+          4,
+          121
+        ],
+        [
+          49,
+          576
+        ],
+        [
+          1444,
+          1681
+        ],
+        [
+          13689,
+          1936
+        ],
+        [
+          77284,
+          841
+        ],
+        [
+          277729,
+          112896
+        ],
+        [
+          515524,
+          1437601
+        ],
+        [
+          56169,
+          9709456
+        ],
+        [
+          6980164,
+          41847961
+        ],
+        [
+          138133009,
+          106007616
+        ]
+      ]
+    },
+    "distinct_transcripts": 68,
+    "frozen": "b7cb8e34ae69a2ffd4d6335e4ac087d25d1c831842244dc446f4766c9255a25b",
+    "groups": {
+      "adjacent": {
+        "count": 24,
+        "distinct": 23,
+        "hardware": {
+          "recoded": {
+            "executed": 24,
+            "lowered": 24,
+            "peak": {
+              "gates": 946,
+              "wires": 129
+            },
+            "statuses": {
+              "lowered": 24
+            },
+            "totals": {
+              "contacts": 14347,
+              "cursor_bits": 4169,
+              "gates": 5667,
+              "rows_per_order": 91232,
+              "wires": 1214
+            }
+          },
+          "split": {
+            "executed": 24,
+            "lowered": 24,
+            "peak": {
+              "gates": 2606,
+              "wires": 138
+            },
+            "statuses": {
+              "lowered": 24
+            },
+            "totals": {
+              "contacts": 55855,
+              "cursor_bits": 5450,
+              "gates": 21729,
+              "rows_per_order": 91232,
+              "wires": 1430
+            }
+          },
+          "unsplit": {
+            "executed": 20,
+            "lowered": 20,
+            "peak": {
+              "gates": 6992,
+              "wires": 1190
+            },
+            "statuses": {
+              "lowered": 20,
+              "orbit": 4
+            },
+            "totals": {
+              "contacts": 81062,
+              "cursor_bits": 20094,
+              "gates": 32998,
+              "rows_per_order": 14432,
+              "wires": 5304
+            }
+          }
+        },
+        "historical": 7,
+        "interventions": {
+          "plain_high-repair_high": {
+            "gained": 3,
+            "lost": 0
+          },
+          "plain_low-plain_high": {
+            "gained": 5,
+            "lost": 0
+          },
+          "plain_low-repair_low": {
+            "gained": 0,
+            "lost": 0
+          },
+          "repair_low-repair_high": {
+            "gained": 8,
+            "lost": 0
+          }
+        },
+        "learners": {
+          "plain_high": {
+            "exact_reversible": 21,
+            "fit": 21,
+            "outcomes": {
+              "exact": 21,
+              "singular": 3
+            },
+            "peak": 3899,
+            "repairs": 0,
+            "work": {
+              "queries": 58290,
+              "requests": 373917,
+              "symbols": 548632
+            }
+          },
+          "plain_low": {
+            "exact_reversible": 16,
+            "fit": 16,
+            "outcomes": {
+              "exact": 16,
+              "queries": 5,
+              "singular": 3
+            },
+            "peak": 2500,
+            "repairs": 0,
+            "work": {
+              "queries": 54485,
+              "requests": 285459,
+              "symbols": 503493
+            }
+          },
+          "repair_high": {
+            "exact_reversible": 24,
+            "fit": 24,
+            "outcomes": {
+              "exact": 24
+            },
+            "peak": 3899,
+            "repairs": 3,
+            "work": {
+              "queries": 59190,
+              "requests": 418522,
+              "symbols": 559398
+            }
+          },
+          "repair_low": {
+            "exact_reversible": 16,
+            "fit": 16,
+            "outcomes": {
+              "exact": 16,
+              "queries": 8
+            },
+            "peak": 2500,
+            "repairs": 3,
+            "work": {
+              "queries": 55260,
+              "requests": 326439,
+              "symbols": 512716
+            }
+          }
+        },
+        "price": {
+          "recoded-split": {
+            "candidate": {
+              "gates": 5667,
+              "wires": 1214
+            },
+            "count": 24,
+            "gained": 0,
+            "gate_reductions": 24,
+            "losses": 0,
+            "lost": 0,
+            "more_wires": 0,
+            "reference": {
+              "gates": 21729,
+              "wires": 1430
+            },
+            "same_prices": 0,
+            "wins": 24,
+            "wire_reductions": 24
+          },
+          "split-unsplit": {
+            "candidate": {
+              "gates": 17353,
+              "wires": 1022
+            },
+            "count": 20,
+            "gained": 4,
+            "gate_reductions": 16,
+            "losses": 2,
+            "lost": 0,
+            "more_wires": 0,
+            "reference": {
+              "gates": 32998,
+              "wires": 5304
+            },
+            "same_prices": 0,
+            "wins": 16,
+            "wire_reductions": 18
+          }
+        }
+      },
+      "challenge": {
+        "count": 1,
+        "distinct": 0,
+        "hardware": {
+          "recoded": {
+            "executed": 0,
+            "lowered": 0,
+            "peak": {
+              "gates": 0,
+              "wires": 0
+            },
+            "statuses": {
+              "precision": 1
+            },
+            "totals": {
+              "contacts": 0,
+              "cursor_bits": 0,
+              "gates": 0,
+              "rows_per_order": 0,
+              "wires": 0
+            }
+          },
+          "split": {
+            "executed": 0,
+            "lowered": 0,
+            "peak": {
+              "gates": 0,
+              "wires": 0
+            },
+            "statuses": {
+              "precision": 1
+            },
+            "totals": {
+              "contacts": 0,
+              "cursor_bits": 0,
+              "gates": 0,
+              "rows_per_order": 0,
+              "wires": 0
+            }
+          },
+          "unsplit": {
+            "executed": 0,
+            "lowered": 0,
+            "peak": {
+              "gates": 0,
+              "wires": 0
+            },
+            "statuses": {
+              "precision": 1
+            },
+            "totals": {
+              "contacts": 0,
+              "cursor_bits": 0,
+              "gates": 0,
+              "rows_per_order": 0,
+              "wires": 0
+            }
+          }
+        },
+        "historical": 0,
+        "interventions": {
+          "plain_high-repair_high": {
+            "gained": 0,
+            "lost": 0
+          },
+          "plain_low-plain_high": {
+            "gained": 0,
+            "lost": 0
+          },
+          "plain_low-repair_low": {
+            "gained": 0,
+            "lost": 0
+          },
+          "repair_low-repair_high": {
+            "gained": 0,
+            "lost": 0
+          }
+        },
+        "learners": {
+          "plain_high": {
+            "exact_reversible": 1,
+            "fit": 1,
+            "outcomes": {
+              "exact": 1
+            },
+            "peak": 2047,
+            "repairs": 0,
+            "work": {
+              "queries": 2047,
+              "requests": 7966,
+              "symbols": 18434
+            }
+          },
+          "plain_low": {
+            "exact_reversible": 1,
+            "fit": 1,
+            "outcomes": {
+              "exact": 1
+            },
+            "peak": 2047,
+            "repairs": 0,
+            "work": {
+              "queries": 2047,
+              "requests": 7966,
+              "symbols": 18434
+            }
+          },
+          "repair_high": {
+            "exact_reversible": 1,
+            "fit": 1,
+            "outcomes": {
+              "exact": 1
+            },
+            "peak": 2047,
+            "repairs": 0,
+            "work": {
+              "queries": 2047,
+              "requests": 7966,
+              "symbols": 18434
+            }
+          },
+          "repair_low": {
+            "exact_reversible": 1,
+            "fit": 1,
+            "outcomes": {
+              "exact": 1
+            },
+            "peak": 2047,
+            "repairs": 0,
+            "work": {
+              "queries": 2047,
+              "requests": 7966,
+              "symbols": 18434
+            }
+          }
+        },
+        "price": {
+          "recoded-split": {
+            "candidate": {
+              "gates": 0,
+              "wires": 0
+            },
+            "count": 0,
+            "gained": 0,
+            "gate_reductions": 0,
+            "losses": 0,
+            "lost": 0,
+            "more_wires": 0,
+            "reference": {
+              "gates": 0,
+              "wires": 0
+            },
+            "same_prices": 0,
+            "wins": 0,
+            "wire_reductions": 0
+          },
+          "split-unsplit": {
+            "candidate": {
+              "gates": 0,
+              "wires": 0
+            },
+            "count": 0,
+            "gained": 0,
+            "gate_reductions": 0,
+            "losses": 0,
+            "lost": 0,
+            "more_wires": 0,
+            "reference": {
+              "gates": 0,
+              "wires": 0
+            },
+            "same_prices": 0,
+            "wins": 0,
+            "wire_reductions": 0
+          }
+        }
+      },
+      "finite": {
+        "count": 48,
+        "distinct": 43,
+        "hardware": {
+          "recoded": {
+            "executed": 30,
+            "lowered": 30,
+            "peak": {
+              "gates": 946,
+              "wires": 129
+            },
+            "statuses": {
+              "lowered": 30,
+              "not ternary": 18
+            },
+            "totals": {
+              "contacts": 16947,
+              "cursor_bits": 4937,
+              "gates": 6705,
+              "rows_per_order": 92224,
+              "wires": 1432
+            }
+          },
+          "split": {
+            "executed": 48,
+            "lowered": 48,
+            "peak": {
+              "gates": 4556,
+              "wires": 238
+            },
+            "statuses": {
+              "lowered": 48
+            },
+            "totals": {
+              "contacts": 147733,
+              "cursor_bits": 12922,
+              "gates": 57348,
+              "rows_per_order": 348960,
+              "wires": 3288
+            }
+          },
+          "unsplit": {
+            "executed": 39,
+            "lowered": 39,
+            "peak": {
+              "gates": 6992,
+              "wires": 1190
+            },
+            "statuses": {
+              "budget": 1,
+              "lowered": 39,
+              "orbit": 8
+            },
+            "totals": {
+              "contacts": 181952,
+              "cursor_bits": 42941,
+              "gates": 73866,
+              "rows_per_order": 39456,
+              "wires": 11258
+            }
+          }
+        },
+        "historical": 7,
+        "interventions": {
+          "plain_high-repair_high": {
+            "gained": 8,
+            "lost": 0
+          },
+          "plain_low-plain_high": {
+            "gained": 9,
+            "lost": 0
+          },
+          "plain_low-repair_low": {
+            "gained": 0,
+            "lost": 0
+          },
+          "repair_low-repair_high": {
+            "gained": 17,
+            "lost": 0
+          }
+        },
+        "learners": {
+          "plain_high": {
+            "exact_reversible": 40,
+            "fit": 40,
+            "outcomes": {
+              "exact": 40,
+              "singular": 8
+            },
+            "peak": 6163,
+            "repairs": 0,
+            "work": {
+              "queries": 119384,
+              "requests": 772930,
+              "symbols": 1130594
+            }
+          },
+          "plain_low": {
+            "exact_reversible": 31,
+            "fit": 31,
+            "outcomes": {
+              "exact": 31,
+              "queries": 10,
+              "singular": 7
+            },
+            "peak": 2500,
+            "repairs": 0,
+            "work": {
+              "queries": 109426,
+              "requests": 586793,
+              "symbols": 1011891
+            }
+          },
+          "repair_high": {
+            "exact_reversible": 48,
+            "fit": 48,
+            "outcomes": {
+              "exact": 48
+            },
+            "peak": 6929,
+            "repairs": 9,
+            "work": {
+              "queries": 123492,
+              "requests": 971619,
+              "symbols": 1184874
+            }
+          },
+          "repair_low": {
+            "exact_reversible": 31,
+            "fit": 31,
+            "outcomes": {
+              "exact": 31,
+              "queries": 17
+            },
+            "peak": 2500,
+            "repairs": 7,
+            "work": {
+              "queries": 111165,
+              "requests": 676695,
+              "symbols": 1033060
+            }
+          }
+        },
+        "price": {
+          "recoded-split": {
+            "candidate": {
+              "gates": 6705,
+              "wires": 1432
+            },
+            "count": 30,
+            "gained": 0,
+            "gate_reductions": 30,
+            "losses": 0,
+            "lost": 18,
+            "more_wires": 0,
+            "reference": {
+              "gates": 27929,
+              "wires": 1702
+            },
+            "same_prices": 0,
+            "wins": 30,
+            "wire_reductions": 30
+          },
+          "split-unsplit": {
+            "candidate": {
+              "gates": 41490,
+              "wires": 2138
+            },
+            "count": 39,
+            "gained": 9,
+            "gate_reductions": 32,
+            "losses": 2,
+            "lost": 0,
+            "more_wires": 0,
+            "reference": {
+              "gates": 73866,
+              "wires": 11258
+            },
+            "same_prices": 0,
+            "wins": 32,
+            "wire_reductions": 37
+          }
+        }
+      },
+      "novel_behaviors": {
+        "count": 37,
+        "distinct": 37,
+        "hardware": {
+          "recoded": {
+            "executed": 22,
+            "lowered": 22,
+            "peak": {
+              "gates": 946,
+              "wires": 129
+            },
+            "statuses": {
+              "lowered": 22,
+              "not ternary": 15
+            },
+            "totals": {
+              "contacts": 13351,
+              "cursor_bits": 3906,
+              "gates": 5289,
+              "rows_per_order": 89920,
+              "wires": 1126
+            }
+          },
+          "split": {
+            "executed": 37,
+            "lowered": 37,
+            "peak": {
+              "gates": 4556,
+              "wires": 238
+            },
+            "statuses": {
+              "lowered": 37
+            },
+            "totals": {
+              "contacts": 116591,
+              "cursor_bits": 10622,
+              "gates": 45302,
+              "rows_per_order": 344352,
+              "wires": 2700
+            }
+          },
+          "unsplit": {
+            "executed": 28,
+            "lowered": 28,
+            "peak": {
+              "gates": 6992,
+              "wires": 1190
+            },
+            "statuses": {
+              "budget": 1,
+              "lowered": 28,
+              "orbit": 8
+            },
+            "totals": {
+              "contacts": 138414,
+              "cursor_bits": 34315,
+              "gates": 56318,
+              "rows_per_order": 34848,
+              "wires": 9016
+            }
+          }
+        },
+        "historical": 0,
+        "interventions": {
+          "plain_high-repair_high": {
+            "gained": 6,
+            "lost": 0
+          },
+          "plain_low-plain_high": {
+            "gained": 7,
+            "lost": 0
+          },
+          "plain_low-repair_low": {
+            "gained": 0,
+            "lost": 0
+          },
+          "repair_low-repair_high": {
+            "gained": 13,
+            "lost": 0
+          }
+        },
+        "learners": {
+          "plain_high": {
+            "exact_reversible": 31,
+            "fit": 31,
+            "outcomes": {
+              "exact": 31,
+              "singular": 6
+            },
+            "peak": 6163,
+            "repairs": 0,
+            "work": {
+              "queries": 94277,
+              "requests": 622534,
+              "symbols": 897890
+            }
+          },
+          "plain_low": {
+            "exact_reversible": 24,
+            "fit": 24,
+            "outcomes": {
+              "exact": 24,
+              "queries": 8,
+              "singular": 5
+            },
+            "peak": 2500,
+            "repairs": 0,
+            "work": {
+              "queries": 84349,
+              "requests": 438982,
+              "symbols": 779570
+            }
+          },
+          "repair_high": {
+            "exact_reversible": 37,
+            "fit": 37,
+            "outcomes": {
+              "exact": 37
+            },
+            "peak": 6929,
+            "repairs": 7,
+            "work": {
+              "queries": 97765,
+              "requests": 791587,
+              "symbols": 944824
+            }
+          },
+          "repair_low": {
+            "exact_reversible": 24,
+            "fit": 24,
+            "outcomes": {
+              "exact": 24,
+              "queries": 13
+            },
+            "peak": 2500,
+            "repairs": 5,
+            "work": {
+              "queries": 85502,
+              "requests": 500873,
+              "symbols": 793815
+            }
+          }
+        },
+        "price": {
+          "recoded-split": {
+            "candidate": {
+              "gates": 5289,
+              "wires": 1126
+            },
+            "count": 22,
+            "gained": 0,
+            "gate_reductions": 22,
+            "losses": 0,
+            "lost": 15,
+            "more_wires": 0,
+            "reference": {
+              "gates": 20973,
+              "wires": 1324
+            },
+            "same_prices": 0,
+            "wins": 22,
+            "wire_reductions": 22
+          },
+          "split-unsplit": {
+            "candidate": {
+              "gates": 29444,
+              "wires": 1550
+            },
+            "count": 28,
+            "gained": 9,
+            "gate_reductions": 22,
+            "losses": 2,
+            "lost": 0,
+            "more_wires": 0,
+            "reference": {
+              "gates": 56318,
+              "wires": 9016
+            },
+            "same_prices": 0,
+            "wins": 22,
+            "wire_reductions": 26
+          }
+        }
+      },
+      "tilted": {
+        "count": 24,
+        "distinct": 20,
+        "hardware": {
+          "recoded": {
+            "executed": 6,
+            "lowered": 6,
+            "peak": {
+              "gates": 482,
+              "wires": 65
+            },
+            "statuses": {
+              "lowered": 6,
+              "not ternary": 18
+            },
+            "totals": {
+              "contacts": 2600,
+              "cursor_bits": 768,
+              "gates": 1038,
+              "rows_per_order": 992,
+              "wires": 218
+            }
+          },
+          "split": {
+            "executed": 24,
+            "lowered": 24,
+            "peak": {
+              "gates": 4556,
+              "wires": 238
+            },
+            "statuses": {
+              "lowered": 24
+            },
+            "totals": {
+              "contacts": 91878,
+              "cursor_bits": 7472,
+              "gates": 35619,
+              "rows_per_order": 257728,
+              "wires": 1858
+            }
+          },
+          "unsplit": {
+            "executed": 19,
+            "lowered": 19,
+            "peak": {
+              "gates": 4952,
+              "wires": 886
+            },
+            "statuses": {
+              "budget": 1,
+              "lowered": 19,
+              "orbit": 4
+            },
+            "totals": {
+              "contacts": 100890,
+              "cursor_bits": 22847,
+              "gates": 40868,
+              "rows_per_order": 25024,
+              "wires": 5954
+            }
+          }
+        },
+        "historical": 0,
+        "interventions": {
+          "plain_high-repair_high": {
+            "gained": 5,
+            "lost": 0
+          },
+          "plain_low-plain_high": {
+            "gained": 4,
+            "lost": 0
+          },
+          "plain_low-repair_low": {
+            "gained": 0,
+            "lost": 0
+          },
+          "repair_low-repair_high": {
+            "gained": 9,
+            "lost": 0
+          }
+        },
+        "learners": {
+          "plain_high": {
+            "exact_reversible": 19,
+            "fit": 19,
+            "outcomes": {
+              "exact": 19,
+              "singular": 5
+            },
+            "peak": 6163,
+            "repairs": 0,
+            "work": {
+              "queries": 61094,
+              "requests": 399013,
+              "symbols": 581962
+            }
+          },
+          "plain_low": {
+            "exact_reversible": 15,
+            "fit": 15,
+            "outcomes": {
+              "exact": 15,
+              "queries": 5,
+              "singular": 4
+            },
+            "peak": 2500,
+            "repairs": 0,
+            "work": {
+              "queries": 54941,
+              "requests": 301334,
+              "symbols": 508398
+            }
+          },
+          "repair_high": {
+            "exact_reversible": 24,
+            "fit": 24,
+            "outcomes": {
+              "exact": 24
+            },
+            "peak": 6929,
+            "repairs": 6,
+            "work": {
+              "queries": 64302,
+              "requests": 553097,
+              "symbols": 625476
+            }
+          },
+          "repair_low": {
+            "exact_reversible": 15,
+            "fit": 15,
+            "outcomes": {
+              "exact": 15,
+              "queries": 9
+            },
+            "peak": 2500,
+            "repairs": 4,
+            "work": {
+              "queries": 55905,
+              "requests": 350256,
+              "symbols": 520344
+            }
+          }
+        },
+        "price": {
+          "recoded-split": {
+            "candidate": {
+              "gates": 1038,
+              "wires": 218
+            },
+            "count": 6,
+            "gained": 0,
+            "gate_reductions": 6,
+            "losses": 0,
+            "lost": 18,
+            "more_wires": 0,
+            "reference": {
+              "gates": 6200,
+              "wires": 272
+            },
+            "same_prices": 0,
+            "wins": 6,
+            "wire_reductions": 6
+          },
+          "split-unsplit": {
+            "candidate": {
+              "gates": 24137,
+              "wires": 1116
+            },
+            "count": 19,
+            "gained": 5,
+            "gate_reductions": 16,
+            "losses": 0,
+            "lost": 0,
+            "more_wires": 0,
+            "reference": {
+              "gates": 40868,
+              "wires": 5954
+            },
+            "same_prices": 0,
+            "wins": 16,
+            "wire_reductions": 19
+          }
+        }
+      }
+    },
+    "novel": [
+      "adjacent/20/keep/parity",
+      "adjacent/20/off/g",
+      "adjacent/20/off/joint",
+      "adjacent/20/off/parity",
+      "adjacent/23/keep/g",
+      "adjacent/23/keep/joint",
+      "adjacent/23/keep/p",
+      "adjacent/23/keep/parity",
+      "adjacent/23/off/g",
+      "adjacent/23/off/joint",
+      "adjacent/23/off/p",
+      "adjacent/23/off/parity",
+      "adjacent/31/keep/parity",
+      "adjacent/31/off/g",
+      "adjacent/31/off/joint",
+      "adjacent/31/off/p",
+      "adjacent/31/off/parity",
+      "tilted/20/keep/g",
+      "tilted/20/keep/joint",
+      "tilted/20/keep/p",
+      "tilted/20/keep/parity",
+      "tilted/20/off/g",
+      "tilted/20/off/joint",
+      "tilted/20/off/p",
+      "tilted/20/off/parity",
+      "tilted/23/keep/g",
+      "tilted/23/keep/joint",
+      "tilted/23/keep/p",
+      "tilted/23/keep/parity",
+      "tilted/23/off/g",
+      "tilted/23/off/joint",
+      "tilted/23/off/p",
+      "tilted/23/off/parity",
+      "tilted/31/keep/g",
+      "tilted/31/keep/joint",
+      "tilted/31/keep/p",
+      "tilted/31/keep/parity"
+    ],
+    "unresolved": []
+  },
+  "stage": "M48"
+}

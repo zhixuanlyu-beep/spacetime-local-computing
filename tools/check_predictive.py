@@ -49,7 +49,7 @@ def scaled(values, d):
     return [v*(d//sum(values)) for v in values]
 
 
-def replay(trial, table, limits, depth, repairs=(), checker=None):
+def replay(trial, table, limits, depth, repairs=(), checker=None, *, checkpoint=None):
     """Recreate the observation order, including early rank stops."""
     ask_log, calls = {}, 0
     short = lambda w: (len(w), w)
@@ -60,12 +60,14 @@ def replay(trial, table, limits, depth, repairs=(), checker=None):
         nonlocal calls
         calls += 1
         if word not in ask_log:
+            if checkpoint is not None:
+                checkpoint(calls, ask_log, history, word)
             ask_log[word] = table[index(table, word)][0]
         return ask_log[word]
 
+    history, last, used = [], -1, 0
     count = len(ask(""))
     scale = lcm(*(sum(r[0]) for r in table))
-    history, last, used = [], -1, 0
     while True:
         basis, pivots, raw = [], [], []
         right = sorted(s, key=short)
