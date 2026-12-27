@@ -2,7 +2,9 @@
 
 **如果只给出输入、允许的观察和资源上限，能找到可以保存、组合和反复执行的局部结构吗？**
 
-**新实验**　[只改搜索顺序](docs/M35.md)，四输入附带异或接口的 IC-S 在前 64 个候选里能找到并接续 59 张表，原序为 6 张。给同样的探测交互预算仍有 58 张。完整两节点域只有 70 张，换成 IC-P 没有排序增益。
+**新实验**　[多输出分组](docs/M36.md)在 9 个换新条件中都命中了可复用的程序，却没有省过整图。即使提前知道下一批任务并允许保留前段任意合法片段，原计价下仍多用至少 3,889 单位工作。能否省下来还取决于留存价格和选择方法。
+
+[只改搜索顺序](docs/M35.md)，四输入附带异或接口的 IC-S 在前 64 个候选里能找到并接续 59 张表，原序为 6 张。给同样的探测交互预算仍有 58 张。完整两节点域只有 70 张，换成 IC-P 没有排序增益。
 
 [连续运行的局部相位反馈](docs/M34.md)在 18 个留出入口上都能改变光路接线。把临时读数改成永久留存，第三次可以从接线概率看出差别，第四次只看路径就够了。固定实验设置后，经典有限状态表也能精确预测任意长驱动的末次端口分布。
 
@@ -19,6 +21,8 @@ python -m stlocal.pulse_probe 3 8 --count 4
 python -m stlocal.observer_probe 100 --compare k1/0/keep/none
 python -m stlocal.rank_probe 4 0xf0cc
 python -m stlocal.rank_probe 2 0xc --mode direct --order original
+python -m stlocal.group_probe formula 62 --task 3
+python -m stlocal.rent_probe formula 62 1/2
 ```
 
 **研究入口**　[第四份综合报告](FOURTH_REPORT.md) · [下载离线实验手册](https://github.com/zhixuanlyu-beep/spacetime-local-computing/raw/refs/tags/M31/docs/fieldbook.html) · [手册用法和失败前缀](docs/M31.md) · [后续计划](FOLLOW_UP.md) · [阶段记录](PLAN.md)

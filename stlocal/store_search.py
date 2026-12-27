@@ -5,7 +5,8 @@ Rows follow task order. Key -1 can only be loaded temporarily. A proof is a
 preorder list. A positive code branches on key code-1 (include then exclude).
 A nonpositive code certifies the current region by the multiplier -code.
 """
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
+from fractions import Fraction
 
 
 @dataclass(frozen=True)
@@ -16,6 +17,19 @@ class Problem:
     uses: tuple
     min_calls: int
     parent: int
+    rent: int = 1
+    lookup: int = 1
+
+
+def priced(original, rate):
+    """Use a common positive integer denominator. Sizes stay in gate units."""
+    if (original.rent, original.lookup) != (1, 1) or not isinstance(rate, Fraction) or rate < 0:
+        raise ValueError("expected a fresh problem and non-negative rational rate")
+    d = rate.denominator
+    paths = tuple(tuple((j, k, m, call*d, fee*d) for j, k, m, call, fee in row)
+                  for row in original.paths)
+    return replace(original, paths=paths, installs=tuple(v*d for v in original.installs),
+                   parent=d*original.parent, rent=rate.numerator, lookup=d)
 
 
 def problem(rows, sizes, parent):
@@ -43,7 +57,7 @@ def problem(rows, sizes, parent):
 
 def compute(p, held):
     cost = [0]*(len(p.paths)+1)
-    access = 1+len(held) if held else 0
+    access = p.lookup+p.rent*len(held) if held else 0
     for i in reversed(range(len(p.paths))):
         best = None
         for j, k, m, call, load in p.paths[i]:
@@ -57,8 +71,8 @@ def compute(p, held):
 def relaxation(p, held, undecided, free, scale):
     # This subproblem covers all completions with nonempty final installed set.
     # Any chosen yet undecided key must pay at least min_calls additional rent.
-    access = 1+len(held)
-    penalty = [(p.installs[k]+p.min_calls+scale*p.sizes[k]) if k in undecided else 0
+    access = p.lookup+p.rent*len(held)
+    penalty = [(p.installs[k]+p.min_calls*p.rent+scale*p.sizes[k]) if k in undecided else 0
                for k in range(len(p.sizes))]
     n = len(p.paths)
     costs, steps = [0]*(n+1), [None]*n
@@ -86,11 +100,14 @@ def relaxation(p, held, undecided, free, scale):
     return value, selected
 
 
-def optimum(p, cap, *, multipliers=(0, 50, 100, 200, 400, 750, 1200, 2000, 3000, 5000)):
+def optimum(p, cap, *, seed=(), multipliers=(0, 50, 100, 200, 400, 750, 1200, 2000, 3000, 5000)):
     if type(cap) is not int or cap < 0 or not multipliers or multipliers[0] != 0 or any(
             type(v) is not int or v < 0 for v in multipliers):
         raise ValueError("bad budget or multiplier")
     keys = frozenset(range(len(p.sizes)))
+    if (not set(seed) <= keys or len(set(seed)) != len(seed)
+            or sum(p.sizes[k] for k in seed) > cap):
+        raise ValueError("invalid initial installed set")
     best = [compute(p, frozenset()), ()]
     proof = []
 
@@ -101,6 +118,8 @@ def optimum(p, cap, *, multipliers=(0, 50, 100, 200, 400, 750, 1200, 2000, 3000,
         return value
 
     # Feasible incumbents, used only to accelerate exact elimination.
+    if seed:
+        consider(frozenset(seed))
     active, free = frozenset(), cap
     while True:
         trials = [(consider(active | {k}), k) for k in sorted(keys-active) if p.sizes[k] <= free]
@@ -115,7 +134,8 @@ def optimum(p, cap, *, multipliers=(0, 50, 100, 200, 400, 750, 1200, 2000, 3000,
         open_keys = frozenset(k for k in undecided if p.sizes[k] <= free)
         consider(held)
         high, uses = None, None
-        for factor in multipliers:
+        for base in multipliers:
+            factor = base*p.lookup
             bound, guessed = relaxation(p, held, open_keys, free, factor)
             if bound >= best[0]:
                 proof.append(-factor)

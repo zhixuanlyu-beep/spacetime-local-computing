@@ -47,11 +47,12 @@ def domains(group, heads, label, cfg, kind):
     return len(prefix), (sizes, fees, parent, minimum, uses, tasks)
 
 
-def evaluate(domain, keep, optional=(), slack=0, multiplier=0, relax=False, layouts=None):
+def evaluate(domain, keep, optional=(), slack=0, multiplier=0, relax=False, layouts=None, rate=(1, 1)):
     sizes, fees, parent, minimum, uses, tasks = domain
-    count = len(keep)+int(bool(keep) or relax)
-    total = parent+sum(fees[i] for i in keep)-slack*multiplier
-    share = {i: fees[i]+minimum+multiplier*sizes[i] for i in optional}
+    u, d = rate
+    count = len(keep)*u+d*int(bool(keep) or relax)
+    total = d*(parent+sum(fees[i] for i in keep))-slack*multiplier
+    share = {i: fees[i]*d+minimum*u+multiplier*sizes[i] for i in optional}
     if layouts is not None:
         require(len(layouts) == len(tasks), "missing layout")
     for task_id, (length, options) in enumerate(tasks):
@@ -66,18 +67,19 @@ def evaluate(domain, keep, optional=(), slack=0, multiplier=0, relax=False, layo
         for i, j, repeats, k, call, load in options:
             if layouts is not None and selection.get(i) != j:
                 continue
+            load *= d
             if k in keep:
                 load = 0
             elif k in share:
                 load = min(load, share[k]*repeats//uses[k])
-            price[j] = min(price[j], price[i]+call+load+repeats*count)
+            price[j] = min(price[j], price[i]+d*call+load+repeats*count)
         total += price[-1]
     return total
 
 
-def certify(domain, cap, value, proof):
+def certify(domain, cap, value, proof, rate=(1, 1)):
     sizes = domain[0]
-    require(evaluate(domain, frozenset()) >= value, "better cold store")
+    require(evaluate(domain, frozenset(), rate=rate) >= value, "better cold store")
     require(proof and all(type(i) is int for i in proof), "proof structure")
     stack = [(set(), set(range(len(sizes))), cap)]
     minimum = None
@@ -92,7 +94,7 @@ def certify(domain, cap, value, proof):
             stack.append((keep, pending, free))
             stack.append((keep | {index}, pending, free-sizes[index]))
         else:
-            lower = evaluate(domain, keep, keys, free, -step, True)
+            lower = evaluate(domain, keep, keys, free, -step, True, rate=rate)
             require(lower >= value, "insufficient bound")
             minimum = lower if minimum is None else min(minimum, lower)
     require(not stack, "missing subproblem")
