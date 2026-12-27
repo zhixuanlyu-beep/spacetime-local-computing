@@ -4,7 +4,9 @@
 
 [第五份报告](FIFTH_REPORT.md) · [下载单页实验室](https://github.com/zhixuanlyu-beep/spacetime-local-computing/raw/refs/tags/M44/docs/laboratory.html) · [复现说明](docs/REPLICATION.md) · [后续计划](FOLLOW_UP.md) · [全部阶段](PLAN.md)
 
-**第六轮进展**　[只从末端读数学习新装置](docs/M48.md)。48 个有限接口全部能精确预测并可逆执行，包括 37 种未出现过的行为。另一台装置只需 3 个有理坐标，但连续输入 0 会让概率分母每步扩大 5 倍。
+**第六轮进展**　[首解能否连续服务](independent/m49/README.md)。共同语法下，端口排序在前 512 个候选中把交付覆盖从 128 张提高到 239 张。计入接续、运行和回退后，同一原序预算只能交付 135 张（IC）或 141 张（可逆门）。另有 295 个单独通过的程序接到后继时出错。
+
+[只从末端读数学习新装置](docs/M48.md)。48 个有限接口全部能精确预测并可逆执行，包括 37 种未出现过的行为。另一台装置只需 3 个有理坐标，但连续输入 0 会让概率分母每步扩大 5 倍。
 
 [只改变概率写出](docs/M47.md)，36 个预测器各走一步的合计门数从 41,244 降到 18,092，临时换码补测降到 14,012。编译需要更长时间。若从指定初态以外进入，电路可逆也可能给出错误读数。
 
@@ -224,6 +226,7 @@ python -m stlocal.probe binary_08 10
 ## 复核证据
 
 - [M0 实验协议](docs/PROTOCOL.md) 和[冻结清单](experiments/protocol.json) 给出输入、预算与判定准则。
-- `python -m stlocal verify` 重新计算全部已实现阶段，核对 JSON、解压后的原始记录与离线报告。`python -m stlocal run` 会重建这些文件。
+- `python -m stlocal verify` 重新计算 M1 至 M48 的 Python 实验，核对 JSON、解压后的原始记录与离线报告。`python -m stlocal run` 会重建这些文件。
+- 从 M49 起还要重建[独立实验](independent/m49/README.md)。使用 Node.js 18 以上版本，无需安装额外依赖。可运行 `node independent/m49/run.cjs direct/IC-S 4550` 检查首个失败。
 - [复现指南](docs/REPLICATION.md) 说明如何从三份原始 IC 档案重建精简表、检查个别阶段及验证浏览器读数。
-- [阶段标签](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags) 保留每阶段的代码和证据。五份综合报告分别对应 `M8`、`M19`、`M25`、`M31`、`M44`，`main` 是最近已推送阶段。
+- [阶段标签](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags) 保留 M0 至 M48 的代码和证据。五份综合报告分别对应 `M8`、`M19`、`M25`、`M31`、`M44`，`main` 是最近已推送阶段。
