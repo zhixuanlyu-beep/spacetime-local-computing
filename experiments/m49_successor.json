@@ -1,0 +1,34 @@
+{
+  "stage": "M49",
+  "version": 1,
+  "new_context": "Let (y,z,w) be three dirty bits. Retain the 4-bit address x. Take the exact discovered y1=y XOR f(x). Append z1=z XOR (y1 AND x1) then w1=w XOR (z1 ? y1 : x3). All indices start at zero. Inverse uses incoming y1,z1 to undo w and z, and the first solution to recover y. Do not supply f or a predicted intermediate to a physical circuit.",
+  "seeds": "All eight states in binary order. Both FIFO/LIFO forward orders with opposite inverse. Single use crosses all 16 addresses in lexical order with all eight states.",
+  "streams": [
+    [
+      0,
+      7,
+      11,
+      14
+    ],
+    [
+      5,
+      13,
+      2,
+      8
+    ],
+    [
+      15,
+      1,
+      6,
+      3
+    ],
+    [
+      10,
+      4,
+      9,
+      12
+    ]
+  ],
+  "stream_test": "Each listed stream starts at every dirty seed and must return the preserved address tape and final three bits. Stream order fixed left to right. Reuse y,z,w without reading them into a host or zeroing them. No port decoder or reset at inner boundaries. Test the actual inverse with reverse address order. For a negative control, count how often applying the forward operation again to the same tape would fail to undo the operation, using only reference arithmetic.",
+  "implementation": "Gate graph with three persistent lanes plus scratch, per-lane cursors and separate tape for x. Inverse traverses the actual final state. IC unrolls one copy per address with explicit value-frame fanout and erasure. It composes without an internal decoder. Build a separate unrolled inverse-order IC graph for each actual readable result. Each net can be consumed only once. This tests functional recovery and preserves no discarded internal IC cells."
+}
