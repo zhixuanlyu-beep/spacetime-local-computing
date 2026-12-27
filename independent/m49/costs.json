@@ -1,0 +1,121 @@
+{
+  "rates": {
+    "S": {
+      "work": {
+        "copy": [
+          4,
+          4
+        ],
+        "erase": [
+          4,
+          4
+        ],
+        "choose": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "xor": [
+          16,
+          16,
+          16,
+          16
+        ],
+        "read": [
+          4,
+          3
+        ]
+      },
+      "extra": 9088,
+      "saved": 1008
+    },
+    "P": {
+      "work": {
+        "copy": [
+          6,
+          7
+        ],
+        "erase": [
+          6,
+          7
+        ],
+        "choose": [
+          10,
+          10,
+          11,
+          11,
+          11,
+          12,
+          11,
+          12
+        ],
+        "xor": [
+          27,
+          29,
+          27,
+          31
+        ],
+        "read": [
+          5,
+          5
+        ]
+      },
+      "extra": 15424,
+      "saved": 1440
+    }
+  },
+  "hist": [
+    2,
+    8,
+    60,
+    408,
+    504
+  ],
+  "last": {
+    "original": 20610,
+    "ports": 13693
+  },
+  "checked": {
+    "raw/direct/IC-S": {
+      "probes": 855,
+      "deliveries": 2
+    },
+    "raw/direct/IC-P": {
+      "probes": 855,
+      "deliveries": 1
+    },
+    "raw/direct/reversible": {
+      "probes": 905,
+      "deliveries": 67
+    },
+    "raw/wrapped/IC-S": {
+      "probes": 728,
+      "deliveries": 70
+    },
+    "raw/wrapped/IC-P": {
+      "probes": 728,
+      "deliveries": 6
+    },
+    "raw/wrapped/reversible": {
+      "probes": 905,
+      "deliveries": 104
+    },
+    "selectors/wrapped/IC-S": {
+      "probes": 802,
+      "deliveries": 309
+    },
+    "selectors/wrapped/IC-P": {
+      "probes": 802,
+      "deliveries": 309
+    },
+    "selectors/wrapped/reversible": {
+      "probes": 802,
+      "deliveries": 309
+    }
+  }
+}
