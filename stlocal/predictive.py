@@ -96,7 +96,7 @@ def on_grid(bins, scale):
     return tuple(scale*x//total for x in bins)
 
 
-def learn(ask, depth, limits):
+def learn(ask, depth, limits, *, repair=None):
     prefixes, suffixes = seeds(depth), seeds(depth)
     answers = {}
     history, requests, scale = [], 0, 1
@@ -132,19 +132,20 @@ def learn(ask, depth, limits):
             history.append({"rows": len(p), "suffixes": len(s), "rank": len(basis),
                             "queries": len(answers)})
             if len(basis) == last:
+                # At stable rank the lexicographic basis may have changed.
+                # Acquire every entry before fitting on the final scale.
+                for prefix in basis:
+                    for u in ("", "0", "1"):
+                        for z, _ in probes:
+                            query(prefix+u+z)
+                if repair and repair(basis, probes, answers, query, prefixes, suffixes, scale):
+                    continue
                 break
             last = len(basis)
             prefixes.update(w+u for w in basis for u in "01")
             suffixes.update(u+z for z, _ in probes for u in "01")
         else:
             raise Stop("refinements")
-        # At stable rank the lexicographic basis may have changed. Acquire
-        # all required entries first so every equation uses the final scale.
-        for prefix in basis:
-            for u in ("", "0", "1"):
-                for z, _ in probes:
-                    query(prefix+u+z)
-
         def coordinates(prefix):
             return tuple(on_grid(answers[prefix+z], scale)[j] for z, j in probes)
 
