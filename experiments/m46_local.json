@@ -1,0 +1,11 @@
+{
+  "stage": "M46-local",
+  "version": 1,
+  "sealed": "6d3eb62d492e77a28c73036718e766f636b599e7",
+  "trigger": "All 160 larger runs stopped off the entrance directions, yet the two tested priorities always spent the same amount of work. The padded issuer can use thousands of classical nodes. This is a post-result follow-up.",
+  "proposal": "Replace the occurrence DAG in forward execution by a cyclic classical issuer. Allocate one bit per non-triangle rim edge, a second bit on each of the two A interfaces, and three seven-state cursors for the two A lanes and B. Upper bound n+7 mutable bits excluding static wiring, constants, arbiter, readout and reverse boundary. Update only incident tokens and local cursors, with the corresponding partial inverse. Never read amplitudes or the simulated branch. Keep the M46 pulse set unchanged.",
+  "small": "For every M46 small ideal separately compare all forward and inverse decisions inside the comparison window with the common order, also recording decisions outside it. Require unique token state per ideal, local inverse for each step and exact return of token memory. Test whether the final and initial issuer states can distinguish a complete pair.",
+  "larger": "For all M46 larger instances try least and greatest site first as before. Also prefer and defer the entire A triangle then use least site. Compare the primary two to the sealed main experiment. Stop only at the A end counter for 12 pairs and fail on 100*n*(pairs+1) pulse attempts. Check the actual optical stream, both particle amplitudes at each closure, changed work and return under local inverse for all four priorities and both preparations. Test the new schedules against the original partial order independent of the local issuer.",
+  "reverse": "For reversal use only the remaining counts per pulse kind (site, selector) and local inverse permits with a different priority. Derive a tighter boundary description from the edge balances, cursors and one supplied A completion count. Compare to all counts. If ambiguous, retain an explicit witness and report the cost of supplying counts.",
+  "decision": "Separate a finite reversible controller and arbitrary granted moves from a self-starting universe. Describe initialization, direction, arbitration, the cost of stopping and why no event multiplicity is a probability."
+}
