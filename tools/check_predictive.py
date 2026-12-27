@@ -170,9 +170,11 @@ def certify(model, proof, table):
     return coords
 
 
-def circuit(model, record, coords, table, code, denominator):
+def circuit(model, record, coords, table, code, denominator, *, bits=None):
     gates = code["word"]
-    n, bits = len(table), model["scale"].bit_length()
+    n = len(table)
+    if bits is None:
+        bits = model["scale"].bit_length()
     k, readout = len(coords)*bits, len(table[0][0])*denominator.bit_length()
     size = 1+code["scratch"]+k+readout
     require(size == code["width"] == record["wires"] and record["state"] == k

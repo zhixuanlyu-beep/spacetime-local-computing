@@ -1,6 +1,6 @@
 # 路线图
 
-M0 至 M41 已完成。[首轮报告](REPORT.md)、[第二份报告](SECOND_REPORT.md)、[第三份报告](THIRD_REPORT.md)和[第四份报告](FOURTH_REPORT.md)给出结论与反例。[后续计划](FOLLOW_UP.md)先研究不同区域间的方向流，再检验物质、相位、搜索顺序与分段调用。后文保留各轮原设计。每阶段先冻结问题、预算和失败判据，再做实验。完成后将提交和同名标签推送到[公开仓库](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags)。
+M0 至 M42 已完成。[首轮报告](REPORT.md)、[第二份报告](SECOND_REPORT.md)、[第三份报告](THIRD_REPORT.md)和[第四份报告](FOURTH_REPORT.md)给出结论与反例。[后续计划](FOLLOW_UP.md)先研究不同区域间的方向流，再检验物质、相位、搜索顺序与分段调用。后文保留各轮原设计。每阶段先冻结问题、预算和失败判据，再做实验。完成后将提交和同名标签推送到[公开仓库](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags)。
 
 | 阶段 | 交付和通过条件 | 状态 |
 |---|---|---|
@@ -46,6 +46,7 @@ M0 至 M41 已完成。[首轮报告](REPORT.md)、[第二份报告](SECOND_REPO
 | M39 | [四个模式合成末端读数](docs/M39.md) | 36 项均能执行，28 项跨过原有预算，8 个小接口继续用整图。 |
 | M40 | [只用混合读数的可逆线性预测](docs/M40.md) | 26/36 可执行，超限组 12/20。四项至少 65 维，六项拟合奇异。 |
 | M41 | [追问消失的线性区别](docs/M41.md) | 36/36 精确，32 个在原预算内可执行，另 4 个超出门数。 |
+| M42 | [从混合读数提取带符号的可逆换线](docs/M42.md) | 36 项全可部署，原 4 个超限接口最多 2,772 门、168 根线。 |
 
 ## 第二轮顺序
 

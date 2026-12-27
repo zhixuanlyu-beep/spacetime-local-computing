@@ -1,0 +1,916 @@
+{
+  "format": 1,
+  "protocol": "0f220134f16344dd2db841c62b855fa213d223c0e4350fadb150b39f4d66d203",
+  "raw_sha256": {
+    "M42-switches.json.gz": "6b894b6fb38cc2c6e0537411141d0cab49f8b1998783955dfa0ee42c22ad9e8c"
+  },
+  "result": {
+    "all_pass": true,
+    "calibration": "z/01/keep/none/joint",
+    "groups": {
+      "all": {
+        "breakdown": {
+          "controlled": 3438,
+          "readout": 33504,
+          "unconditional": 4302
+        },
+        "comparison": {
+          "cache": {
+            "count": 36,
+            "earlier": {
+              "accumulator": 432,
+              "contacts": 449681,
+              "cursor_bits": 14569,
+              "depth": 145731,
+              "gates": 157328,
+              "preparation_x": 180,
+              "rows_per_order": 713824,
+              "state": 660,
+              "temporary": 358,
+              "wires": 2446
+            },
+            "fewer_gates": 36,
+            "fewer_wires": 12,
+            "linear": {
+              "accumulator": 432,
+              "contacts": 105554,
+              "cursor_bits": 10763,
+              "depth": 32640,
+              "gates": 41244,
+              "preparation_x": 216,
+              "rows_per_order": 679168,
+              "state": 1976,
+              "temporary": 276,
+              "wires": 2720
+            },
+            "losses": 0,
+            "wins": 16
+          },
+          "direct": {
+            "count": 8,
+            "earlier": {
+              "accumulator": 88,
+              "contacts": 30170,
+              "cursor_bits": 1423,
+              "depth": 9622,
+              "gates": 10225,
+              "preparation_x": 8,
+              "rows_per_order": 1088,
+              "state": 46,
+              "temporary": 84,
+              "wires": 226
+            },
+            "fewer_gates": 5,
+            "fewer_wires": 0,
+            "linear": {
+              "accumulator": 88,
+              "contacts": 17318,
+              "cursor_bits": 1315,
+              "depth": 6016,
+              "gates": 6708,
+              "preparation_x": 44,
+              "rows_per_order": 1024,
+              "state": 172,
+              "temporary": 60,
+              "wires": 328
+            },
+            "losses": 3,
+            "wins": 0
+          },
+          "linear": {
+            "count": 32,
+            "earlier": {
+              "accumulator": 352,
+              "contacts": 1616132,
+              "cursor_bits": 28831,
+              "depth": 516201,
+              "gates": 630359,
+              "preparation_x": 786,
+              "rows_per_order": 384256,
+              "state": 2339,
+              "temporary": 2615,
+              "wires": 5338
+            },
+            "fewer_gates": 32,
+            "fewer_wires": 32,
+            "linear": {
+              "accumulator": 352,
+              "contacts": 77330,
+              "cursor_bits": 8075,
+              "depth": 24064,
+              "gates": 30204,
+              "preparation_x": 184,
+              "rows_per_order": 384256,
+              "state": 1424,
+              "temporary": 240,
+              "wires": 2048
+            },
+            "losses": 0,
+            "wins": 32
+          },
+          "recompute": {
+            "count": 36,
+            "earlier": {
+              "accumulator": 432,
+              "contacts": 880247,
+              "cursor_bits": 14099,
+              "depth": 277318,
+              "gates": 305900,
+              "preparation_x": 36,
+              "rows_per_order": 713824,
+              "state": 660,
+              "temporary": 812,
+              "wires": 1940
+            },
+            "fewer_gates": 36,
+            "fewer_wires": 9,
+            "linear": {
+              "accumulator": 432,
+              "contacts": 105554,
+              "cursor_bits": 10763,
+              "depth": 32640,
+              "gates": 41244,
+              "preparation_x": 216,
+              "rows_per_order": 679168,
+              "state": 1976,
+              "temporary": 276,
+              "wires": 2720
+            },
+            "losses": 0,
+            "wins": 11
+          }
+        },
+        "conjugates": [
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            6,
+            28
+          ]
+        ],
+        "count": 36,
+        "deployed": 36,
+        "distinct": 23,
+        "distinct_compiled": 23,
+        "graphs": 23,
+        "hardware": {
+          "accumulator": 432,
+          "contacts": 105554,
+          "cursor_bits": 10763,
+          "depth": 32640,
+          "gates": 41244,
+          "preparation_x": 216,
+          "rows_per_order": 679168,
+          "state": 1976,
+          "temporary": 276,
+          "wires": 2720
+        },
+        "orbit_limit": 12,
+        "orders": [
+          [
+            2,
+            12
+          ],
+          [
+            4,
+            24
+          ]
+        ],
+        "outcomes": {
+          "compiled": 36
+        },
+        "rank_tight": 36,
+        "smaller": 35,
+        "total_rows": 988,
+        "worst": {
+          "gates": 2772,
+          "wires": 168
+        }
+      },
+      "calibration": {
+        "breakdown": {
+          "controlled": 264,
+          "readout": 2184,
+          "unconditional": 300
+        },
+        "comparison": {
+          "cache": {
+            "count": 1,
+            "earlier": {
+              "accumulator": 20,
+              "contacts": 34846,
+              "cursor_bits": 733,
+              "depth": 11404,
+              "gates": 11997,
+              "preparation_x": 5,
+              "rows_per_order": 73728,
+              "state": 26,
+              "temporary": 13,
+              "wires": 108
+            },
+            "fewer_gates": 1,
+            "fewer_wires": 0,
+            "linear": {
+              "accumulator": 20,
+              "contacts": 7032,
+              "cursor_bits": 668,
+              "depth": 2144,
+              "gates": 2748,
+              "preparation_x": 8,
+              "rows_per_order": 73728,
+              "state": 138,
+              "temporary": 9,
+              "wires": 168
+            },
+            "losses": 0,
+            "wins": 0
+          },
+          "direct": {
+            "count": 0,
+            "earlier": {
+              "accumulator": 0,
+              "contacts": 0,
+              "cursor_bits": 0,
+              "depth": 0,
+              "gates": 0,
+              "preparation_x": 0,
+              "rows_per_order": 0,
+              "state": 0,
+              "temporary": 0,
+              "wires": 0
+            },
+            "fewer_gates": 0,
+            "fewer_wires": 0,
+            "linear": {
+              "accumulator": 0,
+              "contacts": 0,
+              "cursor_bits": 0,
+              "depth": 0,
+              "gates": 0,
+              "preparation_x": 0,
+              "rows_per_order": 0,
+              "state": 0,
+              "temporary": 0,
+              "wires": 0
+            },
+            "losses": 0,
+            "wins": 0
+          },
+          "linear": {
+            "count": 0,
+            "earlier": {
+              "accumulator": 0,
+              "contacts": 0,
+              "cursor_bits": 0,
+              "depth": 0,
+              "gates": 0,
+              "preparation_x": 0,
+              "rows_per_order": 0,
+              "state": 0,
+              "temporary": 0,
+              "wires": 0
+            },
+            "fewer_gates": 0,
+            "fewer_wires": 0,
+            "linear": {
+              "accumulator": 0,
+              "contacts": 0,
+              "cursor_bits": 0,
+              "depth": 0,
+              "gates": 0,
+              "preparation_x": 0,
+              "rows_per_order": 0,
+              "state": 0,
+              "temporary": 0,
+              "wires": 0
+            },
+            "losses": 0,
+            "wins": 0
+          },
+          "recompute": {
+            "count": 1,
+            "earlier": {
+              "accumulator": 20,
+              "contacts": 77125,
+              "cursor_bits": 676,
+              "depth": 24435,
+              "gates": 26329,
+              "preparation_x": 1,
+              "rows_per_order": 73728,
+              "state": 26,
+              "temporary": 37,
+              "wires": 84
+            },
+            "fewer_gates": 1,
+            "fewer_wires": 0,
+            "linear": {
+              "accumulator": 20,
+              "contacts": 7032,
+              "cursor_bits": 668,
+              "depth": 2144,
+              "gates": 2748,
+              "preparation_x": 8,
+              "rows_per_order": 73728,
+              "state": 138,
+              "temporary": 9,
+              "wires": 168
+            },
+            "losses": 0,
+            "wins": 0
+          }
+        },
+        "conjugates": [
+          [
+            6,
+            1
+          ]
+        ],
+        "count": 1,
+        "deployed": 1,
+        "distinct": 1,
+        "distinct_compiled": 1,
+        "graphs": 1,
+        "hardware": {
+          "accumulator": 20,
+          "contacts": 7032,
+          "cursor_bits": 668,
+          "depth": 2144,
+          "gates": 2748,
+          "preparation_x": 8,
+          "rows_per_order": 73728,
+          "state": 138,
+          "temporary": 9,
+          "wires": 168
+        },
+        "orbit_limit": 1,
+        "orders": [
+          [
+            4,
+            1
+          ]
+        ],
+        "outcomes": {
+          "compiled": 1
+        },
+        "rank_tight": 1,
+        "smaller": 1,
+        "total_rows": 69,
+        "worst": {
+          "gates": 2748,
+          "wires": 168
+        }
+      },
+      "other_behaviors": {
+        "breakdown": {
+          "controlled": 1770,
+          "readout": 19848,
+          "unconditional": 2298
+        },
+        "comparison": {
+          "cache": {
+            "count": 22,
+            "earlier": {
+              "accumulator": 260,
+              "contacts": 225032,
+              "cursor_bits": 8448,
+              "depth": 72655,
+              "gates": 79408,
+              "preparation_x": 110,
+              "rows_per_order": 304256,
+              "state": 392,
+              "temporary": 210,
+              "wires": 1460
+            },
+            "fewer_gates": 22,
+            "fewer_wires": 8,
+            "linear": {
+              "accumulator": 260,
+              "contacts": 61280,
+              "cursor_bits": 5954,
+              "depth": 19328,
+              "gates": 23916,
+              "preparation_x": 132,
+              "rows_per_order": 285248,
+              "state": 1048,
+              "temporary": 168,
+              "wires": 1498
+            },
+            "losses": 0,
+            "wins": 11
+          },
+          "direct": {
+            "count": 6,
+            "earlier": {
+              "accumulator": 72,
+              "contacts": 26505,
+              "cursor_bits": 1162,
+              "depth": 8479,
+              "gates": 8969,
+              "preparation_x": 6,
+              "rows_per_order": 928,
+              "state": 36,
+              "temporary": 66,
+              "wires": 180
+            },
+            "fewer_gates": 4,
+            "fewer_wires": 0,
+            "linear": {
+              "accumulator": 72,
+              "contacts": 15542,
+              "cursor_bits": 1075,
+              "depth": 5440,
+              "gates": 6016,
+              "preparation_x": 36,
+              "rows_per_order": 896,
+              "state": 142,
+              "temporary": 46,
+              "wires": 266
+            },
+            "losses": 2,
+            "wins": 0
+          },
+          "linear": {
+            "count": 21,
+            "earlier": {
+              "accumulator": 240,
+              "contacts": 1127841,
+              "cursor_bits": 18845,
+              "depth": 361321,
+              "gates": 439838,
+              "preparation_x": 502,
+              "rows_per_order": 211520,
+              "state": 1514,
+              "temporary": 1696,
+              "wires": 3471
+            },
+            "fewer_gates": 21,
+            "fewer_wires": 21,
+            "linear": {
+              "accumulator": 240,
+              "contacts": 54200,
+              "cursor_bits": 5278,
+              "depth": 17184,
+              "gates": 21144,
+              "preparation_x": 124,
+              "rows_per_order": 211520,
+              "state": 910,
+              "temporary": 159,
+              "wires": 1330
+            },
+            "losses": 0,
+            "wins": 21
+          },
+          "recompute": {
+            "count": 22,
+            "earlier": {
+              "accumulator": 260,
+              "contacts": 427277,
+              "cursor_bits": 8265,
+              "depth": 134030,
+              "gates": 149750,
+              "preparation_x": 22,
+              "rows_per_order": 304256,
+              "state": 392,
+              "temporary": 486,
+              "wires": 1160
+            },
+            "fewer_gates": 22,
+            "fewer_wires": 6,
+            "linear": {
+              "accumulator": 260,
+              "contacts": 61280,
+              "cursor_bits": 5954,
+              "depth": 19328,
+              "gates": 23916,
+              "preparation_x": 132,
+              "rows_per_order": 285248,
+              "state": 1048,
+              "temporary": 168,
+              "wires": 1498
+            },
+            "losses": 0,
+            "wins": 8
+          }
+        },
+        "conjugates": [
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            6,
+            16
+          ]
+        ],
+        "count": 22,
+        "deployed": 22,
+        "distinct": 22,
+        "distinct_compiled": 22,
+        "graphs": 22,
+        "hardware": {
+          "accumulator": 260,
+          "contacts": 61280,
+          "cursor_bits": 5954,
+          "depth": 19328,
+          "gates": 23916,
+          "preparation_x": 132,
+          "rows_per_order": 285248,
+          "state": 1048,
+          "temporary": 168,
+          "wires": 1498
+        },
+        "orbit_limit": 5,
+        "orders": [
+          [
+            2,
+            8
+          ],
+          [
+            4,
+            14
+          ]
+        ],
+        "outcomes": {
+          "compiled": 22
+        },
+        "rank_tight": 22,
+        "smaller": 21,
+        "total_rows": 524,
+        "worst": {
+          "gates": 2772,
+          "wires": 168
+        }
+      },
+      "other_settings": {
+        "breakdown": {
+          "controlled": 3174,
+          "readout": 31320,
+          "unconditional": 4002
+        },
+        "comparison": {
+          "cache": {
+            "count": 35,
+            "earlier": {
+              "accumulator": 412,
+              "contacts": 414835,
+              "cursor_bits": 13836,
+              "depth": 134327,
+              "gates": 145331,
+              "preparation_x": 175,
+              "rows_per_order": 640096,
+              "state": 634,
+              "temporary": 345,
+              "wires": 2338
+            },
+            "fewer_gates": 35,
+            "fewer_wires": 12,
+            "linear": {
+              "accumulator": 412,
+              "contacts": 98522,
+              "cursor_bits": 10095,
+              "depth": 30496,
+              "gates": 38496,
+              "preparation_x": 208,
+              "rows_per_order": 605440,
+              "state": 1838,
+              "temporary": 267,
+              "wires": 2552
+            },
+            "losses": 0,
+            "wins": 16
+          },
+          "direct": {
+            "count": 8,
+            "earlier": {
+              "accumulator": 88,
+              "contacts": 30170,
+              "cursor_bits": 1423,
+              "depth": 9622,
+              "gates": 10225,
+              "preparation_x": 8,
+              "rows_per_order": 1088,
+              "state": 46,
+              "temporary": 84,
+              "wires": 226
+            },
+            "fewer_gates": 5,
+            "fewer_wires": 0,
+            "linear": {
+              "accumulator": 88,
+              "contacts": 17318,
+              "cursor_bits": 1315,
+              "depth": 6016,
+              "gates": 6708,
+              "preparation_x": 44,
+              "rows_per_order": 1024,
+              "state": 172,
+              "temporary": 60,
+              "wires": 328
+            },
+            "losses": 3,
+            "wins": 0
+          },
+          "linear": {
+            "count": 32,
+            "earlier": {
+              "accumulator": 352,
+              "contacts": 1616132,
+              "cursor_bits": 28831,
+              "depth": 516201,
+              "gates": 630359,
+              "preparation_x": 786,
+              "rows_per_order": 384256,
+              "state": 2339,
+              "temporary": 2615,
+              "wires": 5338
+            },
+            "fewer_gates": 32,
+            "fewer_wires": 32,
+            "linear": {
+              "accumulator": 352,
+              "contacts": 77330,
+              "cursor_bits": 8075,
+              "depth": 24064,
+              "gates": 30204,
+              "preparation_x": 184,
+              "rows_per_order": 384256,
+              "state": 1424,
+              "temporary": 240,
+              "wires": 2048
+            },
+            "losses": 0,
+            "wins": 32
+          },
+          "recompute": {
+            "count": 35,
+            "earlier": {
+              "accumulator": 412,
+              "contacts": 803122,
+              "cursor_bits": 13423,
+              "depth": 252883,
+              "gates": 279571,
+              "preparation_x": 35,
+              "rows_per_order": 640096,
+              "state": 634,
+              "temporary": 775,
+              "wires": 1856
+            },
+            "fewer_gates": 35,
+            "fewer_wires": 9,
+            "linear": {
+              "accumulator": 412,
+              "contacts": 98522,
+              "cursor_bits": 10095,
+              "depth": 30496,
+              "gates": 38496,
+              "preparation_x": 208,
+              "rows_per_order": 605440,
+              "state": 1838,
+              "temporary": 267,
+              "wires": 2552
+            },
+            "losses": 0,
+            "wins": 11
+          }
+        },
+        "conjugates": [
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            6,
+            27
+          ]
+        ],
+        "count": 35,
+        "deployed": 35,
+        "distinct": 23,
+        "distinct_compiled": 23,
+        "graphs": 23,
+        "hardware": {
+          "accumulator": 412,
+          "contacts": 98522,
+          "cursor_bits": 10095,
+          "depth": 30496,
+          "gates": 38496,
+          "preparation_x": 208,
+          "rows_per_order": 605440,
+          "state": 1838,
+          "temporary": 267,
+          "wires": 2552
+        },
+        "orbit_limit": 11,
+        "orders": [
+          [
+            2,
+            12
+          ],
+          [
+            4,
+            23
+          ]
+        ],
+        "outcomes": {
+          "compiled": 35
+        },
+        "rank_tight": 35,
+        "smaller": 34,
+        "total_rows": 919,
+        "worst": {
+          "gates": 2772,
+          "wires": 168
+        }
+      },
+      "target": {
+        "breakdown": {
+          "controlled": 1056,
+          "readout": 8736,
+          "unconditional": 1248
+        },
+        "comparison": {
+          "cache": {
+            "count": 4,
+            "earlier": {
+              "accumulator": 80,
+              "contacts": 139676,
+              "cursor_bits": 2934,
+              "depth": 45701,
+              "gates": 48094,
+              "preparation_x": 20,
+              "rows_per_order": 294912,
+              "state": 104,
+              "temporary": 52,
+              "wires": 432
+            },
+            "fewer_gates": 4,
+            "fewer_wires": 0,
+            "linear": {
+              "accumulator": 80,
+              "contacts": 28224,
+              "cursor_bits": 2688,
+              "depth": 8576,
+              "gates": 11040,
+              "preparation_x": 32,
+              "rows_per_order": 294912,
+              "state": 552,
+              "temporary": 36,
+              "wires": 672
+            },
+            "losses": 0,
+            "wins": 0
+          },
+          "direct": {
+            "count": 0,
+            "earlier": {
+              "accumulator": 0,
+              "contacts": 0,
+              "cursor_bits": 0,
+              "depth": 0,
+              "gates": 0,
+              "preparation_x": 0,
+              "rows_per_order": 0,
+              "state": 0,
+              "temporary": 0,
+              "wires": 0
+            },
+            "fewer_gates": 0,
+            "fewer_wires": 0,
+            "linear": {
+              "accumulator": 0,
+              "contacts": 0,
+              "cursor_bits": 0,
+              "depth": 0,
+              "gates": 0,
+              "preparation_x": 0,
+              "rows_per_order": 0,
+              "state": 0,
+              "temporary": 0,
+              "wires": 0
+            },
+            "losses": 0,
+            "wins": 0
+          },
+          "linear": {
+            "count": 0,
+            "earlier": {
+              "accumulator": 0,
+              "contacts": 0,
+              "cursor_bits": 0,
+              "depth": 0,
+              "gates": 0,
+              "preparation_x": 0,
+              "rows_per_order": 0,
+              "state": 0,
+              "temporary": 0,
+              "wires": 0
+            },
+            "fewer_gates": 0,
+            "fewer_wires": 0,
+            "linear": {
+              "accumulator": 0,
+              "contacts": 0,
+              "cursor_bits": 0,
+              "depth": 0,
+              "gates": 0,
+              "preparation_x": 0,
+              "rows_per_order": 0,
+              "state": 0,
+              "temporary": 0,
+              "wires": 0
+            },
+            "losses": 0,
+            "wins": 0
+          },
+          "recompute": {
+            "count": 4,
+            "earlier": {
+              "accumulator": 80,
+              "contacts": 312090,
+              "cursor_bits": 2714,
+              "depth": 98853,
+              "gates": 106526,
+              "preparation_x": 4,
+              "rows_per_order": 294912,
+              "state": 104,
+              "temporary": 148,
+              "wires": 336
+            },
+            "fewer_gates": 4,
+            "fewer_wires": 0,
+            "linear": {
+              "accumulator": 80,
+              "contacts": 28224,
+              "cursor_bits": 2688,
+              "depth": 8576,
+              "gates": 11040,
+              "preparation_x": 32,
+              "rows_per_order": 294912,
+              "state": 552,
+              "temporary": 36,
+              "wires": 672
+            },
+            "losses": 0,
+            "wins": 0
+          }
+        },
+        "conjugates": [
+          [
+            6,
+            4
+          ]
+        ],
+        "count": 4,
+        "deployed": 4,
+        "distinct": 2,
+        "distinct_compiled": 2,
+        "graphs": 2,
+        "hardware": {
+          "accumulator": 80,
+          "contacts": 28224,
+          "cursor_bits": 2688,
+          "depth": 8576,
+          "gates": 11040,
+          "preparation_x": 32,
+          "rows_per_order": 294912,
+          "state": 552,
+          "temporary": 36,
+          "wires": 672
+        },
+        "orbit_limit": 4,
+        "orders": [
+          [
+            4,
+            4
+          ]
+        ],
+        "outcomes": {
+          "compiled": 4
+        },
+        "rank_tight": 4,
+        "smaller": 4,
+        "total_rows": 276,
+        "worst": {
+          "gates": 2772,
+          "wires": 168
+        }
+      }
+    },
+    "target_pass": true
+  },
+  "stage": "M42"
+}

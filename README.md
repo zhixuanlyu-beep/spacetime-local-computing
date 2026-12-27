@@ -2,7 +2,9 @@
 
 **如果只给出输入、允许的观察和资源上限，能找到可以保存、组合和反复执行的局部结构吗？**
 
-**新实验**　[追问消失的线性区别](docs/M41.md)。只给混合末端读数，独立修正后 36 个接口都能精确预测。其中 32 个能在预算内执行，4 个 69 维模型仍超过 20 万门。
+**新实验**　[从混合读数找出可逆换线](docs/M42.md)。在原 20 万门预算内，36 个接口全部可以运行。原来超限的四个模型最多用 2,772 门、168 根线。对原有算术电路，门数与线数都下降。对能够分开制备钟模式的观察者，仍需在门和线之间选择。
+
+[追问消失的线性区别](docs/M41.md)。只给混合末端读数，独立修正后 36 个接口都能精确预测。其中 32 个能在预算内执行，4 个 69 维模型仍超过 20 万门。
 
 [撤去分模式传感器，只学末端的未来读数](docs/M40.md)。同一个接口需要 36,864 行确定性表，用 35 个有理线性坐标就能精确预测。但 36 项只找回 26 项，电路通常更贵。报告逐项区分维数不够、无法反推和已验证可逆。
 
@@ -40,6 +42,7 @@ python -m stlocal.active_probe z/01/keep/none joint --pair 0 512
 python -m stlocal.factor_probe z/01/keep/none joint --word 1000
 python -m stlocal.predictive_probe z/01/keep/none g --gates
 python -m stlocal.dependence_probe z/02/keep/none g --gates
+python -m stlocal.switch_probe z/01/keep/none joint --track 5 --word 1000
 ```
 
 **研究入口**　[第四份综合报告](FOURTH_REPORT.md) · [下载离线实验手册](https://github.com/zhixuanlyu-beep/spacetime-local-computing/raw/refs/tags/M31/docs/fieldbook.html) · [手册用法和失败前缀](docs/M31.md) · [后续计划](FOLLOW_UP.md) · [阶段记录](PLAN.md)

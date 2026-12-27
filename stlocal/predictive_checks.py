@@ -12,7 +12,7 @@ from .observer_checks import propagate
 def packets(device, embedding):
     coordinates, values, targets = embedding
     p = device.program
-    scale = device.model["scale"]
+    scale = device.scale
     n = len(values)
     out = device.denominator
     if max(scale, out) >= 1 << 30 or np.any(values*out % scale):
@@ -71,7 +71,7 @@ def certify(device, roles, embedding):
             raise ArithmeticError("graph did not preserve the predictive embedding")
         schedules.append({"scheduler": first, "other_inverse": forward[::-1] != reverse,
                           "schedule_hash": sha256(canonical(trace)).hexdigest()})
-    start = device.frame(0, device.model["initial"], int(nums[0]))
+    start = device.frame(0, device.initial, int(nums[0]))
     return {"gates": len(p.gates), "types": dict(Counter(g.kind for g in p.gates)),
             "state": p.output_count-len(device.public), "temporary": p.scratch,
             "wires": p.width, "depth": net.depth, "accumulator": len(device.public),

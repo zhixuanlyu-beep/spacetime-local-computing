@@ -101,6 +101,14 @@ class Predictor:
     public: tuple
     bill: dict
 
+    @property
+    def initial(self):
+        return self.model["initial"]
+
+    @property
+    def scale(self):
+        return self.model["scale"]
+
     def frame(self, drive, coordinates, accumulator):
         state = tuple(bit for value in coordinates for bit in low_bits(value, self.bits))
         return self.program.frame((drive,), state+low_bits(accumulator, len(self.public)))
