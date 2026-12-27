@@ -1,0 +1,17 @@
+{
+  "stage": "M48-magnitudes",
+  "version": 1,
+  "result_sha256": "80a6f1332c961b1f7965ac184ecaa482a88027600ecdecc0c64805c416fb656f",
+  "context": "Post-grade engineering. Keep untouched the three blinded M48 decisions on 48 finite tasks and one rational counterexample. Select precisely the 18 rejected by M47 as not ternary. The affected signed orbits have nonzero absolute values 1 and 3 in units of their own gcd. Use the previously sealed model and the public precision only, never a new query or grading data.",
+  "methods": [
+    "binary",
+    "one_hot"
+  ],
+  "representation": "Expand each original signed coordinate into sign pairs ordered by increasing binary weight (unit times each power of two) or by increasing nonzero absolute value present anywhere in its orbit. A binary coordinate uses all its set bits. A one-hot coordinate uses just the rail of the corresponding sign and magnitude. Zero uses no rails. All copies of a coordinate undergo the same permutation and sign change. Recover each Walsh piece by summing their weighted values.",
+  "limits": [
+    16,
+    24
+  ],
+  "lowering": "Use M47 reachable support and same-workspace recoding with all limits unchanged except the indicated variable budget. Log all stops. Original baseline is M48 split arithmetic. Primary compares the two codings at 16 projected variables. Wider budget is a separate intervention, keeping the original physical wire and gate limits. Also report the fallback policy over all finite interfaces: the original recoded graph when accepted, otherwise the indicated coding if it weakly reduces both prices and strictly reduces one, otherwise original split. No revised blind score.",
+  "proof": "Check the projected deposit and its inverse. Certify each accepted graph on the full independent reference table, both drives, orders, masks, inverse and cleanup. Independently rederive the new planes directly from the original signed representation, replay every gate and check its price. Separate absolute gate and wire totals, simultaneous improvements and failures. Include first-per-novel-behavior results."
+}
