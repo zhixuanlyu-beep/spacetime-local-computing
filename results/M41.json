@@ -1,0 +1,750 @@
+{
+  "format": 1,
+  "protocol": "846b1158d6244678f92bff8e584e3d5a56a29fb38e18b01708adf434121211b3",
+  "raw_sha256": {
+    "M41-dependency.json.gz": "1354dfb2d5bc4baa68c0dae70a77c80f452aeda599abe241914a015c877fa7d8"
+  },
+  "result": {
+    "frozen": "d62ad5ccef0096f29e5b58ffc082095acceb43e46c07edd9afb33a43850959b7",
+    "full_deployment": false,
+    "full_representation": true,
+    "groups": {
+      "all": {
+        "count": 36,
+        "deployment": {
+          "budget": 4,
+          "compiled": 32
+        },
+        "distinct": 23,
+        "methods": {
+          "plain128": {
+            "equations": 25152768,
+            "exact_distinct": 17,
+            "longest": 16,
+            "outcomes": {
+              "exact": 26,
+              "singular": 10
+            },
+            "queries": 100272,
+            "rank_histogram": [
+              [
+                7,
+                2
+              ],
+              [
+                8,
+                2
+              ],
+              [
+                9,
+                1
+              ],
+              [
+                12,
+                2
+              ],
+              [
+                15,
+                1
+              ],
+              [
+                18,
+                8
+              ],
+              [
+                19,
+                2
+              ],
+              [
+                35,
+                8
+              ]
+            ],
+            "refinements": 0,
+            "requests": 642835,
+            "symbols": 974680
+          },
+          "plain64": {
+            "equations": 25152768,
+            "exact_distinct": 17,
+            "longest": 15,
+            "outcomes": {
+              "exact": 26,
+              "rank": 4,
+              "singular": 6
+            },
+            "queries": 98116,
+            "rank_histogram": [
+              [
+                7,
+                2
+              ],
+              [
+                8,
+                2
+              ],
+              [
+                9,
+                1
+              ],
+              [
+                12,
+                2
+              ],
+              [
+                15,
+                1
+              ],
+              [
+                18,
+                8
+              ],
+              [
+                19,
+                2
+              ],
+              [
+                35,
+                8
+              ]
+            ],
+            "refinements": 0,
+            "requests": 540563,
+            "symbols": 945432
+          },
+          "repair128": {
+            "equations": 67111936,
+            "exact_distinct": 23,
+            "longest": 22,
+            "outcomes": {
+              "exact": 36
+            },
+            "queries": 110342,
+            "rank_histogram": [
+              [
+                7,
+                2
+              ],
+              [
+                8,
+                2
+              ],
+              [
+                9,
+                1
+              ],
+              [
+                12,
+                2
+              ],
+              [
+                13,
+                1
+              ],
+              [
+                15,
+                1
+              ],
+              [
+                18,
+                8
+              ],
+              [
+                19,
+                3
+              ],
+              [
+                35,
+                12
+              ],
+              [
+                69,
+                4
+              ]
+            ],
+            "refinements": 14,
+            "requests": 1109681,
+            "symbols": 1117630
+          },
+          "repair64": {
+            "equations": 25824256,
+            "exact_distinct": 21,
+            "longest": 22,
+            "outcomes": {
+              "exact": 32,
+              "rank": 4
+            },
+            "queries": 104830,
+            "rank_histogram": [
+              [
+                7,
+                2
+              ],
+              [
+                8,
+                2
+              ],
+              [
+                9,
+                1
+              ],
+              [
+                12,
+                2
+              ],
+              [
+                13,
+                1
+              ],
+              [
+                15,
+                1
+              ],
+              [
+                18,
+                8
+              ],
+              [
+                19,
+                3
+              ],
+              [
+                35,
+                12
+              ]
+            ],
+            "refinements": 10,
+            "requests": 792109,
+            "symbols": 1038462
+          }
+        },
+        "prices": {
+          "M40": {
+            "accumulator": 292,
+            "compiled": 26,
+            "contacts": 1442708,
+            "cursor_bits": 22810,
+            "depth": 465434,
+            "gates": 561836,
+            "graphs": 17,
+            "preparation_x": 592,
+            "rows_per_order": 374528,
+            "state": 1804,
+            "temporary": 2030,
+            "wires": 4152
+          },
+          "M41": {
+            "accumulator": 60,
+            "compiled": 6,
+            "contacts": 173424,
+            "cursor_bits": 6021,
+            "depth": 50767,
+            "gates": 68523,
+            "graphs": 4,
+            "preparation_x": 194,
+            "rows_per_order": 9728,
+            "state": 535,
+            "temporary": 585,
+            "wires": 1186
+          },
+          "all": {
+            "accumulator": 352,
+            "compiled": 32,
+            "contacts": 1616132,
+            "cursor_bits": 28831,
+            "depth": 516201,
+            "gates": 630359,
+            "graphs": 21,
+            "preparation_x": 786,
+            "rows_per_order": 384256,
+            "state": 2339,
+            "temporary": 2615,
+            "wires": 5338
+          }
+        }
+      },
+      "rank": {
+        "count": 4,
+        "deployment": {
+          "budget": 4
+        },
+        "distinct": 2,
+        "methods": {
+          "plain128": {
+            "equations": 0,
+            "exact_distinct": 0,
+            "longest": 16,
+            "outcomes": {
+              "singular": 4
+            },
+            "queries": 24920,
+            "rank_histogram": [],
+            "refinements": 0,
+            "requests": 239592,
+            "symbols": 272532
+          },
+          "plain64": {
+            "equations": 0,
+            "exact_distinct": 0,
+            "longest": 14,
+            "outcomes": {
+              "rank": 4
+            },
+            "queries": 22764,
+            "rank_histogram": [],
+            "refinements": 0,
+            "requests": 137320,
+            "symbols": 243284
+          },
+          "repair128": {
+            "equations": 41287680,
+            "exact_distinct": 2,
+            "longest": 21,
+            "outcomes": {
+              "exact": 4
+            },
+            "queries": 28276,
+            "rank_histogram": [
+              [
+                69,
+                4
+              ]
+            ],
+            "refinements": 4,
+            "requests": 454892,
+            "symbols": 322452
+          },
+          "repair64": {
+            "equations": 0,
+            "exact_distinct": 0,
+            "longest": 14,
+            "outcomes": {
+              "rank": 4
+            },
+            "queries": 22764,
+            "rank_histogram": [],
+            "refinements": 0,
+            "requests": 137320,
+            "symbols": 243284
+          }
+        },
+        "prices": {
+          "M40": {
+            "accumulator": 0,
+            "compiled": 0,
+            "contacts": 0,
+            "cursor_bits": 0,
+            "depth": 0,
+            "gates": 0,
+            "graphs": 0,
+            "preparation_x": 0,
+            "rows_per_order": 0,
+            "state": 0,
+            "temporary": 0,
+            "wires": 0
+          },
+          "M41": {
+            "accumulator": 0,
+            "compiled": 0,
+            "contacts": 0,
+            "cursor_bits": 0,
+            "depth": 0,
+            "gates": 0,
+            "graphs": 0,
+            "preparation_x": 0,
+            "rows_per_order": 0,
+            "state": 0,
+            "temporary": 0,
+            "wires": 0
+          },
+          "all": {
+            "accumulator": 0,
+            "compiled": 0,
+            "contacts": 0,
+            "cursor_bits": 0,
+            "depth": 0,
+            "gates": 0,
+            "graphs": 0,
+            "preparation_x": 0,
+            "rows_per_order": 0,
+            "state": 0,
+            "temporary": 0,
+            "wires": 0
+          }
+        }
+      },
+      "singular": {
+        "count": 6,
+        "deployment": {
+          "compiled": 6
+        },
+        "distinct": 4,
+        "methods": {
+          "plain128": {
+            "equations": 0,
+            "exact_distinct": 0,
+            "longest": 12,
+            "outcomes": {
+              "singular": 6
+            },
+            "queries": 13658,
+            "rank_histogram": [],
+            "refinements": 0,
+            "requests": 68575,
+            "symbols": 125932
+          },
+          "plain64": {
+            "equations": 0,
+            "exact_distinct": 0,
+            "longest": 12,
+            "outcomes": {
+              "singular": 6
+            },
+            "queries": 13658,
+            "rank_histogram": [],
+            "refinements": 0,
+            "requests": 68575,
+            "symbols": 125932
+          },
+          "repair128": {
+            "equations": 671488,
+            "exact_distinct": 4,
+            "longest": 22,
+            "outcomes": {
+              "exact": 6
+            },
+            "queries": 20372,
+            "rank_histogram": [
+              [
+                13,
+                1
+              ],
+              [
+                19,
+                1
+              ],
+              [
+                35,
+                4
+              ]
+            ],
+            "refinements": 10,
+            "requests": 320121,
+            "symbols": 218962
+          },
+          "repair64": {
+            "equations": 671488,
+            "exact_distinct": 4,
+            "longest": 22,
+            "outcomes": {
+              "exact": 6
+            },
+            "queries": 20372,
+            "rank_histogram": [
+              [
+                13,
+                1
+              ],
+              [
+                19,
+                1
+              ],
+              [
+                35,
+                4
+              ]
+            ],
+            "refinements": 10,
+            "requests": 320121,
+            "symbols": 218962
+          }
+        },
+        "prices": {
+          "M40": {
+            "accumulator": 0,
+            "compiled": 0,
+            "contacts": 0,
+            "cursor_bits": 0,
+            "depth": 0,
+            "gates": 0,
+            "graphs": 0,
+            "preparation_x": 0,
+            "rows_per_order": 0,
+            "state": 0,
+            "temporary": 0,
+            "wires": 0
+          },
+          "M41": {
+            "accumulator": 60,
+            "compiled": 6,
+            "contacts": 173424,
+            "cursor_bits": 6021,
+            "depth": 50767,
+            "gates": 68523,
+            "graphs": 4,
+            "preparation_x": 194,
+            "rows_per_order": 9728,
+            "state": 535,
+            "temporary": 585,
+            "wires": 1186
+          },
+          "all": {
+            "accumulator": 60,
+            "compiled": 6,
+            "contacts": 173424,
+            "cursor_bits": 6021,
+            "depth": 50767,
+            "gates": 68523,
+            "graphs": 4,
+            "preparation_x": 194,
+            "rows_per_order": 9728,
+            "state": 535,
+            "temporary": 585,
+            "wires": 1186
+          }
+        }
+      },
+      "success": {
+        "count": 26,
+        "deployment": {
+          "compiled": 26
+        },
+        "distinct": 17,
+        "methods": {
+          "plain128": {
+            "equations": 25152768,
+            "exact_distinct": 17,
+            "longest": 15,
+            "outcomes": {
+              "exact": 26
+            },
+            "queries": 61694,
+            "rank_histogram": [
+              [
+                7,
+                2
+              ],
+              [
+                8,
+                2
+              ],
+              [
+                9,
+                1
+              ],
+              [
+                12,
+                2
+              ],
+              [
+                15,
+                1
+              ],
+              [
+                18,
+                8
+              ],
+              [
+                19,
+                2
+              ],
+              [
+                35,
+                8
+              ]
+            ],
+            "refinements": 0,
+            "requests": 334668,
+            "symbols": 576216
+          },
+          "plain64": {
+            "equations": 25152768,
+            "exact_distinct": 17,
+            "longest": 15,
+            "outcomes": {
+              "exact": 26
+            },
+            "queries": 61694,
+            "rank_histogram": [
+              [
+                7,
+                2
+              ],
+              [
+                8,
+                2
+              ],
+              [
+                9,
+                1
+              ],
+              [
+                12,
+                2
+              ],
+              [
+                15,
+                1
+              ],
+              [
+                18,
+                8
+              ],
+              [
+                19,
+                2
+              ],
+              [
+                35,
+                8
+              ]
+            ],
+            "refinements": 0,
+            "requests": 334668,
+            "symbols": 576216
+          },
+          "repair128": {
+            "equations": 25152768,
+            "exact_distinct": 17,
+            "longest": 15,
+            "outcomes": {
+              "exact": 26
+            },
+            "queries": 61694,
+            "rank_histogram": [
+              [
+                7,
+                2
+              ],
+              [
+                8,
+                2
+              ],
+              [
+                9,
+                1
+              ],
+              [
+                12,
+                2
+              ],
+              [
+                15,
+                1
+              ],
+              [
+                18,
+                8
+              ],
+              [
+                19,
+                2
+              ],
+              [
+                35,
+                8
+              ]
+            ],
+            "refinements": 0,
+            "requests": 334668,
+            "symbols": 576216
+          },
+          "repair64": {
+            "equations": 25152768,
+            "exact_distinct": 17,
+            "longest": 15,
+            "outcomes": {
+              "exact": 26
+            },
+            "queries": 61694,
+            "rank_histogram": [
+              [
+                7,
+                2
+              ],
+              [
+                8,
+                2
+              ],
+              [
+                9,
+                1
+              ],
+              [
+                12,
+                2
+              ],
+              [
+                15,
+                1
+              ],
+              [
+                18,
+                8
+              ],
+              [
+                19,
+                2
+              ],
+              [
+                35,
+                8
+              ]
+            ],
+            "refinements": 0,
+            "requests": 334668,
+            "symbols": 576216
+          }
+        },
+        "prices": {
+          "M40": {
+            "accumulator": 292,
+            "compiled": 26,
+            "contacts": 1442708,
+            "cursor_bits": 22810,
+            "depth": 465434,
+            "gates": 561836,
+            "graphs": 17,
+            "preparation_x": 592,
+            "rows_per_order": 374528,
+            "state": 1804,
+            "temporary": 2030,
+            "wires": 4152
+          },
+          "M41": {
+            "accumulator": 0,
+            "compiled": 0,
+            "contacts": 0,
+            "cursor_bits": 0,
+            "depth": 0,
+            "gates": 0,
+            "graphs": 0,
+            "preparation_x": 0,
+            "rows_per_order": 0,
+            "state": 0,
+            "temporary": 0,
+            "wires": 0
+          },
+          "all": {
+            "accumulator": 292,
+            "compiled": 26,
+            "contacts": 1442708,
+            "cursor_bits": 22810,
+            "depth": 465434,
+            "gates": 561836,
+            "graphs": 17,
+            "preparation_x": 592,
+            "rows_per_order": 374528,
+            "state": 1804,
+            "temporary": 2030,
+            "wires": 4152
+          }
+        }
+      }
+    },
+    "larger_budget": false,
+    "primary": "repair128",
+    "singular_repaired": true
+  },
+  "stage": "M41"
+}

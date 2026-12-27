@@ -49,7 +49,7 @@ def scaled(values, d):
     return [v*(d//sum(values)) for v in values]
 
 
-def replay(trial, table, limits, depth):
+def replay(trial, table, limits, depth, repairs=(), checker=None):
     """Recreate the observation order, including early rank stops."""
     ask_log, calls = {}, 0
     short = lambda w: (len(w), w)
@@ -65,7 +65,7 @@ def replay(trial, table, limits, depth):
 
     count = len(ask(""))
     scale = lcm(*(sum(r[0]) for r in table))
-    history, last = [], -1
+    history, last, used = [], -1, 0
     while True:
         basis, pivots, raw = [], [], []
         right = sorted(s, key=short)
@@ -96,12 +96,19 @@ def replay(trial, table, limits, depth):
                 for digit in ("", "0", "1"):
                     for z, _ in probes:
                         ask(w+digit+z)
+            if used < len(repairs):
+                item = repairs[used]
+                checker(item, basis, probes, ask_log, ask, scale)
+                used += 1
+                p.update(w+item["u"] for w in basis)
+                s.update(item["u"]*i+item["suffix"] for i in range(1, item["power"]))
+                continue
             reason = None
             break
         p.update(w+u for w in basis for u in "01")
         s.update(u+z for z, _ in probes for u in "01")
         last = len(basis)
-    require(history == trial["history"], "rank progress")
+    require(used == len(repairs) and history == trial["history"], "rank progress")
     require(fingerprint(list(ask_log.items())) == trial["transcript"], "observation digest")
     require(len(ask_log) == trial["queries"] and trial["requests"] == calls and
             sum(map(len, ask_log)) == trial["symbols"] and max(map(len, ask_log)) == trial["longest"],
