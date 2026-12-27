@@ -1,0 +1,325 @@
+{
+  "format": 1,
+  "protocol": "da9b091b63a2b787b210a95164abccb4893f2fb530bdffa9b3fa7bcbe75ba459",
+  "raw_sha256": {
+    "M45-mixers.json.gz": "6769aa0b3b39a46238d9f68a4ca6c7009208da1856a70d4bb4a46524d18be87e"
+  },
+  "result": {
+    "distinct_readouts": 13,
+    "groups": {
+      "new": {
+        "all": {
+          "adjacent": 24192,
+          "blocked": 19584,
+          "cuts": 43776,
+          "dirty_visible": 1198,
+          "local_visible": 3426,
+          "orthogonal": 11082,
+          "partial": 552,
+          "perfect": 12558,
+          "quadrature_loss": 0,
+          "relay_only": 9684,
+          "swaps": 84384,
+          "visible": 13110
+        },
+        "clocks": {
+          "k1": {
+            "adjacent": 12096,
+            "blocked": 9792,
+            "cuts": 21888,
+            "dirty_visible": 588,
+            "local_visible": 1680,
+            "orthogonal": 5672,
+            "partial": 0,
+            "perfect": 6424,
+            "quadrature_loss": 0,
+            "relay_only": 4744,
+            "swaps": 42192,
+            "visible": 6424
+          },
+          "z": {
+            "adjacent": 12096,
+            "blocked": 9792,
+            "cuts": 21888,
+            "dirty_visible": 610,
+            "local_visible": 1746,
+            "orthogonal": 5410,
+            "partial": 552,
+            "perfect": 6134,
+            "quadrature_loss": 0,
+            "relay_only": 4940,
+            "swaps": 42192,
+            "visible": 6686
+          }
+        },
+        "cuts": {
+          "clock": {
+            "adjacent": 4032,
+            "blocked": 3264,
+            "cuts": 7296,
+            "dirty_visible": 192,
+            "local_visible": 624,
+            "orthogonal": 1872,
+            "partial": 0,
+            "perfect": 2160,
+            "quadrature_loss": 0,
+            "relay_only": 1536,
+            "swaps": 14064,
+            "visible": 2160
+          },
+          "feedback": {
+            "adjacent": 4032,
+            "blocked": 3264,
+            "cuts": 7296,
+            "dirty_visible": 120,
+            "local_visible": 336,
+            "orthogonal": 2736,
+            "partial": 0,
+            "perfect": 1296,
+            "quadrature_loss": 0,
+            "relay_only": 960,
+            "swaps": 14064,
+            "visible": 1296
+          },
+          "matter": {
+            "adjacent": 4032,
+            "blocked": 3264,
+            "cuts": 7296,
+            "dirty_visible": 384,
+            "local_visible": 864,
+            "orthogonal": 0,
+            "partial": 0,
+            "perfect": 4032,
+            "quadrature_loss": 0,
+            "relay_only": 3168,
+            "swaps": 14064,
+            "visible": 4032
+          },
+          "none": {
+            "adjacent": 4032,
+            "blocked": 3264,
+            "cuts": 7296,
+            "dirty_visible": 118,
+            "local_visible": 354,
+            "orthogonal": 2730,
+            "partial": 552,
+            "perfect": 750,
+            "quadrature_loss": 0,
+            "relay_only": 948,
+            "swaps": 14064,
+            "visible": 1302
+          },
+          "shape": {
+            "adjacent": 4032,
+            "blocked": 3264,
+            "cuts": 7296,
+            "dirty_visible": 192,
+            "local_visible": 624,
+            "orthogonal": 1872,
+            "partial": 0,
+            "perfect": 2160,
+            "quadrature_loss": 0,
+            "relay_only": 1536,
+            "swaps": 14064,
+            "visible": 2160
+          },
+          "straight": {
+            "adjacent": 4032,
+            "blocked": 3264,
+            "cuts": 7296,
+            "dirty_visible": 192,
+            "local_visible": 624,
+            "orthogonal": 1872,
+            "partial": 0,
+            "perfect": 2160,
+            "quadrature_loss": 0,
+            "relay_only": 1536,
+            "swaps": 14064,
+            "visible": 2160
+          }
+        },
+        "gates": {
+          "adjacent": 168,
+          "copy": 168,
+          "entrances": 20,
+          "flip": 136,
+          "never_adjacent": 1,
+          "swap": 586,
+          "visits": 304
+        },
+        "intact": {
+          "adjacent": 1344,
+          "blocked": 1088,
+          "cuts": 2432,
+          "dirty_visible": 41,
+          "local_visible": 123,
+          "orthogonal": 891,
+          "partial": 176,
+          "perfect": 277,
+          "quadrature_loss": 0,
+          "relay_only": 330,
+          "swaps": 4688,
+          "visible": 453
+        }
+      },
+      "prior": {
+        "all": {
+          "adjacent": 22464,
+          "blocked": 16704,
+          "cuts": 39168,
+          "dirty_visible": 926,
+          "local_visible": 2986,
+          "orthogonal": 10396,
+          "partial": 598,
+          "perfect": 11470,
+          "quadrature_loss": 0,
+          "relay_only": 9082,
+          "swaps": 95616,
+          "visible": 12068
+        },
+        "clocks": {
+          "k1": {
+            "adjacent": 11232,
+            "blocked": 8352,
+            "cuts": 19584,
+            "dirty_visible": 456,
+            "local_visible": 1458,
+            "orthogonal": 5306,
+            "partial": 0,
+            "perfect": 5926,
+            "quadrature_loss": 0,
+            "relay_only": 4468,
+            "swaps": 47808,
+            "visible": 5926
+          },
+          "z": {
+            "adjacent": 11232,
+            "blocked": 8352,
+            "cuts": 19584,
+            "dirty_visible": 470,
+            "local_visible": 1528,
+            "orthogonal": 5090,
+            "partial": 598,
+            "perfect": 5544,
+            "quadrature_loss": 0,
+            "relay_only": 4614,
+            "swaps": 47808,
+            "visible": 6142
+          }
+        },
+        "cuts": {
+          "clock": {
+            "adjacent": 3744,
+            "blocked": 2784,
+            "cuts": 6528,
+            "dirty_visible": 144,
+            "local_visible": 528,
+            "orthogonal": 1776,
+            "partial": 0,
+            "perfect": 1968,
+            "quadrature_loss": 0,
+            "relay_only": 1440,
+            "swaps": 15936,
+            "visible": 1968
+          },
+          "feedback": {
+            "adjacent": 3744,
+            "blocked": 2784,
+            "cuts": 6528,
+            "dirty_visible": 96,
+            "local_visible": 336,
+            "orthogonal": 2508,
+            "partial": 0,
+            "perfect": 1236,
+            "quadrature_loss": 0,
+            "relay_only": 900,
+            "swaps": 15936,
+            "visible": 1236
+          },
+          "matter": {
+            "adjacent": 3744,
+            "blocked": 2784,
+            "cuts": 6528,
+            "dirty_visible": 288,
+            "local_visible": 768,
+            "orthogonal": 0,
+            "partial": 0,
+            "perfect": 3744,
+            "quadrature_loss": 0,
+            "relay_only": 2976,
+            "swaps": 15936,
+            "visible": 3744
+          },
+          "none": {
+            "adjacent": 3744,
+            "blocked": 2784,
+            "cuts": 6528,
+            "dirty_visible": 110,
+            "local_visible": 298,
+            "orthogonal": 2560,
+            "partial": 598,
+            "perfect": 586,
+            "quadrature_loss": 0,
+            "relay_only": 886,
+            "swaps": 15936,
+            "visible": 1184
+          },
+          "shape": {
+            "adjacent": 3744,
+            "blocked": 2784,
+            "cuts": 6528,
+            "dirty_visible": 144,
+            "local_visible": 528,
+            "orthogonal": 1776,
+            "partial": 0,
+            "perfect": 1968,
+            "quadrature_loss": 0,
+            "relay_only": 1440,
+            "swaps": 15936,
+            "visible": 1968
+          },
+          "straight": {
+            "adjacent": 3744,
+            "blocked": 2784,
+            "cuts": 6528,
+            "dirty_visible": 144,
+            "local_visible": 528,
+            "orthogonal": 1776,
+            "partial": 0,
+            "perfect": 1968,
+            "quadrature_loss": 0,
+            "relay_only": 1440,
+            "swaps": 15936,
+            "visible": 1968
+          }
+        },
+        "gates": {
+          "adjacent": 156,
+          "copy": 156,
+          "entrances": 20,
+          "flip": 124,
+          "never_adjacent": 1,
+          "swap": 664,
+          "visits": 272
+        },
+        "intact": {
+          "adjacent": 1248,
+          "blocked": 928,
+          "cuts": 2176,
+          "dirty_visible": 38,
+          "local_visible": 102,
+          "orthogonal": 835,
+          "partial": 194,
+          "perfect": 219,
+          "quadrature_loss": 0,
+          "relay_only": 311,
+          "swaps": 5312,
+          "visible": 413
+        }
+      }
+    },
+    "pass": true,
+    "trials": 5760
+  },
+  "stage": "M45"
+}
