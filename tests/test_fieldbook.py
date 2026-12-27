@@ -184,7 +184,11 @@ class BatchTests(unittest.TestCase):
             batch.batch("run", STAGES[::-1], 3)
             self.assertEqual(executor.call_args.kwargs["max_workers"], 3)
         self.assertCountEqual(seen, STAGES)
-        self.assertEqual(seen[-1], "M31")
+        # A synthesis must follow its own sources. Later campaigns can
+        # introduce other stages whose completion is independent of it.
+        for end in (31, 44):
+            position = seen.index(f"M{end}")
+            self.assertTrue({f"M{i}" for i in range(1, end)} <= set(seen[:position]))
 
     def test_invalid_batch_and_worker_failures(self):
         for args in (("verify", ["bad"], 1), ("verify", ["M1"], True),
