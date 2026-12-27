@@ -1,0 +1,27 @@
+{
+  "larger": {
+    "actual_waits": 38400,
+    "closures": 3840,
+    "comparisons": 80,
+    "different_end": 80,
+    "different_halves": 28198,
+    "different_work": 80,
+    "max_delta": 45,
+    "max_width": 41,
+    "other_inverse": 320,
+    "outside": 320,
+    "runs": 320,
+    "saved_by_first": 1344,
+    "work": 237208
+  },
+  "protocol": "617d9fb3afc886bae6266114bbc617c10b62d9628aeec6ccfeb05830fbd90def",
+  "raw_sha256": "3ce82d06533aacf62b26ba23076b51aa707c8e07f11ccdfa595faf8f9a15bfad",
+  "small": {
+    "after": 36635,
+    "arcs": 1315646,
+    "before": 31287,
+    "cases": 392,
+    "ideals": 405656,
+    "max_width": 19
+  }
+}

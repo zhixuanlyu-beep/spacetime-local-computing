@@ -4,9 +4,13 @@
 
 [第五份报告](FIFTH_REPORT.md) · [下载单页实验室](https://github.com/zhixuanlyu-beep/spacetime-local-computing/raw/refs/tags/M44/docs/laboratory.html) · [复现说明](docs/REPLICATION.md) · [后续计划](FOLLOW_UP.md) · [全部阶段](PLAN.md)
 
-**第六轮进展**　[把两种物质位置送到同一台局部分束器](docs/M45.md)。保留位置记录会遮住条纹，沿相邻边传回记录并撤销可以恢复。72 种固定装置下，任意两条等长输入的场重叠只可能取 −1、−1/2、0、1/2、1。长度不同有反例。
+**第六轮进展**　[一个开关分量前进，另一个等待](docs/M46.md)。两个分量可以跨越不同访问段。320 次连续运行均能换序回退。发出许可只需 n+7 个可变位，回退还要知道入口方向和已经完成的访问对数。
+
+[把两种物质位置送到同一台局部分束器](docs/M45.md)。保留位置记录会遮住条纹，沿相邻边传回记录并撤销可以恢复。72 种固定装置下，任意两条等长输入的场重叠只可能取 −1、−1/2、0、1/2、1。长度不同有反例。
 
 ```sh
+python -m stlocal.issuer_probe --fringe
+python -m stlocal.issuer_probe 5 6 --order first --step 20
 python -m stlocal.mixer_probe 5 6 --pair 4
 python -m stlocal.matter_overlap --compare z/1/off/none 0000 1001
 ```
@@ -15,7 +19,7 @@ python -m stlocal.matter_overlap --compare z/1/off/none 0000 1001
 
 | 可以自己检验的问题 | 结果与范围 |
 |---|---|
-| 粒子能否改变哪个站先触发 | [真实接弦](docs/M43.md)的 320 次连续运行都可从未对齐切面恢复，276 次改变接弦顺序。开关叠加时只验证了成对边界 |
+| 粒子能否改变哪个站先触发 | [真实接弦](docs/M43.md)在 320 次确定开关运行中有 276 次改变接弦顺序。[开关叠加](docs/M46.md)时，可在指定的共同首尾之间让两个分量进度不同 |
 | 只读末端概率能否学出可回退程序 | [追问线性依赖](docs/M41.md)后 36 个接口都能精确预测。[改用换线](docs/M42.md)后全部能在预算内执行，最多 2,772 个门、168 根线 |
 | 哪种候选应先试 | [四输入附带异或的 IC-S](docs/M35.md)在前 64 个候选里可接续的表从 6 张增至 59 张。相同探测预算下是 58 张 |
 | 经常复用的程序是否更省 | [多输出分组](docs/M36.md)在 9 个换新条件都命中，0 个省过整图。即使知道未来并放开静态容量，原价下至少多用 3,889 单位工作 |

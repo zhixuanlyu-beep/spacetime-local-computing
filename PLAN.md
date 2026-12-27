@@ -1,6 +1,6 @@
 # 路线图
 
-M0 至 M45 已完成。[首轮报告](REPORT.md)、[第二份报告](SECOND_REPORT.md)、[第三份报告](THIRD_REPORT.md)、[第四份报告](FOURTH_REPORT.md)和[第五份报告](FIFTH_REPORT.md)给出结论与反例。[后续计划](FOLLOW_UP.md)先检验相干物质读出和控制，再检查预测器的迁移、成本与实际复用。后文保留各轮原设计。每阶段先冻结问题、预算和失败判据，再做实验。完成后将提交和同名标签推送到[公开仓库](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags)。
+M0 至 M46 已完成。[首轮报告](REPORT.md)、[第二份报告](SECOND_REPORT.md)、[第三份报告](THIRD_REPORT.md)、[第四份报告](FOURTH_REPORT.md)和[第五份报告](FIFTH_REPORT.md)给出结论与反例。[后续计划](FOLLOW_UP.md)先检验相干物质读出和控制，再检查预测器的迁移、成本与实际复用。后文保留各轮原设计。每阶段先冻结问题、预算和失败判据，再做实验。完成后将提交和同名标签推送到[公开仓库](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags)。
 
 | 阶段 | 交付和通过条件 | 状态 |
 |---|---|---|
@@ -50,6 +50,7 @@ M0 至 M45 已完成。[首轮报告](REPORT.md)、[第二份报告](SECOND_REPO
 | M43 | [使相位反馈控制实际接弦](docs/M43.md) | 320 次连续运行可回退，276 次改变接弦时序。任意叠加仅验证成对边界。 |
 | M44 | [第五轮复核与离线实验室](docs/M44.md) | 四组实验可重放，36 个接口和 216 份账单已核对，保留局部观察的限制。 |
 | M45 | [局部物质干涉与五种场重叠值](docs/M45.md) | 主对照 2,592 处相邻切面中有 866 处可见。固定装置的任意等长驱动对只有五种重叠值。 |
+| M46 | [不同进度的相干等待](docs/M46.md) | 局部许可用 n+7 位，320 次相干运行全部换序回退，恢复范围仍需入口和 A 完成次数 |
 
 ## 第二轮顺序
 

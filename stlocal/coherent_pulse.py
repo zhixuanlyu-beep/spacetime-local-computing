@@ -102,3 +102,34 @@ def record(packet):
     """Toggle an idle bit e by g. No dephasing or postselection."""
     return {state: {v ^ (((v >> 1) & 1) << 4): z for v, z in field.items()}
             for state, field in packet.items()}
+
+
+def general_step(ring, state, exponent, pulse, b, mode):
+    """Exact action even when a shared H can fire on just part of the input.
+
+    Keys are (Cut, field basis). Four integers a,b,c,d denote
+    (a + b sqrt(2) + i c + i d sqrt(2)) / 2**exponent. Unlike step, no
+    issued-front assumption or forward normalization history is needed.
+    """
+    if type(exponent) is not int or exponent < 0:
+        raise ValueError("nonnegative dyadic exponent required")
+    out = {}
+    for (cut, v), value in state.items():
+        if (type(v) is not int or v not in range(32) or len(value) != 4
+                or any(type(x) is not int for x in value)):
+            raise ValueError("invalid basis or radical coordinates")
+        x, y, z, w = value
+        (target, block, _, h), = sectors(ring, cut, *pulse, b, mode, {v: (1, 0)})
+        for k, (r, t) in block.items():
+            a0, a1, c0, c1 = x*r-z*t, y*r-w*t, z*r+x*t, w*r+y*t
+            term = (2*a1, a0, 2*c1, c0) if h else (2*a0, 2*a1, 2*c0, 2*c1)
+            previous = out.get((target, k), (0, 0, 0, 0))
+            out[target, k] = tuple(i+j for i, j in zip(previous, term, strict=True))
+    out = {k: value for k, value in out.items() if any(value)}
+    if not out:
+        return {}, 0
+    exponent += 1
+    while exponent and all(not (i & 1) for value in out.values() for i in value):
+        out = {k: tuple(i//2 for i in value) for k, value in out.items()}
+        exponent -= 1
+    return out, exponent

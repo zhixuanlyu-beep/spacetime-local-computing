@@ -100,7 +100,7 @@ def exterior(state):
     return state.black, state.chords, state.half
 
 
-def run(ring, seed, b, clock, q, pairs, routes):
+def run(ring, seed, b, clock, q, pairs, routes, front_check=None):
     """Forward, independent formula for every return, then a different inverse."""
     start, law, sources, initial = tagged_state(ring, seed, clock)
     labels = start.material
@@ -112,7 +112,7 @@ def run(ring, seed, b, clock, q, pairs, routes):
     packet, total = initial, weight(initial)
     arrivals, phases = [], []
     conditional = actual_waits = different_halves = 0
-    for x, k, selector in schedule:
+    for index, (x, k, selector) in enumerate(schedule):
         if x in ring.swaps:
             i = ring.swaps[x]
             temp = list(labels)
@@ -124,6 +124,8 @@ def run(ring, seed, b, clock, q, pairs, routes):
             conditional += 1
             actual_waits += len({v & 2 for f in packet.values() for v in f}) == 2
         packet, degree = step(ring, packet, (x, selector), b, mode, expect=1)
+        if front_check is not None:
+            front_check(index, packet)
         total <<= degree
         different_halves += len({s.half & 1 for s in packet}) == 2
         if x != ring.a.center or k % 2 == 0:
