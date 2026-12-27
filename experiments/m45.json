@@ -1,0 +1,77 @@
+{
+  "stage": "M45",
+  "version": 1,
+  "question": "Does the relative phase of two M43 material positions become visible at a number-conserving local mixer? Separate missing adjacency, residual field information, and an external position record. M44 saw no relative phase in the old marginals.",
+  "scope": "Use aligned pairs only, B first chord 0. Single particle, unchanged material permutation during transport. The placement and time of the readout are externally selected using only geometry and pair count. No feedback from postselection or schedule multiplicity. This is a new observation, not a new matter or gravity law.",
+  "prior": "All 20 larger M43 entrances and four original direction patterns per size.",
+  "new_sizes": [
+    [
+      4,
+      5
+    ],
+    [
+      6,
+      9
+    ],
+    [
+      8,
+      10
+    ],
+    [
+      10,
+      11
+    ],
+    [
+      11,
+      14
+    ]
+  ],
+  "directions": [
+    "all-zero",
+    "all-one",
+    "alternating",
+    "complementary-alternating"
+  ],
+  "clock": [
+    "k1",
+    "z"
+  ],
+  "q": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "marks": [
+    "off",
+    "keep",
+    "erase"
+  ],
+  "cuts": [
+    "none",
+    "matter",
+    "shape",
+    "clock",
+    "feedback",
+    "straight"
+  ],
+  "windows": 2,
+  "source": "Edge a is at the M43 opening source, b=(a+1) mod N as in M43; physical adjacency on the open fast-edge path is |i-j|=1, not wraparound. Prepare (|a>+i |b>)/sqrt(2) with common initial field. Also test the other three input phases at analyzer 0 on the untagged setting.",
+  "geometry": "Predict openings and both occupied positions for two full material periods from the path permutation before running either priority. Extract operator words, samples and material transport separately from legal aligned M43 walks. Check both priorities and their actual inverses. Use no transport steps after the chosen cut. Do not move nonadjacent inputs to force a hit.",
+  "memory": [
+    "none",
+    "keep",
+    "local",
+    "relay"
+  ],
+  "memory_protocol": "Attach one zero record bit per fast edge, stationary during transport. Except for none, initially CNOT occupation at b into that edge's record. Keep does nothing more. Local applies that same gate again at the old b. Relay moves the fixed record to the closest of the two occupied edges by nearest-neighbor SWAPs on the record wires, XORs the new local occupation, then flips that record if the closest position carries a. Check all-zero versus equal-but-dirty records separately. Quote hops, toggles and alignment dependence. Relay is a fixed gate word selected by geometry, not controlled by observed particle position.",
+  "analyzers": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "measurement": "When the two possible positions are neighbors, fix physical left and right. At their shared site apply diag(1,i^(-r)) followed by a balanced Hadamard on |10>,|01>; the vacuum and double occupancy are fixed. Trace over all field and record components. Compare all four angles with (1+Re(i^(phi-sign*r) gamma))/2, gamma=<field_a|field_b>, sign=+1 for a on the left and -1 otherwise, and gamma set to zero for distinct records. Verify the corresponding equiprobable mixture by separate basis inputs. Also compare the no-mixer local occupation. Distinguish exact squared visibility from the largest contrast sampled on the four quadratures. Report unobservable configurations and blocked steps.",
+  "reversal": "Undo the mixer, record handling, M43 pair operators and preparation record gate, verifying the exact complex state, including both input components. No recorded drives or saved amplitudes may supply an inverse. Reuse direct-sum and disjoint inverse checks where they have identical inputs. Verify transport and gates separately with Gaussian integers. Preserve all failure categories and representative witnesses.",
+  "decision": "Require a visible phase change for some unchanged full feedback settings both on prior and new geometries. The fixed record and equiprobable mixture must suppress every fringe. The relay must erase external information and recover the unmarked local distribution, including cases where field overlap remains zero. Record erased, phase recovered and ability to undo are separate claims. No arbitrary-cut quantum interpretation."
+}
