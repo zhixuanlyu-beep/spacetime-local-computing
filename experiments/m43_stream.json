@@ -1,0 +1,11 @@
+{
+  "stage": "M43-stream",
+  "version": 1,
+  "prior": "Main interval and freely running fixed-control geometry evaluated; the elementary field transfer and k1 contrast are known. This check addresses a stronger execution question, not a fresh forecast.",
+  "question": "When a coherent clock has a definite outgoing switch, can local events in the actual ring implement the feedback continuously without waiting at the pair boundary? Does backward execution need the past chord or gate choices?",
+  "scope": "All 20 larger direction entrances of M43, both B switch choices, first and other one-particle loads, q 1 and 3, both priorities. Clock k1, no cut, marker off. These settings yield a definite control at each opening. Refuse a nondeterministic controller rather than measure it. General superpositions remain governed by the aligned pair experiment only.",
+  "pairs": 12,
+  "implementation": "No finite interval quotas, resets of the outer vertices or access to a predicted control word. On the actual A opening, sample the adjacent particle and the current switch to install or withhold the first chord. Apply optical gates at the actual F, W and C events. Stop after A closes its twelfth pair, keeping the real intermediate exterior and B cut. Independently compare the full outgoing field and chord sequence with the aligned prediction at every local closure.",
+  "inverse": "Run the other priority backward, using site multiplicities only to delimit the initial cut. At A's second close undo feedback to recover the chord control. The particle bit for undoing the opening is obtained from the current adjacent edge after intervening transport has been reversed. No saved event ordering, field states, input words or switch history may be passed to the inverse procedure.",
+  "decision": "Require equality at all 3840 local pair returns, exact initial graph, particle and field on all 320 inverse runs, and absence of global waits. Count actual chord changes, trajectories with genuine switches, schedules differing in total work and terminal cuts outside a common boundary."
+}
