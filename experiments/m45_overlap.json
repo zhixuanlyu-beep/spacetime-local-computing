@@ -1,0 +1,17 @@
+{
+  "stage": "M45-overlap",
+  "kind": "Retrospective: registered only after viewing M45.",
+  "primary_sha256": "63597fdaca1cfe6a2e6c849a04c2920ded22affb323374cb6a06735e606c7f94",
+  "observation": "For the 82,944 sampled terminal cuts the two normalized field components had overlap in {-1,-1/2,0,1/2,1}, with no imaginary part. The k1 preparation had no intermediate visibility. Test whether this is an exact restriction on the specified apparatus and locate counterexamples if not.",
+  "domain": "All 72 time-independent M43 field settings, same preparation on both arms (k1 or z), initially p=g=e=0. First allow arbitrary equal-length binary drive words, including a pair not realizable by two positions of any particular ring. Never change q, the marker or the cut along a word. Clock modes are for the proof only.",
+  "construction": "Split each exact update into four clock-frequency blocks. Prove U1=U0 X_g (or U0 alone under the matter cut). Compute P_j=U0^(-j) X_g U0^j, with identity in place of X_g under the cut. Test on every basis vector for signed Pauli form with a fourth-root phase, verify the cycle and its product closure. Zero padding leaves the state of the interaction frame fixed, so ordered products of the finitely many joint generators are realizable as subsequences. Enumerate the joint orbit, retaining the complex phase of every component. Since generators are reversible and recur, classify every A^*B transition by the orbit from the origin. For each distinct exact overlap supply an explicit finite word versus all zero input of that length, and replay it through the full M43 field gates.",
+  "fallback": "If a nonreal or unexpected value occurs, preserve the witness and separately test periodic drives with one spike per cycle versus a distinct spike or none. Reduce the spacing and offset modulo the joint generator period. Check four full repeats of the common schedule (Pauli products have exponent dividing four). This is an upper bound on physical pairs. Do not claim that all such schedules or adjacent readings occur in a ring.",
+  "checks": "Independent calculation via another representation of Clifford actions. Cover the actual M45 time series on both clocks, including inadmissible mixer positions. Preserve the primary hash and publish this analysis separately from the original preregistration.",
+  "limits": {
+    "per_mode": 256,
+    "joint_period": 512,
+    "joint_orbit": 1048576,
+    "witness_word": 4096
+  },
+  "decision": "Accept the five-value claim in a domain only with exact closure there. Exclude varying controls and arbitrary preparations. No inference of a universal decoherence law."
+}
