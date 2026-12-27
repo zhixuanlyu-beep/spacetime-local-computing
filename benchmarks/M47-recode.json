@@ -1,0 +1,1285 @@
+{
+  "groups": {
+    "all": {
+      "reachable": {
+        "plus_one": {
+          "basis": {
+            "aligned": 11,
+            "negative": 17,
+            "plain": 8
+          },
+          "comparison": {
+            "cache": {
+              "candidate": {
+                "gates": 14006,
+                "wires": 2471
+              },
+              "count": 36,
+              "gate_reductions": 36,
+              "losses": 0,
+              "more_wires": 12,
+              "reference": {
+                "gates": 157328,
+                "wires": 2446
+              },
+              "same_prices": 0,
+              "wins": 24,
+              "wire_reductions": 24
+            },
+            "direct": {
+              "candidate": {
+                "gates": 1136,
+                "wires": 272
+              },
+              "count": 8,
+              "gate_reductions": 8,
+              "losses": 0,
+              "more_wires": 6,
+              "reference": {
+                "gates": 10225,
+                "wires": 226
+              },
+              "same_prices": 0,
+              "wins": 2,
+              "wire_reductions": 2
+            },
+            "recompute": {
+              "candidate": {
+                "gates": 14006,
+                "wires": 2471
+              },
+              "count": 36,
+              "gate_reductions": 36,
+              "losses": 0,
+              "more_wires": 24,
+              "reference": {
+                "gates": 305900,
+                "wires": 1940
+              },
+              "same_prices": 0,
+              "wins": 12,
+              "wire_reductions": 12
+            }
+          },
+          "parity_used": 11,
+          "parts": {
+            "controlled": 3438,
+            "new": 3133,
+            "old": 3133,
+            "unconditional": 4302
+          },
+          "peak": {
+            "gates": 1094,
+            "temporary": 3,
+            "wires": 162
+          },
+          "vs_reachable": {
+            "candidate": {
+              "gates": 14006,
+              "wires": 2471
+            },
+            "count": 36,
+            "gate_reductions": 31,
+            "losses": 0,
+            "more_wires": 3,
+            "reference": {
+              "gates": 18092,
+              "wires": 2468
+            },
+            "same_prices": 5,
+            "wins": 28,
+            "wire_reductions": 0
+          },
+          "vs_same": {
+            "candidate": {
+              "gates": 14006,
+              "wires": 2471
+            },
+            "count": 36,
+            "gate_reductions": 31,
+            "losses": 0,
+            "more_wires": 3,
+            "reference": {
+              "gates": 18092,
+              "wires": 2468
+            },
+            "same_prices": 5,
+            "wins": 28,
+            "wire_reductions": 0
+          }
+        },
+        "same": {
+          "basis": {
+            "aligned": 14,
+            "negative": 14,
+            "plain": 8
+          },
+          "comparison": {
+            "cache": {
+              "candidate": {
+                "gates": 14012,
+                "wires": 2468
+              },
+              "count": 36,
+              "gate_reductions": 36,
+              "losses": 0,
+              "more_wires": 12,
+              "reference": {
+                "gates": 157328,
+                "wires": 2446
+              },
+              "same_prices": 0,
+              "wins": 24,
+              "wire_reductions": 24
+            },
+            "direct": {
+              "candidate": {
+                "gates": 1136,
+                "wires": 272
+              },
+              "count": 8,
+              "gate_reductions": 8,
+              "losses": 0,
+              "more_wires": 6,
+              "reference": {
+                "gates": 10225,
+                "wires": 226
+              },
+              "same_prices": 0,
+              "wins": 2,
+              "wire_reductions": 2
+            },
+            "recompute": {
+              "candidate": {
+                "gates": 14012,
+                "wires": 2468
+              },
+              "count": 36,
+              "gate_reductions": 36,
+              "losses": 0,
+              "more_wires": 24,
+              "reference": {
+                "gates": 305900,
+                "wires": 1940
+              },
+              "same_prices": 0,
+              "wins": 12,
+              "wire_reductions": 12
+            }
+          },
+          "parity_used": 11,
+          "parts": {
+            "controlled": 3438,
+            "new": 3136,
+            "old": 3136,
+            "unconditional": 4302
+          },
+          "peak": {
+            "gates": 1096,
+            "temporary": 2,
+            "wires": 161
+          },
+          "vs_reachable": {
+            "candidate": {
+              "gates": 14012,
+              "wires": 2468
+            },
+            "count": 36,
+            "gate_reductions": 31,
+            "losses": 0,
+            "more_wires": 0,
+            "reference": {
+              "gates": 18092,
+              "wires": 2468
+            },
+            "same_prices": 5,
+            "wins": 31,
+            "wire_reductions": 0
+          },
+          "vs_same": {
+            "candidate": {
+              "gates": 14012,
+              "wires": 2468
+            },
+            "count": 36,
+            "gate_reductions": 31,
+            "losses": 0,
+            "more_wires": 0,
+            "reference": {
+              "gates": 18092,
+              "wires": 2468
+            },
+            "same_prices": 5,
+            "wins": 31,
+            "wire_reductions": 0
+          }
+        }
+      },
+      "simplex": {
+        "plus_one": {
+          "basis": {
+            "aligned": 20,
+            "negative": 16
+          },
+          "comparison": {
+            "cache": {
+              "candidate": {
+                "gates": 17972,
+                "wires": 2480
+              },
+              "count": 36,
+              "gate_reductions": 36,
+              "losses": 0,
+              "more_wires": 12,
+              "reference": {
+                "gates": 157328,
+                "wires": 2446
+              },
+              "same_prices": 0,
+              "wins": 24,
+              "wire_reductions": 24
+            },
+            "direct": {
+              "candidate": {
+                "gates": 2312,
+                "wires": 274
+              },
+              "count": 8,
+              "gate_reductions": 8,
+              "losses": 0,
+              "more_wires": 6,
+              "reference": {
+                "gates": 10225,
+                "wires": 226
+              },
+              "same_prices": 0,
+              "wins": 2,
+              "wire_reductions": 2
+            },
+            "recompute": {
+              "candidate": {
+                "gates": 17972,
+                "wires": 2480
+              },
+              "count": 36,
+              "gate_reductions": 36,
+              "losses": 0,
+              "more_wires": 24,
+              "reference": {
+                "gates": 305900,
+                "wires": 1940
+              },
+              "same_prices": 0,
+              "wins": 12,
+              "wire_reductions": 12
+            }
+          },
+          "parity_used": 12,
+          "parts": {
+            "controlled": 3438,
+            "new": 5116,
+            "old": 5116,
+            "unconditional": 4302
+          },
+          "peak": {
+            "gates": 1352,
+            "temporary": 3,
+            "wires": 162
+          },
+          "vs_reachable": {
+            "candidate": {
+              "gates": 17972,
+              "wires": 2480
+            },
+            "count": 36,
+            "gate_reductions": 28,
+            "losses": 8,
+            "more_wires": 12,
+            "reference": {
+              "gates": 18092,
+              "wires": 2468
+            },
+            "same_prices": 0,
+            "wins": 20,
+            "wire_reductions": 0
+          },
+          "vs_same": {
+            "candidate": {
+              "gates": 17972,
+              "wires": 2480
+            },
+            "count": 36,
+            "gate_reductions": 36,
+            "losses": 0,
+            "more_wires": 12,
+            "reference": {
+              "gates": 25212,
+              "wires": 2468
+            },
+            "same_prices": 0,
+            "wins": 24,
+            "wire_reductions": 0
+          }
+        },
+        "same": {
+          "basis": {
+            "aligned": 20,
+            "negative": 16
+          },
+          "comparison": {
+            "cache": {
+              "candidate": {
+                "gates": 18940,
+                "wires": 2468
+              },
+              "count": 36,
+              "gate_reductions": 36,
+              "losses": 0,
+              "more_wires": 12,
+              "reference": {
+                "gates": 157328,
+                "wires": 2446
+              },
+              "same_prices": 0,
+              "wins": 24,
+              "wire_reductions": 24
+            },
+            "direct": {
+              "candidate": {
+                "gates": 2472,
+                "wires": 272
+              },
+              "count": 8,
+              "gate_reductions": 8,
+              "losses": 0,
+              "more_wires": 6,
+              "reference": {
+                "gates": 10225,
+                "wires": 226
+              },
+              "same_prices": 0,
+              "wins": 2,
+              "wire_reductions": 2
+            },
+            "recompute": {
+              "candidate": {
+                "gates": 18940,
+                "wires": 2468
+              },
+              "count": 36,
+              "gate_reductions": 36,
+              "losses": 0,
+              "more_wires": 24,
+              "reference": {
+                "gates": 305900,
+                "wires": 1940
+              },
+              "same_prices": 0,
+              "wins": 12,
+              "wire_reductions": 12
+            }
+          },
+          "parity_used": 12,
+          "parts": {
+            "controlled": 3438,
+            "new": 5600,
+            "old": 5600,
+            "unconditional": 4302
+          },
+          "peak": {
+            "gates": 1432,
+            "temporary": 2,
+            "wires": 161
+          },
+          "vs_reachable": {
+            "candidate": {
+              "gates": 18940,
+              "wires": 2468
+            },
+            "count": 36,
+            "gate_reductions": 28,
+            "losses": 8,
+            "more_wires": 0,
+            "reference": {
+              "gates": 18092,
+              "wires": 2468
+            },
+            "same_prices": 0,
+            "wins": 28,
+            "wire_reductions": 0
+          },
+          "vs_same": {
+            "candidate": {
+              "gates": 18940,
+              "wires": 2468
+            },
+            "count": 36,
+            "gate_reductions": 36,
+            "losses": 0,
+            "more_wires": 0,
+            "reference": {
+              "gates": 25212,
+              "wires": 2468
+            },
+            "same_prices": 0,
+            "wins": 36,
+            "wire_reductions": 0
+          }
+        }
+      }
+    },
+    "distinct": {
+      "reachable": {
+        "plus_one": {
+          "basis": {
+            "aligned": 7,
+            "negative": 10,
+            "plain": 6
+          },
+          "comparison": {
+            "cache": {
+              "candidate": {
+                "gates": 8610,
+                "wires": 1507
+              },
+              "count": 23,
+              "gate_reductions": 23,
+              "losses": 0,
+              "more_wires": 6,
+              "reference": {
+                "gates": 91405,
+                "wires": 1568
+              },
+              "same_prices": 0,
+              "wins": 17,
+              "wire_reductions": 17
+            },
+            "direct": {
+              "candidate": {
+                "gates": 974,
+                "wires": 224
+              },
+              "count": 6,
+              "gate_reductions": 6,
+              "losses": 0,
+              "more_wires": 5,
+              "reference": {
+                "gates": 8969,
+                "wires": 180
+              },
+              "same_prices": 0,
+              "wins": 1,
+              "wire_reductions": 1
+            },
+            "recompute": {
+              "candidate": {
+                "gates": 8610,
+                "wires": 1507
+              },
+              "count": 23,
+              "gate_reductions": 23,
+              "losses": 0,
+              "more_wires": 15,
+              "reference": {
+                "gates": 176079,
+                "wires": 1244
+              },
+              "same_prices": 0,
+              "wins": 8,
+              "wire_reductions": 8
+            }
+          },
+          "parity_used": 7,
+          "parts": {
+            "controlled": 2034,
+            "new": 1989,
+            "old": 1989,
+            "unconditional": 2598
+          },
+          "peak": {
+            "gates": 1094,
+            "temporary": 3,
+            "wires": 162
+          },
+          "vs_reachable": {
+            "candidate": {
+              "gates": 8610,
+              "wires": 1507
+            },
+            "count": 23,
+            "gate_reductions": 19,
+            "losses": 0,
+            "more_wires": 2,
+            "reference": {
+              "gates": 11162,
+              "wires": 1505
+            },
+            "same_prices": 4,
+            "wins": 17,
+            "wire_reductions": 0
+          },
+          "vs_same": {
+            "candidate": {
+              "gates": 8610,
+              "wires": 1507
+            },
+            "count": 23,
+            "gate_reductions": 19,
+            "losses": 0,
+            "more_wires": 2,
+            "reference": {
+              "gates": 11162,
+              "wires": 1505
+            },
+            "same_prices": 4,
+            "wins": 17,
+            "wire_reductions": 0
+          }
+        },
+        "same": {
+          "basis": {
+            "aligned": 9,
+            "negative": 8,
+            "plain": 6
+          },
+          "comparison": {
+            "cache": {
+              "candidate": {
+                "gates": 8614,
+                "wires": 1505
+              },
+              "count": 23,
+              "gate_reductions": 23,
+              "losses": 0,
+              "more_wires": 6,
+              "reference": {
+                "gates": 91405,
+                "wires": 1568
+              },
+              "same_prices": 0,
+              "wins": 17,
+              "wire_reductions": 17
+            },
+            "direct": {
+              "candidate": {
+                "gates": 974,
+                "wires": 224
+              },
+              "count": 6,
+              "gate_reductions": 6,
+              "losses": 0,
+              "more_wires": 5,
+              "reference": {
+                "gates": 8969,
+                "wires": 180
+              },
+              "same_prices": 0,
+              "wins": 1,
+              "wire_reductions": 1
+            },
+            "recompute": {
+              "candidate": {
+                "gates": 8614,
+                "wires": 1505
+              },
+              "count": 23,
+              "gate_reductions": 23,
+              "losses": 0,
+              "more_wires": 15,
+              "reference": {
+                "gates": 176079,
+                "wires": 1244
+              },
+              "same_prices": 0,
+              "wins": 8,
+              "wire_reductions": 8
+            }
+          },
+          "parity_used": 7,
+          "parts": {
+            "controlled": 2034,
+            "new": 1991,
+            "old": 1991,
+            "unconditional": 2598
+          },
+          "peak": {
+            "gates": 1096,
+            "temporary": 2,
+            "wires": 161
+          },
+          "vs_reachable": {
+            "candidate": {
+              "gates": 8614,
+              "wires": 1505
+            },
+            "count": 23,
+            "gate_reductions": 19,
+            "losses": 0,
+            "more_wires": 0,
+            "reference": {
+              "gates": 11162,
+              "wires": 1505
+            },
+            "same_prices": 4,
+            "wins": 19,
+            "wire_reductions": 0
+          },
+          "vs_same": {
+            "candidate": {
+              "gates": 8614,
+              "wires": 1505
+            },
+            "count": 23,
+            "gate_reductions": 19,
+            "losses": 0,
+            "more_wires": 0,
+            "reference": {
+              "gates": 11162,
+              "wires": 1505
+            },
+            "same_prices": 4,
+            "wins": 19,
+            "wire_reductions": 0
+          }
+        }
+      },
+      "simplex": {
+        "plus_one": {
+          "basis": {
+            "aligned": 13,
+            "negative": 10
+          },
+          "comparison": {
+            "cache": {
+              "candidate": {
+                "gates": 11410,
+                "wires": 1513
+              },
+              "count": 23,
+              "gate_reductions": 23,
+              "losses": 0,
+              "more_wires": 6,
+              "reference": {
+                "gates": 91405,
+                "wires": 1568
+              },
+              "same_prices": 0,
+              "wins": 17,
+              "wire_reductions": 17
+            },
+            "direct": {
+              "candidate": {
+                "gates": 2138,
+                "wires": 226
+              },
+              "count": 6,
+              "gate_reductions": 6,
+              "losses": 0,
+              "more_wires": 5,
+              "reference": {
+                "gates": 8969,
+                "wires": 180
+              },
+              "same_prices": 0,
+              "wins": 1,
+              "wire_reductions": 1
+            },
+            "recompute": {
+              "candidate": {
+                "gates": 11410,
+                "wires": 1513
+              },
+              "count": 23,
+              "gate_reductions": 23,
+              "losses": 0,
+              "more_wires": 15,
+              "reference": {
+                "gates": 176079,
+                "wires": 1244
+              },
+              "same_prices": 0,
+              "wins": 8,
+              "wire_reductions": 8
+            }
+          },
+          "parity_used": 8,
+          "parts": {
+            "controlled": 2034,
+            "new": 3389,
+            "old": 3389,
+            "unconditional": 2598
+          },
+          "peak": {
+            "gates": 1352,
+            "temporary": 3,
+            "wires": 162
+          },
+          "vs_reachable": {
+            "candidate": {
+              "gates": 11410,
+              "wires": 1513
+            },
+            "count": 23,
+            "gate_reductions": 17,
+            "losses": 6,
+            "more_wires": 8,
+            "reference": {
+              "gates": 11162,
+              "wires": 1505
+            },
+            "same_prices": 0,
+            "wins": 12,
+            "wire_reductions": 0
+          },
+          "vs_same": {
+            "candidate": {
+              "gates": 11410,
+              "wires": 1513
+            },
+            "count": 23,
+            "gate_reductions": 23,
+            "losses": 0,
+            "more_wires": 8,
+            "reference": {
+              "gates": 16232,
+              "wires": 1505
+            },
+            "same_prices": 0,
+            "wins": 15,
+            "wire_reductions": 0
+          }
+        },
+        "same": {
+          "basis": {
+            "aligned": 13,
+            "negative": 10
+          },
+          "comparison": {
+            "cache": {
+              "candidate": {
+                "gates": 12054,
+                "wires": 1505
+              },
+              "count": 23,
+              "gate_reductions": 23,
+              "losses": 0,
+              "more_wires": 6,
+              "reference": {
+                "gates": 91405,
+                "wires": 1568
+              },
+              "same_prices": 0,
+              "wins": 17,
+              "wire_reductions": 17
+            },
+            "direct": {
+              "candidate": {
+                "gates": 2298,
+                "wires": 224
+              },
+              "count": 6,
+              "gate_reductions": 6,
+              "losses": 0,
+              "more_wires": 5,
+              "reference": {
+                "gates": 8969,
+                "wires": 180
+              },
+              "same_prices": 0,
+              "wins": 1,
+              "wire_reductions": 1
+            },
+            "recompute": {
+              "candidate": {
+                "gates": 12054,
+                "wires": 1505
+              },
+              "count": 23,
+              "gate_reductions": 23,
+              "losses": 0,
+              "more_wires": 15,
+              "reference": {
+                "gates": 176079,
+                "wires": 1244
+              },
+              "same_prices": 0,
+              "wins": 8,
+              "wire_reductions": 8
+            }
+          },
+          "parity_used": 8,
+          "parts": {
+            "controlled": 2034,
+            "new": 3711,
+            "old": 3711,
+            "unconditional": 2598
+          },
+          "peak": {
+            "gates": 1432,
+            "temporary": 2,
+            "wires": 161
+          },
+          "vs_reachable": {
+            "candidate": {
+              "gates": 12054,
+              "wires": 1505
+            },
+            "count": 23,
+            "gate_reductions": 17,
+            "losses": 6,
+            "more_wires": 0,
+            "reference": {
+              "gates": 11162,
+              "wires": 1505
+            },
+            "same_prices": 0,
+            "wins": 17,
+            "wire_reductions": 0
+          },
+          "vs_same": {
+            "candidate": {
+              "gates": 12054,
+              "wires": 1505
+            },
+            "count": 23,
+            "gate_reductions": 23,
+            "losses": 0,
+            "more_wires": 0,
+            "reference": {
+              "gates": 16232,
+              "wires": 1505
+            },
+            "same_prices": 0,
+            "wins": 23,
+            "wire_reductions": 0
+          }
+        }
+      }
+    },
+    "prior_limit": {
+      "reachable": {
+        "plus_one": {
+          "basis": {
+            "aligned": 2,
+            "negative": 2
+          },
+          "comparison": {
+            "cache": {
+              "candidate": {
+                "gates": 4372,
+                "wires": 646
+              },
+              "count": 4,
+              "gate_reductions": 4,
+              "losses": 0,
+              "more_wires": 4,
+              "reference": {
+                "gates": 48094,
+                "wires": 432
+              },
+              "same_prices": 0,
+              "wins": 0,
+              "wire_reductions": 0
+            },
+            "direct": {
+              "candidate": {
+                "gates": 0,
+                "wires": 0
+              },
+              "count": 0,
+              "gate_reductions": 0,
+              "losses": 0,
+              "more_wires": 0,
+              "reference": {
+                "gates": 0,
+                "wires": 0
+              },
+              "same_prices": 0,
+              "wins": 0,
+              "wire_reductions": 0
+            },
+            "recompute": {
+              "candidate": {
+                "gates": 4372,
+                "wires": 646
+              },
+              "count": 4,
+              "gate_reductions": 4,
+              "losses": 0,
+              "more_wires": 4,
+              "reference": {
+                "gates": 106526,
+                "wires": 336
+              },
+              "same_prices": 0,
+              "wins": 0,
+              "wire_reductions": 0
+            }
+          },
+          "parity_used": 4,
+          "parts": {
+            "controlled": 1056,
+            "new": 1034,
+            "old": 1034,
+            "unconditional": 1248
+          },
+          "peak": {
+            "gates": 1094,
+            "temporary": 3,
+            "wires": 162
+          },
+          "vs_reachable": {
+            "candidate": {
+              "gates": 4372,
+              "wires": 646
+            },
+            "count": 4,
+            "gate_reductions": 4,
+            "losses": 0,
+            "more_wires": 2,
+            "reference": {
+              "gates": 6368,
+              "wires": 644
+            },
+            "same_prices": 0,
+            "wins": 2,
+            "wire_reductions": 0
+          },
+          "vs_same": {
+            "candidate": {
+              "gates": 4372,
+              "wires": 646
+            },
+            "count": 4,
+            "gate_reductions": 4,
+            "losses": 0,
+            "more_wires": 2,
+            "reference": {
+              "gates": 6368,
+              "wires": 644
+            },
+            "same_prices": 0,
+            "wins": 2,
+            "wire_reductions": 0
+          }
+        },
+        "same": {
+          "basis": {
+            "aligned": 4
+          },
+          "comparison": {
+            "cache": {
+              "candidate": {
+                "gates": 4376,
+                "wires": 644
+              },
+              "count": 4,
+              "gate_reductions": 4,
+              "losses": 0,
+              "more_wires": 4,
+              "reference": {
+                "gates": 48094,
+                "wires": 432
+              },
+              "same_prices": 0,
+              "wins": 0,
+              "wire_reductions": 0
+            },
+            "direct": {
+              "candidate": {
+                "gates": 0,
+                "wires": 0
+              },
+              "count": 0,
+              "gate_reductions": 0,
+              "losses": 0,
+              "more_wires": 0,
+              "reference": {
+                "gates": 0,
+                "wires": 0
+              },
+              "same_prices": 0,
+              "wins": 0,
+              "wire_reductions": 0
+            },
+            "recompute": {
+              "candidate": {
+                "gates": 4376,
+                "wires": 644
+              },
+              "count": 4,
+              "gate_reductions": 4,
+              "losses": 0,
+              "more_wires": 4,
+              "reference": {
+                "gates": 106526,
+                "wires": 336
+              },
+              "same_prices": 0,
+              "wins": 0,
+              "wire_reductions": 0
+            }
+          },
+          "parity_used": 4,
+          "parts": {
+            "controlled": 1056,
+            "new": 1036,
+            "old": 1036,
+            "unconditional": 1248
+          },
+          "peak": {
+            "gates": 1096,
+            "temporary": 2,
+            "wires": 161
+          },
+          "vs_reachable": {
+            "candidate": {
+              "gates": 4376,
+              "wires": 644
+            },
+            "count": 4,
+            "gate_reductions": 4,
+            "losses": 0,
+            "more_wires": 0,
+            "reference": {
+              "gates": 6368,
+              "wires": 644
+            },
+            "same_prices": 0,
+            "wins": 4,
+            "wire_reductions": 0
+          },
+          "vs_same": {
+            "candidate": {
+              "gates": 4376,
+              "wires": 644
+            },
+            "count": 4,
+            "gate_reductions": 4,
+            "losses": 0,
+            "more_wires": 0,
+            "reference": {
+              "gates": 6368,
+              "wires": 644
+            },
+            "same_prices": 0,
+            "wins": 4,
+            "wire_reductions": 0
+          }
+        }
+      },
+      "simplex": {
+        "plus_one": {
+          "basis": {
+            "aligned": 4
+          },
+          "comparison": {
+            "cache": {
+              "candidate": {
+                "gates": 5360,
+                "wires": 648
+              },
+              "count": 4,
+              "gate_reductions": 4,
+              "losses": 0,
+              "more_wires": 4,
+              "reference": {
+                "gates": 48094,
+                "wires": 432
+              },
+              "same_prices": 0,
+              "wins": 0,
+              "wire_reductions": 0
+            },
+            "direct": {
+              "candidate": {
+                "gates": 0,
+                "wires": 0
+              },
+              "count": 0,
+              "gate_reductions": 0,
+              "losses": 0,
+              "more_wires": 0,
+              "reference": {
+                "gates": 0,
+                "wires": 0
+              },
+              "same_prices": 0,
+              "wins": 0,
+              "wire_reductions": 0
+            },
+            "recompute": {
+              "candidate": {
+                "gates": 5360,
+                "wires": 648
+              },
+              "count": 4,
+              "gate_reductions": 4,
+              "losses": 0,
+              "more_wires": 4,
+              "reference": {
+                "gates": 106526,
+                "wires": 336
+              },
+              "same_prices": 0,
+              "wins": 0,
+              "wire_reductions": 0
+            }
+          },
+          "parity_used": 4,
+          "parts": {
+            "controlled": 1056,
+            "new": 1528,
+            "old": 1528,
+            "unconditional": 1248
+          },
+          "peak": {
+            "gates": 1352,
+            "temporary": 3,
+            "wires": 162
+          },
+          "vs_reachable": {
+            "candidate": {
+              "gates": 5360,
+              "wires": 648
+            },
+            "count": 4,
+            "gate_reductions": 4,
+            "losses": 0,
+            "more_wires": 4,
+            "reference": {
+              "gates": 6368,
+              "wires": 644
+            },
+            "same_prices": 0,
+            "wins": 0,
+            "wire_reductions": 0
+          },
+          "vs_same": {
+            "candidate": {
+              "gates": 5360,
+              "wires": 648
+            },
+            "count": 4,
+            "gate_reductions": 4,
+            "losses": 0,
+            "more_wires": 4,
+            "reference": {
+              "gates": 7744,
+              "wires": 644
+            },
+            "same_prices": 0,
+            "wins": 0,
+            "wire_reductions": 0
+          }
+        },
+        "same": {
+          "basis": {
+            "aligned": 4
+          },
+          "comparison": {
+            "cache": {
+              "candidate": {
+                "gates": 5680,
+                "wires": 644
+              },
+              "count": 4,
+              "gate_reductions": 4,
+              "losses": 0,
+              "more_wires": 4,
+              "reference": {
+                "gates": 48094,
+                "wires": 432
+              },
+              "same_prices": 0,
+              "wins": 0,
+              "wire_reductions": 0
+            },
+            "direct": {
+              "candidate": {
+                "gates": 0,
+                "wires": 0
+              },
+              "count": 0,
+              "gate_reductions": 0,
+              "losses": 0,
+              "more_wires": 0,
+              "reference": {
+                "gates": 0,
+                "wires": 0
+              },
+              "same_prices": 0,
+              "wins": 0,
+              "wire_reductions": 0
+            },
+            "recompute": {
+              "candidate": {
+                "gates": 5680,
+                "wires": 644
+              },
+              "count": 4,
+              "gate_reductions": 4,
+              "losses": 0,
+              "more_wires": 4,
+              "reference": {
+                "gates": 106526,
+                "wires": 336
+              },
+              "same_prices": 0,
+              "wins": 0,
+              "wire_reductions": 0
+            }
+          },
+          "parity_used": 4,
+          "parts": {
+            "controlled": 1056,
+            "new": 1688,
+            "old": 1688,
+            "unconditional": 1248
+          },
+          "peak": {
+            "gates": 1432,
+            "temporary": 2,
+            "wires": 161
+          },
+          "vs_reachable": {
+            "candidate": {
+              "gates": 5680,
+              "wires": 644
+            },
+            "count": 4,
+            "gate_reductions": 4,
+            "losses": 0,
+            "more_wires": 0,
+            "reference": {
+              "gates": 6368,
+              "wires": 644
+            },
+            "same_prices": 0,
+            "wins": 4,
+            "wire_reductions": 0
+          },
+          "vs_same": {
+            "candidate": {
+              "gates": 5680,
+              "wires": 644
+            },
+            "count": 4,
+            "gate_reductions": 4,
+            "losses": 0,
+            "more_wires": 0,
+            "reference": {
+              "gates": 7744,
+              "wires": 644
+            },
+            "same_prices": 0,
+            "wins": 4,
+            "wire_reductions": 0
+          }
+        }
+      }
+    }
+  },
+  "protocol": "8dcf1a484f070791174c421b8e438fa42647922ba152907cd39a4a3fce14fa0f",
+  "raw_sha256": "e2f01ac8baec4da2ec5c7c66a54217efba6bb23586164a6f611e79458816c8b0"
+}

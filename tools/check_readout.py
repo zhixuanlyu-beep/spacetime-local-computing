@@ -1,6 +1,7 @@
 """Validate M47's promised and reachable inputs independently of its compiler."""
 from collections import Counter
 from fractions import Fraction
+from hashlib import sha256
 from itertools import product
 import json
 from pathlib import Path
@@ -89,6 +90,10 @@ def deposit(controls, domain, original, code, cost, proof):
     require(expected == target and dense == poly["unshared"] and writes == poly["writes"]
             and len(used) == poly["prefixes"] and writes+2*len(used) == span == poly["gates"]
             and cost["breakdown"]["new"] == span, "polynomial or prefix cost")
+    isolated(controls, sources, target, original, code, span, mask)
+
+
+def isolated(controls, sources, target, original, code, span, mask, recipe=None):
     gates = code["word"]
     require(gates[:span] == gates[len(gates)-span:] and drive(code, span) == original, "same update")
     old = [0]*code["width"]
@@ -102,8 +107,18 @@ def deposit(controls, domain, original, code, cost, proof):
     for k, t in enumerate(target):
         want[-len(target)+k] ^= t
     current = old.copy()
-    for g in gates[:span]:
-        require(set(g[1:-1]) <= allowed and (0 < g[-1] < start or g[-1] >= len(old)-len(target)),
+    k = 0
+    if recipe:
+        pairs = [["CX", start+controls[i ^ 1], start+controls[i]] for i in recipe["targets"]]
+        k = len(pairs)
+        price = recipe["per_deposit"]
+        require(pairs == gates[:k] and gates[span-k:span] == pairs[::-1], "paired rail CX")
+        require(sum(price.values()) == span and price["recoding"] == 2*k, "two transforms")
+        require(price["parity"] == sum(m.bit_count()+2*work for m, _, work in recipe["groups"]),
+                "shared parity bill")
+    for j, g in enumerate(gates[:span]):
+        require(set(g[1:-1]) <= allowed and (j < k or j >= span-k
+                or 0 < g[-1] < start or g[-1] >= len(old)-len(target)),
                 "deposit footprint")
         equation(current, g, mask)
     require(current == want, "isolated deposit scratch or numerator")
@@ -111,6 +126,12 @@ def deposit(controls, domain, original, code, cost, proof):
 
 def main():
     new, summary = read("M47", "M47-readout.json.gz")
+    meta = json.loads((ROOT/"benchmarks/M47-recode.json").read_bytes())
+    require(sha256((ROOT/"experiments/m47_recode.json").read_bytes()).hexdigest()
+            == meta["protocol"], "recode protocol")
+    extra = load("benchmarks/M47-recode.json.gz", meta["raw_sha256"])
+    require(set(new["cases"]) == set(extra["cases"]), "supplement cases")
+    more, checked = {}, set()
     base, _ = read("M42", "M42-switches.json.gz")
     prior = json.loads((ROOT/"results/M41.json").read_bytes())
     batch = load("experiments/m41_guesses.json.gz", prior["result"]["frozen"])
@@ -135,12 +156,33 @@ def main():
             circuit(model, bill, cells, table, code, old["output_den"], bits=1)
             total.setdefault(style, Counter()).update(wires=bill["wires"], gates=bill["gates"],
                                                      rows_per_order=2*len(table))
+            if style == "alphabet":
+                continue
+            pairs = sorted(domain.items())
+            inputs = [sum((x >> i & 1) << j for j, (x, _) in enumerate(pairs)) for i in range(len(variables))]
+            desired = [sum((y >> i & 1) << j for j, (_, y) in enumerate(pairs))
+                       for i in range(bill["accumulator"])]
+            for j, cap in enumerate(("same", "plus_one")):
+                opt = extra["cases"][key][style][cap]
+                info = opt["hardware"]
+                require(info["wires"] <= bill["wires"]+j and info["gates"] <= bill["gates"],
+                        "supplement caps")
+                program = extra["programs"][info["graph"]]
+                checked.add(info["graph"])
+                isolated(variables, inputs, desired, normal, program, info["breakdown"]["old"],
+                         (1 << len(pairs))-1, opt["recipe"])
+                circuit(model, info, cells, table, program, old["output_den"], bits=1)
+                more.setdefault((style, cap), Counter()).update(wires=info["wires"], gates=info["gates"])
         print("checked", key, flush=True)
     require(used == set(new["programs"]), "unverified graph")
     for style, row in total.items():
         report = summary["groups"]["all"]["styles"][style]
         require(all(report["totals"][k] == v for k, v in row.items()), "prices")
-    print("M47 independent recheck", total)
+    require(checked == set(extra["programs"]), "supplement graph coverage")
+    for (style, cap), row in more.items():
+        require(meta["groups"]["all"][style][cap]["vs_same"]["candidate"] == row,
+                "recoded prices")
+    print("M47 independent recheck", total, more)
 
 
 if __name__ == "__main__":

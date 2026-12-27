@@ -24,7 +24,7 @@ class Compilation:
                 "variables": self.layout.variables, "polynomial": self.polynomial.report()}
 
 
-def graph_for(plan, polynomial, roles):
+def graph_for(plan, polynomial, roles, emit=deposit):
     scratch = polynomial.scratch
     temporary = tuple(range(1, scratch+1))
     start = 1+scratch
@@ -34,7 +34,7 @@ def graph_for(plan, polynomial, roles):
     inverse = {old: new for new, old in enumerate(a)}
     unconditional = permute(data, a)
     controlled = permute(data, [inverse[j] for j in b], 0)
-    output = deposit(polynomial, tuple(data[i] for i in plan.variables), public, temporary)
+    output = emit(polynomial, tuple(data[i] for i in plan.variables), public, temporary)
     gates = (*output, *unconditional, *controlled, *output)
     program = Program(1, scratch, len(data)+len(public), gates, tuple(roles[g.kind] for g in gates))
     bill = {"old": len(output), "unconditional": len(unconditional),
@@ -57,7 +57,7 @@ def compile_readout(basis, denominator, style, limits, roles):
     return Compilation(graph, plan, table, poly, states)
 
 
-def check_deposit(result):
+def check_deposit(result, recoding=()):
     """Test the actual isolated gates on the promised domain, including scratch."""
     graph = result.graph
     program = graph.program
@@ -76,7 +76,11 @@ def check_deposit(result):
         start[w] = sum(1 << k for k in range(j % 2, len(table), 2))
         expected[w] = start[w] ^ sum(((y >> j) & 1) << k for k, (_, y) in enumerate(table))
     allowed = set(controls) | set(range(1, offset))
-    for g in word:
+    k = len(recoding)
+    if k and (word[:k] != recoding or word[-k:] != recoding[::-1]
+              or any(g.kind != "CX" or not set(g.ports) <= set(controls) for g in recoding)):
+        raise ArithmeticError("unbalanced rail transform")
+    for g in word[k:len(word)-k]:
         if (any(w not in allowed for w in g.ports[:-1])
                 or not (0 < g.ports[-1] < offset or g.ports[-1] in graph.public)):
             raise ArithmeticError("deposit interface violation")
