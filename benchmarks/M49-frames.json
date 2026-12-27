@@ -1,0 +1,114 @@
+{
+  "groups": {
+    "P": {
+      "checked_first": 309,
+      "checked_probes": 802,
+      "cuts": 458,
+      "network_count": 16,
+      "orders": 2926,
+      "per_order_direction_saving": 1440,
+      "predicted": {
+        "original": {
+          "distinct": 982,
+          "last": 20610,
+          "probe": 146162624,
+          "service": 106146048,
+          "total": 364111040,
+          "validation": 111802368
+        },
+        "ports": {
+          "distinct": 982,
+          "last": 13959,
+          "probe": 146162624,
+          "service": 104761600,
+          "total": 361342144,
+          "validation": 110417920
+        }
+      },
+      "rates": {
+        "copy": [
+          6,
+          7
+        ],
+        "decode": [
+          5,
+          5
+        ],
+        "discard": [
+          6,
+          7
+        ],
+        "literal": [
+          0,
+          0
+        ],
+        "select": [
+          10,
+          10,
+          11,
+          11,
+          11,
+          12,
+          11,
+          12
+        ]
+      }
+    },
+    "S": {
+      "checked_first": 309,
+      "checked_probes": 802,
+      "cuts": 93,
+      "network_count": 16,
+      "orders": 28,
+      "per_order_direction_saving": 1008,
+      "predicted": {
+        "original": {
+          "distinct": 982,
+          "last": 20610,
+          "probe": 88508224,
+          "service": 62802816,
+          "total": 218073280,
+          "validation": 66762240
+        },
+        "ports": {
+          "distinct": 982,
+          "last": 13959,
+          "probe": 88508224,
+          "service": 61950848,
+          "total": 216369344,
+          "validation": 65910272
+        }
+      },
+      "rates": {
+        "copy": [
+          4,
+          4
+        ],
+        "decode": [
+          4,
+          3
+        ],
+        "discard": [
+          4,
+          4
+        ],
+        "literal": [
+          0,
+          0
+        ],
+        "select": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      }
+    }
+  },
+  "protocol": "a9e637f6392728d42ceaaabbe00fc978573e372d1744f80d29666cec58a8319e",
+  "raw_sha256": "189140909649fbbe82f7b60c4f0ed460cc9fccd7127a4eb7e590785981b14b41"
+}
