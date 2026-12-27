@@ -80,7 +80,7 @@ class TestIndependentDelivery(unittest.TestCase):
 
     @unittest.skipUnless(shutil.which("node"), "Node.js 18+ required for IC and gate replay")
     def test_node_replay(self):
-        for script in ("run", "transfer", "all-misses", "delivery"):
+        for script in ("run", "transfer", "all-misses", "delivery", "costs"):
             with self.subTest(script=script):
                 subprocess.run(["node", str(LAB / (script + ".cjs"))],
                                cwd=ROOT, stdout=subprocess.DEVNULL, check=True, timeout=1200)
