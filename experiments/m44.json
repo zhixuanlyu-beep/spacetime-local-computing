@@ -1,0 +1,210 @@
+{
+  "stage": "M44",
+  "version": 1,
+  "scope": "Fifth campaign synthesis and offline laboratory. The outcomes are public. This is a retrospective audit, with no new success condition or fresh holdout. Separate physical eligibility, interface prediction, native program discovery and actual deployment outcomes.",
+  "checkpoints": {
+    "M31": {
+      "commit": "541fcf0c1c2f793b79963c91e114391086b73a63",
+      "sha256": "ee69fadfbe498379b5645ea0983e2bb6e7f2baff8358c9caf2f73a00dba6de37"
+    },
+    "M32": {
+      "commit": "c847471f90bde48b8af5b9d53a6471febf181c8f",
+      "sha256": "5bead4ffff11288ed17135ec96ddd183b7321031cfdb4deb462e67057bbe06b8"
+    },
+    "M33": {
+      "commit": "c34dab9aae935197494ca66965671cdbe06ee597",
+      "sha256": "e1e551925d0ddce6015de86571c573160c4e76a36e447f526cd8079b26cd19dc"
+    },
+    "M34": {
+      "commit": "0df166472b92890fa6895df8b9bfd00aaffc79ef",
+      "sha256": "d9e79691e98ec6f3429c20134c6be05d17ddb07c24cb7477ace1f6a1f2cfe5dc"
+    },
+    "M35": {
+      "commit": "76e1eb2542a82417dba7acb866c2cd93e282be79",
+      "sha256": "92166a0688659f42b67cf4f64b4f13f69093e977e8c4010d0c9e9efa9ed692a8"
+    },
+    "M36": {
+      "commit": "b48cefac14e360de197108482900bd6454ef727d",
+      "sha256": "958d123b85e46b059c4aa4fa48960edc732f04500e74cc9445203f71dd00198a"
+    },
+    "M37": {
+      "commit": "8cea8cf9375346978d68f8bc1deab689c495f4b6",
+      "sha256": "da112344254f48e173c2eea2f0d936597ecdd99a1e59bf324659bbefa1db3062"
+    },
+    "M38": {
+      "commit": "271952a6d449b8070246891aa58fb3ea771df8cc",
+      "sha256": "6b560dda72da1a4fa59fcbf420f202a8e0cf6baf9f387089f7604d0fbea33ab3"
+    },
+    "M39": {
+      "commit": "43ae0ff32396a78d1af6fb3d4af9ecb94e5b2246",
+      "sha256": "28422803f5d857efa8214ed9b3de397482bf7c914c577f4e2b54d483f3548fe6"
+    },
+    "M40": {
+      "commit": "68713dfac6a711c1f7d0e444c68189c6d1b98c7d",
+      "sha256": "e76315105199bd95cf1c00851802c5dedf46c72a9934679aa20bfdac667d92de"
+    },
+    "M41": {
+      "commit": "81b80d69ae6e24f2b88dc8e8e2ef2bb722034ab8",
+      "sha256": "5315847ae012688508362092eddb9c41e10e3337b8b5bacde7b99ed2c00ed7dd"
+    },
+    "M42": {
+      "commit": "219698b9392cc46e9c1693f3176e2deb82a241de",
+      "sha256": "60faabb5e859576c2a124e5ba6dcd84cbd11746713e5e810ef337d1733f0c0be"
+    },
+    "M43": {
+      "commit": "3a213f3270edd5d35029bf9eb85de13b51693af4",
+      "sha256": "c6b53ffb9df1daa0dc28c69268b9f0ca6ce055ce51fd32158bf256bf71162391"
+    }
+  },
+  "supplements": {
+    "M22-host.json": "c049e81437ceac51965f9214cd51d8a26fdd6df5a7f340147318375bb2ddb6ff",
+    "M27-host.json": "8c26c1fdbed9b00bb645be1e2e99e09b497285454b39d8a0ea9303c3dd8b40d2",
+    "M33-periods.json": "b553dc07fc28962bc6a867463a7c9cf56dd255c2a4b3fca01c4f882fafa80274",
+    "M34-observers.json": "b11b4d7ad013afe9eb6f38885b73bc588ed3e5dd2cd3fd565dda5ea73d6bf9c3",
+    "M34-observers.json.gz": "8b0a74894aa01d20807e93974dfd591578505535a04d91ae17ba9c15061da2dd",
+    "M35-host.json": "81e07e0dbfb15d4c99fed836937b200dab3fcaf97bf4792a8f20b008a9c6ee41",
+    "M35-support.json": "a6805a6a2a2b38d4e2e87e7a3bda5c8c2121f41a284c2a71c588023b94849dcb",
+    "M36-bounds.json.gz": "387b53c070461dcfa3581d7820f36113a436e7ab5fefa344bfe2186dcabd1220",
+    "M36-hindsight.json": "de41e113e9b631c9cda27468e128ab527ce27beb21afbd85f041837fd56e8fed",
+    "M36-rent-bounds.json.gz": "63cfd25fb06de65de30315ab25e953742355fb418db339a369d619f0b96470da",
+    "M36-rent.json": "0ecdd304b04802ec76b559756fc33c5a36819769dcc4e0b5a2e82335e8407cf7",
+    "M37-discovery.json": "9414a5cf7b2e63c657555ad32c3533ca63fabb49830c8d1585b6ab27a4b241cf",
+    "M37-discovery.json.gz": "6dbeba8c3ece719d5c29df976c8ddcdecbd61a469027250c17e7320e20ae1403",
+    "M37-guesses.json.gz": "04e23cbc93858e7efc413a1c43027deb277ce89a6fd9d25ee6ae51a97692dbdc",
+    "M38-factor.json": "29ede08077c983fb59ca20dab048612391aa6e84c9dd48b293b496d14958fecc",
+    "M38-factor.json.gz": "04b2169dfc2b88fb590bc3bbc7f2cff051a2ecc50cc79f00383f872bba813aac"
+  },
+  "registrations": {
+    "m32.json": {
+      "commit": "7956af54dc9a8cc5cfc6d93047c5b118164ae136",
+      "sha256": "b1079fb950ffec62ca511d774ce6070d81aa75bddfd4187a52bf6d497b8da156"
+    },
+    "m33.json": {
+      "commit": "0626542c9c4a919f31ec0b371d5a423c363720f2",
+      "sha256": "f4a0049265e0728fd425d4c1ed7b675ce37428b7e1929da0a620d057b45ca57a"
+    },
+    "m33_periods.json": {
+      "commit": "227a1ca13118e1721c3b99db3b22808e5ecaea0a",
+      "sha256": "30e8e5e4e470e20f975fb202d1ca1335054279c2ad24186be7a9121b35fe4f2f"
+    },
+    "m34.json": {
+      "commit": "8c38a211d85a7c9fccc7390da0433c941f518d03",
+      "sha256": "91ee195b15261fdd5cf5005228368620d354134ee835668380831ef9b46038cb"
+    },
+    "m34_observers.json": {
+      "commit": "124d410f714c1972bb01f8fbca0817a886df7338",
+      "sha256": "e6c1263251f022cf468aeef5bdcdfaaea13319d3dc43bd7df6f621ac3b497568"
+    },
+    "m35.json": {
+      "commit": "cf864cb00f38d26a10ad8018c48990a452c2a15b",
+      "sha256": "7670bfab095dc83f0c8c63288779491758e2a320d97a11e6e9c591afec790f61"
+    },
+    "m35_support.json": {
+      "commit": "3317143ab2ac17e2a0502ba41d9dc00e4073bea0",
+      "sha256": "424731a5c2ae7eaf076c858b56ad1cdbe6ab991ee312805a746a747871ab5cb7"
+    },
+    "m36.json": {
+      "commit": "a14eafdf1e03dc380957069cdfbdc287550a8784",
+      "sha256": "4b29f60db96d3ce41a031e7e175c73a36452ad2b0913e6a181cb6a9f27e576ac"
+    },
+    "m36_hindsight.json": {
+      "commit": "a7f3a91e3363c7199fb95d296510cd104f39b190",
+      "sha256": "bd09cfc002e0f0b5e711d936893fb0b078d984d619606e0a0578ded2ec0e452d"
+    },
+    "m36_prefix.json": {
+      "commit": "17a904685bc4c47f96c25ef16304689f52ce538e",
+      "sha256": "3949a375bd168b09dde2f3a868887813ebed8af4daf0b33f58667528f6e2da11"
+    },
+    "m36_rent.json": {
+      "commit": "5f7e415a23123c6ace483c34e24b2df095bfe9b3",
+      "sha256": "2f27d8f00faa3a080d647f4fe9bc4f294aa0a51f69b7506461b7560ec041f12b"
+    },
+    "m37.json": {
+      "commit": "108cfbec60968be4a64565eb982960f5ae11b35d",
+      "sha256": "47f9f55fd6b6173a53ec436344a2d76ece40d66c62b94e167356d4da756d5bca"
+    },
+    "m37_discovery.json": {
+      "commit": "bf407c84ce337bfac2be523ecce974ca838ddc02",
+      "sha256": "eb9af9edc6a635d854506fb09b70dc17abee93065dc91769a8b2cfd0c72a4d5a"
+    },
+    "m38.json": {
+      "commit": "3ea9b743ac24d6eead62aeb3afc8842452bb03b7",
+      "sha256": "1117a64c702ccfb45ef3ff88b6ac5525cc524b55d3d76c11879e5056ce3738b4"
+    },
+    "m38_factor.json": {
+      "commit": "f3d35e4b5aa69fa9ac63992a6918e54dd553d63d",
+      "sha256": "6a50fcdddb454a31d52dcb008e9eea7171de6cedef165618eb39579c2707e542"
+    },
+    "m38_guesses.json.gz": {
+      "commit": "7cce6cbee7d1d74194ce805beba9c812648b88b3",
+      "sha256": "7d762931515f6597a775b11cf102f083b709fdc7f7d2557a9c8df56f0dc6551d"
+    },
+    "m39.json": {
+      "commit": "e2a352267b5a2a939d81f5afe60fe488fbea869d",
+      "sha256": "076b67f9ee8c20a9def207b9b3ffd16ba1ecee75ddaf28f4f95ad3d8aba6d47d"
+    },
+    "m39_guesses.json.gz": {
+      "commit": "ac3825734aefc69edcf89455816a1b783c0f131c",
+      "sha256": "b756cdba39ddce21ae9da0bae90c6bb4ff594d22b135500607bb7d94a4638f0c"
+    },
+    "m40.json": {
+      "commit": "b658eda616647525912deabe8a060c1d3925b8ad",
+      "sha256": "11a5bbc3319b6a276cbb1cc3d1e304bb6b55f6cbf4dc613eb2285c2d8903d51f"
+    },
+    "m40_guesses.json.gz": {
+      "commit": "8712d3f2dfd380d520a36bf5979c62507b350cbc",
+      "sha256": "7ef0d258d8d7c7bdf847bb3fb230c7a08e96642d6aedcf3e7dee571f9d6f57f5"
+    },
+    "m41.json": {
+      "commit": "46cf407565b316205d1e5cb7214bcf7ec5f3c0db",
+      "sha256": "846b1158d6244678f92bff8e584e3d5a56a29fb38e18b01708adf434121211b3"
+    },
+    "m41_guesses.json.gz": {
+      "commit": "7b3dbe990a572b287d271200ec6b79218a21aed9",
+      "sha256": "d62ad5ccef0096f29e5b58ffc082095acceb43e46c07edd9afb33a43850959b7"
+    },
+    "m42.json": {
+      "commit": "1343e6f0179b5062686acc107cdf2c1c5909fc5d",
+      "sha256": "0f220134f16344dd2db841c62b855fa213d223c0e4350fadb150b39f4d66d203"
+    },
+    "m43.json": {
+      "commit": "d35e9bdc74c46fb202348ac48e4bd746c82a888a",
+      "sha256": "e90f599878ed6a9b0257a8e058360966ee95e0fd66cc2e8360f874b793e627e6"
+    },
+    "m43_stream.json": {
+      "commit": "1fc4dcabdea4fb9652f96c92eaf344ce1049b937",
+      "sha256": "b2bb9c24b041962c877727469ea3b30ea08e04c05c4201727ba8d5f2bbe7b4a2"
+    }
+  },
+  "frozen_discovery": "573fc181334d29cc535bab42a86d0db48757e18f",
+  "history": "Rebuild the M31 reader, check canonical checkpoint reports, protocol and decompressed primary hashes, and retain M32–M43 registration and frozen input hashes. In a full clone verify the tag chain, first registration commits and all archived supplements (including old host timings) independently of isolated rebuilding. A commit order is evidence of file order only.",
+  "chamber": {
+    "geometry": "5/6/0",
+    "pairs": 12,
+    "report": "Show both clocks, all four definite preparations and coherent position input with k1, four analyzer phases, three markers, six link settings. Preserve u, the first chord probability and joint p+2g. Match both live priorities when available and check every coherent marginal against the two position components for all geometries. Do not infer a definite graph for a mixture."
+  },
+  "observer": {
+    "max_word": 32,
+    "controls": [
+      "",
+      "0",
+      "1",
+      "1000",
+      "001011",
+      "11100010101100010011101011010001"
+    ],
+    "report": "Embed and replay the exact word of reversible gates for all 36 M42 interfaces. Match every control prefix to M38 optical endpoint readings and signed rail updates. Check clean work bits, retained input, clean and dirty public registers and inverse words. Preserve both resources and budget failures for the comparators. M42 and M43 are separate devices."
+  },
+  "native": {
+    "orders": [
+      "original",
+      "shape",
+      "ports",
+      "random_35002"
+    ],
+    "max": 256,
+    "report": "Reconstruct first-discovery and continuation prefixes of four-input direct and wrapped IC-S, IC-P, and the original reversible candidate order. Show both fixed budget and IC-only work-matched prefixes with no replacement of failed first candidates. Check registered stops. No mapping of IC interactions to reversible work."
+  },
+  "reuse": "Retain the M36 task families, repeat and changed tasks, three capacities, planning prices, learned/no library and training scopes. Compare group bills and actual productive hits with whole and ablated controls. Do not treat repeated pricing as independent evidence.",
+  "decision": "Keep a conditional recommendation only. Publish both advantages and counterexamples and prioritize further tests of the external assumptions."
+}
