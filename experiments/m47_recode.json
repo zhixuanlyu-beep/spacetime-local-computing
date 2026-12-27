@@ -1,0 +1,13 @@
+{
+  "stage": "M47-recode",
+  "version": 1,
+  "primary": "d71acbbb9ef5656455d6f803aff9928a3574d83b",
+  "result_sha256": "c83e0ed27591064087fbfb2a2b370ec47be781d39591898d910ca62ba4aafe34",
+  "rationale": "Post-result engineering. M47 reached 18092 gates, 10352 for deposits. The simplex compiler needs 25212 gates and no reachable-state enumeration. Can a temporary basis change and shared parity narrow this gap? Keep all M47 dirty-output restrictions.",
+  "input": "Same 36 signed orbits and the same old and new deposits, for simplex and reachable independently. No physical input or permission for state enumeration on the simplex side.",
+  "recode": "Before a deposit optionally form presence (positive XOR negative) on one rail of every variable with one CX per sign pair. Try the original, replacing positive, replacing negative, replacing the sign with a positive first-bin coefficient, or the opposite sign. Run the registered interpolation separately on each recoded table. Reverse all changes before the next swap or exit. Pay both transforms per deposit.",
+  "sharing": "Compare direct prefix emission with collecting all products that feed the same public bit subset into a clean parity wire. Copy the parity to the public wires then reverse its construction. Consider bundles with more than two outputs. Greedily accept each only for strict total gate reduction including any lost prefix reuse, largest target count first then ascending mask.",
+  "caps": "Optimize price using the scratch budget actually used by the corresponding M47 arm, then allow one more bit while remaining within the original M42 workspace. Select by gates then scratch then deterministic order. Include the unchanged M47 option. Report separately upgrades requiring more scratch, improvements at equal or smaller width, and how often avoiding global enumeration beats the earlier reachable compiler.",
+  "checking": "Verify every selected graph on the full projected domain for isolated deposits with masks, and on all physical rows and both drives under M2 gates in both directions. Independent check of each new program. Neither orientations tried nor the greedy parity method guarantee a minimum.",
+  "timing": "After the deterministic primary seal measure three full 36-case passes per original M42 and M47 primary style, rotating the order. Clear interpolation memoization before each single-case compilation. Include preparation of wire layout, domain, interpolation and emission. Exclude loading, reference grading and simulation. Check emitted graph identity outside the timed region. Report CPU and wall samples separately from deterministic costs. Repeat for the recoding search separately."
+}
