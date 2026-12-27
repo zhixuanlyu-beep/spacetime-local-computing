@@ -42,8 +42,8 @@ function baseline(s,before,g,kind,layoutFee,parent,outputs) {
   check(before.layout===g.reference.prefix.planner && layoutFee-before.layout===ref.planner,"M36 layout fee");
 }
 
-function run(g,kind,cap,rule,ban="",memo=new Map(),trace=false) {
-  const s=new Shelf(rule,cap,ban,trace), tape=schedule(kind);
+function run(g,kind,cap,rule,ban="",memo=new Map(),trace=false,Engine=Shelf,tape=schedule(kind)) {
+  const s=new Engine(rule,cap,ban,trace);
   const plans=new Map(), outputs=[], sizes=[];
   let layoutFee=0,parent=0,scan=0,prefix,front;
   for(let job=0;job<tape.length;++job) {
@@ -70,7 +70,7 @@ function run(g,kind,cap,rule,ban="",memo=new Map(),trace=false) {
         Array.from(s.history,([p,h])=>[s.id(p),h.at,h.job])]);
     }
   }
-  if(rule==="cold" && kind!=="blocks" && !g.name.startsWith("arrival/"))
+  if(rule==="cold" && (kind==="repeat" || kind==="change") && !g.name.startsWith("arrival/"))
     baseline(s,front,g,kind,layoutFee,parent,outputs);
   const close=s.finish();
   const signature=JSON.stringify([g.name,kind,cap,sizes]);
