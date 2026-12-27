@@ -1,0 +1,316 @@
+{
+  "ambiguity_length": 33,
+  "compiled": 51,
+  "counts": {
+    "g": {
+      "0": {
+        "exact": 10,
+        "fits": 72,
+        "longest": 3,
+        "longest_miss": 7,
+        "queries": 362,
+        "requests": 362,
+        "runs": 72,
+        "states": 145,
+        "symbols": 448,
+        "wrong_invertible": 13
+      },
+      "1": {
+        "exact": 25,
+        "fits": 72,
+        "longest": 6,
+        "longest_miss": 7,
+        "queries": 1764,
+        "requests": 2538,
+        "runs": 72,
+        "states": 387,
+        "symbols": 5960,
+        "wrong_invertible": 4
+      },
+      "2": {
+        "exact": 48,
+        "fits": 72,
+        "longest": 11,
+        "longest_miss": 7,
+        "queries": 6504,
+        "requests": 11004,
+        "runs": 72,
+        "states": 750,
+        "symbols": 38160,
+        "wrong_invertible": 0
+      },
+      "3": {
+        "exact": 60,
+        "fits": 72,
+        "longest": 12,
+        "longest_miss": 7,
+        "queries": 15864,
+        "requests": 28800,
+        "runs": 72,
+        "states": 924,
+        "symbols": 114096,
+        "wrong_invertible": 0
+      },
+      "4": {
+        "exact": 60,
+        "fits": 72,
+        "longest": 21,
+        "longest_miss": 15,
+        "queries": 42168,
+        "requests": 79608,
+        "runs": 72,
+        "states": 1248,
+        "symbols": 440784,
+        "wrong_invertible": 0
+      },
+      "5": {
+        "exact": 60,
+        "fits": 72,
+        "longest": 32,
+        "longest_miss": 15,
+        "queries": 119096,
+        "requests": 230076,
+        "runs": 72,
+        "states": 1790,
+        "symbols": 1770256,
+        "wrong_invertible": 0
+      }
+    },
+    "joint": {
+      "0": {
+        "exact": 23,
+        "fits": 72,
+        "longest": 6,
+        "longest_miss": 7,
+        "queries": 956,
+        "requests": 956,
+        "runs": 72,
+        "states": 442,
+        "symbols": 2552,
+        "wrong_invertible": 0
+      },
+      "1": {
+        "exact": 48,
+        "fits": 72,
+        "longest": 11,
+        "longest_miss": 7,
+        "queries": 2808,
+        "requests": 4104,
+        "runs": 72,
+        "states": 648,
+        "symbols": 11828,
+        "wrong_invertible": 0
+      },
+      "2": {
+        "exact": 56,
+        "fits": 72,
+        "longest": 28,
+        "longest_miss": 7,
+        "queries": 13752,
+        "requests": 23688,
+        "runs": 72,
+        "states": 1656,
+        "symbols": 160104,
+        "wrong_invertible": 0
+      },
+      "3": {
+        "exact": 60,
+        "fits": 72,
+        "longest": 29,
+        "longest_miss": 7,
+        "queries": 29592,
+        "requests": 54540,
+        "runs": 72,
+        "states": 1782,
+        "symbols": 374720,
+        "wrong_invertible": 0
+      },
+      "4": {
+        "exact": 60,
+        "fits": 72,
+        "longest": 30,
+        "longest_miss": 15,
+        "queries": 61816,
+        "requests": 117676,
+        "runs": 72,
+        "states": 1862,
+        "symbols": 847536,
+        "wrong_invertible": 0
+      },
+      "5": {
+        "exact": 72,
+        "fits": 72,
+        "longest": 32,
+        "queries": 129848,
+        "requests": 251244,
+        "runs": 72,
+        "states": 1958,
+        "symbols": 1946192,
+        "wrong_invertible": 0
+      }
+    },
+    "p": {
+      "0": {
+        "exact": 15,
+        "fits": 72,
+        "longest": 3,
+        "longest_miss": 4,
+        "queries": 364,
+        "requests": 364,
+        "runs": 72,
+        "states": 146,
+        "symbols": 456,
+        "wrong_invertible": 5
+      },
+      "1": {
+        "exact": 28,
+        "fits": 72,
+        "longest": 6,
+        "longest_miss": 6,
+        "queries": 1108,
+        "requests": 1554,
+        "runs": 72,
+        "states": 223,
+        "symbols": 3044,
+        "wrong_invertible": 0
+      },
+      "2": {
+        "exact": 54,
+        "fits": 72,
+        "longest": 16,
+        "longest_miss": 8,
+        "queries": 3968,
+        "requests": 6566,
+        "runs": 72,
+        "states": 433,
+        "symbols": 22464,
+        "wrong_invertible": 0
+      },
+      "3": {
+        "exact": 72,
+        "fits": 72,
+        "longest": 17,
+        "queries": 8296,
+        "requests": 14610,
+        "runs": 72,
+        "states": 451,
+        "symbols": 55456,
+        "wrong_invertible": 0
+      },
+      "4": {
+        "exact": 72,
+        "fits": 72,
+        "longest": 18,
+        "queries": 16664,
+        "requests": 30194,
+        "runs": 72,
+        "states": 451,
+        "symbols": 127504,
+        "wrong_invertible": 0
+      },
+      "5": {
+        "exact": 72,
+        "fits": 72,
+        "longest": 19,
+        "queries": 33400,
+        "requests": 61362,
+        "runs": 72,
+        "states": 451,
+        "symbols": 288336,
+        "wrong_invertible": 0
+      }
+    }
+  },
+  "details": "6dbeba8c3ece719d5c29df976c8ddcdecbd61a469027250c17e7320e20ae1403",
+  "frozen": "04e23cbc93858e7efc413a1c43027deb277ce89a6fd9d25ee6ae51a97692dbdc",
+  "length": 32,
+  "material": {
+    "backward": 190956,
+    "forward": 190956,
+    "peak": {
+      "fast": 1,
+      "gray": 3,
+      "leaves": 67,
+      "name_bits": 2623,
+      "path": 31,
+      "slow": 2,
+      "tree_depth": 31
+    },
+    "s": 2,
+    "sources": [
+      66,
+      76,
+      82,
+      12,
+      16,
+      20,
+      24,
+      28,
+      32,
+      36,
+      40,
+      44,
+      48,
+      52,
+      56,
+      60,
+      64,
+      2,
+      4,
+      10,
+      14,
+      18,
+      22,
+      26,
+      30,
+      34,
+      38,
+      42,
+      46,
+      50,
+      54,
+      58
+    ],
+    "stations": 34,
+    "t": 28,
+    "terminal_checks": 1134,
+    "trials": 152,
+    "words": 76
+  },
+  "minima": {
+    "g": {
+      "0": 10,
+      "1": 15,
+      "2": 23,
+      "3": 12,
+      "none": 12
+    },
+    "joint": {
+      "0": 23,
+      "1": 25,
+      "2": 8,
+      "3": 4,
+      "5": 12
+    },
+    "p": {
+      "0": 15,
+      "1": 13,
+      "2": 26,
+      "3": 18
+    }
+  },
+  "unresolved": [
+    "k1/0/keep/none/g",
+    "k1/2/keep/none/g",
+    "k3/0/keep/none/g",
+    "k3/2/keep/none/g",
+    "z/0/keep/none/g",
+    "z/1/erase/none/g",
+    "z/1/keep/none/g",
+    "z/1/off/none/g",
+    "z/2/keep/none/g",
+    "z/3/erase/none/g",
+    "z/3/keep/none/g",
+    "z/3/off/none/g"
+  ]
+}

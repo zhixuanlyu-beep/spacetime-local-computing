@@ -89,6 +89,36 @@ def audit(raw, machine, den):
     return used
 
 
+def predict_factorization(table, den):
+    """Plain and shared counts from subset supports alone, before gate synthesis."""
+    k = (len(table)-1).bit_length()
+    padded = 1 << k
+    reading = [sum(((v*den)//sum(bins)) << (j*den.bit_length()) for j, v in enumerate(bins))
+               for bins, _, _ in table]+[0]*(padded-len(table))
+    move, undo = [], []
+    for bit in (1, 2):
+        permutation = [row[bit] for row in table]+list(range(len(table), padded))
+        move.extend(z | ((reading[z] ^ reading[j]) << k) for j, z in enumerate(permutation))
+        undo.extend(permutation.index(i) for i in range(padded))
+    plain = shared = 3*k
+    for values in (move, undo):
+        prefixes = set()
+        for mask in range(2*padded):
+            sub = mask
+            coefficient = values[0]
+            while sub:
+                coefficient ^= values[sub]
+                sub = mask & (sub-1)
+            count = coefficient.bit_count()
+            wires = tuple(i for i in range(k+1) if (1 << i) & mask)
+            plain += count*(1+2*max(0, len(wires)-2))
+            shared += count
+            if count:
+                prefixes.update(wires[:d] for d in range(2, len(wires)))
+        shared += 2*len(prefixes)
+    return plain, shared
+
+
 def main():
     cfg = json.loads((ROOT / "experiments/m37.json").read_bytes())
     main = json.loads((ROOT / "results/M37.json").read_bytes())
@@ -100,6 +130,10 @@ def main():
         done = set()
         for name, record in entries.items():
             table = obs["devices"][name][view]
+            expected = predict_factorization(table, cfg["views"][view][1])
+            actual = tuple(len(record["circuits"]["bfs/"+mode]["word"]) for mode in ("plain", "shared"))
+            require(expected == actual, "cost identity")
+            stats["exact_savings"] += actual[0]-actual[1]
             for alt, labels in record["settings"].items():
                 other = obs["devices"][alt][view]
                 require(sorted(labels) == list(range(len(other))) and labels[0] == 0, "settings")
