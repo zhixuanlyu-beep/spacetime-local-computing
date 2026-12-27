@@ -4,13 +4,17 @@
 
 [第五份报告](FIFTH_REPORT.md) · [下载单页实验室](https://github.com/zhixuanlyu-beep/spacetime-local-computing/raw/refs/tags/M44/docs/laboratory.html) · [复现说明](docs/REPLICATION.md) · [后续计划](FOLLOW_UP.md) · [全部阶段](PLAN.md)
 
-**第六轮进展**　[只改变概率写出](docs/M47.md)，36 个预测器各走一步的合计门数从 41,244 降到 18,092，临时换码补测降到 14,012。编译需要更长时间。若从指定初态以外进入，电路可逆也可能给出错误读数。
+**第六轮进展**　[只从末端读数学习新装置](docs/M48.md)。48 个有限接口全部能精确预测并可逆执行，包括 37 种未出现过的行为。另一台装置只需 3 个有理坐标，但连续输入 0 会让概率分母每步扩大 5 倍。
+
+[只改变概率写出](docs/M47.md)，36 个预测器各走一步的合计门数从 41,244 降到 18,092，临时换码补测降到 14,012。编译需要更长时间。若从指定初态以外进入，电路可逆也可能给出错误读数。
 
 [一个开关分量前进，另一个等待](docs/M46.md)。两个分量可以跨越不同访问段。320 次连续运行均能换序回退。发出许可只需 n+7 个可变位，回退还要知道入口方向和已经完成的访问对数。
 
 [把两种物质位置送到同一台局部分束器](docs/M45.md)。保留位置记录会遮住条纹，沿相邻边传回记录并撤销可以恢复。72 种固定装置下，任意两条等长输入的场重叠只可能取 −1、−1/2、0、1/2、1。长度不同有反例。
 
 ```sh
+python -m stlocal.holdout_probe tilted/20/off/joint --word 1011 --mask 0xfac
+python -m stlocal.holdout_probe rational/p --word 0000
 python -m stlocal.numerator_probe z/01/keep/none joint --mask 0x57203
 python -m stlocal.issuer_probe --fringe
 python -m stlocal.issuer_probe 5 6 --order first --step 20
