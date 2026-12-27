@@ -1,0 +1,39 @@
+{
+  "stage": "M49",
+  "version": 1,
+  "question": "End-to-end cost of first discovery, continuation, return and continuous service. Does a target-blind syntax order still help after paying for all first witnesses? Does a common enlarged material vocabulary change the comparison for functions with four essential variables?",
+  "prior": "M27, the M27 selector checks and M35 raw four-input probes and old continuations are known. No previous task used the new two-stage continuation and accumulator streams. Set its file digest now. Generate and freeze the first programs for every panel before releasing the continuation to the service code. Never replace a first witness after a failed check.",
+  "context_sha256": "d9a02e4ccb437c2653e9bd2ea7cbc5528b9c4d5bd42be56a8dfad10344f0db6c",
+  "n": 4,
+  "engines": [
+    "IC-S",
+    "IC-P",
+    "reversible"
+  ],
+  "groups": [
+    "raw/direct",
+    "raw/wrapped",
+    "selectors/wrapped"
+  ],
+  "orders": [
+    "original",
+    "ports"
+  ],
+  "budgets": [
+    64,
+    256,
+    512
+  ],
+  "problem": "All 65536 truth tables with low address at bit zero and x0 most significant. Target interface (x,y)->(x,y XOR f(x)), both dirty y. No target lookup in generation or ranking. A rank is one source candidate even if lowering produces redundant primitives. Retain duplicates, invalid maps, both orders and all costs. Generate the whole syntax and both permutations before evaluation. Execute only each requested prefix. No coverage credit for any semantic tail analysis.",
+  "raw": "M35 exact M27 raw IC domains, both modes and both orderings. Gate controls use M27 X CX CCX alphabet on x plus one core lane through all words of length 3, candidate 1 is the empty word. Original length then alphabetical IDs. Ports promotes the subfamily with all targets equal to the core result lane n, sorted by length then descending count of distinct x controls and stable original ID, then the rest by original rank. This is a gate-specific prior. Rerun every required ID, including M35 where applicable.",
+  "shared": "One common wrapped term list for each engine. M27 selector syntax on x0..x3, 0, 1. First leaves, one selector, then two selectors nested at the control, yes or no position in that order, with all leaf assignments in lexical order including repeats and constants. The order called ports keeps layers by number of selectors, within each promotes more distinct x indices, then more distinct symbols, ties by original rank. Use literal S and P selector motifs and unchanged IC wrapper. Gates compute each conditional t ? a : b into fresh zero by XOR of b, t AND a and t AND b. Resolve constants and repeated controls in each product only. Compute a nested term first into its own zero when needed, then the root. Copy onto y and uncompute in reverse. This tests supplied multi-cell syntax, separate from raw discovery.",
+  "probe": "For every selected candidate use all 32 (x,y) rows under both schedules. Native IC six-rule reduction or actual gate net with per-wire guards, clean work and changed x detected. Reuse M27 limits per probe. Save program hashes, order digests, original IDs, signals, costs, and first IDs at all budgets. Share a measured row only for identical IDs within a panel; cumulative charges fully repeat in each comparison. Before new context use, freeze the entire acquisition archive and require a later byte-for-byte rebuild.",
+  "service": "For each distinct first ID run all 128 fresh single-use address and three dirty bit assignments on a previously unused continuation. Check both forward orders and opposite inverse orders. Always try to undo actual readable terminal results, including erroneous ones. Charge failures. Admit only complete passes to four four-address streams with the same first ID, same three dirty bits carried internally, all eight initial states and both orders. Count terminal output and recovery errors and unavailable inverses separately, including at least one witness per failing order. Retain operation, placement, load and peak counts in native units. In-place microstate recovery only for gates. IC reverse wiring is charged, consumed and counted separately. No reranking on service behavior.",
+  "limits": {
+    "service_work": 40000,
+    "service_space": 20000
+  },
+  "meter": "Within an engine and vocabulary, interleave each probe with first-only validation then stream service when admitted. At every budget compare both orders at fixed opportunities and under the original order's total native work through that cutoff, including failed probes, validation, inverse, service and cleanup in both orders. Count gate firings and each lane crossing for gate service, and IC interactions for IC. Report probe-only, through-validation and full-service caps separately. A matched prefix ends before the first unaffordable unit, never skipping it. Report the partial cost to reach the cap and the phase where it would stop. Report any horizon censoring at 512. Record the whole candidate generator, probes, connects, outgoing and returning live costs separately. No common work price across engines.",
+  "decision": "For each panel demand that the ports order deliver at least as many fully served targets as original at 64, 256 and 512, with a strict increase at some cutoff. Repeat the test on full matched work, and mark inconclusive whenever the horizon prevents the comparison. Preserve directional set differences at each cutoff. Separately report first discovery, successful validation, ongoing service, four-essential-input counts, and attrition due to the new context. Compare shared syntax across engines by exact table sets and first ranks. Compare each shared order to both raw wrapped orders at equal counts, with no universal speed inference. First IDs alone determine continuity. A failure rejects that witness only.",
+  "timing": "After deterministic evidence is sealed, separately time actual end-to-end single-process runs through at least ranks 64 and 256. Include generator and ranking, probe, first validation including inverse, and qualifying streams including inverse. Record environment, CPU and elapsed, all forward and reverse work, and agreement with recorded prefixes. Timing is descriptive and excluded from reproducibility hashes of primary results."
+}
