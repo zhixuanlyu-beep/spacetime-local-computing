@@ -1,6 +1,6 @@
 # 路线图
 
-M0 至 M48 已完成。[首轮报告](REPORT.md)、[第二份报告](SECOND_REPORT.md)、[第三份报告](THIRD_REPORT.md)、[第四份报告](FOURTH_REPORT.md)和[第五份报告](FIFTH_REPORT.md)给出结论与反例。[后续计划](FOLLOW_UP.md)先检验相干物质读出和控制，再检查预测器的迁移、成本与实际复用。后文保留各轮原设计。每阶段先冻结问题、预算和失败判据，再做实验。完成后将提交和同名标签推送到[公开仓库](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags)。
+M0 至 M49 已完成。[首轮报告](REPORT.md)、[第二份报告](SECOND_REPORT.md)、[第三份报告](THIRD_REPORT.md)、[第四份报告](FOURTH_REPORT.md)和[第五份报告](FIFTH_REPORT.md)给出结论与反例。[后续计划](FOLLOW_UP.md)先检验相干物质读出和控制，再检查预测器的迁移、成本与实际复用。后文保留各轮原设计。每阶段先冻结问题、预算和失败判据，再做实验。M0 至 M48 有[同名标签](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags)。从 M49 起的独立实验以分阶段提交和可重放记录存档。
 
 | 阶段 | 交付和通过条件 | 状态 |
 |---|---|---|
@@ -53,6 +53,7 @@ M0 至 M48 已完成。[首轮报告](REPORT.md)、[第二份报告](SECOND_REPO
 | M46 | [不同进度的相干等待](docs/M46.md) | 局部许可用 n+7 位，320 次相干运行全部换序回退，恢复范围仍需入口和 A 完成次数 |
 | M47 | [限制读出输入与临时换码](docs/M47.md) | 36 项合计从 41,244 门降到 18,092 门，补测 14,012 门，合法但不可达的输入有错误读数反例 |
 | M48 | [只凭末端读数迁移到新装置](docs/M48.md) | 48 个有限接口全词可逆并可执行，另有秩 3、概率分母无界的反例 |
+| M49 | [首解交付和输出结构](independent/m49/README.md) | 1,177 个首解通过。64 个更长程序逃过两行筛查 |
 
 ## 第二轮顺序
 
