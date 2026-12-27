@@ -1,0 +1,25 @@
+{
+  "stage": "M47",
+  "version": 1,
+  "question": "How much of the M42 readout and cleanup can be removed without changing the reachable signed encoding, input swaps or public XOR interface? Which reductions need global reachable-state enumeration at compile time?",
+  "prior": "Engineering on the 36 known M42 settings, 23 distinct behaviors. All gate bills are visible. Before registration the bases were inspected for size, word widths and Walsh pieces (3 or 7 with unit-width rails). There are no unseen devices here.",
+  "inputs": "Use the archived M42 signed orbits, initial values, moves, pieces and public denominators. The compiler must not see the hidden mode, query interface or certification tables. Retain both rails per signed coordinate including constants in the state. Reuse exactly the M42 unconditional and controlled wire permutations up to workspace offset. Emit old and new numerator XOR deposits separately. No public wire can control a gate. Report each half, state, scratch, preparation, cursor bits, contacts and graph depth.",
+  "styles": {
+    "alphabet": "Project on just the coordinates with nonzero readout coefficients. A signed-coordinate singleton fixed with positive sign by both moves is a constant. Enumerate each other signed pair as empty, positive, or negative independently. Define the output on even the impossible assignments by the exact signed forms modulo each public word width.",
+    "simplex": "Use the same alphabet and retain only projections with integral nonnegative public numerators adding to the prescribed denominator. Reachability is not available.",
+    "reachable": "Explore the orbit of the initial rail assignment under the supplied two permutations only. Keep just its distinct projections on the readout coordinates. Report sizes and transitions. Verify inclusion in the simplex. No costs or guesses from the grading phase are allowed."
+  },
+  "limits": {
+    "wires": 1536,
+    "events": 200000,
+    "states": 65536,
+    "variables": 16,
+    "degree": 8,
+    "patterns": 8192,
+    "terms": 8192,
+    "rounds": 4
+  },
+  "synthesis": "On each finite projected domain interpolate the packed output bits over GF(2), using square-free products of distinct rail wires that occur on some row. Sort by degree, try ascending and descending mask ties and frequency priorities. Stop on enough pivots to interpolate, or explicit bound failure. Also allow improving expressions by toggling zero polynomials obtained from dependent columns for at most four sweeps per solution. Use only strictly cheaper substitutions by unshared cost, then test actual shared product prefixes. For the deposit choose the fewest gates then scratch with deterministic tie breaking. Include a no-sharing decomposition bill for the selected expressions. Do not claim optimality.",
+  "decision": "Report all three arms even if dominated. Primary is the reachable compiler against M42, both for all 36 and taking one lexical representative per behavior. Wins require neither gates nor wires to grow and at least one to decrease. Compare separately to M39 cache, recompute, direct when available and to the four M41 budget failures. If a cheaper equal-coverage alternative avoids the orbit scan, retain its advantage. Report the best verified tradeoff per interface using only compiled prices, including original M42.",
+  "validation": "Check every promised projected row for the isolated deposit and restored scratch. For each accepted graph certify all reachable signed states and both drives with M2 gates under two orders with inverse, clean work and arbitrary public target by XOR structure. Compare independent optical reference with bitwise gate execution including masked outputs and inverse. Address malformed bases, insufficient limits, nonphysical rows and witness differences. Log repeat host compilation timing separately after sealing deterministic results, including enumeration and synthesis, never use it to rank gates."
+}
