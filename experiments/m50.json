@@ -1,0 +1,79 @@
+{
+  "stage": "M50",
+  "version": 1,
+  "scope": "Cross-language reconstruction of the registered M50 study and its separate order challenge. Both data sets are already public or captured. This integration is not a new blind trial. Keep the original and additional claims separate.",
+  "registration": "403e9ee9c268b6bc0a2fb3048996c5b99f69cb2a",
+  "primary_results": "70b4c2afe74d313ed316c33c1abd24192c0b94be",
+  "stress_registration": "dc845436063b291881f0afaf381a7138d9c64b57",
+  "combined_records": "55ab0961823abd74488572a08584d06f2dbf3678",
+  "expected_rows": 4050,
+  "receipts_sha256": "327014bc94c5e3dab80acb847eb3506a641b4459b778d0d11175c13a2be500ce",
+  "primary": {
+    "stage": "M50. Online residency with the M36 service model",
+    "version": 1,
+    "prior": "Same 48 public six-input M36 tables and known static results. This is a registered intervention on seen workloads. There is no novel sample or generalization claim. Preserve the M36 programs including their exact witnesses; do not recompile the truth tables with future information.",
+    "input": "results/M36-groups.json.gz",
+    "uncompressed_sha256": "237c0d13d1b8dd732e6a796013d3efc46f8d6a7839494f4b4bc7c994e4014bf1",
+    "prefix": "experiments/m36_prefix.json",
+    "prefix_sha256": "3949a375bd168b09dde2f3a868887813ebed8af4daf0b33f58667528f6e2da11",
+    "cohorts": [
+      "formula",
+      "routed",
+      "uniform"
+    ],
+    "capacities": [
+      31,
+      62,
+      124
+    ],
+    "temporary": 512,
+    "prices": [
+      0,
+      1,
+      4
+    ],
+    "workloads": [
+      "repeat",
+      "change",
+      "blocks"
+    ],
+    "schedule": "All start empty and serve the same 64 prefix requests A0..A7 eight times, then 256 requests. Repeat cycles A. Change cycles B, the eight other tables. Blocks serves each B eight consecutive times, B0 to B7, then repeats this pattern for four passes. Use the same seven-bit words as M36 in request order (Python Random(36004) then Random(36005)), not table order. No reset at 64. Charge teardown at 320. Prohibit the policy from seeing the group, next key, phase boundary, remaining length or suffix program catalogue. Give the planner only the currently received table's compiled ungrouped blocks and current residents. Check identical prefix decisions and data for all suffixes.",
+    "layouts": [
+      "groups/learned",
+      "groups/no_book",
+      "arrival/learned",
+      "arrival/no_book",
+      "parts/learned",
+      "parts/no_book",
+      "whole/learned",
+      "whole/no_book",
+      "shortest",
+      "shortest_plus"
+    ],
+    "layout": "Reuse M36 cold plain plans, and for groups rebuild and verify the M36 greedy layout. Arrival is a second groups policy. On first sight of a table only, minimize current predicted invocation cost by the M36 adaptive dynamic program at the current resident set. Break ties by fewer calls then longer early groups. Memoize the chosen layout. Boundaries, macro restrictions and planning effort as in M36, with no free replanning at a change of workload. Count both prefix and later new layouts. No future metadata for cache admission. Program identity is all arities, word and M2 witnesses.",
+    "rules": [
+      "cold",
+      "first",
+      "lru",
+      "one",
+      "lease"
+    ],
+    "policies": "Cold never retains. First fills spare sites on misses and never evicts. LRU admits every fitting miss, evicting oldest uses until it fits. One does the same but keeps only the latest eligible program. Lease admits a fitting miss only after a prior use in another request with inter-call distance d and d+3 < the installation and retirement price P. For eligible uses remember the most recent call number and request number. Refresh on each resident use. At the start of every call, before charging the new rental period, drop entries with age > floor((P-2)/2). Break capacity ties as LRU. No rule installs extra programs ahead of time. For each online groups or arrival rule also ban multi-output residency, and in learned variants separately ban macro residency. Bans never delete execution or learning costs.",
+    "timeline": "One invocation per call including inverse cleanup. Charge M36 rent and probe on the set entering each call after predictable expiry. Every fitting admission uses the installation of the current miss directly in a persistent slot after any eviction. Charge one admission tag write and one removal tag clear. Capacity measured in actual gates with no fragmentation. Transient installs up to 512 gates pay all six setup and retirement items. Recheck the actual gate word, binding, private bits, retained copies, lane returns, uncomputed parent bits and opposite-order inverse. Replay all cold outputs and event bills against M36. Keep separate counts for same-job, earlier identical-table and different-table hits and for forward and cleanup uses.",
+    "charges": "Unit base prices of M36, plus tag writes and clears at one each. Count one policy request per online call including banned or oversized items, one metadata update per eligible use, one per capacity victim examined, and for lease one extra history lookup per eligible use plus one inspection per resident entry for expiry per call. Multiply policy and M36 layout work by lambda 0,1,4; tag changes remain charged. Price one primary. When training is charged add 359978 plus the M36 scans once per distinct table for learned methods and shortest_plus. Common compilation, proof, host memory and diagnostic inverses are external. Count every online bill by a second method based on intervals and loads.",
+    "bound": "For fixed layouts relax management and tags. Represent each saved installation by retaining the program from its last call to this one. Subtract the gap in rental units and one mandatory probe on the hit. Drop nonpositive savings. Allocate integer value across occupied intervals by quotient and earliest remainder. Maximize independently per time slice using a capacity knapsack. This overestimates savings and lower-bounds total base work. For whole layouts additionally solve exact future-aware dynamic programming with rent, nonempty probes, tags and capacity, without the online decision fee. Compare to the online result. A layout chosen at arrival is evaluated only conditional on that trace.",
+    "decision": "Primary groups/learned lease with the fixed greedy partition. Require a productive multi-output and a learned forward hit from an earlier request in the suffix and strictly lower complete price-one work than all cold controls, whole policies, single-node policies, groups without learning and both bans. Give every other learned grouped policy the same comparison separately as exploration. Show ready and fully paid results. Do not promote a general change recommendation without all nine change conditions at full cost. Report same-task repetitions, changed-table hits, training, and blocked repetitions separately.",
+    "files": "Record input identities, layout fees, counts by role and provenance, base/ready/paid costs, lower bounds, occupancy and validation. Preserve an individual replay path with call-by-call actions, bill and terminal bits. Check small offline instances against enumeration."
+  },
+  "stress": {
+    "stage": "M50. Sensitivity of the two routed exceptions to retention policy and request order",
+    "known": "A post-study challenge. We have seen the M50 registered results. At full price and with training the best online whole method loses to parts by 39 for routed/change/31 and to groups by 10020 for routed/change/124. In both cases removing the learned library gives the same winning bill. No rule in the original list passed the learning criterion.",
+    "question": "Can admission that avoids displacing a recurring entry solely to accommodate the next request remove either exception? Can this conclusion survive the loss of fixed cycle order or the return of prior tasks?",
+    "rule": "gap. All original limits and charges. Look up the last eligible call of the same key. Admit on a miss only if the previous use was in a different request, the measured call gap d satisfies d+3 < P, and the program fits in current free sites. Never remove a live entry under capacity pressure. For each eligible use with a previous use in a different request set the inclusive deadline to t + min(P-3,2*d). A later use in the same request updates the previous-call number without changing this deadline. Inspect each resident before rent on every call. Expire it exactly if t exceeds its recorded deadline. Pay the same inspections, history reads, updates, requests and tag changes as lease. Every type of program including whole gets exactly this option.",
+    "workload": "Add gap to the 27 registered settings, preserving all prior results. Additionally test every earlier rule and gap on two new orders using the same M36 tables, identical first 64 requests and original input words by request position. These are order stress tests only. Shuffled uses 32 permutations of B in the suffix. At the start of each permutation start with [0,...,7], then for j=7 down to 1 advance x=(1664525*x+1013904223) modulo 2^32 and swap j and floor(x*(j+1)/2^32). Start once with x=50201 and carry between permutations. Revisit uses four 64-request segments cycling B,A,B,A. No phase or switch flag is passed to the policy.",
+    "prices": "Use the same conditions as protocol.json with all controls and both bans. Retain all runs. Show 0,1,4 separately. Compare the best observed family members at each price only as retrospective comparisons. Specify whether one fixed new rule alone beats all previously tested grouped variants. Report any change in the strict learned test.",
+    "diagnostics": "Check identical prefixes across workloads for each new policy, bound and full verification in the existing replay engine, a second implementation of invoicing and independent input-order reconstruction. For at least one changed-task example expose the new admission and eviction trace."
+  },
+  "verification": "Rebuild all 4050 bills, including lower bounds and exact comparisons for whole programs, from the unaltered M36 archive in Python. Match the full sorted JSON receipt digest. Exercise all 128 physical parent states using the ordered gate words on every distinct chosen layout, both forward and inverse. Compare each method at all prices with scans and training either charged or not. Keep the full-JavaScript execution and node-local diagnostics as a second verification path.",
+  "fixed": "Retrospective product decision. Compare fixed shortest (no learned book) with the gap strategy against the best tested grouping and best tested whole for each condition. Report every exception and the maximum regret, as well as the offline optimum for this same compiler. No universal advantage claim."
+}
