@@ -1,0 +1,252 @@
+{
+  "interfaces": {
+    "direct/IC-P": {
+      "checked": 118,
+      "failed": 61,
+      "repaired": []
+    },
+    "direct/IC-S": {
+      "checked": 348,
+      "failed": 14,
+      "repaired": []
+    },
+    "wrapped/IC-P": {
+      "checked": 563,
+      "failed": 131,
+      "repaired": [
+        9936
+      ]
+    },
+    "wrapped/IC-S": {
+      "checked": 1711,
+      "failed": 89,
+      "repaired": []
+    }
+  },
+  "panels": {
+    "raw/direct/IC-P": {
+      "different_ports_ranks": 0,
+      "first_ids": [
+        1,
+        1,
+        1
+      ],
+      "probe_ids": [
+        855,
+        855,
+        855
+      ]
+    },
+    "raw/direct/IC-S": {
+      "different_ports_ranks": 0,
+      "first_ids": [
+        2,
+        2,
+        2
+      ],
+      "probe_ids": [
+        855,
+        855,
+        855
+      ]
+    },
+    "raw/direct/reversible": {
+      "different_ports_ranks": 379,
+      "first_ids": [
+        151,
+        67,
+        67
+      ],
+      "probe_ids": [
+        998,
+        905,
+        619
+      ]
+    },
+    "raw/wrapped/IC-P": {
+      "different_ports_ranks": 0,
+      "first_ids": [
+        6,
+        6,
+        6
+      ],
+      "probe_ids": [
+        728,
+        728,
+        728
+      ]
+    },
+    "raw/wrapped/IC-S": {
+      "different_ports_ranks": 0,
+      "first_ids": [
+        70,
+        70,
+        70
+      ],
+      "probe_ids": [
+        728,
+        728,
+        728
+      ]
+    },
+    "raw/wrapped/reversible": {
+      "different_ports_ranks": 379,
+      "first_ids": [
+        176,
+        104,
+        92
+      ],
+      "probe_ids": [
+        998,
+        905,
+        619
+      ]
+    },
+    "selectors/wrapped/IC-P": {
+      "different_ports_ranks": 70,
+      "first_ids": [
+        309,
+        309,
+        309
+      ],
+      "probe_ids": [
+        802,
+        802,
+        802
+      ]
+    },
+    "selectors/wrapped/IC-S": {
+      "different_ports_ranks": 70,
+      "first_ids": [
+        309,
+        309,
+        309
+      ],
+      "probe_ids": [
+        802,
+        802,
+        802
+      ]
+    },
+    "selectors/wrapped/reversible": {
+      "different_ports_ranks": 70,
+      "first_ids": [
+        309,
+        309,
+        309
+      ],
+      "probe_ids": [
+        802,
+        802,
+        802
+      ]
+    }
+  },
+  "selector_prices": [
+    {
+      "compiler": "scratch",
+      "delivered": 143,
+      "full": 73,
+      "gained": 65,
+      "lane_cost": false,
+      "limit": 1995904,
+      "lost": 50,
+      "original": 128,
+      "prefix": 299,
+      "rule": "variables",
+      "spent": 1991104
+    },
+    {
+      "compiler": "scratch",
+      "delivered": 143,
+      "full": 73,
+      "gained": 65,
+      "lane_cost": false,
+      "limit": 1995904,
+      "lost": 50,
+      "original": 128,
+      "prefix": 299,
+      "rule": "symbols",
+      "spent": 1991104
+    },
+    {
+      "compiler": "scratch",
+      "delivered": 137,
+      "full": 67,
+      "gained": 59,
+      "lane_cost": true,
+      "limit": 3103872,
+      "lost": 50,
+      "original": 128,
+      "prefix": 293,
+      "rule": "variables",
+      "spent": 3083456
+    },
+    {
+      "compiler": "scratch",
+      "delivered": 137,
+      "full": 67,
+      "gained": 59,
+      "lane_cost": true,
+      "limit": 3103872,
+      "lost": 50,
+      "original": 128,
+      "prefix": 293,
+      "rule": "symbols",
+      "spent": 3083456
+    },
+    {
+      "compiler": "direct",
+      "delivered": 141,
+      "full": 71,
+      "gained": 63,
+      "lane_cost": false,
+      "limit": 1403584,
+      "lost": 50,
+      "original": 128,
+      "prefix": 297,
+      "rule": "variables",
+      "spent": 1391040
+    },
+    {
+      "compiler": "direct",
+      "delivered": 141,
+      "full": 71,
+      "gained": 63,
+      "lane_cost": false,
+      "limit": 1403584,
+      "lost": 50,
+      "original": 128,
+      "prefix": 297,
+      "rule": "symbols",
+      "spent": 1391040
+    },
+    {
+      "compiler": "direct",
+      "delivered": 136,
+      "full": 66,
+      "gained": 58,
+      "lane_cost": true,
+      "limit": 2380480,
+      "lost": 50,
+      "original": 128,
+      "prefix": 292,
+      "rule": "variables",
+      "spent": 2367296
+    },
+    {
+      "compiler": "direct",
+      "delivered": 136,
+      "full": 66,
+      "gained": 58,
+      "lane_cost": true,
+      "limit": 2380480,
+      "lost": 50,
+      "original": 128,
+      "prefix": 292,
+      "rule": "symbols",
+      "spent": 2367296
+    }
+  ],
+  "timed_points": 54
+}
