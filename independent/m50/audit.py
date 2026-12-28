@@ -1,6 +1,5 @@
 """Independent M50 audit. Uses only Python's standard library and published inputs."""
 from collections import Counter
-from functools import cache
 import gzip
 import hashlib
 import json
@@ -163,6 +162,51 @@ def stream(kind):
     return a*8 + (a if kind == "repeat" else b)*32
 
 
+def exact_savings(stock, seq, cap):
+    """Walk backward over retained intervals, keeping just one cut in memory.
+
+    Any program that will never be used again can be cleared at its last use.
+    At a demand only that key may enter or leave an optimal set. Between
+    demands its other members can be carried without branching.
+    """
+    keys = tuple(dict.fromkeys(seq))
+    bit = {k: 1 << i for i, k in enumerate(keys)}
+    span = 1 << len(keys)
+    size = [0] * span
+    for mask in range(1, span):
+        rest = mask & (mask-1)
+        size[mask] = size[rest] + stock.size[keys[(mask ^ rest).bit_length()-1]]
+    # A key is possible across a cut only when it occurs on both sides.
+    past = [0]
+    for k in seq:
+        past.append(past[-1] | bit[k])
+    future = 0
+    after = {0: 0}
+    absent = -10**18
+    for i in range(len(seq)-1, -1, -1):
+        k = seq[i]
+        b = bit[k]
+        mask = possible = past[i] & future & ~b
+        before = {}
+        setup = stock.build[k]
+        while True:
+            if size[mask] <= cap:
+                # The two continuations differ by whether we retain this key.
+                # On entry or removal of the key, charge a single tag update.
+                drop = after[mask]
+                keep = after.get(mask | b, absent)
+                rent = mask.bit_count()
+                before[mask] = max(drop, keep-1) - rent - bool(mask)
+                if past[i] & b and size[mask | b] <= cap:
+                    before[mask | b] = setup + max(drop-1, keep) - rent - 2
+            if not mask:
+                break
+            mask = (mask-1) & possible
+        after = before
+        future |= b
+    return after[0]
+
+
 def offline(stock, seq, cap, whole):
     # Work with savings rather than the running invoice. Rigorous even if
     # intervals that overlap individually are incompatible when concatenated.
@@ -193,22 +237,7 @@ def offline(stock, seq, cap, whole):
         per_slot += max(potential.values())
     result = dict(cold=cold, noPacking=cold-upper, lower=cold-per_slot)
     if whole:
-        # Backward value function, with the last potential hit at each use.
-        @cache
-        def best(i, held):
-            if i == len(seq):
-                return -len(held)
-            k = seq[i]
-            value = (stock.build[k] if k in held else 0) - len(held) - bool(held)
-            drop = best(i+1, held-{k}) - (k in held)
-            keep = drop
-            chosen = held | {k}
-            if i < last[k] and sum(stock.size[z] for z in chosen) <= cap:
-                keep = best(i+1, chosen) - (k not in held)
-            return value + max(keep, drop)
-
-        result["exact"] = cold - best(0, frozenset())
-        best.cache_clear()
+        result["exact"] = cold - exact_savings(stock, seq, cap)
     return result
 
 
