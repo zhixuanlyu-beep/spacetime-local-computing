@@ -1,0 +1,5097 @@
+{
+  "format": 1,
+  "protocol": "0debb5d3f1f651deee66ce0fa78e5998b8679e55ead725525002e056ed1dfcbb",
+  "raw_sha256": {
+    "M50-online.json.gz": "327014bc94c5e3dab80acb847eb3506a641b4459b778d0d11175c13a2be500ce"
+  },
+  "result": {
+    "analysis": {
+      "combined/0/ready": {
+        "counts": {
+          "any_pass": 0,
+          "conditions": 45,
+          "eligible": 15,
+          "exceptions": [
+            "uniform/blocks/62"
+          ],
+          "fixed_beats_group": 44,
+          "max_regret": 24571,
+          "primary": 0,
+          "whole_beats_group": 44,
+          "whole_best": 40
+        }
+      },
+      "combined/0/trained": {
+        "counts": {
+          "any_pass": 0,
+          "conditions": 45,
+          "eligible": 15,
+          "exceptions": [
+            "uniform/blocks/62"
+          ],
+          "fixed_beats_group": 44,
+          "max_regret": 24571,
+          "primary": 0,
+          "whole_beats_group": 44,
+          "whole_best": 40
+        }
+      },
+      "combined/1/ready": {
+        "conditions": {
+          "formula/blocks/124": {
+            "best": [
+              23436,
+              "shortest_plus:lru"
+            ],
+            "fixed": 26387,
+            "gap_to_best": 2951,
+            "gap_to_offline": 6883,
+            "group": [
+              58281,
+              "groups/learned:lru"
+            ],
+            "limit": [
+              23436,
+              "shortest_plus:lru"
+            ],
+            "node": [
+              81738,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:gap",
+              "arrival/learned:lease",
+              "arrival/learned:lru",
+              "groups/learned:first",
+              "groups/learned:lease",
+              "groups/learned:lru"
+            ],
+            "same_program_offline": 19504,
+            "whole": [
+              23436,
+              "shortest_plus:lru"
+            ],
+            "whole_cold": [
+              67264,
+              "shortest_plus:cold"
+            ]
+          },
+          "formula/blocks/31": {
+            "best": [
+              28873,
+              "shortest_plus:one"
+            ],
+            "fixed": 39320,
+            "gap_to_best": 10447,
+            "gap_to_offline": 12983,
+            "group": [
+              51217,
+              "groups/learned:lru"
+            ],
+            "limit": [
+              28873,
+              "shortest_plus:one"
+            ],
+            "node": [
+              77790,
+              "parts/learned:lru"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:gap",
+              "arrival/learned:lease",
+              "arrival/learned:lru",
+              "groups/learned:lease",
+              "groups/learned:lru"
+            ],
+            "same_program_offline": 26337,
+            "whole": [
+              28873,
+              "shortest_plus:one"
+            ],
+            "whole_cold": [
+              67264,
+              "shortest_plus:cold"
+            ]
+          },
+          "formula/blocks/62": {
+            "best": [
+              28873,
+              "shortest_plus:one"
+            ],
+            "fixed": 29929,
+            "gap_to_best": 1056,
+            "gap_to_offline": 6430,
+            "group": [
+              53296,
+              "groups/learned:lru:macro"
+            ],
+            "limit": [
+              28873,
+              "shortest_plus:one"
+            ],
+            "node": [
+              81738,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:gap",
+              "arrival/learned:lease",
+              "arrival/learned:lru",
+              "groups/learned:first",
+              "groups/learned:lease",
+              "groups/learned:lru"
+            ],
+            "same_program_offline": 23499,
+            "whole": [
+              28873,
+              "shortest_plus:one"
+            ],
+            "whole_cold": [
+              67264,
+              "shortest_plus:cold"
+            ]
+          },
+          "formula/change/124": {
+            "best": [
+              34529,
+              "shortest_plus:gap"
+            ],
+            "fixed": 34947,
+            "gap_to_best": 418,
+            "gap_to_offline": 6230,
+            "group": [
+              58925,
+              "groups/learned:lru"
+            ],
+            "limit": [
+              34529,
+              "shortest_plus:gap"
+            ],
+            "node": [
+              82270,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:gap",
+              "arrival/learned:lru",
+              "groups/learned:first",
+              "groups/learned:gap",
+              "groups/learned:lru"
+            ],
+            "same_program_offline": 28717,
+            "whole": [
+              34529,
+              "shortest_plus:gap"
+            ],
+            "whole_cold": [
+              67264,
+              "shortest_plus:cold"
+            ]
+          },
+          "formula/change/31": {
+            "best": [
+              59694,
+              "shortest_plus:gap"
+            ],
+            "fixed": 61792,
+            "gap_to_best": 2098,
+            "gap_to_offline": 2433,
+            "group": [
+              80373,
+              "arrival/learned:lru:macro"
+            ],
+            "limit": [
+              59694,
+              "shortest_plus:gap"
+            ],
+            "node": [
+              77790,
+              "parts/learned:lru"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "groups/learned:gap"
+            ],
+            "same_program_offline": 59359,
+            "whole": [
+              59694,
+              "shortest_plus:gap"
+            ],
+            "whole_cold": [
+              67264,
+              "shortest_plus:cold"
+            ]
+          },
+          "formula/change/62": {
+            "best": [
+              52648,
+              "shortest_plus:gap"
+            ],
+            "fixed": 54932,
+            "gap_to_best": 2284,
+            "gap_to_offline": 6269,
+            "group": [
+              78158,
+              "groups/learned:gap:macro"
+            ],
+            "limit": [
+              52648,
+              "shortest_plus:gap"
+            ],
+            "node": [
+              82270,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:gap",
+              "arrival/learned:lru",
+              "groups/learned:first",
+              "groups/learned:gap"
+            ],
+            "same_program_offline": 48663,
+            "whole": [
+              52648,
+              "shortest_plus:gap"
+            ],
+            "whole_cold": [
+              67264,
+              "shortest_plus:cold"
+            ]
+          },
+          "formula/repeat/124": {
+            "best": [
+              15910,
+              "shortest_plus:first"
+            ],
+            "fixed": 19775,
+            "gap_to_best": 3865,
+            "gap_to_offline": 4400,
+            "group": [
+              52901,
+              "groups/no_book:first"
+            ],
+            "limit": [
+              15910,
+              "shortest_plus:first"
+            ],
+            "node": [
+              68746,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:gap",
+              "arrival/learned:lease",
+              "arrival/learned:lru",
+              "groups/learned:first",
+              "groups/learned:gap",
+              "groups/learned:lease",
+              "groups/learned:lru"
+            ],
+            "same_program_offline": 15375,
+            "whole": [
+              15910,
+              "shortest_plus:first"
+            ],
+            "whole_cold": [
+              51840,
+              "shortest_plus:cold"
+            ]
+          },
+          "formula/repeat/31": {
+            "best": [
+              41352,
+              "shortest_plus:first"
+            ],
+            "fixed": 43029,
+            "gap_to_best": 1677,
+            "gap_to_offline": 2240,
+            "group": [
+              63052,
+              "arrival/learned:first"
+            ],
+            "limit": [
+              41352,
+              "shortest_plus:first"
+            ],
+            "node": [
+              68746,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:gap",
+              "arrival/learned:lru",
+              "groups/learned:first",
+              "groups/learned:gap",
+              "groups/learned:lease",
+              "groups/learned:lru"
+            ],
+            "same_program_offline": 40789,
+            "whole": [
+              41352,
+              "shortest_plus:first"
+            ],
+            "whole_cold": [
+              51840,
+              "shortest_plus:cold"
+            ]
+          },
+          "formula/repeat/62": {
+            "best": [
+              29746,
+              "shortest_plus:first"
+            ],
+            "fixed": 33513,
+            "gap_to_best": 3767,
+            "gap_to_offline": 4183,
+            "group": [
+              59678,
+              "groups/learned:first"
+            ],
+            "limit": [
+              29746,
+              "shortest_plus:first"
+            ],
+            "node": [
+              68746,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:gap",
+              "arrival/learned:lease",
+              "arrival/learned:lru",
+              "groups/learned:first",
+              "groups/learned:gap",
+              "groups/learned:lease",
+              "groups/learned:lru"
+            ],
+            "same_program_offline": 29330,
+            "whole": [
+              29746,
+              "shortest_plus:first"
+            ],
+            "whole_cold": [
+              51840,
+              "shortest_plus:cold"
+            ]
+          },
+          "formula/revisit/124": {
+            "best": [
+              34326,
+              "shortest_plus:gap"
+            ],
+            "fixed": 35160,
+            "gap_to_best": 834,
+            "gap_to_offline": 9618,
+            "group": [
+              61292,
+              "groups/no_book:lru"
+            ],
+            "limit": [
+              34326,
+              "shortest_plus:gap"
+            ],
+            "node": [
+              77486,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:gap",
+              "arrival/learned:lease",
+              "arrival/learned:lru",
+              "groups/learned:first",
+              "groups/learned:gap",
+              "groups/learned:lease",
+              "groups/learned:lru"
+            ],
+            "same_program_offline": 25542,
+            "whole": [
+              34326,
+              "shortest_plus:gap"
+            ],
+            "whole_cold": [
+              59552,
+              "shortest_plus:cold"
+            ]
+          },
+          "formula/revisit/31": {
+            "best": [
+              53751,
+              "shortest_plus:gap"
+            ],
+            "fixed": 55081,
+            "gap_to_best": 1330,
+            "gap_to_offline": 3990,
+            "group": [
+              75733,
+              "arrival/learned:first:macro"
+            ],
+            "limit": [
+              53751,
+              "shortest_plus:gap"
+            ],
+            "node": [
+              73854,
+              "parts/learned:lru"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:gap",
+              "arrival/learned:lru",
+              "groups/learned:first",
+              "groups/learned:gap",
+              "groups/learned:lease",
+              "groups/learned:lru"
+            ],
+            "same_program_offline": 51091,
+            "whole": [
+              53751,
+              "shortest_plus:gap"
+            ],
+            "whole_cold": [
+              59552,
+              "shortest_plus:cold"
+            ]
+          },
+          "formula/revisit/62": {
+            "best": [
+              46864,
+              "shortest_plus:gap"
+            ],
+            "fixed": 48293,
+            "gap_to_best": 1429,
+            "gap_to_offline": 7253,
+            "group": [
+              71530,
+              "groups/learned:lru:macro"
+            ],
+            "limit": [
+              46864,
+              "shortest_plus:gap"
+            ],
+            "node": [
+              77486,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:gap",
+              "arrival/learned:lease",
+              "arrival/learned:lru",
+              "groups/learned:first",
+              "groups/learned:gap",
+              "groups/learned:lease",
+              "groups/learned:lru"
+            ],
+            "same_program_offline": 41040,
+            "whole": [
+              46864,
+              "shortest_plus:gap"
+            ],
+            "whole_cold": [
+              59552,
+              "shortest_plus:cold"
+            ]
+          },
+          "formula/shuffled/124": {
+            "best": [
+              38503,
+              "shortest_plus:gap"
+            ],
+            "fixed": 40963,
+            "gap_to_best": 2460,
+            "gap_to_offline": 12258,
+            "group": [
+              58922,
+              "groups/learned:lru"
+            ],
+            "limit": [
+              38503,
+              "shortest_plus:gap"
+            ],
+            "node": [
+              82279,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:gap",
+              "arrival/learned:lease",
+              "arrival/learned:lru",
+              "groups/learned:first",
+              "groups/learned:gap",
+              "groups/learned:lease",
+              "groups/learned:lru"
+            ],
+            "same_program_offline": 28705,
+            "whole": [
+              38503,
+              "shortest_plus:gap"
+            ],
+            "whole_cold": [
+              67264,
+              "shortest_plus:cold"
+            ]
+          },
+          "formula/shuffled/31": {
+            "best": [
+              60489,
+              "shortest_plus:gap"
+            ],
+            "fixed": 63523,
+            "gap_to_best": 3034,
+            "gap_to_offline": 4167,
+            "group": [
+              78660,
+              "groups/learned:lru"
+            ],
+            "limit": [
+              60489,
+              "shortest_plus:gap"
+            ],
+            "node": [
+              77822,
+              "parts/learned:lru"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:gap",
+              "arrival/learned:lease",
+              "arrival/learned:lru",
+              "groups/learned:gap",
+              "groups/learned:lease",
+              "groups/learned:lru"
+            ],
+            "same_program_offline": 59356,
+            "whole": [
+              60489,
+              "shortest_plus:gap"
+            ],
+            "whole_cold": [
+              67264,
+              "shortest_plus:cold"
+            ]
+          },
+          "formula/shuffled/62": {
+            "best": [
+              52035,
+              "shortest_plus:gap"
+            ],
+            "fixed": 56007,
+            "gap_to_best": 3972,
+            "gap_to_offline": 7359,
+            "group": [
+              69535,
+              "groups/learned:lru:macro"
+            ],
+            "limit": [
+              52035,
+              "shortest_plus:gap"
+            ],
+            "node": [
+              82279,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:gap",
+              "arrival/learned:lease",
+              "arrival/learned:lru",
+              "groups/learned:first",
+              "groups/learned:gap",
+              "groups/learned:lease",
+              "groups/learned:lru"
+            ],
+            "same_program_offline": 48648,
+            "whole": [
+              52035,
+              "shortest_plus:gap"
+            ],
+            "whole_cold": [
+              67264,
+              "shortest_plus:cold"
+            ]
+          },
+          "routed/blocks/124": {
+            "best": [
+              38361,
+              "shortest:gap"
+            ],
+            "fixed": 38361,
+            "gap_to_best": 0,
+            "gap_to_offline": 9991,
+            "group": [
+              78158,
+              "groups/learned:lru"
+            ],
+            "limit": [
+              38361,
+              "shortest:gap"
+            ],
+            "node": [
+              92900,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 28370,
+            "whole": [
+              38361,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              93472,
+              "shortest:cold"
+            ]
+          },
+          "routed/blocks/31": {
+            "best": [
+              40521,
+              "shortest:lru"
+            ],
+            "fixed": 55938,
+            "gap_to_best": 15417,
+            "gap_to_offline": 18554,
+            "group": [
+              72403,
+              "groups/learned:lru"
+            ],
+            "limit": [
+              40521,
+              "shortest:lru"
+            ],
+            "node": [
+              92900,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 37384,
+            "whole": [
+              40521,
+              "shortest:lru"
+            ],
+            "whole_cold": [
+              93472,
+              "shortest:cold"
+            ]
+          },
+          "routed/blocks/62": {
+            "best": [
+              40521,
+              "shortest:one"
+            ],
+            "fixed": 41291,
+            "gap_to_best": 770,
+            "gap_to_offline": 6880,
+            "group": [
+              78661,
+              "groups/learned:lru"
+            ],
+            "limit": [
+              40521,
+              "shortest:one"
+            ],
+            "node": [
+              92900,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 34411,
+            "whole": [
+              40521,
+              "shortest:one"
+            ],
+            "whole_cold": [
+              93472,
+              "shortest:cold"
+            ]
+          },
+          "routed/change/124": {
+            "best": [
+              54728,
+              "shortest:gap"
+            ],
+            "fixed": 54728,
+            "gap_to_best": 0,
+            "gap_to_offline": 7774,
+            "group": [
+              78263,
+              "groups/learned:lru"
+            ],
+            "limit": [
+              54728,
+              "shortest:gap"
+            ],
+            "node": [
+              92900,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 46954,
+            "whole": [
+              54728,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              93472,
+              "shortest:cold"
+            ]
+          },
+          "routed/change/31": {
+            "best": [
+              87363,
+              "shortest:gap"
+            ],
+            "fixed": 87363,
+            "gap_to_best": 0,
+            "gap_to_offline": 5056,
+            "group": [
+              97690,
+              "arrival/learned:lru"
+            ],
+            "limit": [
+              87363,
+              "shortest:gap"
+            ],
+            "node": [
+              92900,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 82307,
+            "whole": [
+              87363,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              93472,
+              "shortest:cold"
+            ]
+          },
+          "routed/change/62": {
+            "best": [
+              78128,
+              "shortest:gap"
+            ],
+            "fixed": 78128,
+            "gap_to_best": 0,
+            "gap_to_offline": 8006,
+            "group": [
+              99385,
+              "arrival/learned:first:bundle"
+            ],
+            "limit": [
+              78128,
+              "shortest:gap"
+            ],
+            "node": [
+              92900,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 70122,
+            "whole": [
+              78128,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              93472,
+              "shortest:cold"
+            ]
+          },
+          "routed/repeat/124": {
+            "best": [
+              50459,
+              "shortest:first"
+            ],
+            "fixed": 53381,
+            "gap_to_best": 2922,
+            "gap_to_offline": 9242,
+            "group": [
+              74250,
+              "groups/learned:first"
+            ],
+            "limit": [
+              50459,
+              "shortest:first"
+            ],
+            "node": [
+              90916,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 44139,
+            "whole": [
+              50459,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              91040,
+              "shortest:cold"
+            ]
+          },
+          "routed/repeat/31": {
+            "best": [
+              82219,
+              "shortest:first"
+            ],
+            "fixed": 83093,
+            "gap_to_best": 874,
+            "gap_to_offline": 3673,
+            "group": [
+              104320,
+              "arrival/learned:lru"
+            ],
+            "limit": [
+              82219,
+              "shortest:first"
+            ],
+            "node": [
+              90916,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 79420,
+            "whole": [
+              82219,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              91040,
+              "shortest:cold"
+            ]
+          },
+          "routed/repeat/62": {
+            "best": [
+              70570,
+              "shortest:first"
+            ],
+            "fixed": 72359,
+            "gap_to_best": 1789,
+            "gap_to_offline": 4788,
+            "group": [
+              92622,
+              "arrival/learned:first"
+            ],
+            "limit": [
+              70570,
+              "shortest:first"
+            ],
+            "node": [
+              90916,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 67571,
+            "whole": [
+              70570,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              91040,
+              "shortest:cold"
+            ]
+          },
+          "routed/revisit/124": {
+            "best": [
+              62293,
+              "shortest:gap"
+            ],
+            "fixed": 62293,
+            "gap_to_best": 0,
+            "gap_to_offline": 12438,
+            "group": [
+              79743,
+              "groups/learned:lru"
+            ],
+            "limit": [
+              62293,
+              "shortest:gap"
+            ],
+            "node": [
+              91908,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 49855,
+            "whole": [
+              62293,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              92256,
+              "shortest:cold"
+            ]
+          },
+          "routed/revisit/31": {
+            "best": [
+              86511,
+              "shortest:gap"
+            ],
+            "fixed": 86511,
+            "gap_to_best": 0,
+            "gap_to_offline": 4605,
+            "group": [
+              101900,
+              "arrival/learned:lru"
+            ],
+            "limit": [
+              86511,
+              "shortest:gap"
+            ],
+            "node": [
+              91908,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 81906,
+            "whole": [
+              86511,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              92256,
+              "shortest:cold"
+            ]
+          },
+          "routed/revisit/62": {
+            "best": [
+              78435,
+              "shortest:gap"
+            ],
+            "fixed": 78435,
+            "gap_to_best": 0,
+            "gap_to_offline": 7420,
+            "group": [
+              97768,
+              "arrival/learned:first"
+            ],
+            "limit": [
+              78435,
+              "shortest:gap"
+            ],
+            "node": [
+              91908,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 71015,
+            "whole": [
+              78435,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              92256,
+              "shortest:cold"
+            ]
+          },
+          "routed/shuffled/124": {
+            "best": [
+              60847,
+              "shortest:gap"
+            ],
+            "fixed": 60847,
+            "gap_to_best": 0,
+            "gap_to_offline": 13886,
+            "group": [
+              78254,
+              "groups/learned:lru"
+            ],
+            "limit": [
+              60847,
+              "shortest:gap"
+            ],
+            "node": [
+              92900,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 46961,
+            "whole": [
+              60847,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              93472,
+              "shortest:cold"
+            ]
+          },
+          "routed/shuffled/31": {
+            "best": [
+              87575,
+              "shortest:gap"
+            ],
+            "fixed": 87575,
+            "gap_to_best": 0,
+            "gap_to_offline": 5264,
+            "group": [
+              97690,
+              "arrival/learned:lru"
+            ],
+            "limit": [
+              87575,
+              "shortest:gap"
+            ],
+            "node": [
+              92900,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 82311,
+            "whole": [
+              87575,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              93472,
+              "shortest:cold"
+            ]
+          },
+          "routed/shuffled/62": {
+            "best": [
+              77791,
+              "shortest:gap"
+            ],
+            "fixed": 77791,
+            "gap_to_best": 0,
+            "gap_to_offline": 7668,
+            "group": [
+              99385,
+              "arrival/learned:first:bundle"
+            ],
+            "limit": [
+              77791,
+              "shortest:gap"
+            ],
+            "node": [
+              92900,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 70123,
+            "whole": [
+              77791,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              93472,
+              "shortest:cold"
+            ]
+          },
+          "uniform/blocks/124": {
+            "best": [
+              101293,
+              "shortest:one"
+            ],
+            "fixed": 126485,
+            "gap_to_best": 25192,
+            "gap_to_offline": 34730,
+            "group": [
+              219836,
+              "groups/learned:lru"
+            ],
+            "limit": [
+              101293,
+              "shortest:one"
+            ],
+            "node": [
+              278462,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 91755,
+            "whole": [
+              101293,
+              "shortest:one"
+            ],
+            "whole_cold": [
+              244992,
+              "shortest:cold"
+            ]
+          },
+          "uniform/blocks/31": {
+            "best": [
+              244992,
+              "shortest:cold"
+            ],
+            "fixed": 245312,
+            "gap_to_best": 320,
+            "gap_to_offline": 320,
+            "group": [
+              309382,
+              "arrival/learned:first:bundle"
+            ],
+            "limit": [
+              244992,
+              "shortest:cold"
+            ],
+            "node": [
+              278462,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 244992,
+            "whole": [
+              244992,
+              "shortest:cold"
+            ],
+            "whole_cold": [
+              244992,
+              "shortest:cold"
+            ]
+          },
+          "uniform/blocks/62": {
+            "best": [
+              195748,
+              "shortest:lru"
+            ],
+            "fixed": 204675,
+            "gap_to_best": 8927,
+            "gap_to_offline": 9721,
+            "group": [
+              202272,
+              "groups/learned:lru"
+            ],
+            "limit": [
+              195748,
+              "shortest:lru"
+            ],
+            "node": [
+              278462,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 194954,
+            "whole": [
+              195748,
+              "shortest:lru"
+            ],
+            "whole_cold": [
+              244992,
+              "shortest:cold"
+            ]
+          },
+          "uniform/change/124": {
+            "best": [
+              207261,
+              "shortest:gap"
+            ],
+            "fixed": 207261,
+            "gap_to_best": 0,
+            "gap_to_offline": 8536,
+            "group": [
+              309382,
+              "arrival/learned:first:bundle"
+            ],
+            "limit": [
+              207261,
+              "shortest:gap"
+            ],
+            "node": [
+              278462,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 198725,
+            "whole": [
+              207261,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              244992,
+              "shortest:cold"
+            ]
+          },
+          "uniform/change/31": {
+            "best": [
+              244992,
+              "shortest:cold"
+            ],
+            "fixed": 245312,
+            "gap_to_best": 320,
+            "gap_to_offline": 320,
+            "group": [
+              309382,
+              "arrival/learned:first:bundle"
+            ],
+            "limit": [
+              244992,
+              "shortest:cold"
+            ],
+            "node": [
+              278462,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 244992,
+            "whole": [
+              244992,
+              "shortest:cold"
+            ],
+            "whole_cold": [
+              244992,
+              "shortest:cold"
+            ]
+          },
+          "uniform/change/62": {
+            "best": [
+              225725,
+              "shortest:gap"
+            ],
+            "fixed": 225725,
+            "gap_to_best": 0,
+            "gap_to_offline": 2022,
+            "group": [
+              309382,
+              "arrival/learned:first:bundle"
+            ],
+            "limit": [
+              225725,
+              "shortest:gap"
+            ],
+            "node": [
+              278462,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 223703,
+            "whole": [
+              225725,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              244992,
+              "shortest:cold"
+            ]
+          },
+          "uniform/repeat/124": {
+            "best": [
+              215436,
+              "shortest:first"
+            ],
+            "fixed": 217589,
+            "gap_to_best": 2153,
+            "gap_to_offline": 2810,
+            "group": [
+              319357,
+              "arrival/learned:lru"
+            ],
+            "limit": [
+              215436,
+              "shortest:first"
+            ],
+            "node": [
+              271870,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 214779,
+            "whole": [
+              215436,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              262080,
+              "shortest:cold"
+            ]
+          },
+          "uniform/repeat/31": {
+            "best": [
+              262080,
+              "shortest:cold"
+            ],
+            "fixed": 262400,
+            "gap_to_best": 320,
+            "gap_to_offline": 320,
+            "group": [
+              371527,
+              "arrival/learned:first:bundle"
+            ],
+            "limit": [
+              262080,
+              "shortest:cold"
+            ],
+            "node": [
+              271870,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 262080,
+            "whole": [
+              262080,
+              "shortest:cold"
+            ],
+            "whole_cold": [
+              262080,
+              "shortest:cold"
+            ]
+          },
+          "uniform/repeat/62": {
+            "best": [
+              239680,
+              "shortest:first"
+            ],
+            "fixed": 240615,
+            "gap_to_best": 935,
+            "gap_to_offline": 1309,
+            "group": [
+              307346,
+              "arrival/learned:lru"
+            ],
+            "limit": [
+              239680,
+              "shortest:first"
+            ],
+            "node": [
+              271870,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 239306,
+            "whole": [
+              239680,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              262080,
+              "shortest:cold"
+            ]
+          },
+          "uniform/revisit/124": {
+            "best": [
+              221849,
+              "shortest:gap"
+            ],
+            "fixed": 221849,
+            "gap_to_best": 0,
+            "gap_to_offline": 10820,
+            "group": [
+              325420,
+              "groups/learned:lru"
+            ],
+            "limit": [
+              221849,
+              "shortest:gap"
+            ],
+            "node": [
+              275166,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 211029,
+            "whole": [
+              221849,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              253536,
+              "shortest:cold"
+            ]
+          },
+          "uniform/revisit/31": {
+            "best": [
+              253536,
+              "shortest:cold"
+            ],
+            "fixed": 253856,
+            "gap_to_best": 320,
+            "gap_to_offline": 320,
+            "group": [
+              347814,
+              "arrival/learned:first:bundle"
+            ],
+            "limit": [
+              253536,
+              "shortest:cold"
+            ],
+            "node": [
+              275166,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 253536,
+            "whole": [
+              253536,
+              "shortest:cold"
+            ],
+            "whole_cold": [
+              253536,
+              "shortest:cold"
+            ]
+          },
+          "uniform/revisit/62": {
+            "best": [
+              238447,
+              "shortest:gap"
+            ],
+            "fixed": 238447,
+            "gap_to_best": 0,
+            "gap_to_offline": 4935,
+            "group": [
+              314809,
+              "arrival/learned:lru"
+            ],
+            "limit": [
+              238447,
+              "shortest:gap"
+            ],
+            "node": [
+              275166,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 233512,
+            "whole": [
+              238447,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              253536,
+              "shortest:cold"
+            ]
+          },
+          "uniform/shuffled/124": {
+            "best": [
+              210277,
+              "shortest:gap"
+            ],
+            "fixed": 210277,
+            "gap_to_best": 0,
+            "gap_to_offline": 11545,
+            "group": [
+              309382,
+              "arrival/learned:first:bundle"
+            ],
+            "limit": [
+              210277,
+              "shortest:gap"
+            ],
+            "node": [
+              278462,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 198732,
+            "whole": [
+              210277,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              244992,
+              "shortest:cold"
+            ]
+          },
+          "uniform/shuffled/31": {
+            "best": [
+              244992,
+              "shortest:cold"
+            ],
+            "fixed": 245312,
+            "gap_to_best": 320,
+            "gap_to_offline": 320,
+            "group": [
+              309382,
+              "arrival/learned:first:bundle"
+            ],
+            "limit": [
+              244992,
+              "shortest:cold"
+            ],
+            "node": [
+              278462,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 244992,
+            "whole": [
+              244992,
+              "shortest:cold"
+            ],
+            "whole_cold": [
+              244992,
+              "shortest:cold"
+            ]
+          },
+          "uniform/shuffled/62": {
+            "best": [
+              227694,
+              "shortest:gap"
+            ],
+            "fixed": 227694,
+            "gap_to_best": 0,
+            "gap_to_offline": 3995,
+            "group": [
+              309382,
+              "arrival/learned:first:bundle"
+            ],
+            "limit": [
+              227694,
+              "shortest:gap"
+            ],
+            "node": [
+              278462,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 223699,
+            "whole": [
+              227694,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              244992,
+              "shortest:cold"
+            ]
+          }
+        },
+        "counts": {
+          "any_pass": 0,
+          "conditions": 45,
+          "eligible": 15,
+          "exceptions": [
+            "uniform/blocks/62"
+          ],
+          "fixed_beats_group": 44,
+          "max_regret": 25192,
+          "primary": 0,
+          "whole_beats_group": 45,
+          "whole_best": 45
+        }
+      },
+      "combined/1/trained": {
+        "conditions": {
+          "formula/blocks/124": {
+            "best": [
+              23875,
+              "shortest:lru"
+            ],
+            "fixed": 26387,
+            "gap_to_best": 2512,
+            "gap_to_offline": 6883,
+            "group": [
+              58994,
+              "groups/no_book:lru"
+            ],
+            "limit": [
+              23875,
+              "shortest:lru"
+            ],
+            "node": [
+              85812,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:gap",
+              "arrival/learned:lease",
+              "arrival/learned:lru",
+              "groups/learned:first",
+              "groups/learned:lease",
+              "groups/learned:lru"
+            ],
+            "same_program_offline": 19504,
+            "whole": [
+              23875,
+              "shortest:lru"
+            ],
+            "whole_cold": [
+              69440,
+              "shortest:cold"
+            ]
+          },
+          "formula/blocks/31": {
+            "best": [
+              29481,
+              "shortest:one"
+            ],
+            "fixed": 39320,
+            "gap_to_best": 9839,
+            "gap_to_offline": 12983,
+            "group": [
+              54802,
+              "groups/no_book:lru"
+            ],
+            "limit": [
+              29481,
+              "shortest:one"
+            ],
+            "node": [
+              83834,
+              "parts/no_book:lru"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:gap",
+              "arrival/learned:lease",
+              "arrival/learned:lru",
+              "groups/learned:lease",
+              "groups/learned:lru"
+            ],
+            "same_program_offline": 26337,
+            "whole": [
+              29481,
+              "shortest:one"
+            ],
+            "whole_cold": [
+              69440,
+              "shortest:cold"
+            ]
+          },
+          "formula/blocks/62": {
+            "best": [
+              29481,
+              "shortest:one"
+            ],
+            "fixed": 29929,
+            "gap_to_best": 448,
+            "gap_to_offline": 6430,
+            "group": [
+              58361,
+              "groups/no_book:lru"
+            ],
+            "limit": [
+              29481,
+              "shortest:one"
+            ],
+            "node": [
+              85812,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:gap",
+              "arrival/learned:lease",
+              "arrival/learned:lru",
+              "groups/learned:first",
+              "groups/learned:lease",
+              "groups/learned:lru"
+            ],
+            "same_program_offline": 23499,
+            "whole": [
+              29481,
+              "shortest:one"
+            ],
+            "whole_cold": [
+              69440,
+              "shortest:cold"
+            ]
+          },
+          "formula/change/124": {
+            "best": [
+              34947,
+              "shortest:gap"
+            ],
+            "fixed": 34947,
+            "gap_to_best": 0,
+            "gap_to_offline": 6230,
+            "group": [
+              59197,
+              "groups/no_book:lru"
+            ],
+            "limit": [
+              34947,
+              "shortest:gap"
+            ],
+            "node": [
+              86204,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:gap",
+              "arrival/learned:lru",
+              "groups/learned:first",
+              "groups/learned:gap",
+              "groups/learned:lru"
+            ],
+            "same_program_offline": 28717,
+            "whole": [
+              34947,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              69440,
+              "shortest:cold"
+            ]
+          },
+          "formula/change/31": {
+            "best": [
+              61792,
+              "shortest:gap"
+            ],
+            "fixed": 61792,
+            "gap_to_best": 0,
+            "gap_to_offline": 2433,
+            "group": [
+              87457,
+              "groups/no_book:lru"
+            ],
+            "limit": [
+              61792,
+              "shortest:gap"
+            ],
+            "node": [
+              83834,
+              "parts/no_book:lru"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "groups/learned:gap"
+            ],
+            "same_program_offline": 59359,
+            "whole": [
+              61792,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              69440,
+              "shortest:cold"
+            ]
+          },
+          "formula/change/62": {
+            "best": [
+              54932,
+              "shortest:gap"
+            ],
+            "fixed": 54932,
+            "gap_to_best": 0,
+            "gap_to_offline": 6269,
+            "group": [
+              79741,
+              "groups/no_book:gap"
+            ],
+            "limit": [
+              54932,
+              "shortest:gap"
+            ],
+            "node": [
+              86204,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:gap",
+              "arrival/learned:lru",
+              "groups/learned:first",
+              "groups/learned:gap"
+            ],
+            "same_program_offline": 48663,
+            "whole": [
+              54932,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              69440,
+              "shortest:cold"
+            ]
+          },
+          "formula/repeat/124": {
+            "best": [
+              16043,
+              "shortest:first"
+            ],
+            "fixed": 19775,
+            "gap_to_best": 3732,
+            "gap_to_offline": 4400,
+            "group": [
+              52901,
+              "groups/no_book:first"
+            ],
+            "limit": [
+              16043,
+              "shortest:first"
+            ],
+            "node": [
+              82904,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:gap",
+              "arrival/learned:lease",
+              "arrival/learned:lru",
+              "groups/learned:first",
+              "groups/learned:gap",
+              "groups/learned:lease",
+              "groups/learned:lru"
+            ],
+            "same_program_offline": 15375,
+            "whole": [
+              16043,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              52480,
+              "shortest:cold"
+            ]
+          },
+          "formula/repeat/31": {
+            "best": [
+              41485,
+              "shortest:first"
+            ],
+            "fixed": 43029,
+            "gap_to_best": 1544,
+            "gap_to_offline": 2240,
+            "group": [
+              78062,
+              "arrival/no_book:first"
+            ],
+            "limit": [
+              41485,
+              "shortest:first"
+            ],
+            "node": [
+              82904,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:gap",
+              "arrival/learned:lru",
+              "groups/learned:first",
+              "groups/learned:gap",
+              "groups/learned:lease",
+              "groups/learned:lru"
+            ],
+            "same_program_offline": 40789,
+            "whole": [
+              41485,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              52480,
+              "shortest:cold"
+            ]
+          },
+          "formula/repeat/62": {
+            "best": [
+              31085,
+              "shortest:first"
+            ],
+            "fixed": 33513,
+            "gap_to_best": 2428,
+            "gap_to_offline": 4183,
+            "group": [
+              61089,
+              "arrival/no_book:first"
+            ],
+            "limit": [
+              31085,
+              "shortest:first"
+            ],
+            "node": [
+              82904,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:gap",
+              "arrival/learned:lease",
+              "arrival/learned:lru",
+              "groups/learned:first",
+              "groups/learned:gap",
+              "groups/learned:lease",
+              "groups/learned:lru"
+            ],
+            "same_program_offline": 29330,
+            "whole": [
+              31085,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              52480,
+              "shortest:cold"
+            ]
+          },
+          "formula/revisit/124": {
+            "best": [
+              35160,
+              "shortest:gap"
+            ],
+            "fixed": 35160,
+            "gap_to_best": 0,
+            "gap_to_offline": 9618,
+            "group": [
+              61292,
+              "groups/no_book:lru"
+            ],
+            "limit": [
+              35160,
+              "shortest:gap"
+            ],
+            "node": [
+              85756,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:gap",
+              "arrival/learned:lease",
+              "arrival/learned:lru",
+              "groups/learned:first",
+              "groups/learned:gap",
+              "groups/learned:lease",
+              "groups/learned:lru"
+            ],
+            "same_program_offline": 25542,
+            "whole": [
+              35160,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              60960,
+              "shortest:cold"
+            ]
+          },
+          "formula/revisit/31": {
+            "best": [
+              55081,
+              "shortest:gap"
+            ],
+            "fixed": 55081,
+            "gap_to_best": 0,
+            "gap_to_offline": 3990,
+            "group": [
+              85145,
+              "groups/no_book:lru"
+            ],
+            "limit": [
+              55081,
+              "shortest:gap"
+            ],
+            "node": [
+              83594,
+              "parts/no_book:lru"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:gap",
+              "arrival/learned:lru",
+              "groups/learned:first",
+              "groups/learned:gap",
+              "groups/learned:lease",
+              "groups/learned:lru"
+            ],
+            "same_program_offline": 51091,
+            "whole": [
+              55081,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              60960,
+              "shortest:cold"
+            ]
+          },
+          "formula/revisit/62": {
+            "best": [
+              48293,
+              "shortest:gap"
+            ],
+            "fixed": 48293,
+            "gap_to_best": 0,
+            "gap_to_offline": 7253,
+            "group": [
+              76105,
+              "arrival/no_book:first"
+            ],
+            "limit": [
+              48293,
+              "shortest:gap"
+            ],
+            "node": [
+              85756,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:gap",
+              "arrival/learned:lease",
+              "arrival/learned:lru",
+              "groups/learned:first",
+              "groups/learned:gap",
+              "groups/learned:lease",
+              "groups/learned:lru"
+            ],
+            "same_program_offline": 41040,
+            "whole": [
+              48293,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              60960,
+              "shortest:cold"
+            ]
+          },
+          "formula/shuffled/124": {
+            "best": [
+              40963,
+              "shortest:gap"
+            ],
+            "fixed": 40963,
+            "gap_to_best": 0,
+            "gap_to_offline": 12258,
+            "group": [
+              59193,
+              "groups/no_book:lru"
+            ],
+            "limit": [
+              40963,
+              "shortest:gap"
+            ],
+            "node": [
+              86222,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:gap",
+              "arrival/learned:lease",
+              "arrival/learned:lru",
+              "groups/learned:first",
+              "groups/learned:gap",
+              "groups/learned:lease",
+              "groups/learned:lru"
+            ],
+            "same_program_offline": 28705,
+            "whole": [
+              40963,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              69440,
+              "shortest:cold"
+            ]
+          },
+          "formula/shuffled/31": {
+            "best": [
+              63523,
+              "shortest:gap"
+            ],
+            "fixed": 63523,
+            "gap_to_best": 0,
+            "gap_to_offline": 4167,
+            "group": [
+              82987,
+              "groups/no_book:lru"
+            ],
+            "limit": [
+              63523,
+              "shortest:gap"
+            ],
+            "node": [
+              83834,
+              "parts/no_book:lru"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:gap",
+              "arrival/learned:lease",
+              "arrival/learned:lru",
+              "groups/learned:gap",
+              "groups/learned:lease",
+              "groups/learned:lru"
+            ],
+            "same_program_offline": 59356,
+            "whole": [
+              63523,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              69440,
+              "shortest:cold"
+            ]
+          },
+          "formula/shuffled/62": {
+            "best": [
+              56007,
+              "shortest:gap"
+            ],
+            "fixed": 56007,
+            "gap_to_best": 0,
+            "gap_to_offline": 7359,
+            "group": [
+              76903,
+              "groups/no_book:lru"
+            ],
+            "limit": [
+              56007,
+              "shortest:gap"
+            ],
+            "node": [
+              86222,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:gap",
+              "arrival/learned:lease",
+              "arrival/learned:lru",
+              "groups/learned:first",
+              "groups/learned:gap",
+              "groups/learned:lease",
+              "groups/learned:lru"
+            ],
+            "same_program_offline": 48648,
+            "whole": [
+              56007,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              69440,
+              "shortest:cold"
+            ]
+          },
+          "routed/blocks/124": {
+            "best": [
+              38361,
+              "shortest:gap"
+            ],
+            "fixed": 38361,
+            "gap_to_best": 0,
+            "gap_to_offline": 9991,
+            "group": [
+              78158,
+              "groups/no_book:lru"
+            ],
+            "limit": [
+              38361,
+              "shortest:gap"
+            ],
+            "node": [
+              92900,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 28370,
+            "whole": [
+              38361,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              93472,
+              "shortest:cold"
+            ]
+          },
+          "routed/blocks/31": {
+            "best": [
+              40521,
+              "shortest:lru"
+            ],
+            "fixed": 55938,
+            "gap_to_best": 15417,
+            "gap_to_offline": 18554,
+            "group": [
+              72403,
+              "groups/no_book:lru"
+            ],
+            "limit": [
+              40521,
+              "shortest:lru"
+            ],
+            "node": [
+              92900,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 37384,
+            "whole": [
+              40521,
+              "shortest:lru"
+            ],
+            "whole_cold": [
+              93472,
+              "shortest:cold"
+            ]
+          },
+          "routed/blocks/62": {
+            "best": [
+              40521,
+              "shortest:one"
+            ],
+            "fixed": 41291,
+            "gap_to_best": 770,
+            "gap_to_offline": 6880,
+            "group": [
+              78661,
+              "groups/no_book:lru"
+            ],
+            "limit": [
+              40521,
+              "shortest:one"
+            ],
+            "node": [
+              92900,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 34411,
+            "whole": [
+              40521,
+              "shortest:one"
+            ],
+            "whole_cold": [
+              93472,
+              "shortest:cold"
+            ]
+          },
+          "routed/change/124": {
+            "best": [
+              54728,
+              "shortest:gap"
+            ],
+            "fixed": 54728,
+            "gap_to_best": 0,
+            "gap_to_offline": 7774,
+            "group": [
+              78263,
+              "groups/no_book:lru"
+            ],
+            "limit": [
+              54728,
+              "shortest:gap"
+            ],
+            "node": [
+              92900,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 46954,
+            "whole": [
+              54728,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              93472,
+              "shortest:cold"
+            ]
+          },
+          "routed/change/31": {
+            "best": [
+              87363,
+              "shortest:gap"
+            ],
+            "fixed": 87363,
+            "gap_to_best": 0,
+            "gap_to_offline": 5056,
+            "group": [
+              97690,
+              "arrival/no_book:lru"
+            ],
+            "limit": [
+              87363,
+              "shortest:gap"
+            ],
+            "node": [
+              92900,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 82307,
+            "whole": [
+              87363,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              93472,
+              "shortest:cold"
+            ]
+          },
+          "routed/change/62": {
+            "best": [
+              78128,
+              "shortest:gap"
+            ],
+            "fixed": 78128,
+            "gap_to_best": 0,
+            "gap_to_offline": 8006,
+            "group": [
+              99385,
+              "arrival/no_book:first:bundle"
+            ],
+            "limit": [
+              78128,
+              "shortest:gap"
+            ],
+            "node": [
+              92900,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 70122,
+            "whole": [
+              78128,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              93472,
+              "shortest:cold"
+            ]
+          },
+          "routed/repeat/124": {
+            "best": [
+              50459,
+              "shortest:first"
+            ],
+            "fixed": 53381,
+            "gap_to_best": 2922,
+            "gap_to_offline": 9242,
+            "group": [
+              74250,
+              "groups/no_book:first"
+            ],
+            "limit": [
+              50459,
+              "shortest:first"
+            ],
+            "node": [
+              90916,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 44139,
+            "whole": [
+              50459,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              91040,
+              "shortest:cold"
+            ]
+          },
+          "routed/repeat/31": {
+            "best": [
+              82219,
+              "shortest:first"
+            ],
+            "fixed": 83093,
+            "gap_to_best": 874,
+            "gap_to_offline": 3673,
+            "group": [
+              104320,
+              "arrival/no_book:lru"
+            ],
+            "limit": [
+              82219,
+              "shortest:first"
+            ],
+            "node": [
+              90916,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 79420,
+            "whole": [
+              82219,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              91040,
+              "shortest:cold"
+            ]
+          },
+          "routed/repeat/62": {
+            "best": [
+              70570,
+              "shortest:first"
+            ],
+            "fixed": 72359,
+            "gap_to_best": 1789,
+            "gap_to_offline": 4788,
+            "group": [
+              92622,
+              "arrival/no_book:first"
+            ],
+            "limit": [
+              70570,
+              "shortest:first"
+            ],
+            "node": [
+              90916,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 67571,
+            "whole": [
+              70570,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              91040,
+              "shortest:cold"
+            ]
+          },
+          "routed/revisit/124": {
+            "best": [
+              62293,
+              "shortest:gap"
+            ],
+            "fixed": 62293,
+            "gap_to_best": 0,
+            "gap_to_offline": 12438,
+            "group": [
+              79743,
+              "groups/no_book:lru"
+            ],
+            "limit": [
+              62293,
+              "shortest:gap"
+            ],
+            "node": [
+              91908,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 49855,
+            "whole": [
+              62293,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              92256,
+              "shortest:cold"
+            ]
+          },
+          "routed/revisit/31": {
+            "best": [
+              86511,
+              "shortest:gap"
+            ],
+            "fixed": 86511,
+            "gap_to_best": 0,
+            "gap_to_offline": 4605,
+            "group": [
+              101900,
+              "arrival/no_book:lru"
+            ],
+            "limit": [
+              86511,
+              "shortest:gap"
+            ],
+            "node": [
+              91908,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 81906,
+            "whole": [
+              86511,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              92256,
+              "shortest:cold"
+            ]
+          },
+          "routed/revisit/62": {
+            "best": [
+              78435,
+              "shortest:gap"
+            ],
+            "fixed": 78435,
+            "gap_to_best": 0,
+            "gap_to_offline": 7420,
+            "group": [
+              97768,
+              "arrival/no_book:first"
+            ],
+            "limit": [
+              78435,
+              "shortest:gap"
+            ],
+            "node": [
+              91908,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 71015,
+            "whole": [
+              78435,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              92256,
+              "shortest:cold"
+            ]
+          },
+          "routed/shuffled/124": {
+            "best": [
+              60847,
+              "shortest:gap"
+            ],
+            "fixed": 60847,
+            "gap_to_best": 0,
+            "gap_to_offline": 13886,
+            "group": [
+              78254,
+              "groups/no_book:lru"
+            ],
+            "limit": [
+              60847,
+              "shortest:gap"
+            ],
+            "node": [
+              92900,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 46961,
+            "whole": [
+              60847,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              93472,
+              "shortest:cold"
+            ]
+          },
+          "routed/shuffled/31": {
+            "best": [
+              87575,
+              "shortest:gap"
+            ],
+            "fixed": 87575,
+            "gap_to_best": 0,
+            "gap_to_offline": 5264,
+            "group": [
+              97690,
+              "arrival/no_book:lru"
+            ],
+            "limit": [
+              87575,
+              "shortest:gap"
+            ],
+            "node": [
+              92900,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 82311,
+            "whole": [
+              87575,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              93472,
+              "shortest:cold"
+            ]
+          },
+          "routed/shuffled/62": {
+            "best": [
+              77791,
+              "shortest:gap"
+            ],
+            "fixed": 77791,
+            "gap_to_best": 0,
+            "gap_to_offline": 7668,
+            "group": [
+              99385,
+              "arrival/no_book:first:bundle"
+            ],
+            "limit": [
+              77791,
+              "shortest:gap"
+            ],
+            "node": [
+              92900,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 70123,
+            "whole": [
+              77791,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              93472,
+              "shortest:cold"
+            ]
+          },
+          "uniform/blocks/124": {
+            "best": [
+              101293,
+              "shortest:one"
+            ],
+            "fixed": 126485,
+            "gap_to_best": 25192,
+            "gap_to_offline": 34730,
+            "group": [
+              219836,
+              "groups/no_book:lru"
+            ],
+            "limit": [
+              101293,
+              "shortest:one"
+            ],
+            "node": [
+              278462,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 91755,
+            "whole": [
+              101293,
+              "shortest:one"
+            ],
+            "whole_cold": [
+              244992,
+              "shortest:cold"
+            ]
+          },
+          "uniform/blocks/31": {
+            "best": [
+              244992,
+              "shortest:cold"
+            ],
+            "fixed": 245312,
+            "gap_to_best": 320,
+            "gap_to_offline": 320,
+            "group": [
+              309382,
+              "arrival/no_book:first:bundle"
+            ],
+            "limit": [
+              244992,
+              "shortest:cold"
+            ],
+            "node": [
+              278462,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 244992,
+            "whole": [
+              244992,
+              "shortest:cold"
+            ],
+            "whole_cold": [
+              244992,
+              "shortest:cold"
+            ]
+          },
+          "uniform/blocks/62": {
+            "best": [
+              195748,
+              "shortest:lru"
+            ],
+            "fixed": 204675,
+            "gap_to_best": 8927,
+            "gap_to_offline": 9721,
+            "group": [
+              202272,
+              "groups/no_book:lru"
+            ],
+            "limit": [
+              195748,
+              "shortest:lru"
+            ],
+            "node": [
+              278462,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 194954,
+            "whole": [
+              195748,
+              "shortest:lru"
+            ],
+            "whole_cold": [
+              244992,
+              "shortest:cold"
+            ]
+          },
+          "uniform/change/124": {
+            "best": [
+              207261,
+              "shortest:gap"
+            ],
+            "fixed": 207261,
+            "gap_to_best": 0,
+            "gap_to_offline": 8536,
+            "group": [
+              309382,
+              "arrival/no_book:first:bundle"
+            ],
+            "limit": [
+              207261,
+              "shortest:gap"
+            ],
+            "node": [
+              278462,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 198725,
+            "whole": [
+              207261,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              244992,
+              "shortest:cold"
+            ]
+          },
+          "uniform/change/31": {
+            "best": [
+              244992,
+              "shortest:cold"
+            ],
+            "fixed": 245312,
+            "gap_to_best": 320,
+            "gap_to_offline": 320,
+            "group": [
+              309382,
+              "arrival/no_book:first:bundle"
+            ],
+            "limit": [
+              244992,
+              "shortest:cold"
+            ],
+            "node": [
+              278462,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 244992,
+            "whole": [
+              244992,
+              "shortest:cold"
+            ],
+            "whole_cold": [
+              244992,
+              "shortest:cold"
+            ]
+          },
+          "uniform/change/62": {
+            "best": [
+              225725,
+              "shortest:gap"
+            ],
+            "fixed": 225725,
+            "gap_to_best": 0,
+            "gap_to_offline": 2022,
+            "group": [
+              309382,
+              "arrival/no_book:first:bundle"
+            ],
+            "limit": [
+              225725,
+              "shortest:gap"
+            ],
+            "node": [
+              278462,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 223703,
+            "whole": [
+              225725,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              244992,
+              "shortest:cold"
+            ]
+          },
+          "uniform/repeat/124": {
+            "best": [
+              215436,
+              "shortest:first"
+            ],
+            "fixed": 217589,
+            "gap_to_best": 2153,
+            "gap_to_offline": 2810,
+            "group": [
+              319357,
+              "arrival/no_book:lru"
+            ],
+            "limit": [
+              215436,
+              "shortest:first"
+            ],
+            "node": [
+              271870,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 214779,
+            "whole": [
+              215436,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              262080,
+              "shortest:cold"
+            ]
+          },
+          "uniform/repeat/31": {
+            "best": [
+              262080,
+              "shortest:cold"
+            ],
+            "fixed": 262400,
+            "gap_to_best": 320,
+            "gap_to_offline": 320,
+            "group": [
+              371527,
+              "arrival/no_book:first:bundle"
+            ],
+            "limit": [
+              262080,
+              "shortest:cold"
+            ],
+            "node": [
+              271870,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 262080,
+            "whole": [
+              262080,
+              "shortest:cold"
+            ],
+            "whole_cold": [
+              262080,
+              "shortest:cold"
+            ]
+          },
+          "uniform/repeat/62": {
+            "best": [
+              239680,
+              "shortest:first"
+            ],
+            "fixed": 240615,
+            "gap_to_best": 935,
+            "gap_to_offline": 1309,
+            "group": [
+              307346,
+              "arrival/no_book:lru"
+            ],
+            "limit": [
+              239680,
+              "shortest:first"
+            ],
+            "node": [
+              271870,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 239306,
+            "whole": [
+              239680,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              262080,
+              "shortest:cold"
+            ]
+          },
+          "uniform/revisit/124": {
+            "best": [
+              221849,
+              "shortest:gap"
+            ],
+            "fixed": 221849,
+            "gap_to_best": 0,
+            "gap_to_offline": 10820,
+            "group": [
+              325420,
+              "groups/no_book:lru"
+            ],
+            "limit": [
+              221849,
+              "shortest:gap"
+            ],
+            "node": [
+              275166,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 211029,
+            "whole": [
+              221849,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              253536,
+              "shortest:cold"
+            ]
+          },
+          "uniform/revisit/31": {
+            "best": [
+              253536,
+              "shortest:cold"
+            ],
+            "fixed": 253856,
+            "gap_to_best": 320,
+            "gap_to_offline": 320,
+            "group": [
+              347814,
+              "arrival/no_book:first:bundle"
+            ],
+            "limit": [
+              253536,
+              "shortest:cold"
+            ],
+            "node": [
+              275166,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 253536,
+            "whole": [
+              253536,
+              "shortest:cold"
+            ],
+            "whole_cold": [
+              253536,
+              "shortest:cold"
+            ]
+          },
+          "uniform/revisit/62": {
+            "best": [
+              238447,
+              "shortest:gap"
+            ],
+            "fixed": 238447,
+            "gap_to_best": 0,
+            "gap_to_offline": 4935,
+            "group": [
+              314809,
+              "arrival/no_book:lru"
+            ],
+            "limit": [
+              238447,
+              "shortest:gap"
+            ],
+            "node": [
+              275166,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 233512,
+            "whole": [
+              238447,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              253536,
+              "shortest:cold"
+            ]
+          },
+          "uniform/shuffled/124": {
+            "best": [
+              210277,
+              "shortest:gap"
+            ],
+            "fixed": 210277,
+            "gap_to_best": 0,
+            "gap_to_offline": 11545,
+            "group": [
+              309382,
+              "arrival/no_book:first:bundle"
+            ],
+            "limit": [
+              210277,
+              "shortest:gap"
+            ],
+            "node": [
+              278462,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 198732,
+            "whole": [
+              210277,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              244992,
+              "shortest:cold"
+            ]
+          },
+          "uniform/shuffled/31": {
+            "best": [
+              244992,
+              "shortest:cold"
+            ],
+            "fixed": 245312,
+            "gap_to_best": 320,
+            "gap_to_offline": 320,
+            "group": [
+              309382,
+              "arrival/no_book:first:bundle"
+            ],
+            "limit": [
+              244992,
+              "shortest:cold"
+            ],
+            "node": [
+              278462,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 244992,
+            "whole": [
+              244992,
+              "shortest:cold"
+            ],
+            "whole_cold": [
+              244992,
+              "shortest:cold"
+            ]
+          },
+          "uniform/shuffled/62": {
+            "best": [
+              227694,
+              "shortest:gap"
+            ],
+            "fixed": 227694,
+            "gap_to_best": 0,
+            "gap_to_offline": 3995,
+            "group": [
+              309382,
+              "arrival/no_book:first:bundle"
+            ],
+            "limit": [
+              227694,
+              "shortest:gap"
+            ],
+            "node": [
+              278462,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "same_program_offline": 223699,
+            "whole": [
+              227694,
+              "shortest:gap"
+            ],
+            "whole_cold": [
+              244992,
+              "shortest:cold"
+            ]
+          }
+        },
+        "counts": {
+          "any_pass": 0,
+          "conditions": 45,
+          "eligible": 15,
+          "exceptions": [
+            "uniform/blocks/62"
+          ],
+          "fixed_beats_group": 44,
+          "max_regret": 25192,
+          "primary": 0,
+          "whole_beats_group": 45,
+          "whole_best": 45
+        }
+      },
+      "combined/4/ready": {
+        "counts": {
+          "any_pass": 0,
+          "conditions": 45,
+          "eligible": 15,
+          "exceptions": [],
+          "fixed_beats_group": 45,
+          "max_regret": 27055,
+          "primary": 0,
+          "whole_beats_group": 45,
+          "whole_best": 45
+        }
+      },
+      "combined/4/trained": {
+        "counts": {
+          "any_pass": 0,
+          "conditions": 45,
+          "eligible": 15,
+          "exceptions": [],
+          "fixed_beats_group": 45,
+          "max_regret": 27055,
+          "primary": 0,
+          "whole_beats_group": 45,
+          "whole_best": 45
+        }
+      },
+      "registered/0/ready": {
+        "counts": {
+          "any_pass": 0,
+          "conditions": 27,
+          "eligible": 9,
+          "primary": 0,
+          "whole_beats_group": 23,
+          "whole_best": 22
+        }
+      },
+      "registered/0/trained": {
+        "counts": {
+          "any_pass": 0,
+          "conditions": 27,
+          "eligible": 9,
+          "primary": 0,
+          "whole_beats_group": 22,
+          "whole_best": 21
+        }
+      },
+      "registered/1/ready": {
+        "conditions": {
+          "formula/blocks/124": {
+            "best": [
+              23436,
+              "shortest_plus:lru"
+            ],
+            "group": [
+              58281,
+              "groups/learned:lru"
+            ],
+            "limit": [
+              23436,
+              "shortest_plus:lru"
+            ],
+            "node": [
+              81738,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:lease",
+              "arrival/learned:lru",
+              "groups/learned:first",
+              "groups/learned:lease",
+              "groups/learned:lru"
+            ],
+            "whole": [
+              23436,
+              "shortest_plus:lru"
+            ],
+            "whole_cold": [
+              67264,
+              "shortest_plus:cold"
+            ]
+          },
+          "formula/blocks/31": {
+            "best": [
+              28873,
+              "shortest_plus:one"
+            ],
+            "group": [
+              51217,
+              "groups/learned:lru"
+            ],
+            "limit": [
+              28873,
+              "shortest_plus:one"
+            ],
+            "node": [
+              77790,
+              "parts/learned:lru"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:lease",
+              "arrival/learned:lru",
+              "groups/learned:lease",
+              "groups/learned:lru"
+            ],
+            "whole": [
+              28873,
+              "shortest_plus:one"
+            ],
+            "whole_cold": [
+              67264,
+              "shortest_plus:cold"
+            ]
+          },
+          "formula/blocks/62": {
+            "best": [
+              28873,
+              "shortest_plus:one"
+            ],
+            "group": [
+              53296,
+              "groups/learned:lru:macro"
+            ],
+            "limit": [
+              28873,
+              "shortest_plus:one"
+            ],
+            "node": [
+              81738,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:lease",
+              "arrival/learned:lru",
+              "groups/learned:first",
+              "groups/learned:lease",
+              "groups/learned:lru"
+            ],
+            "whole": [
+              28873,
+              "shortest_plus:one"
+            ],
+            "whole_cold": [
+              67264,
+              "shortest_plus:cold"
+            ]
+          },
+          "formula/change/124": {
+            "best": [
+              56224,
+              "shortest_plus:first"
+            ],
+            "group": [
+              58925,
+              "groups/learned:lru"
+            ],
+            "limit": [
+              56224,
+              "shortest_plus:first"
+            ],
+            "node": [
+              82270,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:lru",
+              "groups/learned:first",
+              "groups/learned:lru"
+            ],
+            "whole": [
+              56224,
+              "shortest_plus:first"
+            ],
+            "whole_cold": [
+              67264,
+              "shortest_plus:cold"
+            ]
+          },
+          "formula/change/31": {
+            "best": [
+              66952,
+              "shortest_plus:first"
+            ],
+            "group": [
+              80373,
+              "arrival/learned:lru:macro"
+            ],
+            "limit": [
+              66952,
+              "shortest_plus:first"
+            ],
+            "node": [
+              77790,
+              "parts/learned:lru"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first"
+            ],
+            "whole": [
+              66952,
+              "shortest_plus:first"
+            ],
+            "whole_cold": [
+              67264,
+              "shortest_plus:cold"
+            ]
+          },
+          "formula/change/62": {
+            "best": [
+              65394,
+              "shortest_plus:first"
+            ],
+            "group": [
+              78951,
+              "groups/learned:lru:macro"
+            ],
+            "limit": [
+              65394,
+              "shortest_plus:first"
+            ],
+            "node": [
+              82270,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:lru",
+              "groups/learned:first"
+            ],
+            "whole": [
+              65394,
+              "shortest_plus:first"
+            ],
+            "whole_cold": [
+              67264,
+              "shortest_plus:cold"
+            ]
+          },
+          "formula/repeat/124": {
+            "best": [
+              15910,
+              "shortest_plus:first"
+            ],
+            "group": [
+              52901,
+              "groups/no_book:first"
+            ],
+            "limit": [
+              15910,
+              "shortest_plus:first"
+            ],
+            "node": [
+              68746,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:lease",
+              "arrival/learned:lru",
+              "groups/learned:first",
+              "groups/learned:lease",
+              "groups/learned:lru"
+            ],
+            "whole": [
+              15910,
+              "shortest_plus:first"
+            ],
+            "whole_cold": [
+              51840,
+              "shortest_plus:cold"
+            ]
+          },
+          "formula/repeat/31": {
+            "best": [
+              41352,
+              "shortest_plus:first"
+            ],
+            "group": [
+              63052,
+              "arrival/learned:first"
+            ],
+            "limit": [
+              41352,
+              "shortest_plus:first"
+            ],
+            "node": [
+              68746,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:lru",
+              "groups/learned:first",
+              "groups/learned:lease",
+              "groups/learned:lru"
+            ],
+            "whole": [
+              41352,
+              "shortest_plus:first"
+            ],
+            "whole_cold": [
+              51840,
+              "shortest_plus:cold"
+            ]
+          },
+          "formula/repeat/62": {
+            "best": [
+              29746,
+              "shortest_plus:first"
+            ],
+            "group": [
+              59678,
+              "groups/learned:first"
+            ],
+            "limit": [
+              29746,
+              "shortest_plus:first"
+            ],
+            "node": [
+              68746,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:lease",
+              "arrival/learned:lru",
+              "groups/learned:first",
+              "groups/learned:lease",
+              "groups/learned:lru"
+            ],
+            "whole": [
+              29746,
+              "shortest_plus:first"
+            ],
+            "whole_cold": [
+              51840,
+              "shortest_plus:cold"
+            ]
+          },
+          "routed/blocks/124": {
+            "best": [
+              40521,
+              "shortest:one"
+            ],
+            "group": [
+              78158,
+              "groups/learned:lru"
+            ],
+            "limit": [
+              40521,
+              "shortest:one"
+            ],
+            "node": [
+              92900,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "whole": [
+              40521,
+              "shortest:one"
+            ],
+            "whole_cold": [
+              93472,
+              "shortest:cold"
+            ]
+          },
+          "routed/blocks/31": {
+            "best": [
+              40521,
+              "shortest:lru"
+            ],
+            "group": [
+              72403,
+              "groups/learned:lru"
+            ],
+            "limit": [
+              40521,
+              "shortest:lru"
+            ],
+            "node": [
+              92900,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "whole": [
+              40521,
+              "shortest:lru"
+            ],
+            "whole_cold": [
+              93472,
+              "shortest:cold"
+            ]
+          },
+          "routed/blocks/62": {
+            "best": [
+              40521,
+              "shortest:one"
+            ],
+            "group": [
+              78661,
+              "groups/learned:lru"
+            ],
+            "limit": [
+              40521,
+              "shortest:one"
+            ],
+            "node": [
+              92900,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "whole": [
+              40521,
+              "shortest:one"
+            ],
+            "whole_cold": [
+              93472,
+              "shortest:cold"
+            ]
+          },
+          "routed/change/124": {
+            "best": [
+              78263,
+              "groups/learned:lru"
+            ],
+            "group": [
+              78263,
+              "groups/learned:lru"
+            ],
+            "limit": [
+              78263,
+              "groups/learned:lru:macro"
+            ],
+            "node": [
+              92900,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "whole": [
+              88283,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              93472,
+              "shortest:cold"
+            ]
+          },
+          "routed/change/31": {
+            "best": [
+              92900,
+              "parts/learned:first"
+            ],
+            "group": [
+              97690,
+              "arrival/learned:lru"
+            ],
+            "limit": [
+              92900,
+              "parts/learned:first"
+            ],
+            "node": [
+              92900,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "whole": [
+              92939,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              93472,
+              "shortest:cold"
+            ]
+          },
+          "routed/change/62": {
+            "best": [
+              91370,
+              "shortest:first"
+            ],
+            "group": [
+              99385,
+              "arrival/learned:first:bundle"
+            ],
+            "limit": [
+              91370,
+              "shortest:first"
+            ],
+            "node": [
+              92900,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "whole": [
+              91370,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              93472,
+              "shortest:cold"
+            ]
+          },
+          "routed/repeat/124": {
+            "best": [
+              50459,
+              "shortest:first"
+            ],
+            "group": [
+              74250,
+              "groups/learned:first"
+            ],
+            "limit": [
+              50459,
+              "shortest:first"
+            ],
+            "node": [
+              90916,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "whole": [
+              50459,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              91040,
+              "shortest:cold"
+            ]
+          },
+          "routed/repeat/31": {
+            "best": [
+              82219,
+              "shortest:first"
+            ],
+            "group": [
+              104320,
+              "arrival/learned:lru"
+            ],
+            "limit": [
+              82219,
+              "shortest:first"
+            ],
+            "node": [
+              90916,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "whole": [
+              82219,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              91040,
+              "shortest:cold"
+            ]
+          },
+          "routed/repeat/62": {
+            "best": [
+              70570,
+              "shortest:first"
+            ],
+            "group": [
+              92622,
+              "arrival/learned:first"
+            ],
+            "limit": [
+              70570,
+              "shortest:first"
+            ],
+            "node": [
+              90916,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "whole": [
+              70570,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              91040,
+              "shortest:cold"
+            ]
+          },
+          "uniform/blocks/124": {
+            "best": [
+              101293,
+              "shortest:one"
+            ],
+            "group": [
+              219836,
+              "groups/learned:lru"
+            ],
+            "limit": [
+              101293,
+              "shortest:one"
+            ],
+            "node": [
+              278462,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "whole": [
+              101293,
+              "shortest:one"
+            ],
+            "whole_cold": [
+              244992,
+              "shortest:cold"
+            ]
+          },
+          "uniform/blocks/31": {
+            "best": [
+              244992,
+              "shortest:cold"
+            ],
+            "group": [
+              309382,
+              "arrival/learned:first:bundle"
+            ],
+            "limit": [
+              244992,
+              "shortest:cold"
+            ],
+            "node": [
+              278462,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "whole": [
+              244992,
+              "shortest:cold"
+            ],
+            "whole_cold": [
+              244992,
+              "shortest:cold"
+            ]
+          },
+          "uniform/blocks/62": {
+            "best": [
+              195748,
+              "shortest:lru"
+            ],
+            "group": [
+              202272,
+              "groups/learned:lru"
+            ],
+            "limit": [
+              195748,
+              "shortest:lru"
+            ],
+            "node": [
+              278462,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "whole": [
+              195748,
+              "shortest:lru"
+            ],
+            "whole_cold": [
+              244992,
+              "shortest:cold"
+            ]
+          },
+          "uniform/change/124": {
+            "best": [
+              237932,
+              "shortest:first"
+            ],
+            "group": [
+              309382,
+              "arrival/learned:first:bundle"
+            ],
+            "limit": [
+              237932,
+              "shortest:first"
+            ],
+            "node": [
+              278462,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "whole": [
+              237932,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              244992,
+              "shortest:cold"
+            ]
+          },
+          "uniform/change/31": {
+            "best": [
+              244992,
+              "shortest:cold"
+            ],
+            "group": [
+              309382,
+              "arrival/learned:first:bundle"
+            ],
+            "limit": [
+              244992,
+              "shortest:cold"
+            ],
+            "node": [
+              278462,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "whole": [
+              244992,
+              "shortest:cold"
+            ],
+            "whole_cold": [
+              244992,
+              "shortest:cold"
+            ]
+          },
+          "uniform/change/62": {
+            "best": [
+              241856,
+              "shortest:first"
+            ],
+            "group": [
+              309382,
+              "arrival/learned:first:bundle"
+            ],
+            "limit": [
+              241856,
+              "shortest:first"
+            ],
+            "node": [
+              278462,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "whole": [
+              241856,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              244992,
+              "shortest:cold"
+            ]
+          },
+          "uniform/repeat/124": {
+            "best": [
+              215436,
+              "shortest:first"
+            ],
+            "group": [
+              319357,
+              "arrival/learned:lru"
+            ],
+            "limit": [
+              215436,
+              "shortest:first"
+            ],
+            "node": [
+              271870,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "whole": [
+              215436,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              262080,
+              "shortest:cold"
+            ]
+          },
+          "uniform/repeat/31": {
+            "best": [
+              262080,
+              "shortest:cold"
+            ],
+            "group": [
+              371527,
+              "arrival/learned:first:bundle"
+            ],
+            "limit": [
+              262080,
+              "shortest:cold"
+            ],
+            "node": [
+              271870,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "whole": [
+              262080,
+              "shortest:cold"
+            ],
+            "whole_cold": [
+              262080,
+              "shortest:cold"
+            ]
+          },
+          "uniform/repeat/62": {
+            "best": [
+              239680,
+              "shortest:first"
+            ],
+            "group": [
+              307346,
+              "arrival/learned:lru"
+            ],
+            "limit": [
+              239680,
+              "shortest:first"
+            ],
+            "node": [
+              271870,
+              "parts/learned:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "whole": [
+              239680,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              262080,
+              "shortest:cold"
+            ]
+          }
+        },
+        "counts": {
+          "any_pass": 0,
+          "conditions": 27,
+          "eligible": 9,
+          "primary": 0,
+          "whole_beats_group": 26,
+          "whole_best": 25
+        }
+      },
+      "registered/1/trained": {
+        "conditions": {
+          "formula/blocks/124": {
+            "best": [
+              23875,
+              "shortest:lru"
+            ],
+            "group": [
+              58994,
+              "groups/no_book:lru"
+            ],
+            "limit": [
+              23875,
+              "shortest:lru"
+            ],
+            "node": [
+              85812,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:lease",
+              "arrival/learned:lru",
+              "groups/learned:first",
+              "groups/learned:lease",
+              "groups/learned:lru"
+            ],
+            "whole": [
+              23875,
+              "shortest:lru"
+            ],
+            "whole_cold": [
+              69440,
+              "shortest:cold"
+            ]
+          },
+          "formula/blocks/31": {
+            "best": [
+              29481,
+              "shortest:one"
+            ],
+            "group": [
+              54802,
+              "groups/no_book:lru"
+            ],
+            "limit": [
+              29481,
+              "shortest:one"
+            ],
+            "node": [
+              83834,
+              "parts/no_book:lru"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:lease",
+              "arrival/learned:lru",
+              "groups/learned:lease",
+              "groups/learned:lru"
+            ],
+            "whole": [
+              29481,
+              "shortest:one"
+            ],
+            "whole_cold": [
+              69440,
+              "shortest:cold"
+            ]
+          },
+          "formula/blocks/62": {
+            "best": [
+              29481,
+              "shortest:one"
+            ],
+            "group": [
+              58361,
+              "groups/no_book:lru"
+            ],
+            "limit": [
+              29481,
+              "shortest:one"
+            ],
+            "node": [
+              85812,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:lease",
+              "arrival/learned:lru",
+              "groups/learned:first",
+              "groups/learned:lease",
+              "groups/learned:lru"
+            ],
+            "whole": [
+              29481,
+              "shortest:one"
+            ],
+            "whole_cold": [
+              69440,
+              "shortest:cold"
+            ]
+          },
+          "formula/change/124": {
+            "best": [
+              58309,
+              "shortest:first"
+            ],
+            "group": [
+              59197,
+              "groups/no_book:lru"
+            ],
+            "limit": [
+              58309,
+              "shortest:first"
+            ],
+            "node": [
+              86204,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:lru",
+              "groups/learned:first",
+              "groups/learned:lru"
+            ],
+            "whole": [
+              58309,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              69440,
+              "shortest:cold"
+            ]
+          },
+          "formula/change/31": {
+            "best": [
+              69037,
+              "shortest:first"
+            ],
+            "group": [
+              87457,
+              "groups/no_book:lru"
+            ],
+            "limit": [
+              69037,
+              "shortest:first"
+            ],
+            "node": [
+              83834,
+              "parts/no_book:lru"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first"
+            ],
+            "whole": [
+              69037,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              69440,
+              "shortest:cold"
+            ]
+          },
+          "formula/change/62": {
+            "best": [
+              67693,
+              "shortest:first"
+            ],
+            "group": [
+              83564,
+              "arrival/no_book:lru"
+            ],
+            "limit": [
+              67693,
+              "shortest:first"
+            ],
+            "node": [
+              86204,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:lru",
+              "groups/learned:first"
+            ],
+            "whole": [
+              67693,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              69440,
+              "shortest:cold"
+            ]
+          },
+          "formula/repeat/124": {
+            "best": [
+              16043,
+              "shortest:first"
+            ],
+            "group": [
+              52901,
+              "groups/no_book:first"
+            ],
+            "limit": [
+              16043,
+              "shortest:first"
+            ],
+            "node": [
+              82904,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:lease",
+              "arrival/learned:lru",
+              "groups/learned:first",
+              "groups/learned:lease",
+              "groups/learned:lru"
+            ],
+            "whole": [
+              16043,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              52480,
+              "shortest:cold"
+            ]
+          },
+          "formula/repeat/31": {
+            "best": [
+              41485,
+              "shortest:first"
+            ],
+            "group": [
+              78062,
+              "arrival/no_book:first"
+            ],
+            "limit": [
+              41485,
+              "shortest:first"
+            ],
+            "node": [
+              82904,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:lru",
+              "groups/learned:first",
+              "groups/learned:lease",
+              "groups/learned:lru"
+            ],
+            "whole": [
+              41485,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              52480,
+              "shortest:cold"
+            ]
+          },
+          "formula/repeat/62": {
+            "best": [
+              31085,
+              "shortest:first"
+            ],
+            "group": [
+              61089,
+              "arrival/no_book:first"
+            ],
+            "limit": [
+              31085,
+              "shortest:first"
+            ],
+            "node": [
+              82904,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [
+              "arrival/learned:first",
+              "arrival/learned:lease",
+              "arrival/learned:lru",
+              "groups/learned:first",
+              "groups/learned:lease",
+              "groups/learned:lru"
+            ],
+            "whole": [
+              31085,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              52480,
+              "shortest:cold"
+            ]
+          },
+          "routed/blocks/124": {
+            "best": [
+              40521,
+              "shortest:one"
+            ],
+            "group": [
+              78158,
+              "groups/no_book:lru"
+            ],
+            "limit": [
+              40521,
+              "shortest:one"
+            ],
+            "node": [
+              92900,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "whole": [
+              40521,
+              "shortest:one"
+            ],
+            "whole_cold": [
+              93472,
+              "shortest:cold"
+            ]
+          },
+          "routed/blocks/31": {
+            "best": [
+              40521,
+              "shortest:lru"
+            ],
+            "group": [
+              72403,
+              "groups/no_book:lru"
+            ],
+            "limit": [
+              40521,
+              "shortest:lru"
+            ],
+            "node": [
+              92900,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "whole": [
+              40521,
+              "shortest:lru"
+            ],
+            "whole_cold": [
+              93472,
+              "shortest:cold"
+            ]
+          },
+          "routed/blocks/62": {
+            "best": [
+              40521,
+              "shortest:one"
+            ],
+            "group": [
+              78661,
+              "groups/no_book:lru"
+            ],
+            "limit": [
+              40521,
+              "shortest:one"
+            ],
+            "node": [
+              92900,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "whole": [
+              40521,
+              "shortest:one"
+            ],
+            "whole_cold": [
+              93472,
+              "shortest:cold"
+            ]
+          },
+          "routed/change/124": {
+            "best": [
+              78263,
+              "groups/no_book:lru"
+            ],
+            "group": [
+              78263,
+              "groups/no_book:lru"
+            ],
+            "limit": [
+              78263,
+              "groups/no_book:lru"
+            ],
+            "node": [
+              92900,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "whole": [
+              88283,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              93472,
+              "shortest:cold"
+            ]
+          },
+          "routed/change/31": {
+            "best": [
+              92900,
+              "parts/no_book:first"
+            ],
+            "group": [
+              97690,
+              "arrival/no_book:lru"
+            ],
+            "limit": [
+              92900,
+              "parts/no_book:first"
+            ],
+            "node": [
+              92900,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "whole": [
+              92939,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              93472,
+              "shortest:cold"
+            ]
+          },
+          "routed/change/62": {
+            "best": [
+              91370,
+              "shortest:first"
+            ],
+            "group": [
+              99385,
+              "arrival/no_book:first:bundle"
+            ],
+            "limit": [
+              91370,
+              "shortest:first"
+            ],
+            "node": [
+              92900,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "whole": [
+              91370,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              93472,
+              "shortest:cold"
+            ]
+          },
+          "routed/repeat/124": {
+            "best": [
+              50459,
+              "shortest:first"
+            ],
+            "group": [
+              74250,
+              "groups/no_book:first"
+            ],
+            "limit": [
+              50459,
+              "shortest:first"
+            ],
+            "node": [
+              90916,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "whole": [
+              50459,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              91040,
+              "shortest:cold"
+            ]
+          },
+          "routed/repeat/31": {
+            "best": [
+              82219,
+              "shortest:first"
+            ],
+            "group": [
+              104320,
+              "arrival/no_book:lru"
+            ],
+            "limit": [
+              82219,
+              "shortest:first"
+            ],
+            "node": [
+              90916,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "whole": [
+              82219,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              91040,
+              "shortest:cold"
+            ]
+          },
+          "routed/repeat/62": {
+            "best": [
+              70570,
+              "shortest:first"
+            ],
+            "group": [
+              92622,
+              "arrival/no_book:first"
+            ],
+            "limit": [
+              70570,
+              "shortest:first"
+            ],
+            "node": [
+              90916,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "whole": [
+              70570,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              91040,
+              "shortest:cold"
+            ]
+          },
+          "uniform/blocks/124": {
+            "best": [
+              101293,
+              "shortest:one"
+            ],
+            "group": [
+              219836,
+              "groups/no_book:lru"
+            ],
+            "limit": [
+              101293,
+              "shortest:one"
+            ],
+            "node": [
+              278462,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "whole": [
+              101293,
+              "shortest:one"
+            ],
+            "whole_cold": [
+              244992,
+              "shortest:cold"
+            ]
+          },
+          "uniform/blocks/31": {
+            "best": [
+              244992,
+              "shortest:cold"
+            ],
+            "group": [
+              309382,
+              "arrival/no_book:first:bundle"
+            ],
+            "limit": [
+              244992,
+              "shortest:cold"
+            ],
+            "node": [
+              278462,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "whole": [
+              244992,
+              "shortest:cold"
+            ],
+            "whole_cold": [
+              244992,
+              "shortest:cold"
+            ]
+          },
+          "uniform/blocks/62": {
+            "best": [
+              195748,
+              "shortest:lru"
+            ],
+            "group": [
+              202272,
+              "groups/no_book:lru"
+            ],
+            "limit": [
+              195748,
+              "shortest:lru"
+            ],
+            "node": [
+              278462,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "whole": [
+              195748,
+              "shortest:lru"
+            ],
+            "whole_cold": [
+              244992,
+              "shortest:cold"
+            ]
+          },
+          "uniform/change/124": {
+            "best": [
+              237932,
+              "shortest:first"
+            ],
+            "group": [
+              309382,
+              "arrival/no_book:first:bundle"
+            ],
+            "limit": [
+              237932,
+              "shortest:first"
+            ],
+            "node": [
+              278462,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "whole": [
+              237932,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              244992,
+              "shortest:cold"
+            ]
+          },
+          "uniform/change/31": {
+            "best": [
+              244992,
+              "shortest:cold"
+            ],
+            "group": [
+              309382,
+              "arrival/no_book:first:bundle"
+            ],
+            "limit": [
+              244992,
+              "shortest:cold"
+            ],
+            "node": [
+              278462,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "whole": [
+              244992,
+              "shortest:cold"
+            ],
+            "whole_cold": [
+              244992,
+              "shortest:cold"
+            ]
+          },
+          "uniform/change/62": {
+            "best": [
+              241856,
+              "shortest:first"
+            ],
+            "group": [
+              309382,
+              "arrival/no_book:first:bundle"
+            ],
+            "limit": [
+              241856,
+              "shortest:first"
+            ],
+            "node": [
+              278462,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "whole": [
+              241856,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              244992,
+              "shortest:cold"
+            ]
+          },
+          "uniform/repeat/124": {
+            "best": [
+              215436,
+              "shortest:first"
+            ],
+            "group": [
+              319357,
+              "arrival/no_book:lru"
+            ],
+            "limit": [
+              215436,
+              "shortest:first"
+            ],
+            "node": [
+              271870,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "whole": [
+              215436,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              262080,
+              "shortest:cold"
+            ]
+          },
+          "uniform/repeat/31": {
+            "best": [
+              262080,
+              "shortest:cold"
+            ],
+            "group": [
+              371527,
+              "arrival/no_book:first:bundle"
+            ],
+            "limit": [
+              262080,
+              "shortest:cold"
+            ],
+            "node": [
+              271870,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "whole": [
+              262080,
+              "shortest:cold"
+            ],
+            "whole_cold": [
+              262080,
+              "shortest:cold"
+            ]
+          },
+          "uniform/repeat/62": {
+            "best": [
+              239680,
+              "shortest:first"
+            ],
+            "group": [
+              307346,
+              "arrival/no_book:lru"
+            ],
+            "limit": [
+              239680,
+              "shortest:first"
+            ],
+            "node": [
+              271870,
+              "parts/no_book:first"
+            ],
+            "passes": [],
+            "primary": false,
+            "productive": [],
+            "whole": [
+              239680,
+              "shortest:first"
+            ],
+            "whole_cold": [
+              262080,
+              "shortest:cold"
+            ]
+          }
+        },
+        "counts": {
+          "any_pass": 0,
+          "conditions": 27,
+          "eligible": 9,
+          "primary": 0,
+          "whole_beats_group": 26,
+          "whole_best": 25
+        }
+      },
+      "registered/4/ready": {
+        "counts": {
+          "any_pass": 0,
+          "conditions": 27,
+          "eligible": 9,
+          "primary": 0,
+          "whole_beats_group": 26,
+          "whole_best": 26
+        }
+      },
+      "registered/4/trained": {
+        "counts": {
+          "any_pass": 0,
+          "conditions": 27,
+          "eligible": 9,
+          "primary": 0,
+          "whole_beats_group": 26,
+          "whole_best": 26
+        }
+      }
+    },
+    "counts": {
+      "primary": {
+        "calls": 4687600,
+        "gates": 28731888,
+        "hits": 2369988,
+        "installs": 2317612,
+        "requests": 639360,
+        "returns": 25548840,
+        "runs": 1998
+      },
+      "stress": {
+        "calls": 4720080,
+        "gates": 29573184,
+        "hits": 2149279,
+        "installs": 2570801,
+        "requests": 656640,
+        "returns": 26242760,
+        "runs": 2052
+      }
+    },
+    "layouts": {
+      "formula": {
+        "arrival/learned": 39,
+        "arrival/no_book": 49,
+        "groups/learned": 16,
+        "groups/no_book": 16,
+        "parts/learned": 16,
+        "parts/no_book": 16,
+        "shortest": 16,
+        "shortest_plus": 16,
+        "whole/learned": 16,
+        "whole/no_book": 16
+      },
+      "routed": {
+        "arrival/learned": 70,
+        "arrival/no_book": 70,
+        "groups/learned": 16,
+        "groups/no_book": 16,
+        "parts/learned": 16,
+        "parts/no_book": 16,
+        "shortest": 16,
+        "shortest_plus": 16,
+        "whole/learned": 16,
+        "whole/no_book": 16
+      },
+      "uniform": {
+        "arrival/learned": 103,
+        "arrival/no_book": 103,
+        "groups/learned": 16,
+        "groups/no_book": 16,
+        "parts/learned": 16,
+        "parts/no_book": 16,
+        "shortest": 16,
+        "shortest_plus": 16,
+        "whole/learned": 16,
+        "whole/no_book": 16
+      }
+    },
+    "tests_per_layout": 128
+  },
+  "stage": "M50"
+}

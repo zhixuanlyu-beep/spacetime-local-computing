@@ -4,7 +4,9 @@
 
 [第五份报告](FIFTH_REPORT.md) · [下载单页实验室](https://github.com/zhixuanlyu-beep/spacetime-local-computing/raw/refs/tags/M44/docs/laboratory.html) · [复现说明](docs/REPLICATION.md) · [后续计划](FOLLOW_UP.md) · [全部阶段](PLAN.md)
 
-**第六轮进展**　[首解能否连续服务](docs/M49.md)。给定 512 个共同语法候选，端口排序把覆盖从 128 张提高到 239 张。计入验收、连续服务和回退，原预算下 IC 交付 135 张，可逆门图 137 张。[独立实现](independent/m49/README.md)中的门图只计门事件，交付 141 张。两版在原生 IC 中都找到了 295 个单独通过但接续失败的程序。
+**第六轮进展**　[换了一批请求，哪些程序值得留下](docs/M50.md)。在同一批 48 张表的 45 个条件中，固定整图按近期复用间隔到期，44 个条件比最佳分组省。唯一反例是随机表分块、容量 62。学习分组没有同时达到命中和严格节省的要求。
+
+[首解能否连续服务](docs/M49.md)。给定 512 个共同语法候选，端口排序把覆盖从 128 张提高到 239 张。计入验收、连续服务和回退，原预算下 IC 交付 135 张，可逆门图 137 张。[独立实现](independent/m49/README.md)中的门图只计门事件，交付 141 张。两版在原生 IC 中都找到了 295 个单独通过但接续失败的程序。
 
 [只从末端读数学习新装置](docs/M48.md)。48 个有限接口全部能精确预测并可逆执行，包括 37 种未出现过的行为。另一台装置只需 3 个有理坐标，但连续输入 0 会让概率分母每步扩大 5 倍。
 
@@ -15,6 +17,7 @@
 [把两种物质位置送到同一台局部分束器](docs/M45.md)。保留位置记录会遮住条纹，沿相邻边传回记录并撤销可以恢复。72 种固定装置下，任意两条等长输入的场重叠只可能取 −1、−1/2、0、1/2、1。长度不同有反例。
 
 ```sh
+python -m stlocal.online_probe routed change 124 --job 73 --length 11
 python -m stlocal.delivery_probe raw/direct/IC-S --tail 4550 --seed 1 --tape 0
 python -m stlocal.holdout_probe tilted/20/off/joint --word 1011 --mask 0xfac
 python -m stlocal.holdout_probe rational/p --word 0000
@@ -227,7 +230,7 @@ python -m stlocal.probe binary_08 10
 ## 复核证据
 
 - [M0 实验协议](docs/PROTOCOL.md) 和[冻结清单](experiments/protocol.json) 给出输入、预算与判定准则。
-- `python -m stlocal verify` 重新计算 M1 至 M49 的 Python 实验，核对 JSON、解压后的原始记录与离线报告。`python -m stlocal run` 会重建这些文件。
-- 从 M49 起还要重建[独立实验](independent/m49/README.md)。使用 Node.js 18 以上版本，无需安装额外依赖。可运行 `node independent/m49/run.cjs direct/IC-S 4550` 检查首个失败。
+- `python -m stlocal verify` 重新计算 M1 至 M50 的 Python 实验，核对 JSON、解压后的原始记录与离线报告。`python -m stlocal run` 会重建这些文件。
+- 另可重建[首解交付](independent/m49/README.md)和[在线驻留](independent/m50/README.md)的独立实验。使用 Node.js 18 以上版本，无需安装额外依赖。可运行 `node independent/m49/run.cjs direct/IC-S 4550` 检查首个失败。
 - [复现指南](docs/REPLICATION.md) 说明如何从三份原始 IC 档案重建精简表、检查个别阶段及验证浏览器读数。
-- [阶段标签](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags) 保留 M0 至 M49 的代码和证据。五份综合报告分别对应 `M8`、`M19`、`M25`、`M31`、`M44`，`main` 是最近已推送阶段。
+- [阶段标签](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags) 保留 M0 至 M50 的代码和证据。五份综合报告分别对应 `M8`、`M19`、`M25`、`M31`、`M44`，`main` 是最近已推送阶段。
