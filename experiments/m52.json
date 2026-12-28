@@ -1,0 +1,60 @@
+{
+  "stage": "M52",
+  "version": 1,
+  "question": "Can a fixed two-edge station write a phase-sensitive record by its own M46 permit, without the experimenter placing a mixer on a selected M45 boundary? Does the outcome on that record depend only on its causal past?",
+  "prior": "M45 used an externally chosen terminal mixer and obtained zero, partial and full visibility. M46 found 28 interior rank pairs. The new station is always present, acts at every permitted update and is allowed to disturb the subsequent walk. Positions are deliberately nonadjacent at entrance. No unknown-device or gravity claim.",
+  "geometry": {
+    "exhaustive": [
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ]
+    ],
+    "additional": [
+      [
+        5,
+        6
+      ],
+      [
+        4,
+        7
+      ]
+    ],
+    "additional_directions": [
+      "zero",
+      "one",
+      "even",
+      "odd"
+    ],
+    "sites": "Each interior fast-path station in turn. s slow, t fast, t−1 material edges. B starts off. No terminal alignment. Use 9 consecutive visits to one detector in each run.",
+    "visits": 9,
+    "b": 0
+  },
+  "preparation": {
+    "clocks": [
+      "z",
+      "k1"
+    ],
+    "q": [
+      0,
+      1
+    ],
+    "positions": "Both end edges of the fast path, one particle. Initial p=g=e=0. The normalized input columns are the two alternatives, with equal initial clock. The local detector bit D starts zero. Form an equal superposition at quarter phases 0,1,2,3. A distinguishable route control writes the right initial occupation to a separate spectator bit that persists.",
+    "phases": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "station": "An interior fast-path swap pulse with the same two incident directions as M46. On every forward update replace SWAP on the two material bits by the symmetric matrix [[1+i,1-i],[1-i,1+i]]/2 on |10>, |01>, identity on 00 and 11. Then XOR the outgoing left occupation into D. On reverse first undo that XOR, then apply the adjoint. Keep all other M46 rules, including matter control and feedback. The detector sees no step number, switch bit, amplitudes, remote graph, host request or desired stop. No additional schedule choice contributes amplitude.",
+  "controls": "Keep SWAP without scattering, followed by the identical D write. Check all two-bit material and D basis states, input columns and inverses. Compare a persistent route marker, an equal incoherent mixture and the four pure phases without it. Treat D as the XOR of successive outputs, not a fresh measurement at every visit. Observe each probability on a separately prepared experiment. No measurement or postselection is performed during reversible evolution.",
+  "frontiers": "Use the M46 event precedence as a test harness only. Compare the smallest causal ideal ending at detector update j and the largest ideal before j+1, j=1..9. Pad the graph by ring.n+1 full pairs beyond the last required visit. Reject a frontier touching the final interval. Each chosen pulse and inverse must pass the M46 online local token rules. Use different priorities for the extremal schedules and for independent inverse linear extensions. Verify request occupancy, norm, orthogonality, local record effects and complete restoration, including outside the chamber return surfaces. Do not give the occurrence labels to a physical gate.",
+  "effects": "Evaluate the complex two-by-two effect of D=1 in the two entrance columns using Gaussian integers. The total Gram matrix must remain a scalar identity at every sampled frontier. Store exact fractions for the real diagonals, real and imaginary off-diagonal parts and four pure probabilities. The tagged and mixed results must equal the half trace. Verify by explicit tagged and untagged pure propagation and reverse for word zero on every ring, station, clock, q and phase. A measured phase response requires a nonzero difference among the four probabilities, not simply nonzero D.",
+  "independent": "Use a second evaluator on just the ordered fast-path actors. Resolve the four Fourier modes separately, move the complete field action to its material sample, and compare each effect and SWAP control. Keep this contraction separate from the actual graph pulse and the execution-time claim.",
+  "decision": "Require at least one positive phase response from a nonadjacent entrance, complete loss of that dependence under each control, exact local outcome equality at both frontiers for every setting and visit, and exact recovery in the registered replays. Report zeros, loss of monotone record history, outside-front progress, and any global boundary used for testing. Compare q and clock changes descriptively; do not count an unchanged probability as evidence that the field did not evolve. No implication of autonomous readout scheduling beyond this fixed device, no universal convergence claim."
+}
