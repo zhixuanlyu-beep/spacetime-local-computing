@@ -245,7 +245,7 @@ function title(index){
 
 function matterForm(){
  const d=data.matter, ord=list(d.entries).sort((a,b)=>a.localeCompare(b,"en",{numeric:true}));
- const entries=ord.map(k=>{const [s,t,d]=k.split("/");return [k,`快路 ${s} · 慢路 ${t} · 方向 ${d}`]});
+ const entries=ord.map(k=>{const [s,t,d]=k.split("/");return [k,`慢路 ${s} · 快路 ${t} · 方向 ${d}`]});
  analyzer=1;
  return caption("粒子与读出","40 个入口")+
  select("geometry","装置与初始方向",entries,"5/6/0")+
@@ -256,7 +256,7 @@ function matterForm(){
  details("更换内部钟与光路",combo(select("clock","内部钟",[["z","位置零"],["k1","本征态 k=1"]],"z"),select("q","光路相位 q",phases,0))+
  select("mark","光路标记",fieldmark,"off")+
  select("cut","切断的耦合",[["none","保留原规则"],["clock","停止钟更新"],["feedback","切断路径反馈"],["matter","切断物质控制"],["shape","固定第一次接弦"],["straight","不交换路径"]],"none"))+
- note("示例按钮会恢复快路 5、慢路 6 的标准装置。每次读出都从初态单独制备。");
+ note("示例按钮会恢复慢路 5、快路 6 的标准装置。每次读出都从初态单独制备。");
 }
 function matterResult(){
  const d=data.matter, g=d.entries[val("geometry")], n=g.frames.length;

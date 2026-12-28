@@ -2,9 +2,11 @@
 
 **如果只给出输入、允许的观察和资源上限，能找到可以保存、组合和反复执行的局部结构吗？**
 
-[第五份报告](FIFTH_REPORT.md) · [下载单页实验室](https://github.com/zhixuanlyu-beep/spacetime-local-computing/raw/refs/tags/M44/docs/laboratory.html) · [复现说明](docs/REPLICATION.md) · [后续计划](FOLLOW_UP.md) · [全部阶段](PLAN.md)
+[第六份报告](SIXTH_REPORT.md) · [下载单页实验室](https://github.com/zhixuanlyu-beep/spacetime-local-computing/raw/refs/tags/M51/docs/conditions.html) · [复现说明](docs/REPLICATION.md) · [后续计划](FOLLOW_UP.md) · [全部阶段](PLAN.md)
 
-**第六轮进展**　[换了一批请求，哪些程序值得留下](docs/M50.md)。在同一批 48 张表的 45 个条件中，固定整图按近期复用间隔到期，44 个条件比最佳分组省。唯一反例是随机表分块、容量 62。学习分组没有同时达到命中和严格节省的要求。
+**第六轮结论**　[相位能否被一个站读出，程序能否连续服务，保留它能否省工作](SIXTH_REPORT.md)，三项可以分别检验。先在[六组离线实验](docs/M51.md)中试着让位置记录消失，或把首解预算切换成总费用。
+
+[换了一批请求，哪些程序值得留下](docs/M50.md)。在同一批 48 张表的 45 个条件中，固定整图按近期复用间隔到期，44 个条件比最佳分组省。唯一反例是随机表分块、容量 62。学习分组没有同时达到命中和严格节省的要求。
 
 [首解能否连续服务](docs/M49.md)。给定 512 个共同语法候选，端口排序把覆盖从 128 张提高到 239 张。计入验收、连续服务和回退，原预算下 IC 交付 135 张，可逆门图 137 张。[独立实现](independent/m49/README.md)中的门图只计门事件，交付 141 张。两版在原生 IC 中都找到了 295 个单独通过但接续失败的程序。
 
@@ -37,7 +39,7 @@ python -m stlocal.matter_overlap --compare z/1/off/none 0000 1001
 | 哪种候选应先试 | [四输入附带异或的 IC-S](docs/M35.md)在前 64 个候选里可接续的表从 6 张增至 59 张。相同探测预算下是 58 张 |
 | 经常复用的程序是否更省 | [多输出分组](docs/M36.md)在 9 个换新条件都命中，0 个省过整图。即使知道未来并放开静态容量，原价下至少多用 3,889 单位工作 |
 
-先用[离线实验室](docs/M44.md)试着移动粒子、更改相位、倒放门图或调整规划费用。页面内含四组实验所需的数据，无需联网。安装 Python 依赖后也能重放以下例子。
+也可用[第五轮实验室](docs/M44.md)试着移动粒子、更改相位、倒放门图或调整规划费用。页面内含四组实验所需的数据，无需联网。安装 Python 依赖后也能重放以下例子。
 
 ```sh
 python -m stlocal.chamber_probe 5 6 --load first
@@ -219,8 +221,9 @@ python -m stlocal.probe binary_08 10
 
 0 号候选在第七个探针失败。输入与目标为 `110`，应得 `111`，实际仍为 `110`。10 号候选使用一个 CCX，保留两个输入并按 AND 的结果翻转第三位。
 
-五份手册都能下载后用浏览器离线打开。GitHub 的文件页只显示源码。
+六份手册都能下载后用浏览器离线打开。GitHub 的文件页只显示源码。
 
+- [第六轮](docs/conditions.html) 可以改变局部读出相位、选择异步切面、按二进制输入计算精确概率，查找可交付目标，比较指定策略和事后最低价。
 - [第五轮](docs/laboratory.html) 可以对照物质、接弦与相位，实际运行可逆预测器，检查搜索前缀与部署成本。
 - [第四轮](docs/fieldbook.html) 可以翻转短环外边、逐步查看受阻位置、调节钟口、比较记录和查询每一笔部署成本。
 - [第三轮](docs/atlas.html) 可以逐表查看最短程序、改变保留价格、回放切面编号和比较相干回波。
@@ -230,7 +233,7 @@ python -m stlocal.probe binary_08 10
 ## 复核证据
 
 - [M0 实验协议](docs/PROTOCOL.md) 和[冻结清单](experiments/protocol.json) 给出输入、预算与判定准则。
-- `python -m stlocal verify` 重新计算 M1 至 M50 的 Python 实验，核对 JSON、解压后的原始记录与离线报告。`python -m stlocal run` 会重建这些文件。
+- `python -m stlocal verify` 重新计算 M1 至 M51 的 Python 实验，核对 JSON、解压后的原始记录与离线报告。`python -m stlocal run` 会重建这些文件。
 - 另可重建[首解交付](independent/m49/README.md)和[在线驻留](independent/m50/README.md)的独立实验。使用 Node.js 18 以上版本，无需安装额外依赖。可运行 `node independent/m49/run.cjs direct/IC-S 4550` 检查首个失败。
 - [复现指南](docs/REPLICATION.md) 说明如何从三份原始 IC 档案重建精简表、检查个别阶段及验证浏览器读数。
-- [阶段标签](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags) 保留 M0 至 M50 的代码和证据。五份综合报告分别对应 `M8`、`M19`、`M25`、`M31`、`M44`，`main` 是最近已推送阶段。
+- [阶段标签](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags) 保留 M0 至 M51 的代码和证据。六份综合报告分别对应 `M8`、`M19`、`M25`、`M31`、`M44`、`M51`，`main` 是最近已推送阶段。

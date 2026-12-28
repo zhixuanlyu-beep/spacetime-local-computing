@@ -2,14 +2,14 @@
 
 ## M49 起的独立实验
 
-使用仓库的 `main` 分支或相应阶段提交。Node.js 18 以上版本可以直接重放，无需第三方模块。按 [M49 说明](../independent/m49/README.md)和 [M50 说明](../independent/m50/README.md)运行，或执行 `python -m unittest discover -s tests -p 'test_independent_m*.py'`。未安装 Node.js 时，Python 测试会明确跳过 JS 物理重放。下文的固定版本命令用于复现 M50 及以前的实验。
+使用仓库的 `main` 分支或相应阶段提交。Node.js 18 以上版本可以直接重放，无需第三方模块。按 [M49 说明](../independent/m49/README.md)和 [M50 说明](../independent/m50/README.md)运行，或执行 `python -m unittest discover -s tests -p 'test_independent_m*.py'`。未安装 Node.js 时，Python 测试会明确跳过 JS 物理重放。下文的固定版本命令用于复现 M51 及以前的实验。
 
 ## 1　固定版本
 
-在有 Git 和 Python 3.11 或 3.12 的环境执行。也可下载 [M50 源码压缩包](https://github.com/zhixuanlyu-beep/spacetime-local-computing/archive/refs/tags/M50.zip)，解压后从创建虚拟环境开始。
+在有 Git 和 Python 3.11 或 3.12 的环境执行。也可下载 [M51 源码压缩包](https://github.com/zhixuanlyu-beep/spacetime-local-computing/archive/refs/tags/M51.zip)，解压后从创建虚拟环境开始。
 
 ```sh
-git clone --branch M50 --depth 1 https://github.com/zhixuanlyu-beep/spacetime-local-computing.git
+git clone --branch M51 --depth 1 https://github.com/zhixuanlyu-beep/spacetime-local-computing.git
 cd spacetime-local-computing
 python -m venv .venv
 . .venv/bin/activate
@@ -18,7 +18,7 @@ python -m unittest discover -s tests -v
 python -m stlocal verify
 ```
 
-Windows PowerShell 可用 `.venv\Scripts\Activate.ps1` 激活。安装阶段需能取得 [固定依赖](../requirements.txt)。标准验证既不读取 Git 历史，也不访问网络。M0 的协议在每次构建前校验，M1 至 M50 逐一重算。只复现首轮可选择 `M8` 标签。发现不一致会抛出异常并以非零返回码退出。
+Windows PowerShell 可用 `.venv\Scripts\Activate.ps1` 激活。安装阶段需能取得 [固定依赖](../requirements.txt)。标准验证既不读取 Git 历史，也不访问网络。M0 的协议在每次构建前校验，M1 至 M51 逐一重算。只复现首轮可选择 `M8` 标签。发现不一致会抛出异常并以非零返回码退出。
 
 ## 2　分开重放各层
 
@@ -64,12 +64,13 @@ Windows PowerShell 可用 `.venv\Scripts\Activate.ps1` 激活。安装阶段需�
 | [只凭末端读数迁移到新装置](M48.md) | `python -m stlocal verify M48`，`python tools/check_holdout.py`，`python -m stlocal.magnitude_study` 和 `python tools/check_magnitudes.py` |
 | [首解的验收与回退](M49.md) | `python -m stlocal verify M49`，`python tools/check_delivery_pair.py`。另有两套物理重放器，详见阶段说明。 |
 | [在线保留与到期](M50.md) | `python -m stlocal verify M50`，`python independent/m50/audit.py` 和[逐项重放](../independent/m50/README.md) |
+| [第六轮复核与离线实验室](M51.md) | `python -m stlocal verify M51`，`python tools/check_sixth.py`，`python tools/check_releases.py`（完整克隆） |
 | 重建所有实验结果和页面 | `python -m stlocal run` |
 | 隔离重建并比较，不覆盖当前结果 | `python tools/rebuild.py` |
 
-`verify` 是只读操作。`run` 会改写指定结果，建议在独立副本运行。M3、M4、M5 读取冻结的 M2，M7 需要 M6 的路由轨迹。M8 读取 M1 至 M7 的既有归档并重新计算汇总。M19 再核对 M8 与 M9 至 M18 的既有证据及其交叉引用。M25 核对 M19 至 M24 的记录，重做最短长度搜索和新增见证的服务测试，生成第三份离线手册。M31 核对 M25 至 M30，并重算选择器与末尾压缩两项补测。M44 从 M31 至 M43 的档案重建实验室，重新验证 M31、混合读数门图的指定输入、接弦记录、搜索前缀和部署计价。单独核对汇总阶段不会重跑全部前置实验。需要从空的 `results` 重建时，运行全部阶段。默认单进程，若有空余核心可用 `python -m stlocal verify --workers 3` 或 `python tools/rebuild.py --workers 3`。并行任务等待同批次的依赖完成。单独点名的少数阶段仍需要已经存在的前置证据。
+`verify` 是只读操作。`run` 会改写指定结果，建议在独立副本运行。M3、M4、M5 读取冻结的 M2，M7 需要 M6 的路由轨迹。M8 读取 M1 至 M7 的既有归档并重新计算汇总。M19 再核对 M8 与 M9 至 M18 的既有证据及其交叉引用。M25 核对 M19 至 M24 的记录，重做最短长度搜索和新增见证的服务测试，生成第三份离线手册。M31 核对 M25 至 M30，并重算选择器与末尾压缩两项补测。M44 从 M31 至 M43 的档案重建实验室，重新验证 M31、混合读数门图的指定输入、接弦记录、搜索前缀和部署计价。M51 逐一检查 M0 至 M50 的归档，重算第六轮六组读数与费用。单独核对汇总阶段不会重跑全部前置实验。需要从空的 `results` 重建时，运行全部阶段。默认单进程，若有空余核心可用 `python -m stlocal verify --workers 3` 或 `python tools/rebuild.py --workers 3`。并行任务等待同批次的依赖完成。单独点名的少数阶段仍需要已经存在的前置证据。
 
-[隔离重建脚本](../tools/rebuild.py) 创建临时目录，只带入 `stlocal` 和 `experiments`。脚本从没有结果的状态运行整个流程，逐项比较 50 份 JSON、50 份解压证据和 5 个离线页面。Python 3.12 的 CI 额外执行此检查。M29 的边界补测与依赖图核对见 [M29](M29.md)，第三种顺序的完整图重放另行运行。M28 单独核对固定的 M23 档案，另用 `test_rail.py` 重建原地压缩补测。M27 的选择器补测也可单独运行，完整命令见 [M27](M27.md)。M26 的事后接口干预在 `benchmarks`，由 `test_service.py` 单独重算。
+[隔离重建脚本](../tools/rebuild.py) 创建临时目录，只带入 `stlocal` 和 `experiments`。脚本从没有结果的状态运行整个流程，逐项比较 51 份 JSON、51 份解压证据和 6 个离线页面。Python 3.12 的 CI 额外执行此检查。M29 的边界补测与依赖图核对见 [M29](M29.md)，第三种顺序的完整图重放另行运行。M28 单独核对固定的 M23 档案，另用 `test_rail.py` 重建原地压缩补测。M27 的选择器补测也可单独运行，完整命令见 [M27](M27.md)。M26 的事后接口干预在 `benchmarks`，由 `test_service.py` 单独重算。
 
 ## 3　复核 IC 原始档案
 
@@ -84,12 +85,13 @@ python -m stlocal.baseline --directory /path/to/archives
 
 ## 4　数据格式
 
-[检查点清单](../experiments/checkpoints.json) 记录 M0 至 M7 各标签的提交及摘要。[M19 清单](../experiments/m19.json) 接续固定 M8 至 M18，[M25 清单](../experiments/m25.json)接续固定 M19 至 M24，[M31 清单](../experiments/m31.json)固定 M25 至 M30 和六份补测文件。[M44 清单](../experiments/m44.json)固定 M31 至 M43，并补上 16 份诊断与计时及 25 份登记输入。M0 对协议原始字节计算摘要，各阶段结果对规范 JSON 计算。规范 JSON 采用 UTF-8、键排序、紧凑分隔符、有限数字，不接受重复键。每份 JSON 中的 `raw_sha256` 针对解压后的字节，不依赖 gzip 时间戳或压缩库版本。验证还会比较重算的原始字节和归档。
+[检查点清单](../experiments/checkpoints.json) 记录 M0 至 M7 各标签的提交及摘要。[M19 清单](../experiments/m19.json) 接续固定 M8 至 M18，[M25 清单](../experiments/m25.json)接续固定 M19 至 M24，[M31 清单](../experiments/m31.json)固定 M25 至 M30 和六份补测文件。[M44 清单](../experiments/m44.json)固定 M31 至 M43，并补上 16 份诊断与计时及 25 份登记输入。[M51 清单](../experiments/m51.json)固定 M44 至 M50，加入本轮 72 份文件及其首次提交，其中 30 份来自独立实现。M0 对协议原始字节计算摘要，各阶段结果对规范 JSON 计算。规范 JSON 采用 UTF-8、键排序、紧凑分隔符、有限数字，不接受重复键。每份 JSON 中的 `raw_sha256` 针对解压后的字节，不依赖 gzip 时间戳或压缩库版本。验证还会比较重算的原始字节和归档。
 
 | 原始文件 | 索引或内容 |
 |---|---|
 | `M48-transfer.json.gz` | [M48](M48.md) 的全词检验、带符号坐标和门图。采集封存在 `experiments/m48_candidates.json.gz`，补测另存 `benchmarks/M48-magnitudes.json.gz` |
 | `M49-delivery.json.gz` | [M49](M49.md) 的逐程序回程、各档前缀和失败对照。候选封存在 `experiments/m49_first.json.gz`。 |
+| `M51-conditions.json.gz` | [M51](M51.md) 的 6 组交叉检查。网页数据在 `M51.json` 的 `result.book`。 |
 | `M50-online.json.gz` | [M50](M50.md) 的 4,050 份完整账单，原始安装器和单次轨迹重放见[说明](../independent/m50/README.md)。 |
 | `M47-readout.json.gz` | [M47](M47.md) 的三种范围、多项式和门图。换码补测与计时另存 `benchmarks/M47-recode.json.gz` 和 `benchmarks/M47-time.json` |
 | `M46-pulses.json.gz` | [M46](M46.md) 的双分量切面、场矩阵摘要及运行。许可器的 4 种优先策略另存 `benchmarks/M46-local.json.gz` |
@@ -131,6 +133,8 @@ print(case["runs"]["fifo"]["ticks"])        # [4, 2]
 摘要用于防止把不同版本的结果混在一起。需要检查代码来源时，请独立核对 Git 提交和阶段标签。
 
 ## 5　离线交互版
+
+下载 [docs/conditions.html](conditions.html) 查看第六轮的六组交互实验。`python tools/check_conditions.py --browser /path/to/chromium` 可选用 Playwright 核对页面上的精确整数计算与不同屏宽下的操作，详见 [M51](M51.md)。
 
 下载 [docs/laboratory.html](laboratory.html) 查看第五轮的接弦、门图、搜索和复用。`python -m stlocal verify M44` 检查结果与网页。可另用 `python tools/check_laboratory.py --browser /path/to/chromium` 运行[浏览器复核](../tools/check_laboratory.py)。范围和数据结构见 [M44](M44.md)。
 
