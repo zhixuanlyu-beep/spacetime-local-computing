@@ -1,0 +1,13 @@
+{
+  "stage": "M49 conditional replication audit",
+  "primary": "0dbe7b6",
+  "independent": "28cfebd679ccaf0b9bfbfaa5d6ad736d99318370",
+  "known": "Both results are known. The two experiments were completed in separate workspaces and differed for reversible gates. This is a retrospective reconciliation.",
+  "checks": [
+    "Match the raw IC populations and the measured masks on all 2740 successful standalone programs, including failures and repair decisions.",
+    "Reconcile ID counts, truth values, first ranks, negative controls and per-direction prices in all nine overlapping search prefixes. Preserve both orderings.",
+    "Within the shared selector syntax, cross each ranking with both gate translations and with or without pricing returned lanes. Price each counterfactual against the corresponding original-order charge. Use only recorded IDs and actual program event counts. No new discovery on unexecuted candidates.",
+    "Verify the original timing run against every deterministic search, validation and service invoice."
+  ],
+  "limits": "The secondary gate experiment used at most two gates for native discovery and discrete dispatch between four address steps. Lane costs added to that trace are accounting counterfactuals. Any extrapolation beyond measured IDs must remain separate."
+}

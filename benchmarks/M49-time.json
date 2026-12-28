@@ -1,0 +1,2803 @@
+{
+  "machine": "x86_64",
+  "panels": {
+    "raw/direct/IC-P/original": {
+      "256": {
+        "charges": {
+          "probe": {
+            "material": 12966,
+            "peak": 59,
+            "work": 712736
+          },
+          "service": {
+            "forward": 34368,
+            "forward_peak": 401,
+            "reverse": 34368,
+            "reverse_peak": 407,
+            "work": 68736
+          },
+          "validation": {
+            "forward": 37248,
+            "forward_peak": 121,
+            "reverse": 37248,
+            "reverse_peak": 125,
+            "work": 74496
+          }
+        },
+        "complete": 1,
+        "count": 1,
+        "times": {
+          "enumerate": [
+            25993003,
+            25996197
+          ],
+          "probe": [
+            587754591,
+            587588845
+          ],
+          "service": [
+            61163827,
+            61167914
+          ],
+          "sort": [
+            986216,
+            988202
+          ],
+          "validation": [
+            72063412,
+            71808428
+          ]
+        },
+        "total": [
+          750218518,
+          749293178
+        ]
+      },
+      "512": {
+        "charges": {
+          "probe": {
+            "material": 26374,
+            "peak": 61,
+            "work": 1559008
+          },
+          "service": {
+            "forward": 34368,
+            "forward_peak": 401,
+            "reverse": 34368,
+            "reverse_peak": 407,
+            "work": 68736
+          },
+          "validation": {
+            "forward": 37248,
+            "forward_peak": 121,
+            "reverse": 37248,
+            "reverse_peak": 125,
+            "work": 74496
+          }
+        },
+        "complete": 1,
+        "count": 1,
+        "times": {
+          "enumerate": [
+            25993003,
+            25996197
+          ],
+          "probe": [
+            1273865344,
+            1273047316
+          ],
+          "service": [
+            61163827,
+            61167914
+          ],
+          "sort": [
+            986216,
+            988202
+          ],
+          "validation": [
+            72063412,
+            71808428
+          ]
+        },
+        "total": [
+          1439338004,
+          1437074249
+        ]
+      },
+      "64": {
+        "charges": {
+          "probe": {
+            "material": 3220,
+            "peak": 57,
+            "work": 166816
+          },
+          "service": {
+            "forward": 34368,
+            "forward_peak": 401,
+            "reverse": 34368,
+            "reverse_peak": 407,
+            "work": 68736
+          },
+          "validation": {
+            "forward": 37248,
+            "forward_peak": 121,
+            "reverse": 37248,
+            "reverse_peak": 125,
+            "work": 74496
+          }
+        },
+        "complete": 1,
+        "count": 1,
+        "times": {
+          "enumerate": [
+            25993003,
+            25996197
+          ],
+          "probe": [
+            138008131,
+            138062685
+          ],
+          "service": [
+            61163827,
+            61167914
+          ],
+          "sort": [
+            986216,
+            988202
+          ],
+          "validation": [
+            72063412,
+            71808428
+          ]
+        },
+        "total": [
+          299144178,
+          298595977
+        ]
+      }
+    },
+    "raw/direct/IC-P/ports": {
+      "256": {
+        "charges": {
+          "probe": {
+            "material": 13568,
+            "peak": 61,
+            "work": 798480
+          },
+          "service": {
+            "forward": 34368,
+            "forward_peak": 401,
+            "reverse": 34368,
+            "reverse_peak": 407,
+            "work": 68736
+          },
+          "validation": {
+            "forward": 37248,
+            "forward_peak": 121,
+            "reverse": 37248,
+            "reverse_peak": 125,
+            "work": 74496
+          }
+        },
+        "complete": 1,
+        "count": 1,
+        "times": {
+          "enumerate": [
+            8819008,
+            8821683
+          ],
+          "probe": [
+            686228124,
+            686232531
+          ],
+          "service": [
+            59205659,
+            59117771
+          ],
+          "sort": [
+            6761089,
+            6763458
+          ],
+          "validation": [
+            71595392,
+            71588537
+          ]
+        },
+        "total": [
+          835967032,
+          835426164
+        ]
+      },
+      "512": {
+        "charges": {
+          "probe": {
+            "material": 26958,
+            "peak": 63,
+            "work": 1543520
+          },
+          "service": {
+            "forward": 34368,
+            "forward_peak": 401,
+            "reverse": 34368,
+            "reverse_peak": 407,
+            "work": 68736
+          },
+          "validation": {
+            "forward": 37248,
+            "forward_peak": 121,
+            "reverse": 37248,
+            "reverse_peak": 125,
+            "work": 74496
+          }
+        },
+        "complete": 1,
+        "count": 1,
+        "times": {
+          "enumerate": [
+            8819008,
+            8821683
+          ],
+          "probe": [
+            1329264110,
+            1329920161
+          ],
+          "service": [
+            59205659,
+            59117771
+          ],
+          "sort": [
+            6761089,
+            6763458
+          ],
+          "validation": [
+            71595392,
+            71588537
+          ]
+        },
+        "total": [
+          1482353890,
+          1481341348
+        ]
+      },
+      "64": {
+        "charges": {
+          "probe": {
+            "material": 3256,
+            "peak": 57,
+            "work": 180576
+          },
+          "service": {
+            "forward": 34368,
+            "forward_peak": 401,
+            "reverse": 34368,
+            "reverse_peak": 407,
+            "work": 68736
+          },
+          "validation": {
+            "forward": 37248,
+            "forward_peak": 121,
+            "reverse": 37248,
+            "reverse_peak": 125,
+            "work": 74496
+          }
+        },
+        "complete": 1,
+        "count": 1,
+        "times": {
+          "enumerate": [
+            8819008,
+            8821683
+          ],
+          "probe": [
+            153007928,
+            153060197
+          ],
+          "service": [
+            59205659,
+            59117771
+          ],
+          "sort": [
+            6761089,
+            6763458
+          ],
+          "validation": [
+            71595392,
+            71588537
+          ]
+        },
+        "total": [
+          300017940,
+          299923289
+        ]
+      }
+    },
+    "raw/direct/IC-S/original": {
+      "256": {
+        "charges": {
+          "probe": {
+            "material": 10122,
+            "peak": 45,
+            "work": 486368
+          },
+          "service": {
+            "forward": 20640,
+            "forward_peak": 277,
+            "reverse": 20640,
+            "reverse_peak": 275,
+            "work": 41280
+          },
+          "validation": {
+            "forward": 22656,
+            "forward_peak": 85,
+            "reverse": 22656,
+            "reverse_peak": 87,
+            "work": 45312
+          }
+        },
+        "complete": 1,
+        "count": 1,
+        "times": {
+          "enumerate": [
+            29766594,
+            57691328
+          ],
+          "probe": [
+            417377984,
+            424905964
+          ],
+          "service": [
+            46562141,
+            46566500
+          ],
+          "sort": [
+            445497,
+            445800
+          ],
+          "validation": [
+            56290759,
+            58929670
+          ]
+        },
+        "total": [
+          553248475,
+          590621725
+        ]
+      },
+      "512": {
+        "charges": {
+          "probe": {
+            "material": 20682,
+            "peak": 47,
+            "work": 1018048
+          },
+          "service": {
+            "forward": 20640,
+            "forward_peak": 277,
+            "reverse": 20640,
+            "reverse_peak": 275,
+            "work": 41280
+          },
+          "validation": {
+            "forward": 22656,
+            "forward_peak": 85,
+            "reverse": 22656,
+            "reverse_peak": 87,
+            "work": 45312
+          }
+        },
+        "complete": 1,
+        "count": 1,
+        "times": {
+          "enumerate": [
+            29766594,
+            57691328
+          ],
+          "probe": [
+            877527560,
+            879920114
+          ],
+          "service": [
+            46562141,
+            46566500
+          ],
+          "sort": [
+            445497,
+            445800
+          ],
+          "validation": [
+            56290759,
+            58929670
+          ]
+        },
+        "total": [
+          1024353017,
+          1047351219
+        ]
+      },
+      "64": {
+        "charges": {
+          "probe": {
+            "material": 2516,
+            "peak": 43,
+            "work": 113312
+          },
+          "service": {
+            "forward": 20640,
+            "forward_peak": 277,
+            "reverse": 20640,
+            "reverse_peak": 275,
+            "work": 41280
+          },
+          "validation": {
+            "forward": 22656,
+            "forward_peak": 85,
+            "reverse": 22656,
+            "reverse_peak": 87,
+            "work": 45312
+          }
+        },
+        "complete": 1,
+        "count": 1,
+        "times": {
+          "enumerate": [
+            29766594,
+            57691328
+          ],
+          "probe": [
+            92387206,
+            100458189
+          ],
+          "service": [
+            46562141,
+            46566500
+          ],
+          "sort": [
+            445497,
+            445800
+          ],
+          "validation": [
+            56290759,
+            58929670
+          ]
+        },
+        "total": [
+          226436454,
+          264448241
+        ]
+      }
+    },
+    "raw/direct/IC-S/ports": {
+      "256": {
+        "charges": {
+          "probe": {
+            "material": 10628,
+            "peak": 47,
+            "work": 535952
+          },
+          "service": {
+            "forward": 42816,
+            "forward_peak": 301,
+            "reverse": 42816,
+            "reverse_peak": 305,
+            "work": 85632
+          },
+          "validation": {
+            "forward": 46848,
+            "forward_peak": 91,
+            "reverse": 46848,
+            "reverse_peak": 95,
+            "work": 93696
+          }
+        },
+        "complete": 2,
+        "count": 2,
+        "times": {
+          "enumerate": [
+            10242425,
+            10167671
+          ],
+          "probe": [
+            491500640,
+            491572817
+          ],
+          "service": [
+            100007198,
+            99932780
+          ],
+          "sort": [
+            6262183,
+            6258320
+          ],
+          "validation": [
+            88582701,
+            88589520
+          ]
+        },
+        "total": [
+          698415134,
+          698154291
+        ]
+      },
+      "512": {
+        "charges": {
+          "probe": {
+            "material": 21070,
+            "peak": 47,
+            "work": 1039072
+          },
+          "service": {
+            "forward": 42816,
+            "forward_peak": 301,
+            "reverse": 42816,
+            "reverse_peak": 305,
+            "work": 85632
+          },
+          "validation": {
+            "forward": 46848,
+            "forward_peak": 91,
+            "reverse": 46848,
+            "reverse_peak": 95,
+            "work": 93696
+          }
+        },
+        "complete": 2,
+        "count": 2,
+        "times": {
+          "enumerate": [
+            10242425,
+            10167671
+          ],
+          "probe": [
+            923675256,
+            923922674
+          ],
+          "service": [
+            100007198,
+            99932780
+          ],
+          "sort": [
+            6262183,
+            6258320
+          ],
+          "validation": [
+            88582701,
+            88589520
+          ]
+        },
+        "total": [
+          1132518314,
+          1132044032
+        ]
+      },
+      "64": {
+        "charges": {
+          "probe": {
+            "material": 2556,
+            "peak": 47,
+            "work": 122240
+          },
+          "service": {
+            "forward": 42816,
+            "forward_peak": 301,
+            "reverse": 42816,
+            "reverse_peak": 305,
+            "work": 85632
+          },
+          "validation": {
+            "forward": 46848,
+            "forward_peak": 91,
+            "reverse": 46848,
+            "reverse_peak": 95,
+            "work": 93696
+          }
+        },
+        "complete": 2,
+        "count": 2,
+        "times": {
+          "enumerate": [
+            10242425,
+            10167671
+          ],
+          "probe": [
+            111467171,
+            111505398
+          ],
+          "service": [
+            100007198,
+            99932780
+          ],
+          "sort": [
+            6262183,
+            6258320
+          ],
+          "validation": [
+            88582701,
+            88589520
+          ]
+        },
+        "total": [
+          317033397,
+          316873183
+        ]
+      }
+    },
+    "raw/direct/reversible/original": {
+      "256": {
+        "charges": {
+          "probe": {
+            "material": 455,
+            "peak": 5,
+            "work": 29120
+          },
+          "service": {
+            "forward": 36608,
+            "forward_peak": 50,
+            "reverse": 36608,
+            "reverse_peak": 50,
+            "work": 73216
+          },
+          "validation": {
+            "forward": 36608,
+            "forward_peak": 24,
+            "reverse": 36608,
+            "reverse_peak": 24,
+            "work": 73216
+          }
+        },
+        "complete": 12,
+        "count": 12,
+        "times": {
+          "enumerate": [
+            164046239,
+            163952891
+          ],
+          "probe": [
+            246710928,
+            244283004
+          ],
+          "service": [
+            299777698,
+            285079911
+          ],
+          "sort": [
+            3790289,
+            3787399
+          ],
+          "validation": [
+            404750013,
+            396416114
+          ]
+        },
+        "total": [
+          1121424100,
+          1095707788
+        ]
+      },
+      "512": {
+        "charges": {
+          "probe": {
+            "material": 967,
+            "peak": 5,
+            "work": 61888
+          },
+          "service": {
+            "forward": 73216,
+            "forward_peak": 50,
+            "reverse": 73216,
+            "reverse_peak": 50,
+            "work": 146432
+          },
+          "validation": {
+            "forward": 73216,
+            "forward_peak": 24,
+            "reverse": 73216,
+            "reverse_peak": 24,
+            "work": 146432
+          }
+        },
+        "complete": 23,
+        "count": 23,
+        "times": {
+          "enumerate": [
+            164046239,
+            163952891
+          ],
+          "probe": [
+            475143549,
+            472787827
+          ],
+          "service": [
+            638497391,
+            622344271
+          ],
+          "sort": [
+            3790289,
+            3787399
+          ],
+          "validation": [
+            859602408,
+            851209236
+          ]
+        },
+        "total": [
+          2146617377,
+          2119223572
+        ]
+      },
+      "64": {
+        "charges": {
+          "probe": {
+            "material": 71,
+            "peak": 5,
+            "work": 4544
+          },
+          "service": {
+            "forward": 36608,
+            "forward_peak": 50,
+            "reverse": 36608,
+            "reverse_peak": 50,
+            "work": 73216
+          },
+          "validation": {
+            "forward": 36608,
+            "forward_peak": 24,
+            "reverse": 36608,
+            "reverse_peak": 24,
+            "work": 73216
+          }
+        },
+        "complete": 12,
+        "count": 12,
+        "times": {
+          "enumerate": [
+            164046239,
+            163952891
+          ],
+          "probe": [
+            47781865,
+            47475511
+          ],
+          "service": [
+            299777698,
+            285079911
+          ],
+          "sort": [
+            3790289,
+            3787399
+          ],
+          "validation": [
+            404750013,
+            396416114
+          ]
+        },
+        "total": [
+          921172645,
+          897680937
+        ]
+      }
+    },
+    "raw/direct/reversible/ports": {
+      "256": {
+        "charges": {
+          "probe": {
+            "material": 622,
+            "peak": 5,
+            "work": 39808
+          },
+          "service": {
+            "forward": 366592,
+            "forward_peak": 52,
+            "reverse": 366592,
+            "reverse_peak": 52,
+            "work": 733184
+          },
+          "validation": {
+            "forward": 366592,
+            "forward_peak": 26,
+            "reverse": 366592,
+            "reverse_peak": 26,
+            "work": 733184
+          }
+        },
+        "complete": 108,
+        "count": 108,
+        "times": {
+          "enumerate": [
+            203676856,
+            203599912
+          ],
+          "probe": [
+            266790985,
+            266730732
+          ],
+          "service": [
+            2943780267,
+            2942006142
+          ],
+          "sort": [
+            121018542,
+            121026555
+          ],
+          "validation": [
+            3849527267,
+            3846522006
+          ]
+        },
+        "total": [
+          7391500222,
+          7385741182
+        ]
+      },
+      "512": {
+        "charges": {
+          "probe": {
+            "material": 1390,
+            "peak": 5,
+            "work": 88960
+          },
+          "service": {
+            "forward": 520704,
+            "forward_peak": 52,
+            "reverse": 520704,
+            "reverse_peak": 52,
+            "work": 1041408
+          },
+          "validation": {
+            "forward": 520704,
+            "forward_peak": 26,
+            "reverse": 520704,
+            "reverse_peak": 26,
+            "work": 1041408
+          }
+        },
+        "complete": 151,
+        "count": 151,
+        "times": {
+          "enumerate": [
+            203676856,
+            203599912
+          ],
+          "probe": [
+            537361173,
+            537210514
+          ],
+          "service": [
+            4197522399,
+            4192425855
+          ],
+          "sort": [
+            121018542,
+            121026555
+          ],
+          "validation": [
+            5445653481,
+            5438121426
+          ]
+        },
+        "total": [
+          10517279933,
+          10503170687
+        ]
+      },
+      "64": {
+        "charges": {
+          "probe": {
+            "material": 115,
+            "peak": 5,
+            "work": 7360
+          },
+          "service": {
+            "forward": 126464,
+            "forward_peak": 51,
+            "reverse": 126464,
+            "reverse_peak": 51,
+            "work": 252928
+          },
+          "validation": {
+            "forward": 126464,
+            "forward_peak": 25,
+            "reverse": 126464,
+            "reverse_peak": 25,
+            "work": 252928
+          }
+        },
+        "complete": 39,
+        "count": 39,
+        "times": {
+          "enumerate": [
+            203676856,
+            203599912
+          ],
+          "probe": [
+            62754372,
+            62716220
+          ],
+          "service": [
+            1049193027,
+            1048446944
+          ],
+          "sort": [
+            121018542,
+            121026555
+          ],
+          "validation": [
+            1392353624,
+            1391434857
+          ]
+        },
+        "total": [
+          2830821217,
+          2828804508
+        ]
+      }
+    },
+    "raw/wrapped/IC-P/original": {
+      "256": {
+        "charges": {
+          "probe": {
+            "material": 17872,
+            "peak": 89,
+            "work": 1240416
+          },
+          "service": {
+            "forward": 256640,
+            "forward_peak": 497,
+            "reverse": 256640,
+            "reverse_peak": 513,
+            "work": 513280
+          },
+          "validation": {
+            "forward": 273920,
+            "forward_peak": 145,
+            "reverse": 273920,
+            "reverse_peak": 155,
+            "work": 547840
+          }
+        },
+        "complete": 6,
+        "count": 6,
+        "times": {
+          "enumerate": [
+            6323066,
+            6325513
+          ],
+          "probe": [
+            1046442271,
+            1044770792
+          ],
+          "service": [
+            567592906,
+            476506036
+          ],
+          "sort": [
+            427678,
+            428047
+          ],
+          "validation": [
+            620843950,
+            523439027
+          ]
+        },
+        "total": [
+          2244380025,
+          2053819456
+        ]
+      },
+      "512": {
+        "charges": {
+          "probe": {
+            "material": 36224,
+            "peak": 89,
+            "work": 2817312
+          },
+          "service": {
+            "forward": 256640,
+            "forward_peak": 497,
+            "reverse": 256640,
+            "reverse_peak": 513,
+            "work": 513280
+          },
+          "validation": {
+            "forward": 273920,
+            "forward_peak": 145,
+            "reverse": 273920,
+            "reverse_peak": 155,
+            "work": 547840
+          }
+        },
+        "complete": 6,
+        "count": 6,
+        "times": {
+          "enumerate": [
+            6323066,
+            6325513
+          ],
+          "probe": [
+            2384884697,
+            2383571662
+          ],
+          "service": [
+            567592906,
+            476506036
+          ],
+          "sort": [
+            427678,
+            428047
+          ],
+          "validation": [
+            620843950,
+            523439027
+          ]
+        },
+        "total": [
+          3585675346,
+          3395132634
+        ]
+      },
+      "64": {
+        "charges": {
+          "probe": {
+            "material": 4404,
+            "peak": 83,
+            "work": 308240
+          },
+          "service": {
+            "forward": 256640,
+            "forward_peak": 497,
+            "reverse": 256640,
+            "reverse_peak": 513,
+            "work": 513280
+          },
+          "validation": {
+            "forward": 273920,
+            "forward_peak": 145,
+            "reverse": 273920,
+            "reverse_peak": 155,
+            "work": 547840
+          }
+        },
+        "complete": 6,
+        "count": 6,
+        "times": {
+          "enumerate": [
+            6323066,
+            6325513
+          ],
+          "probe": [
+            263453081,
+            261604743
+          ],
+          "service": [
+            567592906,
+            476506036
+          ],
+          "sort": [
+            427678,
+            428047
+          ],
+          "validation": [
+            620843950,
+            523439027
+          ]
+        },
+        "total": [
+          1459628258,
+          1269069785
+        ]
+      }
+    },
+    "raw/wrapped/IC-P/ports": {
+      "256": {
+        "charges": {
+          "probe": {
+            "material": 18524,
+            "peak": 83,
+            "work": 1222688
+          },
+          "service": {
+            "forward": 256640,
+            "forward_peak": 497,
+            "reverse": 256640,
+            "reverse_peak": 513,
+            "work": 513280
+          },
+          "validation": {
+            "forward": 273920,
+            "forward_peak": 145,
+            "reverse": 273920,
+            "reverse_peak": 155,
+            "work": 547840
+          }
+        },
+        "complete": 6,
+        "count": 6,
+        "times": {
+          "enumerate": [
+            5249218,
+            5252037
+          ],
+          "probe": [
+            1060811612,
+            1061379222
+          ],
+          "service": [
+            481809534,
+            479753739
+          ],
+          "sort": [
+            3391027,
+            3392837
+          ],
+          "validation": [
+            519318959,
+            518960562
+          ]
+        },
+        "total": [
+          2073918171,
+          2071363631
+        ]
+      },
+      "512": {
+        "charges": {
+          "probe": {
+            "material": 36512,
+            "peak": 89,
+            "work": 2480672
+          },
+          "service": {
+            "forward": 256640,
+            "forward_peak": 497,
+            "reverse": 256640,
+            "reverse_peak": 513,
+            "work": 513280
+          },
+          "validation": {
+            "forward": 273920,
+            "forward_peak": 145,
+            "reverse": 273920,
+            "reverse_peak": 155,
+            "work": 547840
+          }
+        },
+        "complete": 6,
+        "count": 6,
+        "times": {
+          "enumerate": [
+            5249218,
+            5252037
+          ],
+          "probe": [
+            2147462186,
+            2148275474
+          ],
+          "service": [
+            481809534,
+            479753739
+          ],
+          "sort": [
+            3391027,
+            3392837
+          ],
+          "validation": [
+            519318959,
+            518960562
+          ]
+        },
+        "total": [
+          3163331941,
+          3160775062
+        ]
+      },
+      "64": {
+        "charges": {
+          "probe": {
+            "material": 4536,
+            "peak": 77,
+            "work": 304992
+          },
+          "service": {
+            "forward": 256640,
+            "forward_peak": 497,
+            "reverse": 256640,
+            "reverse_peak": 513,
+            "work": 513280
+          },
+          "validation": {
+            "forward": 273920,
+            "forward_peak": 145,
+            "reverse": 273920,
+            "reverse_peak": 155,
+            "work": 547840
+          }
+        },
+        "complete": 6,
+        "count": 6,
+        "times": {
+          "enumerate": [
+            5249218,
+            5252037
+          ],
+          "probe": [
+            311552358,
+            311602054
+          ],
+          "service": [
+            481809534,
+            479753739
+          ],
+          "sort": [
+            3391027,
+            3392837
+          ],
+          "validation": [
+            519318959,
+            518960562
+          ]
+        },
+        "total": [
+          1322391510,
+          1319908595
+        ]
+      }
+    },
+    "raw/wrapped/IC-S/original": {
+      "256": {
+        "charges": {
+          "probe": {
+            "material": 12932,
+            "peak": 63,
+            "work": 760256
+          },
+          "service": {
+            "forward": 152512,
+            "forward_peak": 333,
+            "reverse": 152512,
+            "reverse_peak": 339,
+            "work": 305024
+          },
+          "validation": {
+            "forward": 164608,
+            "forward_peak": 99,
+            "reverse": 164608,
+            "reverse_peak": 105,
+            "work": 329216
+          }
+        },
+        "complete": 6,
+        "count": 6,
+        "times": {
+          "enumerate": [
+            5855260,
+            5857968
+          ],
+          "probe": [
+            650698380,
+            650562207
+          ],
+          "service": [
+            294459997,
+            294297240
+          ],
+          "sort": [
+            238918,
+            238650
+          ],
+          "validation": [
+            306178321,
+            305186732
+          ]
+        },
+        "total": [
+          1261297355,
+          1257997621
+        ]
+      },
+      "512": {
+        "charges": {
+          "probe": {
+            "material": 26332,
+            "peak": 63,
+            "work": 1694752
+          },
+          "service": {
+            "forward": 152512,
+            "forward_peak": 333,
+            "reverse": 152512,
+            "reverse_peak": 339,
+            "work": 305024
+          },
+          "validation": {
+            "forward": 164608,
+            "forward_peak": 99,
+            "reverse": 164608,
+            "reverse_peak": 105,
+            "work": 329216
+          }
+        },
+        "complete": 6,
+        "count": 6,
+        "times": {
+          "enumerate": [
+            5855260,
+            5857968
+          ],
+          "probe": [
+            1487904652,
+            1487098041
+          ],
+          "service": [
+            294459997,
+            294297240
+          ],
+          "sort": [
+            238918,
+            238650
+          ],
+          "validation": [
+            306178321,
+            305186732
+          ]
+        },
+        "total": [
+          2101443791,
+          2096667782
+        ]
+      },
+      "64": {
+        "charges": {
+          "probe": {
+            "material": 3188,
+            "peak": 57,
+            "work": 190656
+          },
+          "service": {
+            "forward": 152512,
+            "forward_peak": 333,
+            "reverse": 152512,
+            "reverse_peak": 339,
+            "work": 305024
+          },
+          "validation": {
+            "forward": 164608,
+            "forward_peak": 99,
+            "reverse": 164608,
+            "reverse_peak": 105,
+            "work": 329216
+          }
+        },
+        "complete": 6,
+        "count": 6,
+        "times": {
+          "enumerate": [
+            5855260,
+            5857968
+          ],
+          "probe": [
+            169835529,
+            169807047
+          ],
+          "service": [
+            294459997,
+            294297240
+          ],
+          "sort": [
+            238918,
+            238650
+          ],
+          "validation": [
+            306178321,
+            305186732
+          ]
+        },
+        "total": [
+          779095609,
+          776072518
+        ]
+      }
+    },
+    "raw/wrapped/IC-S/ports": {
+      "256": {
+        "charges": {
+          "probe": {
+            "material": 13440,
+            "peak": 57,
+            "work": 779232
+          },
+          "service": {
+            "forward": 1985472,
+            "forward_peak": 373,
+            "reverse": 1985472,
+            "reverse_peak": 379,
+            "work": 3970944
+          },
+          "validation": {
+            "forward": 2126592,
+            "forward_peak": 109,
+            "reverse": 2126592,
+            "reverse_peak": 115,
+            "work": 4253184
+          }
+        },
+        "complete": 70,
+        "count": 70,
+        "times": {
+          "enumerate": [
+            6656582,
+            6659020
+          ],
+          "probe": [
+            752082466,
+            752627099
+          ],
+          "service": [
+            3973547469,
+            3972500456
+          ],
+          "sort": [
+            4053964,
+            4055393
+          ],
+          "validation": [
+            3975275649,
+            3969872955
+          ]
+        },
+        "total": [
+          8717992073,
+          8710620893
+        ]
+      },
+      "512": {
+        "charges": {
+          "probe": {
+            "material": 26476,
+            "peak": 63,
+            "work": 1555360
+          },
+          "service": {
+            "forward": 1985472,
+            "forward_peak": 373,
+            "reverse": 1985472,
+            "reverse_peak": 379,
+            "work": 3970944
+          },
+          "validation": {
+            "forward": 2126592,
+            "forward_peak": 109,
+            "reverse": 2126592,
+            "reverse_peak": 115,
+            "work": 4253184
+          }
+        },
+        "complete": 70,
+        "count": 70,
+        "times": {
+          "enumerate": [
+            6656582,
+            6659020
+          ],
+          "probe": [
+            1421776408,
+            1422461947
+          ],
+          "service": [
+            3973547469,
+            3972500456
+          ],
+          "sort": [
+            4053964,
+            4055393
+          ],
+          "validation": [
+            3975275649,
+            3969872955
+          ]
+        },
+        "total": [
+          9390216050,
+          9382489357
+        ]
+      },
+      "64": {
+        "charges": {
+          "probe": {
+            "material": 3312,
+            "peak": 57,
+            "work": 196352
+          },
+          "service": {
+            "forward": 1678048,
+            "forward_peak": 373,
+            "reverse": 1678048,
+            "reverse_peak": 379,
+            "work": 3356096
+          },
+          "validation": {
+            "forward": 1796992,
+            "forward_peak": 109,
+            "reverse": 1796992,
+            "reverse_peak": 115,
+            "work": 3593984
+          }
+        },
+        "complete": 59,
+        "count": 59,
+        "times": {
+          "enumerate": [
+            6656582,
+            6659020
+          ],
+          "probe": [
+            207106080,
+            207192635
+          ],
+          "service": [
+            3354788681,
+            3353782888
+          ],
+          "sort": [
+            4053964,
+            4055393
+          ],
+          "validation": [
+            3358975757,
+            3357552645
+          ]
+        },
+        "total": [
+          6934814234,
+          6932022735
+        ]
+      }
+    },
+    "raw/wrapped/reversible/original": {
+      "256": {
+        "charges": {
+          "probe": {
+            "material": 1166,
+            "peak": 6,
+            "work": 74624
+          },
+          "service": {
+            "forward": 106496,
+            "forward_peak": 57,
+            "reverse": 106496,
+            "reverse_peak": 57,
+            "work": 212992
+          },
+          "validation": {
+            "forward": 106496,
+            "forward_peak": 29,
+            "reverse": 106496,
+            "reverse_peak": 29,
+            "work": 212992
+          }
+        },
+        "complete": 26,
+        "count": 26,
+        "times": {
+          "enumerate": [
+            400195728,
+            398110091
+          ],
+          "probe": [
+            329059440,
+            329217699
+          ],
+          "service": [
+            844200614,
+            844287786
+          ],
+          "sort": [
+            15381976,
+            15385057
+          ],
+          "validation": [
+            1014755179,
+            1014781695
+          ]
+        },
+        "total": [
+          2607106070,
+          2604976861
+        ]
+      },
+      "512": {
+        "charges": {
+          "probe": {
+            "material": 2446,
+            "peak": 6,
+            "work": 156544
+          },
+          "service": {
+            "forward": 180480,
+            "forward_peak": 58,
+            "reverse": 180480,
+            "reverse_peak": 58,
+            "work": 360960
+          },
+          "validation": {
+            "forward": 180480,
+            "forward_peak": 30,
+            "reverse": 180480,
+            "reverse_peak": 30,
+            "work": 360960
+          }
+        },
+        "complete": 43,
+        "count": 43,
+        "times": {
+          "enumerate": [
+            400195728,
+            398110091
+          ],
+          "probe": [
+            691773533,
+            692219770
+          ],
+          "service": [
+            1474212203,
+            1474064706
+          ],
+          "sort": [
+            15381976,
+            15385057
+          ],
+          "validation": [
+            1779156442,
+            1779163136
+          ]
+        },
+        "total": [
+          4368391345,
+          4365231434
+        ]
+      },
+      "64": {
+        "charges": {
+          "probe": {
+            "material": 206,
+            "peak": 6,
+            "work": 13184
+          },
+          "service": {
+            "forward": 45568,
+            "forward_peak": 56,
+            "reverse": 45568,
+            "reverse_peak": 56,
+            "work": 91136
+          },
+          "validation": {
+            "forward": 45568,
+            "forward_peak": 28,
+            "reverse": 45568,
+            "reverse_peak": 28,
+            "work": 91136
+          }
+        },
+        "complete": 12,
+        "count": 12,
+        "times": {
+          "enumerate": [
+            400195728,
+            398110091
+          ],
+          "probe": [
+            77877128,
+            77873016
+          ],
+          "service": [
+            371565644,
+            371603396
+          ],
+          "sort": [
+            15381976,
+            15385057
+          ],
+          "validation": [
+            441460200,
+            441492064
+          ]
+        },
+        "total": [
+          1307356066,
+          1305236557
+        ]
+      }
+    },
+    "raw/wrapped/reversible/ports": {
+      "256": {
+        "charges": {
+          "probe": {
+            "material": 1500,
+            "peak": 6,
+            "work": 96000
+          },
+          "service": {
+            "forward": 484352,
+            "forward_peak": 61,
+            "reverse": 484352,
+            "reverse_peak": 61,
+            "work": 968704
+          },
+          "validation": {
+            "forward": 484352,
+            "forward_peak": 33,
+            "reverse": 484352,
+            "reverse_peak": 33,
+            "work": 968704
+          }
+        },
+        "complete": 108,
+        "count": 108,
+        "times": {
+          "enumerate": [
+            146043565,
+            146054613
+          ],
+          "probe": [
+            432872503,
+            411183030
+          ],
+          "service": [
+            4162869117,
+            4124044844
+          ],
+          "sort": [
+            102256141,
+            100324318
+          ],
+          "validation": [
+            5138810622,
+            5099565527
+          ]
+        },
+        "total": [
+          9992360071,
+          9887980635
+        ]
+      },
+      "512": {
+        "charges": {
+          "probe": {
+            "material": 3292,
+            "peak": 6,
+            "work": 210688
+          },
+          "service": {
+            "forward": 693504,
+            "forward_peak": 61,
+            "reverse": 693504,
+            "reverse_peak": 61,
+            "work": 1387008
+          },
+          "validation": {
+            "forward": 693504,
+            "forward_peak": 33,
+            "reverse": 693504,
+            "reverse_peak": 33,
+            "work": 1387008
+          }
+        },
+        "complete": 151,
+        "count": 151,
+        "times": {
+          "enumerate": [
+            146043565,
+            146054613
+          ],
+          "probe": [
+            889481065,
+            867903356
+          ],
+          "service": [
+            5997036321,
+            5900753225
+          ],
+          "sort": [
+            102256141,
+            100324318
+          ],
+          "validation": [
+            7414589752,
+            7242653038
+          ]
+        },
+        "total": [
+          14616755664,
+          14271058615
+        ]
+      },
+      "64": {
+        "charges": {
+          "probe": {
+            "material": 294,
+            "peak": 6,
+            "work": 18816
+          },
+          "service": {
+            "forward": 163072,
+            "forward_peak": 58,
+            "reverse": 163072,
+            "reverse_peak": 58,
+            "work": 326144
+          },
+          "validation": {
+            "forward": 163072,
+            "forward_peak": 30,
+            "reverse": 163072,
+            "reverse_peak": 30,
+            "work": 326144
+          }
+        },
+        "complete": 39,
+        "count": 39,
+        "times": {
+          "enumerate": [
+            146043565,
+            146054613
+          ],
+          "probe": [
+            93201450,
+            93307217
+          ],
+          "service": [
+            1311344931,
+            1311084978
+          ],
+          "sort": [
+            102256141,
+            100324318
+          ],
+          "validation": [
+            1615732823,
+            1613716731
+          ]
+        },
+        "total": [
+          3270995472,
+          3266610322
+        ]
+      }
+    },
+    "selectors/wrapped/IC-P/original": {
+      "256": {
+        "charges": {
+          "probe": {
+            "material": 19296,
+            "peak": 87,
+            "work": 1320128
+          },
+          "service": {
+            "forward": 3369600,
+            "forward_peak": 547,
+            "reverse": 3369600,
+            "reverse_peak": 563,
+            "work": 6739200
+          },
+          "validation": {
+            "forward": 3571200,
+            "forward_peak": 157,
+            "reverse": 3571200,
+            "reverse_peak": 169,
+            "work": 7142400
+          }
+        },
+        "complete": 70,
+        "count": 70,
+        "times": {
+          "enumerate": [
+            11996295,
+            11998823
+          ],
+          "probe": [
+            1270561832,
+            1267340504
+          ],
+          "service": [
+            7472908323,
+            7448910550
+          ],
+          "sort": [
+            992623,
+            994307
+          ],
+          "validation": [
+            7817985194,
+            7802572620
+          ]
+        },
+        "total": [
+          16581192441,
+          16537630360
+        ]
+      },
+      "512": {
+        "charges": {
+          "probe": {
+            "material": 39984,
+            "peak": 93,
+            "work": 2988208
+          },
+          "service": {
+            "forward": 6546816,
+            "forward_peak": 603,
+            "reverse": 6546816,
+            "reverse_peak": 619,
+            "work": 13093632
+          },
+          "validation": {
+            "forward": 6915456,
+            "forward_peak": 167,
+            "reverse": 6915456,
+            "reverse_peak": 183,
+            "work": 13830912
+          }
+        },
+        "complete": 128,
+        "count": 128,
+        "times": {
+          "enumerate": [
+            11996295,
+            11998823
+          ],
+          "probe": [
+            3044557622,
+            3037299862
+          ],
+          "service": [
+            15670345230,
+            15614117362
+          ],
+          "sort": [
+            992623,
+            994307
+          ],
+          "validation": [
+            16479661901,
+            16444833403
+          ]
+        },
+        "total": [
+          35220710950,
+          35120567267
+        ]
+      },
+      "64": {
+        "charges": {
+          "probe": {
+            "material": 4636,
+            "peak": 81,
+            "work": 321600
+          },
+          "service": {
+            "forward": 1774144,
+            "forward_peak": 547,
+            "reverse": 1774144,
+            "reverse_peak": 563,
+            "work": 3548288
+          },
+          "validation": {
+            "forward": 1880704,
+            "forward_peak": 157,
+            "reverse": 1880704,
+            "reverse_peak": 169,
+            "work": 3761408
+          }
+        },
+        "complete": 37,
+        "count": 37,
+        "times": {
+          "enumerate": [
+            11996295,
+            11998823
+          ],
+          "probe": [
+            322779851,
+            320623217
+          ],
+          "service": [
+            3951088786,
+            3934699014
+          ],
+          "sort": [
+            992623,
+            994307
+          ],
+          "validation": [
+            4130891752,
+            4122992854
+          ]
+        },
+        "total": [
+          8420595242,
+          8393599110
+        ]
+      }
+    },
+    "selectors/wrapped/IC-P/ports": {
+      "256": {
+        "charges": {
+          "probe": {
+            "material": 19352,
+            "peak": 91,
+            "work": 1314368
+          },
+          "service": {
+            "forward": 5183744,
+            "forward_peak": 593,
+            "reverse": 5183744,
+            "reverse_peak": 611,
+            "work": 10367488
+          },
+          "validation": {
+            "forward": 5483264,
+            "forward_peak": 163,
+            "reverse": 5483264,
+            "reverse_peak": 181,
+            "work": 10966528
+          }
+        },
+        "complete": 104,
+        "count": 104,
+        "times": {
+          "enumerate": [
+            12825817,
+            12810953
+          ],
+          "probe": [
+            1266192357,
+            1264659034
+          ],
+          "service": [
+            11355233061,
+            11312301625
+          ],
+          "sort": [
+            51243880,
+            51248354
+          ],
+          "validation": [
+            11477168819,
+            11434451468
+          ]
+        },
+        "total": [
+          24173782837,
+          24084764500
+        ]
+      },
+      "512": {
+        "charges": {
+          "probe": {
+            "material": 40088,
+            "peak": 93,
+            "work": 2977408
+          },
+          "service": {
+            "forward": 12469312,
+            "forward_peak": 603,
+            "reverse": 12469312,
+            "reverse_peak": 619,
+            "work": 24938624
+          },
+          "validation": {
+            "forward": 13157632,
+            "forward_peak": 167,
+            "reverse": 13157632,
+            "reverse_peak": 183,
+            "work": 26315264
+          }
+        },
+        "complete": 239,
+        "count": 239,
+        "times": {
+          "enumerate": [
+            12825817,
+            12810953
+          ],
+          "probe": [
+            2853936671,
+            2850538085
+          ],
+          "service": [
+            26681408677,
+            26622420904
+          ],
+          "sort": [
+            51243880,
+            51248354
+          ],
+          "validation": [
+            27488078826,
+            27421618245
+          ]
+        },
+        "total": [
+          57109565413,
+          56977432213
+        ]
+      },
+      "64": {
+        "charges": {
+          "probe": {
+            "material": 4652,
+            "peak": 79,
+            "work": 319744
+          },
+          "service": {
+            "forward": 2830144,
+            "forward_peak": 547,
+            "reverse": 2830144,
+            "reverse_peak": 563,
+            "work": 5660288
+          },
+          "validation": {
+            "forward": 3000064,
+            "forward_peak": 157,
+            "reverse": 3000064,
+            "reverse_peak": 169,
+            "work": 6000128
+          }
+        },
+        "complete": 59,
+        "count": 59,
+        "times": {
+          "enumerate": [
+            12825817,
+            12810953
+          ],
+          "probe": [
+            338487648,
+            338175073
+          ],
+          "service": [
+            6116724885,
+            6102016887
+          ],
+          "sort": [
+            51243880,
+            51248354
+          ],
+          "validation": [
+            6284572182,
+            6259513808
+          ]
+        },
+        "total": [
+          12809470182,
+          12768483066
+        ]
+      }
+    },
+    "selectors/wrapped/IC-S/original": {
+      "256": {
+        "charges": {
+          "probe": {
+            "material": 13644,
+            "peak": 61,
+            "work": 807936
+          },
+          "service": {
+            "forward": 1997760,
+            "forward_peak": 373,
+            "reverse": 1997760,
+            "reverse_peak": 379,
+            "work": 3995520
+          },
+          "validation": {
+            "forward": 2138880,
+            "forward_peak": 109,
+            "reverse": 2138880,
+            "reverse_peak": 115,
+            "work": 4277760
+          }
+        },
+        "complete": 70,
+        "count": 70,
+        "times": {
+          "enumerate": [
+            10475261,
+            10478152
+          ],
+          "probe": [
+            1002142012,
+            927576242
+          ],
+          "service": [
+            4314519125,
+            4025251101
+          ],
+          "sort": [
+            721195,
+            722056
+          ],
+          "validation": [
+            4458772773,
+            4091288685
+          ]
+        },
+        "total": [
+          9987692860,
+          9060664675
+        ]
+      },
+      "512": {
+        "charges": {
+          "probe": {
+            "material": 28212,
+            "peak": 65,
+            "work": 1818624
+          },
+          "service": {
+            "forward": 3877888,
+            "forward_peak": 401,
+            "reverse": 3877888,
+            "reverse_peak": 411,
+            "work": 7755776
+          },
+          "validation": {
+            "forward": 4135936,
+            "forward_peak": 115,
+            "reverse": 4135936,
+            "reverse_peak": 123,
+            "work": 8271872
+          }
+        },
+        "complete": 128,
+        "count": 128,
+        "times": {
+          "enumerate": [
+            10475261,
+            10478152
+          ],
+          "probe": [
+            2150074114,
+            2037075227
+          ],
+          "service": [
+            8780728045,
+            8404966747
+          ],
+          "sort": [
+            721195,
+            722056
+          ],
+          "validation": [
+            9246919817,
+            8767020844
+          ]
+        },
+        "total": [
+          20396692408,
+          19231429676
+        ]
+      },
+      "64": {
+        "charges": {
+          "probe": {
+            "material": 3304,
+            "peak": 57,
+            "work": 197376
+          },
+          "service": {
+            "forward": 1051936,
+            "forward_peak": 373,
+            "reverse": 1051936,
+            "reverse_peak": 379,
+            "work": 2103872
+          },
+          "validation": {
+            "forward": 1126528,
+            "forward_peak": 109,
+            "reverse": 1126528,
+            "reverse_peak": 115,
+            "work": 2253056
+          }
+        },
+        "complete": 37,
+        "count": 37,
+        "times": {
+          "enumerate": [
+            10475261,
+            10478152
+          ],
+          "probe": [
+            192089692,
+            192166866
+          ],
+          "service": [
+            2449243401,
+            2165604769
+          ],
+          "sort": [
+            721195,
+            722056
+          ],
+          "validation": [
+            2547039605,
+            2182544191
+          ]
+        },
+        "total": [
+          5344849867,
+          4553493478
+        ]
+      }
+    },
+    "selectors/wrapped/IC-S/ports": {
+      "256": {
+        "charges": {
+          "probe": {
+            "material": 13672,
+            "peak": 65,
+            "work": 804352
+          },
+          "service": {
+            "forward": 3070208,
+            "forward_peak": 391,
+            "reverse": 3070208,
+            "reverse_peak": 403,
+            "work": 6140416
+          },
+          "validation": {
+            "forward": 3279872,
+            "forward_peak": 113,
+            "reverse": 3279872,
+            "reverse_peak": 121,
+            "work": 6559744
+          }
+        },
+        "complete": 104,
+        "count": 104,
+        "times": {
+          "enumerate": [
+            11942139,
+            11944656
+          ],
+          "probe": [
+            761325713,
+            761445832
+          ],
+          "service": [
+            6378342228,
+            6359914659
+          ],
+          "sort": [
+            58371105,
+            58241314
+          ],
+          "validation": [
+            6230782194,
+            6189209372
+          ]
+        },
+        "total": [
+          13447706491,
+          13386236800
+        ]
+      },
+      "512": {
+        "charges": {
+          "probe": {
+            "material": 28264,
+            "peak": 65,
+            "work": 1811968
+          },
+          "service": {
+            "forward": 7377248,
+            "forward_peak": 399,
+            "reverse": 7377248,
+            "reverse_peak": 411,
+            "work": 14754496
+          },
+          "validation": {
+            "forward": 7859072,
+            "forward_peak": 113,
+            "reverse": 7859072,
+            "reverse_peak": 123,
+            "work": 15718144
+          }
+        },
+        "complete": 239,
+        "count": 239,
+        "times": {
+          "enumerate": [
+            11942139,
+            11944656
+          ],
+          "probe": [
+            1760786406,
+            1761132549
+          ],
+          "service": [
+            15326334477,
+            15267859576
+          ],
+          "sort": [
+            58371105,
+            58241314
+          ],
+          "validation": [
+            15319429124,
+            15250708999
+          ]
+        },
+        "total": [
+          32493558923,
+          32363680239
+        ]
+      },
+      "64": {
+        "charges": {
+          "probe": {
+            "material": 3312,
+            "peak": 57,
+            "work": 196352
+          },
+          "service": {
+            "forward": 1678048,
+            "forward_peak": 373,
+            "reverse": 1678048,
+            "reverse_peak": 379,
+            "work": 3356096
+          },
+          "validation": {
+            "forward": 1796992,
+            "forward_peak": 109,
+            "reverse": 1796992,
+            "reverse_peak": 115,
+            "work": 3593984
+          }
+        },
+        "complete": 59,
+        "count": 59,
+        "times": {
+          "enumerate": [
+            11942139,
+            11944656
+          ],
+          "probe": [
+            189720125,
+            189669757
+          ],
+          "service": [
+            3476174860,
+            3472958982
+          ],
+          "sort": [
+            58371105,
+            58241314
+          ],
+          "validation": [
+            3438597447,
+            3421303559
+          ]
+        },
+        "total": [
+          7178232139,
+          7156517398
+        ]
+      }
+    },
+    "selectors/wrapped/reversible/original": {
+      "256": {
+        "charges": {
+          "probe": {
+            "material": 1602,
+            "peak": 7,
+            "work": 102528
+          },
+          "service": {
+            "forward": 325632,
+            "forward_peak": 60,
+            "reverse": 325632,
+            "reverse_peak": 60,
+            "work": 651264
+          },
+          "validation": {
+            "forward": 325632,
+            "forward_peak": 32,
+            "reverse": 325632,
+            "reverse_peak": 32,
+            "work": 651264
+          }
+        },
+        "complete": 70,
+        "count": 70,
+        "times": {
+          "enumerate": [
+            13599159,
+            13604944
+          ],
+          "probe": [
+            424920639,
+            425120497
+          ],
+          "service": [
+            2799738098,
+            2799163642
+          ],
+          "sort": [
+            852097,
+            853752
+          ],
+          "validation": [
+            3313999131,
+            3313844875
+          ]
+        },
+        "total": [
+          6558035954,
+          6556922654
+        ]
+      },
+      "512": {
+        "charges": {
+          "probe": {
+            "material": 4530,
+            "peak": 7,
+            "work": 289920
+          },
+          "service": {
+            "forward": 703488,
+            "forward_peak": 68,
+            "reverse": 703488,
+            "reverse_peak": 68,
+            "work": 1406976
+          },
+          "validation": {
+            "forward": 703488,
+            "forward_peak": 38,
+            "reverse": 703488,
+            "reverse_peak": 38,
+            "work": 1406976
+          }
+        },
+        "complete": 128,
+        "count": 128,
+        "times": {
+          "enumerate": [
+            13599159,
+            13604944
+          ],
+          "probe": [
+            1065357893,
+            1065620897
+          ],
+          "service": [
+            6025412718,
+            6024078166
+          ],
+          "sort": [
+            852097,
+            853752
+          ],
+          "validation": [
+            7201546453,
+            7200748095
+          ]
+        },
+        "total": [
+          14317113122,
+          14314249567
+        ]
+      },
+      "64": {
+        "charges": {
+          "probe": {
+            "material": 374,
+            "peak": 6,
+            "work": 23936
+          },
+          "service": {
+            "forward": 171264,
+            "forward_peak": 60,
+            "reverse": 171264,
+            "reverse_peak": 60,
+            "work": 342528
+          },
+          "validation": {
+            "forward": 171264,
+            "forward_peak": 32,
+            "reverse": 171264,
+            "reverse_peak": 32,
+            "work": 342528
+          }
+        },
+        "complete": 37,
+        "count": 37,
+        "times": {
+          "enumerate": [
+            13599159,
+            13604944
+          ],
+          "probe": [
+            109479096,
+            109546008
+          ],
+          "service": [
+            1537434830,
+            1537207726
+          ],
+          "sort": [
+            852097,
+            853752
+          ],
+          "validation": [
+            1754025798,
+            1753987230
+          ]
+        },
+        "total": [
+          3417410599,
+          3416895210
+        ]
+      }
+    },
+    "selectors/wrapped/reversible/ports": {
+      "256": {
+        "charges": {
+          "probe": {
+            "material": 1574,
+            "peak": 7,
+            "work": 100736
+          },
+          "service": {
+            "forward": 530432,
+            "forward_peak": 68,
+            "reverse": 530432,
+            "reverse_peak": 68,
+            "work": 1060864
+          },
+          "validation": {
+            "forward": 530432,
+            "forward_peak": 38,
+            "reverse": 530432,
+            "reverse_peak": 38,
+            "work": 1060864
+          }
+        },
+        "complete": 104,
+        "count": 104,
+        "times": {
+          "enumerate": [
+            12026172,
+            12029654
+          ],
+          "probe": [
+            457274510,
+            457526026
+          ],
+          "service": [
+            4554696621,
+            4552692097
+          ],
+          "sort": [
+            56412775,
+            56392347
+          ],
+          "validation": [
+            5406795277,
+            5400477995
+          ]
+        },
+        "total": [
+          10494400804,
+          10485397632
+        ]
+      },
+      "512": {
+        "charges": {
+          "probe": {
+            "material": 4490,
+            "peak": 7,
+            "work": 287360
+          },
+          "service": {
+            "forward": 1382912,
+            "forward_peak": 68,
+            "reverse": 1382912,
+            "reverse_peak": 68,
+            "work": 2765824
+          },
+          "validation": {
+            "forward": 1382912,
+            "forward_peak": 38,
+            "reverse": 1382912,
+            "reverse_peak": 38,
+            "work": 2765824
+          }
+        },
+        "complete": 239,
+        "count": 239,
+        "times": {
+          "enumerate": [
+            12026172,
+            12029654
+          ],
+          "probe": [
+            1128828750,
+            1129322416
+          ],
+          "service": [
+            11982738598,
+            11980149983
+          ],
+          "sort": [
+            56412775,
+            56392347
+          ],
+          "validation": [
+            13942547061,
+            13935755336
+          ]
+        },
+        "total": [
+          27138527254,
+          27127720738
+        ]
+      },
+      "64": {
+        "charges": {
+          "probe": {
+            "material": 368,
+            "peak": 6,
+            "work": 23552
+          },
+          "service": {
+            "forward": 269568,
+            "forward_peak": 60,
+            "reverse": 269568,
+            "reverse_peak": 60,
+            "work": 539136
+          },
+          "validation": {
+            "forward": 269568,
+            "forward_peak": 32,
+            "reverse": 269568,
+            "reverse_peak": 32,
+            "work": 539136
+          }
+        },
+        "complete": 59,
+        "count": 59,
+        "times": {
+          "enumerate": [
+            12026172,
+            12029654
+          ],
+          "probe": [
+            114414597,
+            114521065
+          ],
+          "service": [
+            2248754563,
+            2248358822
+          ],
+          "sort": [
+            56412775,
+            56392347
+          ],
+          "validation": [
+            2762532395,
+            2761736384
+          ]
+        },
+        "total": [
+          5196909669,
+          5195390218
+        ]
+      }
+    }
+  },
+  "python": "3.12.14",
+  "result_sha256": "41982d590a8cf3c76f00e287c1ab19f38370e919cc07e95c24e583343ebb4236",
+  "scope": "One process, one fresh search per group and order. Cumulative times at 64, 256 and 512 include generation, validation, all streams and inverses. Total also includes bookkeeping. Excludes imports, final archive comparison and file I/O. No load control or host speed inference.",
+  "system": "Linux",
+  "units": [
+    "elapsed_ns",
+    "process_ns"
+  ]
+}
