@@ -1,0 +1,442 @@
+{
+  "stage": "M51",
+  "version": 1,
+  "scope": "Retrospective sixth campaign audit and a reproducible offline reader. All results are known. No new blind test. Preserve the distinction between primary and follow-up controls, physical events and host work, complete frontiers and proven local readouts.",
+  "checkpoints": {
+    "M44": {
+      "commit": "60f41755336e9de6cdf3c7954e14cad13d1caf75",
+      "sha256": "1f69c65b516078ec3b91cfc56d9a6dba8db954d4c9ee4b35155d5cb3de8ced00"
+    },
+    "M45": {
+      "commit": "426fe336f82aa45ba159372486e46ff8a2813fcb",
+      "sha256": "fb4ca9902f8abc3c00282e9315a247281f08d6d017b66c083b78a1e0aa9a93fc"
+    },
+    "M46": {
+      "commit": "f3ed3938ac153a22da83a7eff542d2d167b13ade",
+      "sha256": "250549f05a872710ddab8cd4fe10b70a1b78d7302bf201fcd43b50a1b6ef46b7"
+    },
+    "M47": {
+      "commit": "6ef28e772c7a3af800bb72c073ca956c0a06450d",
+      "sha256": "470af06a809f992afa2edf2e9d3c4b429b80e88a26b2b9b38b2805079ac78bb9"
+    },
+    "M48": {
+      "commit": "81fb79f3c3fc1c69740700f49223a88391c621b9",
+      "sha256": "7fcdf17977a932a8155f1ac9e054b3e919214eef51200017aad0ea7a86900721"
+    },
+    "M49": {
+      "commit": "e6193dcdc87768f6fe56ddab212eeb4bc070b912",
+      "sha256": "16a16fa2092002ac26c7a5305d5e53c6b9c4a3f47e9bababc02b3e1514ee19b6"
+    },
+    "M50": {
+      "commit": "74370bf6360a6e78eeb0421823e199c35ef4f7bf",
+      "sha256": "f24642c36b3caaf70dc23143f2fd4bc3c1cf7f9b7abbc3cbebca43af3a3ae271"
+    }
+  },
+  "inventory": {
+    "experiments/m45.json": {
+      "stage": "M45",
+      "commit": "22e17a257cc1de2a6a4716450240929375265a9f",
+      "sha256": "da9b091b63a2b787b210a95164abccb4893f2fb530bdffa9b3fa7bcbe75ba459"
+    },
+    "experiments/m45_overlap.json": {
+      "stage": "M45",
+      "commit": "bb11ff3a2cf192a25253846dff3fc30413c60c56",
+      "sha256": "dd9eeeae3ce61edc884a4c624691890c48bdfb61b9be5642e35473db550407b0"
+    },
+    "results/M45-mixers.json.gz": {
+      "stage": "M45",
+      "commit": "17da43c0e9d39f10f46f13d42d7adcecd344239f",
+      "sha256": "6769aa0b3b39a46238d9f68a4ca6c7009208da1856a70d4bb4a46524d18be87e"
+    },
+    "results/M45.json": {
+      "stage": "M45",
+      "commit": "17da43c0e9d39f10f46f13d42d7adcecd344239f",
+      "sha256": "63597fdaca1cfe6a2e6c849a04c2920ded22affb323374cb6a06735e606c7f94"
+    },
+    "benchmarks/M45-overlap.json": {
+      "stage": "M45",
+      "commit": "426fe336f82aa45ba159372486e46ff8a2813fcb",
+      "sha256": "aa8d93bf740380a3c34693603578fa3e8e150c3d7c1e273993bf54910990fd7f"
+    },
+    "experiments/m46.json": {
+      "stage": "M46",
+      "commit": "d19a75e332aaf2f0b1888906c8158510e647383c",
+      "sha256": "17acd86601e562849938e933ff2bae65cdd1ae4264920b875be7e1c016b755ed"
+    },
+    "experiments/m46_local.json": {
+      "stage": "M46",
+      "commit": "046f8ae68d676ca26bf7e6e0558d1c6246c70395",
+      "sha256": "617d9fb3afc886bae6266114bbc617c10b62d9628aeec6ccfeb05830fbd90def"
+    },
+    "results/M46-pulses.json.gz": {
+      "stage": "M46",
+      "commit": "6d3eb62d492e77a28c73036718e766f636b599e7",
+      "sha256": "74518c38c723b783c6c974ab1eb03bbbd13aa295181605dc73881eafc7c1fd8e"
+    },
+    "results/M46.json": {
+      "stage": "M46",
+      "commit": "6d3eb62d492e77a28c73036718e766f636b599e7",
+      "sha256": "c5a7a86d41dbce78d4808d25e20a74d10813bc78867d4b9e408f6543dd3c6f46"
+    },
+    "benchmarks/M46-local.json": {
+      "stage": "M46",
+      "commit": "f3ed3938ac153a22da83a7eff542d2d167b13ade",
+      "sha256": "c7b24a53665744eb175352b180b5b7e3c19c12fa903b66a461be3b72891d0a06"
+    },
+    "benchmarks/M46-local.json.gz": {
+      "stage": "M46",
+      "commit": "f3ed3938ac153a22da83a7eff542d2d167b13ade",
+      "sha256": "3ce82d06533aacf62b26ba23076b51aa707c8e07f11ccdfa595faf8f9a15bfad"
+    },
+    "experiments/m47.json": {
+      "stage": "M47",
+      "commit": "f2b46be551c22dee7daf7f85041b7dfcebcbbece",
+      "sha256": "7ad11d01dd4b46fcb2307004cd8a1d90c26f8907e2ea3c4e26d4c3d375df49ba"
+    },
+    "experiments/m47_recode.json": {
+      "stage": "M47",
+      "commit": "9af9ca6e360d08bd9270202feef60c28530d0e6d",
+      "sha256": "8dcf1a484f070791174c421b8e438fa42647922ba152907cd39a4a3fce14fa0f"
+    },
+    "results/M47-readout.json.gz": {
+      "stage": "M47",
+      "commit": "d71acbbb9ef5656455d6f803aff9928a3574d83b",
+      "sha256": "da0bc0ebdc42d3d0290b2c37a48d31c30859cc87f380324984f480a7f7f2162a"
+    },
+    "results/M47.json": {
+      "stage": "M47",
+      "commit": "d71acbbb9ef5656455d6f803aff9928a3574d83b",
+      "sha256": "c83e0ed27591064087fbfb2a2b370ec47be781d39591898d910ca62ba4aafe34"
+    },
+    "benchmarks/M47-recode.json": {
+      "stage": "M47",
+      "commit": "6ef28e772c7a3af800bb72c073ca956c0a06450d",
+      "sha256": "db81155a0ff63d7e917749a2418f55952b700df34b9903bc13c68c4895595967"
+    },
+    "benchmarks/M47-recode.json.gz": {
+      "stage": "M47",
+      "commit": "6ef28e772c7a3af800bb72c073ca956c0a06450d",
+      "sha256": "e2f01ac8baec4da2ec5c7c66a54217efba6bb23586164a6f611e79458816c8b0"
+    },
+    "benchmarks/M47-time.json": {
+      "stage": "M47",
+      "commit": "6ef28e772c7a3af800bb72c073ca956c0a06450d",
+      "sha256": "ef37c4a9efe23cdfbb86f2675a51dcd55a8db23145cce88161d427655f9e2215"
+    },
+    "experiments/m48.json": {
+      "stage": "M48",
+      "commit": "af760ca415b8ae4ab80ee4a8bbfaf575bd67b266",
+      "sha256": "bc9e8051d6a74fd7a0ab8f40b958943d311f458dba63f8d15d54f8170675b9d4"
+    },
+    "experiments/m48_candidates.json.gz": {
+      "stage": "M48",
+      "commit": "46078884722fde8b2858620656ea85164d29e061",
+      "sha256": "b7cb8e34ae69a2ffd4d6335e4ac087d25d1c831842244dc446f4766c9255a25b"
+    },
+    "experiments/m48_magnitudes.json": {
+      "stage": "M48",
+      "commit": "2a74cfbb6298813b267469d9000b9e7f35e4b471",
+      "sha256": "69b39e3bdaa0adbe19f92a96e108e9d08ee74b2516388418e60b5967a1a5a762"
+    },
+    "results/M48-transfer.json.gz": {
+      "stage": "M48",
+      "commit": "9daafb4e0f1a91361b5d5eaf4ba8e12b93ca93fc",
+      "sha256": "fe2aca5871ff206729d98d7ed3a17d36944327613a2517f568e3ba33d17d47e2"
+    },
+    "results/M48.json": {
+      "stage": "M48",
+      "commit": "9daafb4e0f1a91361b5d5eaf4ba8e12b93ca93fc",
+      "sha256": "80a6f1332c961b1f7965ac184ecaa482a88027600ecdecc0c64805c416fb656f"
+    },
+    "benchmarks/M48-magnitudes.json": {
+      "stage": "M48",
+      "commit": "81fb79f3c3fc1c69740700f49223a88391c621b9",
+      "sha256": "6c787103bec3eb3d580e85fe25b6c3587b11d2b7f0e7093102d79cc21805bc6c"
+    },
+    "benchmarks/M48-magnitudes.json.gz": {
+      "stage": "M48",
+      "commit": "81fb79f3c3fc1c69740700f49223a88391c621b9",
+      "sha256": "1c5473d6a90bf8feff4858e5710953bb7000ef426b3d2156c21655d12c1b09c3"
+    },
+    "experiments/m49.json": {
+      "stage": "M49",
+      "commit": "0b1cf79e656e783c1148597dda7c9cd930624b31",
+      "sha256": "df3ebe84286e3467c6a6c7f4467c4413f27db3b727adf97719fffbd1d19ef104"
+    },
+    "experiments/m49_cross.json": {
+      "stage": "M49",
+      "commit": "bbae3d50a97fc381ae432426fbc1e131d451e91c",
+      "sha256": "af037596e59c2cda15893cd2f1e30897c15d65391c1830776559e3e5a121ea29"
+    },
+    "experiments/m49_first.json.gz": {
+      "stage": "M49",
+      "commit": "d9b6733fff776ea28b387e48a2d0fb3a13f16279",
+      "sha256": "4aaccf98d794e8a8ef91ad8aa3b5720731bf7abcacf4b81bec57d50414b1c1ce"
+    },
+    "experiments/m49_frames.json": {
+      "stage": "M49",
+      "commit": "ce6fdaed897cd224ea3337ae12fe3bbe12ede203",
+      "sha256": "a9e637f6392728d42ceaaabbe00fc978573e372d1744f80d29666cec58a8319e"
+    },
+    "experiments/m49_successor.json": {
+      "stage": "M49",
+      "commit": "b262e2dffcc554a0d9a28d45b475ddc9f25bfd91",
+      "sha256": "d9a02e4ccb437c2653e9bd2ea7cbc5528b9c4d5bd42be56a8dfad10344f0db6c"
+    },
+    "experiments/m49_tails.json": {
+      "stage": "M49",
+      "commit": "5e3fe46eaad31dcad6d91830ad643fec3f51ab57",
+      "sha256": "f0f1f04a84e405be900c6a3c6003f814318f3f75f07953e8147247568559d7ab"
+    },
+    "results/M49-delivery.json.gz": {
+      "stage": "M49",
+      "commit": "1388b8445979a44b0d21bdf4b27dc078febcf727",
+      "sha256": "03f28f12d58d0757a84f9cd601314c4d1307d1939bec0dc00bed1443da7b98e2"
+    },
+    "results/M49.json": {
+      "stage": "M49",
+      "commit": "0d1f9bccfefc6e14306820f64321427d8249a4c6",
+      "sha256": "41982d590a8cf3c76f00e287c1ab19f38370e919cc07e95c24e583343ebb4236"
+    },
+    "benchmarks/M49-cross.json": {
+      "stage": "M49",
+      "commit": "e6193dcdc87768f6fe56ddab212eeb4bc070b912",
+      "sha256": "799c3399045093c5a83e3506a2b67a57dc1e4629a3197f0befbe24038e2c836a"
+    },
+    "benchmarks/M49-frames.json": {
+      "stage": "M49",
+      "commit": "0dbe7b6383276846e2d0a25e51683b2324a98dde",
+      "sha256": "8601027d50ebc1ee667dd4550ac52ed09f1c72ea70189d519deb5dbaa4821883"
+    },
+    "benchmarks/M49-frames.json.gz": {
+      "stage": "M49",
+      "commit": "0dbe7b6383276846e2d0a25e51683b2324a98dde",
+      "sha256": "189140909649fbbe82f7b60c4f0ed460cc9fccd7127a4eb7e590785981b14b41"
+    },
+    "benchmarks/M49-tails.json": {
+      "stage": "M49",
+      "commit": "0dbe7b6383276846e2d0a25e51683b2324a98dde",
+      "sha256": "4a6af8cf76fa382584442d5752112fe11479b6c4eb6e47f24861aea4aedfc107"
+    },
+    "benchmarks/M49-tails.json.gz": {
+      "stage": "M49",
+      "commit": "0dbe7b6383276846e2d0a25e51683b2324a98dde",
+      "sha256": "237e62b87c49733ef678316f94b9c4653bdc406121d7d4e312756d300c5afcf7"
+    },
+    "benchmarks/M49-time.json": {
+      "stage": "M49",
+      "commit": "bbae3d50a97fc381ae432426fbc1e131d451e91c",
+      "sha256": "6642fedeb7940c548c2e4f4cc3715e783ff617e209f8a037e56699022df90a89"
+    },
+    "independent/m49/cases.json": {
+      "stage": "M49",
+      "commit": "471ac40c634643654f7ca722f3cd1eec6808e671",
+      "sha256": "8a0081ebe533e9f352a757ad018f432320b312145dcae17201e31b27239c332d"
+    },
+    "independent/m49/costs.json": {
+      "stage": "M49",
+      "commit": "9a601f278aef7962db88b2993862cac0f7fb3844",
+      "sha256": "1749e4d3c3c6f4cca0acd828828164dda3f5930e3661b66581650e3469f924d1"
+    },
+    "independent/m49/delivery-results.json": {
+      "stage": "M49",
+      "commit": "e160cb9e8606c3962a53e31c8932414a4d66f0aa",
+      "sha256": "35de9f21c6f3c98b36bd46867c6f664686cf394ce76d289ab933cf7eddb4becd"
+    },
+    "independent/m49/delivery.json": {
+      "stage": "M49",
+      "commit": "adaf5dc5ff4606557c0d16f68cec17a3e726293d",
+      "sha256": "0a6f2e50c68cea5993861d05cbe551928f9129f11e12bacfeffce20d3684cab0"
+    },
+    "independent/m49/first.json": {
+      "stage": "M49",
+      "commit": "298928a3aaab8384795d44acc5ec5c75564ddee4",
+      "sha256": "9d37eb3482b550274178776f06eb6342695357889fe30ac1cca5c82153ca90eb"
+    },
+    "independent/m49/misses.json": {
+      "stage": "M49",
+      "commit": "2fffa5313f9a483926eec7d1fcb532c0ad6a51be",
+      "sha256": "efb0a5d893edebd0f5ca475f8a31fcd58f46ec23db984c37685a867dd6ef6b6d"
+    },
+    "independent/m49/predictions.json": {
+      "stage": "M49",
+      "commit": "570742954b554cbea5ec93a5c116fb27644b6d9f",
+      "sha256": "e6691c8664a3bb47ec5b4c9da0a7e6349b143f3e9f35e205ceba7b8d15fbeb8c"
+    },
+    "independent/m49/prefixes.json": {
+      "stage": "M49",
+      "commit": "cd35a118d8d1c400702daff4237e9b9900cdb055",
+      "sha256": "fc7c806fff26bcc76b5fce92c73fb1f7f61228c3537b983c031c6cce3b0607ed"
+    },
+    "independent/m49/protocol.json": {
+      "stage": "M49",
+      "commit": "14651c09c748784d844a324712a1629df68bba00",
+      "sha256": "f5cd2999ce42a0638bbc87cc904e3330750b120bb32d356c554d5b421a940d4b"
+    },
+    "independent/m49/results.json": {
+      "stage": "M49",
+      "commit": "c5c7c46cf7bc760adb97d0a4c516e57ab98c5abd",
+      "sha256": "ed6bc5a25b1946d344741127ab749ae21623ea5b924a6c14b00f02e8c2a13a15"
+    },
+    "independent/m49/service.json": {
+      "stage": "M49",
+      "commit": "6a8fe0aa15102c811fe98b253802d6b8c774b388",
+      "sha256": "e39b097f2c8a070943a979287982e037dee24c1cc85f8e1634ab48ddc0355129"
+    },
+    "independent/m49/timing.json": {
+      "stage": "M49",
+      "commit": "600a7be38275b8c2a5ec4fdf54ceabbbef8d6c9f",
+      "sha256": "9a2b9bb976d25c3f7dfde25e68320f0435eb480a8f18c7748795b963e4be7220"
+    },
+    "independent/m49/transfer-results.json": {
+      "stage": "M49",
+      "commit": "2bdec601020498b1c5480e9fb5c4026071e1aa47",
+      "sha256": "7f77f53b573472dd5bee0c0c2d7b70a2402417fbb37e5f9b308784b3b843bc53"
+    },
+    "independent/m49/transfer.json": {
+      "stage": "M49",
+      "commit": "a8d8ec78569b863173371ce3f50b4481e59b6eae",
+      "sha256": "361df2473169cbde3e11a94645484aefe37f9aa1c7df4f08401bc1ccd1e1b131"
+    },
+    "experiments/m50.json": {
+      "stage": "M50",
+      "commit": "0ed036b49ebccd9ccaa963f7d928265466ad599a",
+      "sha256": "0debb5d3f1f651deee66ce0fa78e5998b8679e55ead725525002e056ed1dfcbb"
+    },
+    "results/M50-online.json.gz": {
+      "stage": "M50",
+      "commit": "74370bf6360a6e78eeb0421823e199c35ef4f7bf",
+      "sha256": "327014bc94c5e3dab80acb847eb3506a641b4459b778d0d11175c13a2be500ce"
+    },
+    "results/M50.json": {
+      "stage": "M50",
+      "commit": "74370bf6360a6e78eeb0421823e199c35ef4f7bf",
+      "sha256": "aed50756226dd466874160a02e1e02460ea6b652192194f2032d8c4d244c84ff"
+    },
+    "independent/m50/challenge.json": {
+      "stage": "M50",
+      "commit": "dc845436063b291881f0afaf381a7138d9c64b57",
+      "sha256": "b0b900933c76595272307297c8e951797d1b651f78b8e7c8956252330b09f576"
+    },
+    "independent/m50/extra-formula.json": {
+      "stage": "M50",
+      "commit": "55ab0961823abd74488572a08584d06f2dbf3678",
+      "sha256": "f3b644b8385de5489e8bb5740424fbb6b8a006d8a7f5057bd75020181876720c"
+    },
+    "independent/m50/extra-results.json": {
+      "stage": "M50",
+      "commit": "55ab0961823abd74488572a08584d06f2dbf3678",
+      "sha256": "1b23f130bbabfff78822f9a80fed17b16d82bc28eaca815f32fc01ffa92be382"
+    },
+    "independent/m50/extra-routed.json": {
+      "stage": "M50",
+      "commit": "55ab0961823abd74488572a08584d06f2dbf3678",
+      "sha256": "87537deb75292f995bffcca08bdbffa3c04c4500a8a85b699262871bdad6a515"
+    },
+    "independent/m50/extra-uniform.json": {
+      "stage": "M50",
+      "commit": "55ab0961823abd74488572a08584d06f2dbf3678",
+      "sha256": "e2577b33c2fd976fb91b2bdfc33fef3d2604f249e5cdd404795741b3d9ca1956"
+    },
+    "independent/m50/formula-blocks.json": {
+      "stage": "M50",
+      "commit": "13da547aadc3a10ad03862cf06b4bc8298ac20b0",
+      "sha256": "3197a1fca1e039431168e9e4fb12c5f6a865cc871d75ddb796c47a7850b2f5c3"
+    },
+    "independent/m50/formula-change.json": {
+      "stage": "M50",
+      "commit": "42c621ce7dd19bf7e8636979d6a1f9d64b5a715e",
+      "sha256": "08290b9bdde99c6de134189e712b52113484d227bc91aafc6efda82a9a7038cf"
+    },
+    "independent/m50/formula-repeat.json": {
+      "stage": "M50",
+      "commit": "9b955eaa9f84935d35883833e72aec54be340922",
+      "sha256": "6b7a345115b3abbe4b50fb1fbaa524ae59f980321f5904eb9967378e8c8d9413"
+    },
+    "independent/m50/protocol.json": {
+      "stage": "M50",
+      "commit": "403e9ee9c268b6bc0a2fb3048996c5b99f69cb2a",
+      "sha256": "013108e9476fdd90ce309360bb40e93eb87e7d88bf4617210bfd3185238cc1e7"
+    },
+    "independent/m50/results.json": {
+      "stage": "M50",
+      "commit": "70b4c2afe74d313ed316c33c1abd24192c0b94be",
+      "sha256": "227c682c6d0280957feef7512ea056149fa86ee9f7da188b92b024797fa68a94"
+    },
+    "independent/m50/routed-blocks.json": {
+      "stage": "M50",
+      "commit": "a62be4f956341ad19eac03c355591d42ae88f8d7",
+      "sha256": "89934982115993da0033cbbe0fef23f83ae706cdde36a0536742c5c3ebdf0713"
+    },
+    "independent/m50/routed-change.json": {
+      "stage": "M50",
+      "commit": "8f53f7f5748e08284444b93de484675d7042265a",
+      "sha256": "5d97509f375239e7a3ec3c115342ad0a68cf5d6205eaa2248018225de4077f8b"
+    },
+    "independent/m50/routed-repeat.json": {
+      "stage": "M50",
+      "commit": "e22428dc71cbfa804b8f9df936777d12e96e4c21",
+      "sha256": "471f5aad4d18e06419500509b91458fa52558b732c491cffcc8e466d4af3330d"
+    },
+    "independent/m50/uniform-blocks.json": {
+      "stage": "M50",
+      "commit": "2ff302eb5030fb2b4aaa3c8c3776b8c7972a8866",
+      "sha256": "4bc70937681a8b1805c15ab27bfca707bba2f36231c9948061cc47c1e4ff05f6"
+    },
+    "independent/m50/uniform-change.json": {
+      "stage": "M50",
+      "commit": "951428fa1f02eca74f154db6b68ef7e09486c7a2",
+      "sha256": "18cbd27ca5698a4c02e31e290bae446bc510f19706eb354f90284f4a1ab2a27a"
+    },
+    "independent/m50/uniform-repeat.json": {
+      "stage": "M50",
+      "commit": "ce830459db9a1a003b4842785fc26874fc098cb3",
+      "sha256": "b5d35b39b38b30ece7eaa38dceb5f25dc1887b36365139c43917858464edb9ac"
+    }
+  },
+  "digest": "Checkpoints use canonical JSON. Inventory entries hash the bytes as introduced, after gzip decompression if applicable. The core reconstruction checks the experiment and result files. A separate audit of a full local clone also checks the tags, order, benchmarks and independent experiments. Git history is evidence of commit ordering only.",
+  "panels": {
+    "mixer": "Recompute the position forecasts, overlap-to-probability relation for all 40 entrances and 144 settings at each recorded cut, including blocked placements and all record controls. Keep the phase signs and exact field overlaps. Display the two input words and the readout setting. Default 5/6/0 at pair 4.",
+    "wait": "Recount the joint rank pairs of all 392 small graphs and check the two forbidden rectangles independently. Keep entrance and exit distinct. Expose the norm of the sum and difference under the three collision maps, and exact switch fringes with and without a progress record.",
+    "readout": "Extract the four primary gate and wire costs (original and three validity assumptions) for each M47 interface. Verify the stored program lengths and selected prices. Keep later recoding separate. For each of the 48 finite M48 interfaces replay endpoint words via an independent clock-mode or position rule and the archived model or sensor. Include exact rational-phase values and expose the denominator and register requirement.",
+    "delivery": "Reconstruct both discovery orders and stage costs from frozen observations and receipts. Verify the three prefix limits under candidate and work budgets including validation and reverse charges and distinguish censored prefixes. Include coverage of a specified four-variable table, losses as well as gains.",
+    "residency": "Reprice all 4050 invoices at the three decision fees, with and without training, both before and after the order challenge. Recompute the strict hit-and-savings test. Include a replay of routed/change/124 and the fixed-policy exception uniform/blocks/62. Keep offline optima distinct from lower bounds."
+  },
+  "reader": {
+    "path": "docs/conditions.html",
+    "max_word": 64,
+    "short_word": 4,
+    "delivery_limits": [
+      64,
+      256,
+      512
+    ],
+    "intervals": [
+      [
+        "routed",
+        "change",
+        124,
+        "gap"
+      ],
+      [
+        "routed",
+        "change",
+        124,
+        "first"
+      ],
+      [
+        "uniform",
+        "blocks",
+        62,
+        "gap"
+      ],
+      [
+        "uniform",
+        "blocks",
+        62,
+        "lru"
+      ]
+    ]
+  },
+  "boundaries": "The reader is a finite instrument and a reconstruction of archived experiments. No general unitarity, gravity, new-family generalization or universal backend superiority is inferred. Diagnostic output at an externally selected cut is not an internally triggered measurement."
+}
