@@ -1,5 +1,9 @@
 # 复现指南
 
+## M49 起的独立实验
+
+使用仓库的 `main` 分支或相应阶段提交。Node.js 18 以上版本可以直接重放，无需第三方模块。按 [M49 说明](../independent/m49/README.md)运行，或执行 `python -m unittest discover -s tests -p test_independent_m49.py`。未安装 Node.js 时，Python 测试会明确跳过 JS 物理重放。下文的固定版本命令用于复现 M48 及以前的实验。
+
 ## 1　固定版本
 
 在有 Git 和 Python 3.11 或 3.12 的环境执行。也可下载 [M48 源码压缩包](https://github.com/zhixuanlyu-beep/spacetime-local-computing/archive/refs/tags/M48.zip)，解压后从创建虚拟环境开始。

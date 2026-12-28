@@ -1,0 +1,3109 @@
+{
+  "total": {
+    "candidateIDs": 7382,
+    "firstIDs": 1177,
+    "failed": 0,
+    "single": 301312,
+    "stream": 75328,
+    "wrongControlSingle": 67124,
+    "wrongControlStream": 13824
+  },
+  "panels": {
+    "raw/direct/IC-S": {
+      "1": {
+        "original": {
+          "n": 1,
+          "found": 0,
+          "delivered": 0,
+          "full": 0,
+          "material": 37,
+          "probe": 1632,
+          "forward": 0,
+          "inverse": 0,
+          "delivery": 1632,
+          "stream": 0,
+          "back": 0,
+          "all": 1632
+        },
+        "ports": {
+          "n": 1,
+          "found": 0,
+          "delivered": 0,
+          "full": 0,
+          "material": 37,
+          "probe": 1632,
+          "forward": 0,
+          "inverse": 0,
+          "delivery": 1632,
+          "stream": 0,
+          "back": 0,
+          "all": 1632
+        },
+        "probe": {
+          "prefix": 1,
+          "served": 0,
+          "full": 0,
+          "spent": 1632,
+          "limit": 1632,
+          "gained": 0,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 1,
+          "served": 0,
+          "full": 0,
+          "spent": 1632,
+          "limit": 1632,
+          "gained": 0,
+          "lost": 0
+        },
+        "all": {
+          "prefix": 1,
+          "served": 0,
+          "full": 0,
+          "spent": 1632,
+          "limit": 1632,
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "16": {
+        "original": {
+          "n": 16,
+          "found": 1,
+          "delivered": 1,
+          "full": 0,
+          "material": 614,
+          "probe": 27808,
+          "forward": 22656,
+          "inverse": 22656,
+          "delivery": 73120,
+          "stream": 20640,
+          "back": 20640,
+          "all": 114400
+        },
+        "ports": {
+          "n": 16,
+          "found": 1,
+          "delivered": 1,
+          "full": 0,
+          "material": 612,
+          "probe": 28544,
+          "forward": 22656,
+          "inverse": 22656,
+          "delivery": 73856,
+          "stream": 20640,
+          "back": 20640,
+          "all": 115136
+        },
+        "probe": {
+          "prefix": 15,
+          "served": 1,
+          "full": 0,
+          "spent": 26528,
+          "limit": 27808,
+          "gained": 0,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 15,
+          "served": 1,
+          "full": 0,
+          "spent": 71840,
+          "limit": 73120,
+          "gained": 0,
+          "lost": 0
+        },
+        "all": {
+          "prefix": 15,
+          "served": 1,
+          "full": 0,
+          "spent": 113120,
+          "limit": 114400,
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "64": {
+        "original": {
+          "n": 64,
+          "found": 1,
+          "delivered": 1,
+          "full": 0,
+          "material": 2516,
+          "probe": 113312,
+          "forward": 22656,
+          "inverse": 22656,
+          "delivery": 158624,
+          "stream": 20640,
+          "back": 20640,
+          "all": 199904
+        },
+        "ports": {
+          "n": 64,
+          "found": 2,
+          "delivered": 2,
+          "full": 0,
+          "material": 2556,
+          "probe": 122240,
+          "forward": 46848,
+          "inverse": 46848,
+          "delivery": 215936,
+          "stream": 42816,
+          "back": 42816,
+          "all": 301568
+        },
+        "probe": {
+          "prefix": 60,
+          "served": 2,
+          "full": 0,
+          "spent": 112128,
+          "limit": 113312,
+          "gained": 1,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 36,
+          "served": 2,
+          "full": 0,
+          "spent": 157952,
+          "limit": 158624,
+          "gained": 1,
+          "lost": 0
+        },
+        "all": {
+          "prefix": 35,
+          "served": 1,
+          "full": 0,
+          "spent": 149344,
+          "limit": 199904,
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "128": {
+        "original": {
+          "n": 128,
+          "found": 1,
+          "delivered": 1,
+          "full": 0,
+          "material": 5046,
+          "probe": 234496,
+          "forward": 22656,
+          "inverse": 22656,
+          "delivery": 279808,
+          "stream": 20640,
+          "back": 20640,
+          "all": 321088
+        },
+        "ports": {
+          "n": 128,
+          "found": 2,
+          "delivered": 2,
+          "full": 0,
+          "material": 5204,
+          "probe": 267136,
+          "forward": 46848,
+          "inverse": 46848,
+          "delivery": 360832,
+          "stream": 42816,
+          "back": 42816,
+          "all": 446464
+        },
+        "probe": {
+          "prefix": 112,
+          "served": 2,
+          "full": 0,
+          "spent": 232352,
+          "limit": 234496,
+          "gained": 1,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 90,
+          "served": 2,
+          "full": 0,
+          "spent": 278080,
+          "limit": 279808,
+          "gained": 1,
+          "lost": 0
+        },
+        "all": {
+          "prefix": 71,
+          "served": 2,
+          "full": 0,
+          "spent": 319264,
+          "limit": 321088,
+          "gained": 1,
+          "lost": 0
+        }
+      },
+      "256": {
+        "original": {
+          "n": 256,
+          "found": 1,
+          "delivered": 1,
+          "full": 0,
+          "material": 10122,
+          "probe": 486368,
+          "forward": 22656,
+          "inverse": 22656,
+          "delivery": 531680,
+          "stream": 20640,
+          "back": 20640,
+          "all": 572960
+        },
+        "ports": {
+          "n": 256,
+          "found": 2,
+          "delivered": 2,
+          "full": 0,
+          "material": 10628,
+          "probe": 535952,
+          "forward": 46848,
+          "inverse": 46848,
+          "delivery": 629648,
+          "stream": 42816,
+          "back": 42816,
+          "all": 715280
+        },
+        "probe": {
+          "prefix": 236,
+          "served": 2,
+          "full": 0,
+          "spent": 485376,
+          "limit": 486368,
+          "gained": 1,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 210,
+          "served": 2,
+          "full": 0,
+          "spent": 531136,
+          "limit": 531680,
+          "gained": 1,
+          "lost": 0
+        },
+        "all": {
+          "prefix": 186,
+          "served": 2,
+          "full": 0,
+          "spent": 572368,
+          "limit": 572960,
+          "gained": 1,
+          "lost": 0
+        }
+      },
+      "512": {
+        "original": {
+          "n": 512,
+          "found": 1,
+          "delivered": 1,
+          "full": 0,
+          "material": 20682,
+          "probe": 1018048,
+          "forward": 22656,
+          "inverse": 22656,
+          "delivery": 1063360,
+          "stream": 20640,
+          "back": 20640,
+          "all": 1104640
+        },
+        "ports": {
+          "n": 512,
+          "found": 2,
+          "delivered": 2,
+          "full": 0,
+          "material": 21070,
+          "probe": 1039072,
+          "forward": 46848,
+          "inverse": 46848,
+          "delivery": 1132768,
+          "stream": 42816,
+          "back": 42816,
+          "all": 1218400
+        },
+        "probe": {
+          "prefix": 502,
+          "served": 2,
+          "full": 0,
+          "spent": 1016288,
+          "limit": 1018048,
+          "gained": 1,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 475,
+          "served": 2,
+          "full": 0,
+          "spent": 1062560,
+          "limit": 1063360,
+          "gained": 1,
+          "lost": 0
+        },
+        "all": {
+          "prefix": 452,
+          "served": 2,
+          "full": 0,
+          "spent": 1104192,
+          "limit": 1104640,
+          "gained": 1,
+          "lost": 0
+        }
+      }
+    },
+    "raw/direct/IC-P": {
+      "1": {
+        "original": {
+          "n": 1,
+          "found": 0,
+          "delivered": 0,
+          "full": 0,
+          "material": 47,
+          "probe": 2432,
+          "forward": 0,
+          "inverse": 0,
+          "delivery": 2432,
+          "stream": 0,
+          "back": 0,
+          "all": 2432
+        },
+        "ports": {
+          "n": 1,
+          "found": 0,
+          "delivered": 0,
+          "full": 0,
+          "material": 47,
+          "probe": 2432,
+          "forward": 0,
+          "inverse": 0,
+          "delivery": 2432,
+          "stream": 0,
+          "back": 0,
+          "all": 2432
+        },
+        "probe": {
+          "prefix": 1,
+          "served": 0,
+          "full": 0,
+          "spent": 2432,
+          "limit": 2432,
+          "gained": 0,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 1,
+          "served": 0,
+          "full": 0,
+          "spent": 2432,
+          "limit": 2432,
+          "gained": 0,
+          "lost": 0
+        },
+        "all": {
+          "prefix": 1,
+          "served": 0,
+          "full": 0,
+          "spent": 2432,
+          "limit": 2432,
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "16": {
+        "original": {
+          "n": 16,
+          "found": 1,
+          "delivered": 1,
+          "full": 0,
+          "material": 782,
+          "probe": 41344,
+          "forward": 37248,
+          "inverse": 37248,
+          "delivery": 115840,
+          "stream": 34368,
+          "back": 34368,
+          "all": 184576
+        },
+        "ports": {
+          "n": 16,
+          "found": 1,
+          "delivered": 1,
+          "full": 0,
+          "material": 776,
+          "probe": 42288,
+          "forward": 37248,
+          "inverse": 37248,
+          "delivery": 116784,
+          "stream": 34368,
+          "back": 34368,
+          "all": 185520
+        },
+        "probe": {
+          "prefix": 15,
+          "served": 1,
+          "full": 0,
+          "spent": 39296,
+          "limit": 41344,
+          "gained": 0,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 15,
+          "served": 1,
+          "full": 0,
+          "spent": 113792,
+          "limit": 115840,
+          "gained": 0,
+          "lost": 0
+        },
+        "all": {
+          "prefix": 15,
+          "served": 1,
+          "full": 0,
+          "spent": 182528,
+          "limit": 184576,
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "64": {
+        "original": {
+          "n": 64,
+          "found": 1,
+          "delivered": 1,
+          "full": 0,
+          "material": 3220,
+          "probe": 166816,
+          "forward": 37248,
+          "inverse": 37248,
+          "delivery": 241312,
+          "stream": 34368,
+          "back": 34368,
+          "all": 310048
+        },
+        "ports": {
+          "n": 64,
+          "found": 1,
+          "delivered": 1,
+          "full": 0,
+          "material": 3256,
+          "probe": 180576,
+          "forward": 37248,
+          "inverse": 37248,
+          "delivery": 255072,
+          "stream": 34368,
+          "back": 34368,
+          "all": 323808
+        },
+        "probe": {
+          "prefix": 60,
+          "served": 1,
+          "full": 0,
+          "spent": 165280,
+          "limit": 166816,
+          "gained": 0,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 60,
+          "served": 1,
+          "full": 0,
+          "spent": 239776,
+          "limit": 241312,
+          "gained": 0,
+          "lost": 0
+        },
+        "all": {
+          "prefix": 60,
+          "served": 1,
+          "full": 0,
+          "spent": 308512,
+          "limit": 310048,
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "128": {
+        "original": {
+          "n": 128,
+          "found": 1,
+          "delivered": 1,
+          "full": 0,
+          "material": 6454,
+          "probe": 345280,
+          "forward": 37248,
+          "inverse": 37248,
+          "delivery": 419776,
+          "stream": 34368,
+          "back": 34368,
+          "all": 488512
+        },
+        "ports": {
+          "n": 128,
+          "found": 1,
+          "delivered": 1,
+          "full": 0,
+          "material": 6604,
+          "probe": 397856,
+          "forward": 37248,
+          "inverse": 37248,
+          "delivery": 472352,
+          "stream": 34368,
+          "back": 34368,
+          "all": 541088
+        },
+        "probe": {
+          "prefix": 111,
+          "served": 1,
+          "full": 0,
+          "spent": 342416,
+          "limit": 345280,
+          "gained": 0,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 111,
+          "served": 1,
+          "full": 0,
+          "spent": 416912,
+          "limit": 419776,
+          "gained": 0,
+          "lost": 0
+        },
+        "all": {
+          "prefix": 111,
+          "served": 1,
+          "full": 0,
+          "spent": 485648,
+          "limit": 488512,
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "256": {
+        "original": {
+          "n": 256,
+          "found": 1,
+          "delivered": 1,
+          "full": 0,
+          "material": 12966,
+          "probe": 712736,
+          "forward": 37248,
+          "inverse": 37248,
+          "delivery": 787232,
+          "stream": 34368,
+          "back": 34368,
+          "all": 855968
+        },
+        "ports": {
+          "n": 256,
+          "found": 1,
+          "delivered": 1,
+          "full": 0,
+          "material": 13568,
+          "probe": 798480,
+          "forward": 37248,
+          "inverse": 37248,
+          "delivery": 872976,
+          "stream": 34368,
+          "back": 34368,
+          "all": 941712
+        },
+        "probe": {
+          "prefix": 231,
+          "served": 1,
+          "full": 0,
+          "spent": 710816,
+          "limit": 712736,
+          "gained": 0,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 231,
+          "served": 1,
+          "full": 0,
+          "spent": 785312,
+          "limit": 787232,
+          "gained": 0,
+          "lost": 0
+        },
+        "all": {
+          "prefix": 231,
+          "served": 1,
+          "full": 0,
+          "spent": 854048,
+          "limit": 855968,
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "512": {
+        "original": {
+          "n": 512,
+          "found": 1,
+          "delivered": 1,
+          "full": 0,
+          "material": 26374,
+          "probe": 1559008,
+          "forward": 37248,
+          "inverse": 37248,
+          "delivery": 1633504,
+          "stream": 34368,
+          "back": 34368,
+          "all": 1702240
+        },
+        "ports": {
+          "n": 512,
+          "found": 1,
+          "delivered": 1,
+          "full": 0,
+          "material": 26958,
+          "probe": 1543520,
+          "forward": 37248,
+          "inverse": 37248,
+          "delivery": 1618016,
+          "stream": 34368,
+          "back": 34368,
+          "all": 1686752
+        },
+        "probe": {
+          "prefix": 512,
+          "served": 1,
+          "full": 0,
+          "spent": 1543520,
+          "limit": 1559008,
+          "gained": 0,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 512,
+          "served": 1,
+          "full": 0,
+          "spent": 1618016,
+          "limit": 1633504,
+          "gained": 0,
+          "lost": 0
+        },
+        "all": {
+          "prefix": 512,
+          "served": 1,
+          "full": 0,
+          "spent": 1686752,
+          "limit": 1702240,
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "raw/direct/reversible": {
+      "1": {
+        "original": {
+          "n": 1,
+          "found": 1,
+          "delivered": 1,
+          "full": 0,
+          "material": 0,
+          "probe": 0,
+          "forward": 1024,
+          "inverse": 1024,
+          "delivery": 2048,
+          "stream": 1024,
+          "back": 1024,
+          "all": 4096
+        },
+        "ports": {
+          "n": 1,
+          "found": 1,
+          "delivered": 1,
+          "full": 0,
+          "material": 0,
+          "probe": 0,
+          "forward": 1024,
+          "inverse": 1024,
+          "delivery": 2048,
+          "stream": 1024,
+          "back": 1024,
+          "all": 4096
+        },
+        "probe": {
+          "prefix": 1,
+          "served": 1,
+          "full": 0,
+          "spent": 0,
+          "limit": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 1,
+          "served": 1,
+          "full": 0,
+          "spent": 2048,
+          "limit": 2048,
+          "gained": 0,
+          "lost": 0
+        },
+        "all": {
+          "prefix": 1,
+          "served": 1,
+          "full": 0,
+          "spent": 4096,
+          "limit": 4096,
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "16": {
+        "original": {
+          "n": 16,
+          "found": 4,
+          "delivered": 4,
+          "full": 0,
+          "material": 15,
+          "probe": 960,
+          "forward": 4864,
+          "inverse": 4864,
+          "delivery": 10688,
+          "stream": 4864,
+          "back": 4864,
+          "all": 20416
+        },
+        "ports": {
+          "n": 16,
+          "found": 15,
+          "delivered": 15,
+          "full": 3,
+          "material": 19,
+          "probe": 1216,
+          "forward": 19712,
+          "inverse": 19712,
+          "delivery": 40640,
+          "stream": 19712,
+          "back": 19712,
+          "all": 80064
+        },
+        "probe": {
+          "prefix": 14,
+          "served": 14,
+          "full": 2,
+          "spent": 960,
+          "limit": 960,
+          "gained": 10,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 4,
+          "served": 4,
+          "full": 0,
+          "spent": 9920,
+          "limit": 10688,
+          "gained": 3,
+          "lost": 3
+        },
+        "all": {
+          "prefix": 4,
+          "served": 4,
+          "full": 0,
+          "spent": 19648,
+          "limit": 20416,
+          "gained": 3,
+          "lost": 3
+        }
+      },
+      "64": {
+        "original": {
+          "n": 64,
+          "found": 12,
+          "delivered": 12,
+          "full": 0,
+          "material": 71,
+          "probe": 4544,
+          "forward": 15104,
+          "inverse": 15104,
+          "delivery": 34752,
+          "stream": 15104,
+          "back": 15104,
+          "all": 64960
+        },
+        "ports": {
+          "n": 64,
+          "found": 39,
+          "delivered": 39,
+          "full": 3,
+          "material": 115,
+          "probe": 7360,
+          "forward": 56576,
+          "inverse": 56576,
+          "delivery": 120512,
+          "stream": 56576,
+          "back": 56576,
+          "all": 233664
+        },
+        "probe": {
+          "prefix": 42,
+          "served": 34,
+          "full": 3,
+          "spent": 4544,
+          "limit": 4544,
+          "gained": 22,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 13,
+          "served": 13,
+          "full": 1,
+          "spent": 34112,
+          "limit": 34752,
+          "gained": 1,
+          "lost": 0
+        },
+        "all": {
+          "prefix": 12,
+          "served": 12,
+          "full": 0,
+          "spent": 61120,
+          "limit": 64960,
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "128": {
+        "original": {
+          "n": 128,
+          "found": 12,
+          "delivered": 12,
+          "full": 0,
+          "material": 199,
+          "probe": 12736,
+          "forward": 15104,
+          "inverse": 15104,
+          "delivery": 42944,
+          "stream": 15104,
+          "back": 15104,
+          "all": 73152
+        },
+        "ports": {
+          "n": 128,
+          "found": 67,
+          "delivered": 67,
+          "full": 3,
+          "material": 243,
+          "probe": 15552,
+          "forward": 99584,
+          "inverse": 99584,
+          "delivery": 214720,
+          "stream": 99584,
+          "back": 99584,
+          "all": 413888
+        },
+        "probe": {
+          "prefix": 106,
+          "served": 63,
+          "full": 3,
+          "spent": 12736,
+          "limit": 12736,
+          "gained": 51,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 18,
+          "served": 15,
+          "full": 3,
+          "spent": 40896,
+          "limit": 42944,
+          "gained": 3,
+          "lost": 0
+        },
+        "all": {
+          "prefix": 13,
+          "served": 13,
+          "full": 1,
+          "spent": 67392,
+          "limit": 73152,
+          "gained": 1,
+          "lost": 0
+        }
+      },
+      "256": {
+        "original": {
+          "n": 256,
+          "found": 12,
+          "delivered": 12,
+          "full": 0,
+          "material": 455,
+          "probe": 29120,
+          "forward": 15104,
+          "inverse": 15104,
+          "delivery": 59328,
+          "stream": 15104,
+          "back": 15104,
+          "all": 89536
+        },
+        "ports": {
+          "n": 256,
+          "found": 67,
+          "delivered": 67,
+          "full": 3,
+          "material": 455,
+          "probe": 29120,
+          "forward": 99584,
+          "inverse": 99584,
+          "delivery": 228288,
+          "stream": 99584,
+          "back": 99584,
+          "all": 427456
+        },
+        "probe": {
+          "prefix": 256,
+          "served": 67,
+          "full": 3,
+          "spent": 29120,
+          "limit": 29120,
+          "gained": 55,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 23,
+          "served": 20,
+          "full": 3,
+          "spent": 56896,
+          "limit": 59328,
+          "gained": 8,
+          "lost": 0
+        },
+        "all": {
+          "prefix": 19,
+          "served": 16,
+          "full": 3,
+          "spent": 86592,
+          "limit": 89536,
+          "gained": 4,
+          "lost": 0
+        }
+      },
+      "512": {
+        "original": {
+          "n": 512,
+          "found": 23,
+          "delivered": 23,
+          "full": 0,
+          "material": 967,
+          "probe": 61888,
+          "forward": 32000,
+          "inverse": 32000,
+          "delivery": 125888,
+          "stream": 32000,
+          "back": 32000,
+          "all": 189888
+        },
+        "ports": {
+          "n": 512,
+          "found": 67,
+          "delivered": 67,
+          "full": 3,
+          "material": 967,
+          "probe": 61888,
+          "forward": 99584,
+          "inverse": 99584,
+          "delivery": 261056,
+          "stream": 99584,
+          "back": 99584,
+          "all": 460224
+        },
+        "probe": {
+          "prefix": 512,
+          "served": 67,
+          "full": 3,
+          "spent": 61888,
+          "limit": 61888,
+          "gained": 44,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 67,
+          "served": 40,
+          "full": 3,
+          "spent": 123968,
+          "limit": 125888,
+          "gained": 27,
+          "lost": 10
+        },
+        "all": {
+          "prefix": 40,
+          "served": 32,
+          "full": 3,
+          "spent": 187584,
+          "limit": 189888,
+          "gained": 20,
+          "lost": 11
+        }
+      }
+    },
+    "raw/wrapped/IC-S": {
+      "1": {
+        "original": {
+          "n": 1,
+          "found": 1,
+          "delivered": 1,
+          "full": 0,
+          "material": 47,
+          "probe": 2400,
+          "forward": 27776,
+          "inverse": 27776,
+          "delivery": 57952,
+          "stream": 25760,
+          "back": 25760,
+          "all": 109472
+        },
+        "ports": {
+          "n": 1,
+          "found": 1,
+          "delivered": 1,
+          "full": 0,
+          "material": 47,
+          "probe": 2400,
+          "forward": 27776,
+          "inverse": 27776,
+          "delivery": 57952,
+          "stream": 25760,
+          "back": 25760,
+          "all": 109472
+        },
+        "probe": {
+          "prefix": 1,
+          "served": 1,
+          "full": 0,
+          "spent": 2400,
+          "limit": 2400,
+          "gained": 0,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 1,
+          "served": 1,
+          "full": 0,
+          "spent": 57952,
+          "limit": 57952,
+          "gained": 0,
+          "lost": 0
+        },
+        "all": {
+          "prefix": 1,
+          "served": 1,
+          "full": 0,
+          "spent": 109472,
+          "limit": 109472,
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "16": {
+        "original": {
+          "n": 16,
+          "found": 6,
+          "delivered": 6,
+          "full": 0,
+          "material": 780,
+          "probe": 46816,
+          "forward": 164608,
+          "inverse": 164608,
+          "delivery": 376032,
+          "stream": 152512,
+          "back": 152512,
+          "all": 681056
+        },
+        "ports": {
+          "n": 16,
+          "found": 16,
+          "delivered": 16,
+          "full": 0,
+          "material": 796,
+          "probe": 46848,
+          "forward": 478208,
+          "inverse": 478208,
+          "delivery": 1003264,
+          "stream": 445952,
+          "back": 445952,
+          "all": 1895168
+        },
+        "probe": {
+          "prefix": 15,
+          "served": 15,
+          "full": 0,
+          "spent": 43552,
+          "limit": 46816,
+          "gained": 9,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 6,
+          "served": 6,
+          "full": 0,
+          "spent": 343104,
+          "limit": 376032,
+          "gained": 0,
+          "lost": 0
+        },
+        "all": {
+          "prefix": 6,
+          "served": 6,
+          "full": 0,
+          "spent": 648128,
+          "limit": 681056,
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "64": {
+        "original": {
+          "n": 64,
+          "found": 6,
+          "delivered": 6,
+          "full": 0,
+          "material": 3188,
+          "probe": 190656,
+          "forward": 164608,
+          "inverse": 164608,
+          "delivery": 519872,
+          "stream": 152512,
+          "back": 152512,
+          "all": 824896
+        },
+        "ports": {
+          "n": 64,
+          "found": 59,
+          "delivered": 59,
+          "full": 0,
+          "material": 3312,
+          "probe": 196352,
+          "forward": 1796992,
+          "inverse": 1796992,
+          "delivery": 3790336,
+          "stream": 1678048,
+          "back": 1678048,
+          "all": 7146432
+        },
+        "probe": {
+          "prefix": 62,
+          "served": 58,
+          "full": 0,
+          "spent": 190272,
+          "limit": 190656,
+          "gained": 52,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 8,
+          "served": 8,
+          "full": 0,
+          "spent": 475136,
+          "limit": 519872,
+          "gained": 2,
+          "lost": 0
+        },
+        "all": {
+          "prefix": 7,
+          "served": 7,
+          "full": 0,
+          "spent": 772832,
+          "limit": 824896,
+          "gained": 1,
+          "lost": 0
+        }
+      },
+      "128": {
+        "original": {
+          "n": 128,
+          "found": 6,
+          "delivered": 6,
+          "full": 0,
+          "material": 6416,
+          "probe": 367424,
+          "forward": 164608,
+          "inverse": 164608,
+          "delivery": 696640,
+          "stream": 152512,
+          "back": 152512,
+          "all": 1001664
+        },
+        "ports": {
+          "n": 128,
+          "found": 70,
+          "delivered": 70,
+          "full": 0,
+          "material": 6748,
+          "probe": 385280,
+          "forward": 2126592,
+          "inverse": 2126592,
+          "delivery": 4638464,
+          "stream": 1985472,
+          "back": 1985472,
+          "all": 8609408
+        },
+        "probe": {
+          "prefix": 121,
+          "served": 70,
+          "full": 0,
+          "spent": 364768,
+          "limit": 367424,
+          "gained": 64,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 11,
+          "served": 11,
+          "full": 0,
+          "spent": 673184,
+          "limit": 696640,
+          "gained": 5,
+          "lost": 0
+        },
+        "all": {
+          "prefix": 8,
+          "served": 8,
+          "full": 0,
+          "spent": 897536,
+          "limit": 1001664,
+          "gained": 2,
+          "lost": 0
+        }
+      },
+      "256": {
+        "original": {
+          "n": 256,
+          "found": 6,
+          "delivered": 6,
+          "full": 0,
+          "material": 12932,
+          "probe": 760256,
+          "forward": 164608,
+          "inverse": 164608,
+          "delivery": 1089472,
+          "stream": 152512,
+          "back": 152512,
+          "all": 1394496
+        },
+        "ports": {
+          "n": 256,
+          "found": 70,
+          "delivered": 70,
+          "full": 0,
+          "material": 13440,
+          "probe": 779232,
+          "forward": 2126592,
+          "inverse": 2126592,
+          "delivery": 5032416,
+          "stream": 1985472,
+          "back": 1985472,
+          "all": 9003360
+        },
+        "probe": {
+          "prefix": 249,
+          "served": 70,
+          "full": 0,
+          "spent": 758192,
+          "limit": 760256,
+          "gained": 64,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 17,
+          "served": 17,
+          "full": 0,
+          "spent": 1069280,
+          "limit": 1089472,
+          "gained": 11,
+          "lost": 0
+        },
+        "all": {
+          "prefix": 11,
+          "served": 11,
+          "full": 0,
+          "spent": 1271648,
+          "limit": 1394496,
+          "gained": 5,
+          "lost": 0
+        }
+      },
+      "512": {
+        "original": {
+          "n": 512,
+          "found": 6,
+          "delivered": 6,
+          "full": 0,
+          "material": 26332,
+          "probe": 1694752,
+          "forward": 164608,
+          "inverse": 164608,
+          "delivery": 2023968,
+          "stream": 152512,
+          "back": 152512,
+          "all": 2328992
+        },
+        "ports": {
+          "n": 512,
+          "found": 70,
+          "delivered": 70,
+          "full": 0,
+          "material": 26476,
+          "probe": 1555360,
+          "forward": 2126592,
+          "inverse": 2126592,
+          "delivery": 5808544,
+          "stream": 1985472,
+          "back": 1985472,
+          "all": 9779488
+        },
+        "probe": {
+          "prefix": 512,
+          "served": 70,
+          "full": 0,
+          "spent": 1555360,
+          "limit": 1694752,
+          "gained": 64,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 31,
+          "served": 31,
+          "full": 0,
+          "spent": 1991200,
+          "limit": 2023968,
+          "gained": 25,
+          "lost": 0
+        },
+        "all": {
+          "prefix": 19,
+          "served": 19,
+          "full": 0,
+          "spent": 2269280,
+          "limit": 2328992,
+          "gained": 13,
+          "lost": 0
+        }
+      }
+    },
+    "raw/wrapped/IC-P": {
+      "1": {
+        "original": {
+          "n": 1,
+          "found": 1,
+          "delivered": 1,
+          "full": 0,
+          "material": 65,
+          "probe": 3840,
+          "forward": 46208,
+          "inverse": 46208,
+          "delivery": 96256,
+          "stream": 43328,
+          "back": 43328,
+          "all": 182912
+        },
+        "ports": {
+          "n": 1,
+          "found": 1,
+          "delivered": 1,
+          "full": 0,
+          "material": 65,
+          "probe": 3840,
+          "forward": 46208,
+          "inverse": 46208,
+          "delivery": 96256,
+          "stream": 43328,
+          "back": 43328,
+          "all": 182912
+        },
+        "probe": {
+          "prefix": 1,
+          "served": 1,
+          "full": 0,
+          "spent": 3840,
+          "limit": 3840,
+          "gained": 0,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 1,
+          "served": 1,
+          "full": 0,
+          "spent": 96256,
+          "limit": 96256,
+          "gained": 0,
+          "lost": 0
+        },
+        "all": {
+          "prefix": 1,
+          "served": 1,
+          "full": 0,
+          "spent": 182912,
+          "limit": 182912,
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "16": {
+        "original": {
+          "n": 16,
+          "found": 6,
+          "delivered": 6,
+          "full": 0,
+          "material": 1076,
+          "probe": 78336,
+          "forward": 273920,
+          "inverse": 273920,
+          "delivery": 626176,
+          "stream": 256640,
+          "back": 256640,
+          "all": 1139456
+        },
+        "ports": {
+          "n": 16,
+          "found": 6,
+          "delivered": 6,
+          "full": 0,
+          "material": 1088,
+          "probe": 73408,
+          "forward": 273920,
+          "inverse": 273920,
+          "delivery": 621248,
+          "stream": 256640,
+          "back": 256640,
+          "all": 1134528
+        },
+        "probe": {
+          "prefix": 16,
+          "served": 6,
+          "full": 0,
+          "spent": 73408,
+          "limit": 78336,
+          "gained": 0,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 16,
+          "served": 6,
+          "full": 0,
+          "spent": 621248,
+          "limit": 626176,
+          "gained": 0,
+          "lost": 0
+        },
+        "all": {
+          "prefix": 16,
+          "served": 6,
+          "full": 0,
+          "spent": 1134528,
+          "limit": 1139456,
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "64": {
+        "original": {
+          "n": 64,
+          "found": 6,
+          "delivered": 6,
+          "full": 0,
+          "material": 4404,
+          "probe": 308240,
+          "forward": 273920,
+          "inverse": 273920,
+          "delivery": 856080,
+          "stream": 256640,
+          "back": 256640,
+          "all": 1369360
+        },
+        "ports": {
+          "n": 64,
+          "found": 6,
+          "delivered": 6,
+          "full": 0,
+          "material": 4536,
+          "probe": 304992,
+          "forward": 273920,
+          "inverse": 273920,
+          "delivery": 852832,
+          "stream": 256640,
+          "back": 256640,
+          "all": 1366112
+        },
+        "probe": {
+          "prefix": 64,
+          "served": 6,
+          "full": 0,
+          "spent": 304992,
+          "limit": 308240,
+          "gained": 0,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 64,
+          "served": 6,
+          "full": 0,
+          "spent": 852832,
+          "limit": 856080,
+          "gained": 0,
+          "lost": 0
+        },
+        "all": {
+          "prefix": 64,
+          "served": 6,
+          "full": 0,
+          "spent": 1366112,
+          "limit": 1369360,
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "128": {
+        "original": {
+          "n": 128,
+          "found": 6,
+          "delivered": 6,
+          "full": 0,
+          "material": 8876,
+          "probe": 597888,
+          "forward": 273920,
+          "inverse": 273920,
+          "delivery": 1145728,
+          "stream": 256640,
+          "back": 256640,
+          "all": 1659008
+        },
+        "ports": {
+          "n": 128,
+          "found": 6,
+          "delivered": 6,
+          "full": 0,
+          "material": 9296,
+          "probe": 597152,
+          "forward": 273920,
+          "inverse": 273920,
+          "delivery": 1144992,
+          "stream": 256640,
+          "back": 256640,
+          "all": 1658272
+        },
+        "probe": {
+          "prefix": 128,
+          "served": 6,
+          "full": 0,
+          "spent": 597152,
+          "limit": 597888,
+          "gained": 0,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 128,
+          "served": 6,
+          "full": 0,
+          "spent": 1144992,
+          "limit": 1145728,
+          "gained": 0,
+          "lost": 0
+        },
+        "all": {
+          "prefix": 128,
+          "served": 6,
+          "full": 0,
+          "spent": 1658272,
+          "limit": 1659008,
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "256": {
+        "original": {
+          "n": 256,
+          "found": 6,
+          "delivered": 6,
+          "full": 0,
+          "material": 17872,
+          "probe": 1240416,
+          "forward": 273920,
+          "inverse": 273920,
+          "delivery": 1788256,
+          "stream": 256640,
+          "back": 256640,
+          "all": 2301536
+        },
+        "ports": {
+          "n": 256,
+          "found": 6,
+          "delivered": 6,
+          "full": 0,
+          "material": 18524,
+          "probe": 1222688,
+          "forward": 273920,
+          "inverse": 273920,
+          "delivery": 1770528,
+          "stream": 256640,
+          "back": 256640,
+          "all": 2283808
+        },
+        "probe": {
+          "prefix": 256,
+          "served": 6,
+          "full": 0,
+          "spent": 1222688,
+          "limit": 1240416,
+          "gained": 0,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 256,
+          "served": 6,
+          "full": 0,
+          "spent": 1770528,
+          "limit": 1788256,
+          "gained": 0,
+          "lost": 0
+        },
+        "all": {
+          "prefix": 256,
+          "served": 6,
+          "full": 0,
+          "spent": 2283808,
+          "limit": 2301536,
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "512": {
+        "original": {
+          "n": 512,
+          "found": 6,
+          "delivered": 6,
+          "full": 0,
+          "material": 36224,
+          "probe": 2817312,
+          "forward": 273920,
+          "inverse": 273920,
+          "delivery": 3365152,
+          "stream": 256640,
+          "back": 256640,
+          "all": 3878432
+        },
+        "ports": {
+          "n": 512,
+          "found": 6,
+          "delivered": 6,
+          "full": 0,
+          "material": 36512,
+          "probe": 2480672,
+          "forward": 273920,
+          "inverse": 273920,
+          "delivery": 3028512,
+          "stream": 256640,
+          "back": 256640,
+          "all": 3541792
+        },
+        "probe": {
+          "prefix": 512,
+          "served": 6,
+          "full": 0,
+          "spent": 2480672,
+          "limit": 2817312,
+          "gained": 0,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 512,
+          "served": 6,
+          "full": 0,
+          "spent": 3028512,
+          "limit": 3365152,
+          "gained": 0,
+          "lost": 0
+        },
+        "all": {
+          "prefix": 512,
+          "served": 6,
+          "full": 0,
+          "spent": 3541792,
+          "limit": 3878432,
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "raw/wrapped/reversible": {
+      "1": {
+        "original": {
+          "n": 1,
+          "found": 1,
+          "delivered": 1,
+          "full": 0,
+          "material": 1,
+          "probe": 64,
+          "forward": 1280,
+          "inverse": 1280,
+          "delivery": 2624,
+          "stream": 1280,
+          "back": 1280,
+          "all": 5184
+        },
+        "ports": {
+          "n": 1,
+          "found": 1,
+          "delivered": 1,
+          "full": 0,
+          "material": 1,
+          "probe": 64,
+          "forward": 1280,
+          "inverse": 1280,
+          "delivery": 2624,
+          "stream": 1280,
+          "back": 1280,
+          "all": 5184
+        },
+        "probe": {
+          "prefix": 1,
+          "served": 1,
+          "full": 0,
+          "spent": 64,
+          "limit": 64,
+          "gained": 0,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 1,
+          "served": 1,
+          "full": 0,
+          "spent": 2624,
+          "limit": 2624,
+          "gained": 0,
+          "lost": 0
+        },
+        "all": {
+          "prefix": 1,
+          "served": 1,
+          "full": 0,
+          "spent": 5184,
+          "limit": 5184,
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "16": {
+        "original": {
+          "n": 16,
+          "found": 4,
+          "delivered": 4,
+          "full": 0,
+          "material": 46,
+          "probe": 2944,
+          "forward": 6656,
+          "inverse": 6656,
+          "delivery": 16256,
+          "stream": 6656,
+          "back": 6656,
+          "all": 29568
+        },
+        "ports": {
+          "n": 16,
+          "found": 15,
+          "delivered": 15,
+          "full": 3,
+          "material": 54,
+          "probe": 3456,
+          "forward": 27904,
+          "inverse": 27904,
+          "delivery": 59264,
+          "stream": 27904,
+          "back": 27904,
+          "all": 115072
+        },
+        "probe": {
+          "prefix": 14,
+          "served": 14,
+          "full": 2,
+          "spent": 2816,
+          "limit": 2944,
+          "gained": 10,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 4,
+          "served": 4,
+          "full": 0,
+          "spent": 13952,
+          "limit": 16256,
+          "gained": 3,
+          "lost": 3
+        },
+        "all": {
+          "prefix": 4,
+          "served": 4,
+          "full": 0,
+          "spent": 27264,
+          "limit": 29568,
+          "gained": 3,
+          "lost": 3
+        }
+      },
+      "64": {
+        "original": {
+          "n": 64,
+          "found": 12,
+          "delivered": 12,
+          "full": 0,
+          "material": 206,
+          "probe": 13184,
+          "forward": 20992,
+          "inverse": 20992,
+          "delivery": 55168,
+          "stream": 20992,
+          "back": 20992,
+          "all": 97152
+        },
+        "ports": {
+          "n": 64,
+          "found": 39,
+          "delivered": 39,
+          "full": 3,
+          "material": 294,
+          "probe": 18816,
+          "forward": 83200,
+          "inverse": 83200,
+          "delivery": 185216,
+          "stream": 83200,
+          "back": 83200,
+          "all": 351616
+        },
+        "probe": {
+          "prefix": 46,
+          "served": 34,
+          "full": 3,
+          "spent": 13056,
+          "limit": 13184,
+          "gained": 22,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 14,
+          "served": 14,
+          "full": 2,
+          "spent": 54016,
+          "limit": 55168,
+          "gained": 2,
+          "lost": 0
+        },
+        "all": {
+          "prefix": 13,
+          "served": 13,
+          "full": 1,
+          "spent": 95680,
+          "limit": 97152,
+          "gained": 1,
+          "lost": 0
+        }
+      },
+      "128": {
+        "original": {
+          "n": 128,
+          "found": 17,
+          "delivered": 17,
+          "full": 0,
+          "material": 526,
+          "probe": 33664,
+          "forward": 32512,
+          "inverse": 32512,
+          "delivery": 98688,
+          "stream": 32512,
+          "back": 32512,
+          "all": 163712
+        },
+        "ports": {
+          "n": 128,
+          "found": 67,
+          "delivered": 67,
+          "full": 3,
+          "material": 614,
+          "probe": 39296,
+          "forward": 147712,
+          "inverse": 147712,
+          "delivery": 334720,
+          "stream": 147712,
+          "back": 147712,
+          "all": 630144
+        },
+        "probe": {
+          "prefix": 110,
+          "served": 63,
+          "full": 3,
+          "spent": 33536,
+          "limit": 33664,
+          "gained": 48,
+          "lost": 2
+        },
+        "delivery": {
+          "prefix": 25,
+          "served": 22,
+          "full": 3,
+          "spent": 94400,
+          "limit": 98688,
+          "gained": 10,
+          "lost": 5
+        },
+        "all": {
+          "prefix": 23,
+          "served": 20,
+          "full": 3,
+          "spent": 163392,
+          "limit": 163712,
+          "gained": 8,
+          "lost": 5
+        }
+      },
+      "256": {
+        "original": {
+          "n": 256,
+          "found": 26,
+          "delivered": 26,
+          "full": 0,
+          "material": 1166,
+          "probe": 74624,
+          "forward": 53248,
+          "inverse": 53248,
+          "delivery": 181120,
+          "stream": 53248,
+          "back": 53248,
+          "all": 287616
+        },
+        "ports": {
+          "n": 256,
+          "found": 73,
+          "delivered": 73,
+          "full": 9,
+          "material": 1166,
+          "probe": 74624,
+          "forward": 161536,
+          "inverse": 161536,
+          "delivery": 397696,
+          "stream": 161536,
+          "back": 161536,
+          "all": 720768
+        },
+        "probe": {
+          "prefix": 256,
+          "served": 73,
+          "full": 9,
+          "spent": 74624,
+          "limit": 74624,
+          "gained": 47,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 59,
+          "served": 38,
+          "full": 3,
+          "spent": 179008,
+          "limit": 181120,
+          "gained": 26,
+          "lost": 14
+        },
+        "all": {
+          "prefix": 40,
+          "served": 32,
+          "full": 3,
+          "spent": 279424,
+          "limit": 287616,
+          "gained": 20,
+          "lost": 14
+        }
+      },
+      "512": {
+        "original": {
+          "n": 512,
+          "found": 43,
+          "delivered": 43,
+          "full": 0,
+          "material": 2446,
+          "probe": 156544,
+          "forward": 92416,
+          "inverse": 92416,
+          "delivery": 341376,
+          "stream": 92416,
+          "back": 92416,
+          "all": 526208
+        },
+        "ports": {
+          "n": 512,
+          "found": 79,
+          "delivered": 79,
+          "full": 15,
+          "material": 2446,
+          "probe": 156544,
+          "forward": 175360,
+          "inverse": 175360,
+          "delivery": 507264,
+          "stream": 175360,
+          "back": 175360,
+          "all": 857984
+        },
+        "probe": {
+          "prefix": 512,
+          "served": 79,
+          "full": 15,
+          "spent": 156544,
+          "limit": 156544,
+          "gained": 36,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 159,
+          "served": 67,
+          "full": 3,
+          "spent": 341312,
+          "limit": 341376,
+          "gained": 24,
+          "lost": 0
+        },
+        "all": {
+          "prefix": 87,
+          "served": 57,
+          "full": 3,
+          "spent": 524864,
+          "limit": 526208,
+          "gained": 24,
+          "lost": 10
+        }
+      }
+    },
+    "selectors/wrapped/IC-S": {
+      "1": {
+        "original": {
+          "n": 1,
+          "found": 1,
+          "delivered": 1,
+          "full": 0,
+          "material": 47,
+          "probe": 2400,
+          "forward": 27776,
+          "inverse": 27776,
+          "delivery": 57952,
+          "stream": 25760,
+          "back": 25760,
+          "all": 109472
+        },
+        "ports": {
+          "n": 1,
+          "found": 1,
+          "delivered": 1,
+          "full": 0,
+          "material": 47,
+          "probe": 2400,
+          "forward": 27776,
+          "inverse": 27776,
+          "delivery": 57952,
+          "stream": 25760,
+          "back": 25760,
+          "all": 109472
+        },
+        "probe": {
+          "prefix": 1,
+          "served": 1,
+          "full": 0,
+          "spent": 2400,
+          "limit": 2400,
+          "gained": 0,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 1,
+          "served": 1,
+          "full": 0,
+          "spent": 57952,
+          "limit": 57952,
+          "gained": 0,
+          "lost": 0
+        },
+        "all": {
+          "prefix": 1,
+          "served": 1,
+          "full": 0,
+          "spent": 109472,
+          "limit": 109472,
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "16": {
+        "original": {
+          "n": 16,
+          "found": 12,
+          "delivered": 12,
+          "full": 0,
+          "material": 800,
+          "probe": 46336,
+          "forward": 352768,
+          "inverse": 352768,
+          "delivery": 751872,
+          "stream": 328576,
+          "back": 328576,
+          "all": 1409024
+        },
+        "ports": {
+          "n": 16,
+          "found": 16,
+          "delivered": 16,
+          "full": 0,
+          "material": 796,
+          "probe": 46848,
+          "forward": 478208,
+          "inverse": 478208,
+          "delivery": 1003264,
+          "stream": 445952,
+          "back": 445952,
+          "all": 1895168
+        },
+        "probe": {
+          "prefix": 15,
+          "served": 15,
+          "full": 0,
+          "spent": 43552,
+          "limit": 46336,
+          "gained": 7,
+          "lost": 4
+        },
+        "delivery": {
+          "prefix": 12,
+          "served": 12,
+          "full": 0,
+          "spent": 739200,
+          "limit": 751872,
+          "gained": 4,
+          "lost": 4
+        },
+        "all": {
+          "prefix": 12,
+          "served": 12,
+          "full": 0,
+          "spent": 1396352,
+          "limit": 1409024,
+          "gained": 4,
+          "lost": 4
+        }
+      },
+      "64": {
+        "original": {
+          "n": 64,
+          "found": 37,
+          "delivered": 37,
+          "full": 0,
+          "material": 3304,
+          "probe": 197376,
+          "forward": 1126528,
+          "inverse": 1126528,
+          "delivery": 2450432,
+          "stream": 1051936,
+          "back": 1051936,
+          "all": 4554304
+        },
+        "ports": {
+          "n": 64,
+          "found": 59,
+          "delivered": 59,
+          "full": 0,
+          "material": 3312,
+          "probe": 196352,
+          "forward": 1796992,
+          "inverse": 1796992,
+          "delivery": 3790336,
+          "stream": 1678048,
+          "back": 1678048,
+          "all": 7146432
+        },
+        "probe": {
+          "prefix": 64,
+          "served": 59,
+          "full": 0,
+          "spent": 196352,
+          "limit": 197376,
+          "gained": 23,
+          "lost": 1
+        },
+        "delivery": {
+          "prefix": 38,
+          "served": 38,
+          "full": 0,
+          "spent": 2437184,
+          "limit": 2450432,
+          "gained": 12,
+          "lost": 11
+        },
+        "all": {
+          "prefix": 37,
+          "served": 37,
+          "full": 0,
+          "spent": 4483488,
+          "limit": 4554304,
+          "gained": 12,
+          "lost": 12
+        }
+      },
+      "128": {
+        "original": {
+          "n": 128,
+          "found": 65,
+          "delivered": 65,
+          "full": 0,
+          "material": 6660,
+          "probe": 396544,
+          "forward": 1988224,
+          "inverse": 1988224,
+          "delivery": 4372992,
+          "stream": 1857184,
+          "back": 1857184,
+          "all": 8087360
+        },
+        "ports": {
+          "n": 128,
+          "found": 70,
+          "delivered": 70,
+          "full": 0,
+          "material": 6748,
+          "probe": 385280,
+          "forward": 2126592,
+          "inverse": 2126592,
+          "delivery": 4638464,
+          "stream": 1985472,
+          "back": 1985472,
+          "all": 8609408
+        },
+        "probe": {
+          "prefix": 128,
+          "served": 70,
+          "full": 0,
+          "spent": 385280,
+          "limit": 396544,
+          "gained": 5,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 102,
+          "served": 66,
+          "full": 0,
+          "spent": 4330560,
+          "limit": 4372992,
+          "gained": 4,
+          "lost": 3
+        },
+        "all": {
+          "prefix": 102,
+          "served": 66,
+          "full": 0,
+          "spent": 8083136,
+          "limit": 8087360,
+          "gained": 4,
+          "lost": 3
+        }
+      },
+      "256": {
+        "original": {
+          "n": 256,
+          "found": 70,
+          "delivered": 70,
+          "full": 0,
+          "material": 13644,
+          "probe": 807936,
+          "forward": 2138880,
+          "inverse": 2138880,
+          "delivery": 5085696,
+          "stream": 1997760,
+          "back": 1997760,
+          "all": 9081216
+        },
+        "ports": {
+          "n": 256,
+          "found": 104,
+          "delivered": 104,
+          "full": 34,
+          "material": 13672,
+          "probe": 804352,
+          "forward": 3279872,
+          "inverse": 3279872,
+          "delivery": 7364096,
+          "stream": 3070208,
+          "back": 3070208,
+          "all": 13504512
+        },
+        "probe": {
+          "prefix": 256,
+          "served": 104,
+          "full": 34,
+          "spent": 804352,
+          "limit": 807936,
+          "gained": 34,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 224,
+          "served": 72,
+          "full": 2,
+          "spent": 5067264,
+          "limit": 5085696,
+          "gained": 2,
+          "lost": 0
+        },
+        "all": {
+          "prefix": 223,
+          "served": 71,
+          "full": 1,
+          "spent": 9030240,
+          "limit": 9081216,
+          "gained": 1,
+          "lost": 0
+        }
+      },
+      "512": {
+        "original": {
+          "n": 512,
+          "found": 128,
+          "delivered": 128,
+          "full": 8,
+          "material": 28212,
+          "probe": 1818624,
+          "forward": 4135936,
+          "inverse": 4135936,
+          "delivery": 10090496,
+          "stream": 3877888,
+          "back": 3877888,
+          "all": 17846272
+        },
+        "ports": {
+          "n": 512,
+          "found": 239,
+          "delivered": 239,
+          "full": 169,
+          "material": 28264,
+          "probe": 1811968,
+          "forward": 7859072,
+          "inverse": 7859072,
+          "delivery": 17530112,
+          "stream": 7377248,
+          "back": 7377248,
+          "all": 32284608
+        },
+        "probe": {
+          "prefix": 512,
+          "served": 239,
+          "full": 169,
+          "spent": 1811968,
+          "limit": 1818624,
+          "gained": 161,
+          "lost": 50
+        },
+        "delivery": {
+          "prefix": 297,
+          "served": 141,
+          "full": 71,
+          "spent": 10035552,
+          "limit": 10090496,
+          "gained": 63,
+          "lost": 50
+        },
+        "all": {
+          "prefix": 291,
+          "served": 135,
+          "full": 65,
+          "spent": 17723360,
+          "limit": 17846272,
+          "gained": 57,
+          "lost": 50
+        }
+      }
+    },
+    "selectors/wrapped/IC-P": {
+      "1": {
+        "original": {
+          "n": 1,
+          "found": 1,
+          "delivered": 1,
+          "full": 0,
+          "material": 65,
+          "probe": 3840,
+          "forward": 46208,
+          "inverse": 46208,
+          "delivery": 96256,
+          "stream": 43328,
+          "back": 43328,
+          "all": 182912
+        },
+        "ports": {
+          "n": 1,
+          "found": 1,
+          "delivered": 1,
+          "full": 0,
+          "material": 65,
+          "probe": 3840,
+          "forward": 46208,
+          "inverse": 46208,
+          "delivery": 96256,
+          "stream": 43328,
+          "back": 43328,
+          "all": 182912
+        },
+        "probe": {
+          "prefix": 1,
+          "served": 1,
+          "full": 0,
+          "spent": 3840,
+          "limit": 3840,
+          "gained": 0,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 1,
+          "served": 1,
+          "full": 0,
+          "spent": 96256,
+          "limit": 96256,
+          "gained": 0,
+          "lost": 0
+        },
+        "all": {
+          "prefix": 1,
+          "served": 1,
+          "full": 0,
+          "spent": 182912,
+          "limit": 182912,
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "16": {
+        "original": {
+          "n": 16,
+          "found": 12,
+          "delivered": 12,
+          "full": 0,
+          "material": 1116,
+          "probe": 75264,
+          "forward": 588288,
+          "inverse": 588288,
+          "delivery": 1251840,
+          "stream": 553728,
+          "back": 553728,
+          "all": 2359296
+        },
+        "ports": {
+          "n": 16,
+          "found": 16,
+          "delivered": 16,
+          "full": 0,
+          "material": 1108,
+          "probe": 75968,
+          "forward": 797440,
+          "inverse": 797440,
+          "delivery": 1670848,
+          "stream": 751360,
+          "back": 751360,
+          "all": 3173568
+        },
+        "probe": {
+          "prefix": 15,
+          "served": 15,
+          "full": 0,
+          "spent": 70592,
+          "limit": 75264,
+          "gained": 7,
+          "lost": 4
+        },
+        "delivery": {
+          "prefix": 12,
+          "served": 12,
+          "full": 0,
+          "spent": 1230528,
+          "limit": 1251840,
+          "gained": 4,
+          "lost": 4
+        },
+        "all": {
+          "prefix": 12,
+          "served": 12,
+          "full": 0,
+          "spent": 2337472,
+          "limit": 2359296,
+          "gained": 4,
+          "lost": 4
+        }
+      },
+      "64": {
+        "original": {
+          "n": 64,
+          "found": 37,
+          "delivered": 37,
+          "full": 0,
+          "material": 4636,
+          "probe": 321600,
+          "forward": 1880704,
+          "inverse": 1880704,
+          "delivery": 4083008,
+          "stream": 1774144,
+          "back": 1774144,
+          "all": 7631296
+        },
+        "ports": {
+          "n": 64,
+          "found": 59,
+          "delivered": 59,
+          "full": 0,
+          "material": 4652,
+          "probe": 319744,
+          "forward": 3000064,
+          "inverse": 3000064,
+          "delivery": 6319872,
+          "stream": 2830144,
+          "back": 2830144,
+          "all": 11980160
+        },
+        "probe": {
+          "prefix": 64,
+          "served": 59,
+          "full": 0,
+          "spent": 319744,
+          "limit": 321600,
+          "gained": 23,
+          "lost": 1
+        },
+        "delivery": {
+          "prefix": 38,
+          "served": 38,
+          "full": 0,
+          "spent": 4061504,
+          "limit": 4083008,
+          "gained": 12,
+          "lost": 11
+        },
+        "all": {
+          "prefix": 37,
+          "served": 37,
+          "full": 0,
+          "spent": 7512480,
+          "limit": 7631296,
+          "gained": 12,
+          "lost": 12
+        }
+      },
+      "128": {
+        "original": {
+          "n": 128,
+          "found": 65,
+          "delivered": 65,
+          "full": 0,
+          "material": 9364,
+          "probe": 646400,
+          "forward": 3319936,
+          "inverse": 3319936,
+          "delivery": 7286272,
+          "stream": 3132736,
+          "back": 3132736,
+          "all": 13551744
+        },
+        "ports": {
+          "n": 128,
+          "found": 70,
+          "delivered": 70,
+          "full": 0,
+          "material": 9540,
+          "probe": 628224,
+          "forward": 3551232,
+          "inverse": 3551232,
+          "delivery": 7730688,
+          "stream": 3349632,
+          "back": 3349632,
+          "all": 14429952
+        },
+        "probe": {
+          "prefix": 128,
+          "served": 70,
+          "full": 0,
+          "spent": 628224,
+          "limit": 646400,
+          "gained": 5,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 102,
+          "served": 66,
+          "full": 0,
+          "spent": 7218624,
+          "limit": 7286272,
+          "gained": 4,
+          "lost": 3
+        },
+        "all": {
+          "prefix": 102,
+          "served": 66,
+          "full": 0,
+          "spent": 13548736,
+          "limit": 13551744,
+          "gained": 4,
+          "lost": 3
+        }
+      },
+      "256": {
+        "original": {
+          "n": 256,
+          "found": 70,
+          "delivered": 70,
+          "full": 0,
+          "material": 19296,
+          "probe": 1320128,
+          "forward": 3571200,
+          "inverse": 3571200,
+          "delivery": 8462528,
+          "stream": 3369600,
+          "back": 3369600,
+          "all": 15201728
+        },
+        "ports": {
+          "n": 256,
+          "found": 104,
+          "delivered": 104,
+          "full": 34,
+          "material": 19352,
+          "probe": 1314368,
+          "forward": 5483264,
+          "inverse": 5483264,
+          "delivery": 12280896,
+          "stream": 5183744,
+          "back": 5183744,
+          "all": 22648384
+        },
+        "probe": {
+          "prefix": 256,
+          "served": 104,
+          "full": 34,
+          "spent": 1314368,
+          "limit": 1320128,
+          "gained": 34,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 224,
+          "served": 72,
+          "full": 2,
+          "spent": 8436352,
+          "limit": 8462528,
+          "gained": 2,
+          "lost": 0
+        },
+        "all": {
+          "prefix": 223,
+          "served": 71,
+          "full": 1,
+          "spent": 15122272,
+          "limit": 15201728,
+          "gained": 1,
+          "lost": 0
+        }
+      },
+      "512": {
+        "original": {
+          "n": 512,
+          "found": 128,
+          "delivered": 128,
+          "full": 8,
+          "material": 39984,
+          "probe": 2988208,
+          "forward": 6915456,
+          "inverse": 6915456,
+          "delivery": 16819120,
+          "stream": 6546816,
+          "back": 6546816,
+          "all": 29912752
+        },
+        "ports": {
+          "n": 512,
+          "found": 239,
+          "delivered": 239,
+          "full": 169,
+          "material": 40088,
+          "probe": 2977408,
+          "forward": 13157632,
+          "inverse": 13157632,
+          "delivery": 29292672,
+          "stream": 12469312,
+          "back": 12469312,
+          "all": 54231296
+        },
+        "probe": {
+          "prefix": 512,
+          "served": 239,
+          "full": 169,
+          "spent": 2977408,
+          "limit": 2988208,
+          "gained": 161,
+          "lost": 50
+        },
+        "delivery": {
+          "prefix": 297,
+          "served": 141,
+          "full": 71,
+          "spent": 16752800,
+          "limit": 16819120,
+          "gained": 63,
+          "lost": 50
+        },
+        "all": {
+          "prefix": 291,
+          "served": 135,
+          "full": 65,
+          "spent": 29744896,
+          "limit": 29912752,
+          "gained": 57,
+          "lost": 50
+        }
+      }
+    },
+    "selectors/wrapped/reversible": {
+      "1": {
+        "original": {
+          "n": 1,
+          "found": 1,
+          "delivered": 1,
+          "full": 0,
+          "material": 1,
+          "probe": 64,
+          "forward": 1280,
+          "inverse": 1280,
+          "delivery": 2624,
+          "stream": 1280,
+          "back": 1280,
+          "all": 5184
+        },
+        "ports": {
+          "n": 1,
+          "found": 1,
+          "delivered": 1,
+          "full": 0,
+          "material": 1,
+          "probe": 64,
+          "forward": 1280,
+          "inverse": 1280,
+          "delivery": 2624,
+          "stream": 1280,
+          "back": 1280,
+          "all": 5184
+        },
+        "probe": {
+          "prefix": 1,
+          "served": 1,
+          "full": 0,
+          "spent": 64,
+          "limit": 64,
+          "gained": 0,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 1,
+          "served": 1,
+          "full": 0,
+          "spent": 2624,
+          "limit": 2624,
+          "gained": 0,
+          "lost": 0
+        },
+        "all": {
+          "prefix": 1,
+          "served": 1,
+          "full": 0,
+          "spent": 5184,
+          "limit": 5184,
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "16": {
+        "original": {
+          "n": 16,
+          "found": 12,
+          "delivered": 12,
+          "full": 0,
+          "material": 33,
+          "probe": 2112,
+          "forward": 18176,
+          "inverse": 18176,
+          "delivery": 38464,
+          "stream": 18176,
+          "back": 18176,
+          "all": 74816
+        },
+        "ports": {
+          "n": 16,
+          "found": 16,
+          "delivered": 16,
+          "full": 0,
+          "material": 35,
+          "probe": 2240,
+          "forward": 25344,
+          "inverse": 25344,
+          "delivery": 52928,
+          "stream": 25344,
+          "back": 25344,
+          "all": 103616
+        },
+        "probe": {
+          "prefix": 15,
+          "served": 15,
+          "full": 0,
+          "spent": 2048,
+          "limit": 2112,
+          "gained": 7,
+          "lost": 4
+        },
+        "delivery": {
+          "prefix": 12,
+          "served": 12,
+          "full": 0,
+          "spent": 37824,
+          "limit": 38464,
+          "gained": 4,
+          "lost": 4
+        },
+        "all": {
+          "prefix": 12,
+          "served": 12,
+          "full": 0,
+          "spent": 74176,
+          "limit": 74816,
+          "gained": 4,
+          "lost": 4
+        }
+      },
+      "64": {
+        "original": {
+          "n": 64,
+          "found": 37,
+          "delivered": 37,
+          "full": 0,
+          "material": 155,
+          "probe": 9920,
+          "forward": 61952,
+          "inverse": 61952,
+          "delivery": 133824,
+          "stream": 61952,
+          "back": 61952,
+          "all": 257728
+        },
+        "ports": {
+          "n": 64,
+          "found": 59,
+          "delivered": 59,
+          "full": 0,
+          "material": 152,
+          "probe": 9728,
+          "forward": 97024,
+          "inverse": 97024,
+          "delivery": 203776,
+          "stream": 97024,
+          "back": 97024,
+          "all": 397824
+        },
+        "probe": {
+          "prefix": 64,
+          "served": 59,
+          "full": 0,
+          "spent": 9728,
+          "limit": 9920,
+          "gained": 23,
+          "lost": 1
+        },
+        "delivery": {
+          "prefix": 38,
+          "served": 38,
+          "full": 0,
+          "spent": 131392,
+          "limit": 133824,
+          "gained": 12,
+          "lost": 11
+        },
+        "all": {
+          "prefix": 38,
+          "served": 38,
+          "full": 0,
+          "spent": 256832,
+          "limit": 257728,
+          "gained": 12,
+          "lost": 11
+        }
+      },
+      "128": {
+        "original": {
+          "n": 128,
+          "found": 65,
+          "delivered": 65,
+          "full": 0,
+          "material": 313,
+          "probe": 20032,
+          "forward": 110080,
+          "inverse": 110080,
+          "delivery": 240192,
+          "stream": 110080,
+          "back": 110080,
+          "all": 460352
+        },
+        "ports": {
+          "n": 128,
+          "found": 70,
+          "delivered": 70,
+          "full": 0,
+          "material": 239,
+          "probe": 15296,
+          "forward": 114944,
+          "inverse": 114944,
+          "delivery": 245184,
+          "stream": 114944,
+          "back": 114944,
+          "all": 475072
+        },
+        "probe": {
+          "prefix": 128,
+          "served": 70,
+          "full": 0,
+          "spent": 15296,
+          "limit": 20032,
+          "gained": 5,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 106,
+          "served": 68,
+          "full": 0,
+          "spent": 237504,
+          "limit": 240192,
+          "gained": 4,
+          "lost": 1
+        },
+        "all": {
+          "prefix": 104,
+          "served": 67,
+          "full": 0,
+          "spent": 454912,
+          "limit": 460352,
+          "gained": 4,
+          "lost": 2
+        }
+      },
+      "256": {
+        "original": {
+          "n": 256,
+          "found": 70,
+          "delivered": 70,
+          "full": 0,
+          "material": 715,
+          "probe": 45760,
+          "forward": 118016,
+          "inverse": 118016,
+          "delivery": 281792,
+          "stream": 118016,
+          "back": 118016,
+          "all": 517824
+        },
+        "ports": {
+          "n": 256,
+          "found": 104,
+          "delivered": 104,
+          "full": 34,
+          "material": 689,
+          "probe": 44096,
+          "forward": 217344,
+          "inverse": 217344,
+          "delivery": 478784,
+          "stream": 217344,
+          "back": 217344,
+          "all": 913472
+        },
+        "probe": {
+          "prefix": 256,
+          "served": 104,
+          "full": 34,
+          "spent": 44096,
+          "limit": 45760,
+          "gained": 34,
+          "lost": 0
+        },
+        "delivery": {
+          "prefix": 225,
+          "served": 73,
+          "full": 3,
+          "spent": 277056,
+          "limit": 281792,
+          "gained": 3,
+          "lost": 0
+        },
+        "all": {
+          "prefix": 224,
+          "served": 72,
+          "full": 2,
+          "spent": 512576,
+          "limit": 517824,
+          "gained": 2,
+          "lost": 0
+        }
+      },
+      "512": {
+        "original": {
+          "n": 512,
+          "found": 128,
+          "delivered": 128,
+          "full": 8,
+          "material": 2747,
+          "probe": 175808,
+          "forward": 306944,
+          "inverse": 306944,
+          "delivery": 789696,
+          "stream": 306944,
+          "back": 306944,
+          "all": 1403584
+        },
+        "ports": {
+          "n": 512,
+          "found": 239,
+          "delivered": 239,
+          "full": 169,
+          "material": 2529,
+          "probe": 161856,
+          "forward": 634368,
+          "inverse": 634368,
+          "delivery": 1430592,
+          "stream": 634368,
+          "back": 634368,
+          "all": 2699328
+        },
+        "probe": {
+          "prefix": 512,
+          "served": 239,
+          "full": 169,
+          "spent": 161856,
+          "limit": 175808,
+          "gained": 161,
+          "lost": 50
+        },
+        "delivery": {
+          "prefix": 308,
+          "served": 150,
+          "full": 80,
+          "spent": 787648,
+          "limit": 789696,
+          "gained": 72,
+          "lost": 50
+        },
+        "all": {
+          "prefix": 297,
+          "served": 141,
+          "full": 71,
+          "spent": 1391040,
+          "limit": 1403584,
+          "gained": 63,
+          "lost": 50
+        }
+      }
+    }
+  }
+}

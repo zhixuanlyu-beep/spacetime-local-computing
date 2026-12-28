@@ -1,0 +1,30 @@
+{
+  "stage": "M49. Independent end-to-end first-hit delivery",
+  "version": 1,
+  "prior": "We know preliminary Python M49 results, including 128 vs 239 shared tables, the M35 results and the IC successor audit in this directory. The earlier local workspace is unavailable. This specification gives a second implementation; it makes no blinded or timing replication claim. Do not change orders after the run.",
+  "input": "protocol.json and the pinned M35 archive therein. Every address is four bits. Use the same pairs of execution orders and the same contexts, limits, tapes and dirty initial states as protocol.json.",
+  "panels": [
+    "raw/direct/IC-S",
+    "raw/direct/IC-P",
+    "raw/direct/reversible",
+    "raw/wrapped/IC-S",
+    "raw/wrapped/IC-P",
+    "raw/wrapped/reversible",
+    "selectors/wrapped/IC-S",
+    "selectors/wrapped/IC-P",
+    "selectors/wrapped/reversible"
+  ],
+  "raw": "IC is the full M35 original domain, scored with M35 ports. Reversible words on five wires contain zero, one or two X,CX,CCX gates, length then product order as M27. Direct acts on x,y. Wrapped computes with one zero scratch, copies scratch into y then reverses the core. Reversible ports prioritizes fewer writes outside the designated target, then shorter words, then more distinct inputs. Both rankings keep original IDs on ties. Use frozen M35 probe records for raw IC, including failures. Replay all intersecting reversible records against M35.",
+  "selectors": "The six leaves in order x0,x1,x2,x3,0,1. Then one ternary selector over three leaves. Then two selectors with the inner one occupying test, yes or no, respectively. Each shape uses lexicographic base-six leaf order. The ports ordering keeps selector count, then puts more distinct leaf labels first, then more distinct variable labels. No truth labels for sorting. IC uses its own selector and external XOR; gates compute the inner result on a clean bit, update the target by the outer result and uncompute. A constant selector, a duplicated control and a constant factor can be resolved at compile time. Charge actual events.",
+  "stops": [
+    1,
+    16,
+    64,
+    128,
+    256,
+    512
+  ],
+  "ledger": "Scan once per panel and order, stopping at 512. A table's first isolated solution is its only chance for that order. Save first IDs before downstream runs. Count candidates, standalone probes for all dirty rows in both orders, successor cost for firsts, four-address execution and return separately. Count every first table once even if shared by two orders. Also truncate the ports curve at the last fully paid candidate within the original order's cumulative probe plus single-successor forward and inverse cost. Show probe-only and all-including-stream truncations separately. Report full support as well as total tables. Never add IC and gate units or call these seconds.",
+  "gates": "Use reversible per-wire gate cursors and physical bits. At each event only the adjacent gate at every incident cursor may act. Try lowest and highest ready indices. A single reusable tape step is executed with each of four addresses and shared y,z,w. Keep address registers. Use no intermediate decode for IC. Invert the gate events on the returned state, in reverse address order and opposite scheduler. Count any discrepancy on x,scratch,y,z,w or cursor. As negative control run forward a second time instead of taking the inverse for one schedule.",
+  "limits": "Host timings are environment-specific; a local measurement option runs post-selection end-to-end with the archived IC probe cost input identified separately. No inference of a speed ranking. Minimum tests: independently check Boolean support, syntax sizes and prefix coverage, hold the first table fixed, and expose an individual replay."
+}

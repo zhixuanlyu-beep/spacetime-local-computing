@@ -1,0 +1,14 @@
+{
+  "note": "One V8 isolate, wall milliseconds with Date.now(), from domain reconstruction through examine including negative controls. Archived search and I/O excluded. Node delivery.cjs --time also measures total capture separately. Mixed host load. These times are not an engine speed test.",
+  "milliseconds": {
+    "raw/direct/IC-S": 245,
+    "raw/direct/IC-P": 192,
+    "raw/direct/reversible": 516,
+    "raw/wrapped/IC-S": 9831,
+    "raw/wrapped/IC-P": 1235,
+    "raw/wrapped/reversible": 946,
+    "selectors/wrapped/IC-S": 46444,
+    "selectors/wrapped/IC-P": 76421,
+    "selectors/wrapped/reversible": 3130
+  }
+}

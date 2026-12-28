@@ -1,0 +1,42 @@
+{
+  "stage": "M49. Independent open-boundary audit",
+  "base": "81fb79f3c3fc1c69740700f49223a88391c621b9",
+  "input": "results/M35-orders.json.gz",
+  "uncompressed_sha256": "2edb0f87836205885df9b796755febd78ec83b3acada90b8b7d492efa0014245",
+  "known": "The experimental M49 branch of work already found 295 failures among 2740 successful standalone IC-S/P candidates. Single-use and four-step failure sets coincided. A fresh selector cured just one. The workspace running that experiment is currently unavailable. This is a further registered test of an interface condition, not a new blind score.",
+  "population": "Both n=4 raw IC domains from M35, direct and wrapped. Enumerate all source trees from their original integer IDs. Retain every candidate whose archived standalone probes passed, including duplicates. Use no M49 result file for synthesis or grading.",
+  "test": "Before observing any successor, prepare each candidate on all 16 four-bit inputs and both dirty y values. Stop at an open output with no final decoder. Require exactly the canonical frame for y XOR f(x), no garbage. Predict that candidates passing on all 32 cases compose safely. Separately count how often the condition is necessary in the tested cohort. No update of the classifier after grading.",
+  "reduction": "Use the six Interaction Combinator rules on explicit paired ports with ordinary FIFO and LIFO choices. Compare open residuals by a traversal from the boundary, keeping port orientation and rejecting disconnected components. For the primary check, allow canonical inputs copied before reduction of the core. Also compare against fully wired input fans and open preserved x outputs. Check all M35 standalone truth values and billed interactions of selected candidates in both orders.",
+  "context": "Keep x. Apply the first raw program to y to form Y. Then Z = z XOR (Y AND x1), W = w XOR (Z ? Y : x3). On return take the incoming Y and Z as the two controls. Reverse address order. Connect four copies without an internal readout or host reset. Reconstruct inverse IC networks on actual readable results, recording inaccessible inverse inputs and wrong recoveries. This is functional undo only.",
+  "addresses": [
+    [
+      0,
+      7,
+      11,
+      14
+    ],
+    [
+      5,
+      13,
+      2,
+      8
+    ],
+    [
+      15,
+      1,
+      6,
+      3
+    ],
+    [
+      10,
+      4,
+      9,
+      12
+    ]
+  ],
+  "limits": {
+    "steps": 40000,
+    "live": 20000
+  },
+  "validation": "For every ID, test all 16 single addresses and all four tapes, all eight dirty triples, FIFO and LIFO with opposite inverse, even if a single fails. As a historical control on failures only, wrap the original core in the matching selector with constants 1 and 0, before the external XOR if present. Require retained standalone function and both successor tests. Keep per-ID evidence and counterexamples. Check the published M35 input against its hash. A finite success does not imply unbounded behavior without a separate compositional argument."
+}

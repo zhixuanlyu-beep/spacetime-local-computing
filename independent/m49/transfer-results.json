@@ -1,0 +1,789 @@
+{
+  "base": {
+    "masks": 11,
+    "first": [
+      0,
+      1
+    ],
+    "tried": [
+      {
+        "inspected": 1,
+        "covers": 0
+      },
+      {
+        "inspected": 32,
+        "covers": 0
+      },
+      {
+        "inspected": 496,
+        "covers": 1
+      }
+    ]
+  },
+  "panels": {
+    "direct/IC-S": {
+      "calibration": {
+        "programs": 24997,
+        "accepted": 348
+      },
+      "programs": 2593080,
+      "accepted": 25669,
+      "unknown": 0,
+      "bad": 819,
+      "missed": 0,
+      "masks": {
+        "1431655765": 476,
+        "2576980377": 28,
+        "2779096485": 28,
+        "2857740885": 28,
+        "2863289685": 28,
+        "2863311530": 231
+      },
+      "witness": null,
+      "bySupport": {
+        "terminal": [
+          2,
+          4,
+          0,
+          0,
+          0
+        ],
+        "canonical": [
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "missed": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "minimum": {
+        "masks": 6,
+        "first": [
+          0,
+          1
+        ],
+        "tried": [
+          {
+            "inspected": 1,
+            "covers": 0
+          },
+          {
+            "inspected": 32,
+            "covers": 0
+          },
+          {
+            "inspected": 496,
+            "covers": 81
+          }
+        ]
+      }
+    },
+    "direct/IC-P": {
+      "calibration": {
+        "programs": 24997,
+        "accepted": 118
+      },
+      "programs": 2593080,
+      "accepted": 12880,
+      "unknown": 0,
+      "bad": 3822,
+      "missed": 0,
+      "masks": {
+        "1431655765": 196,
+        "4294967295": 3626
+      },
+      "witness": null,
+      "bySupport": {
+        "terminal": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "canonical": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "missed": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "minimum": {
+        "masks": 2,
+        "first": [
+          0
+        ],
+        "tried": [
+          {
+            "inspected": 1,
+            "covers": 0
+          },
+          {
+            "inspected": 32,
+            "covers": 16
+          }
+        ]
+      }
+    },
+    "wrapped/IC-S": {
+      "calibration": {
+        "programs": 15774,
+        "accepted": 1711
+      },
+      "programs": 1399680,
+      "accepted": 104394,
+      "unknown": 0,
+      "bad": 3976,
+      "missed": 64,
+      "masks": {
+        "21845": 10,
+        "43690": 19,
+        "5570645": 10,
+        "11141290": 19,
+        "84215045": 10,
+        "168430090": 19,
+        "286331153": 10,
+        "572662306": 19,
+        "1094795585": 2,
+        "1141982225": 2,
+        "1145311505": 2,
+        "1145324612": 6,
+        "1342525445": 2,
+        "1347421445": 2,
+        "1347440720": 6,
+        "1426063445": 2,
+        "1426085120": 6,
+        "1431633920": 6,
+        "1431655765": 1888,
+        "2189591170": 2,
+        "2283964450": 2,
+        "2290623010": 2,
+        "2290649224": 10,
+        "2576980377": 2,
+        "2685050890": 2,
+        "2694842890": 2,
+        "2694881440": 10,
+        "2779096485": 2,
+        "2852126890": 2,
+        "2852170240": 10,
+        "2857740885": 2,
+        "2863267840": 10,
+        "2863289685": 2,
+        "2863311530": 1876
+      },
+      "witness": {
+        "program": 277153,
+        "tree": [
+          1,
+          1,
+          5,
+          [
+            1,
+            2,
+            [
+              2,
+              0,
+              0,
+              4
+            ],
+            0
+          ]
+        ],
+        "truth": 65280,
+        "mask": 2863267840,
+        "unknown": false
+      },
+      "bySupport": {
+        "terminal": [
+          2,
+          8,
+          36,
+          24,
+          0
+        ],
+        "canonical": [
+          2,
+          8,
+          36,
+          24,
+          0
+        ],
+        "missed": [
+          2,
+          4,
+          0,
+          0,
+          0
+        ]
+      },
+      "minimum": {
+        "masks": 34,
+        "first": [
+          0,
+          1,
+          30,
+          31
+        ],
+        "tried": [
+          {
+            "inspected": 1,
+            "covers": 0
+          },
+          {
+            "inspected": 32,
+            "covers": 0
+          },
+          {
+            "inspected": 496,
+            "covers": 0
+          },
+          {
+            "inspected": 4960,
+            "covers": 0
+          },
+          {
+            "inspected": 35960,
+            "covers": 1
+          }
+        ]
+      },
+      "replay": {
+        "standalone": 64,
+        "work": 3552,
+        "shape": 2863267840,
+        "single": {
+          "checks": 256,
+          "wrong": 48,
+          "missing": 0,
+          "badReturn": 48,
+          "forward": 32064,
+          "reverse": 32416,
+          "peak": 115,
+          "first": {
+            "i": 69,
+            "lifo": false,
+            "input": [
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            "wanted": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "actual": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "returned": [
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          "mask": 2863267840
+        },
+        "stream": {
+          "checks": 64,
+          "wrong": 48,
+          "missing": 0,
+          "badReturn": 48,
+          "forward": 29920,
+          "reverse": 30280,
+          "peak": 379,
+          "first": {
+            "i": 1,
+            "lifo": false,
+            "input": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "wanted": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "actual": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "returned": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "wrapped/IC-P": {
+      "calibration": {
+        "programs": 15774,
+        "accepted": 563
+      },
+      "programs": 1399680,
+      "accepted": 49015,
+      "unknown": 0,
+      "bad": 7319,
+      "missed": 0,
+      "masks": {
+        "21845": 26,
+        "43690": 16,
+        "5570645": 26,
+        "5592405": 4,
+        "11141290": 16,
+        "11184810": 12,
+        "84215045": 26,
+        "84235605": 4,
+        "89458005": 4,
+        "168430090": 16,
+        "168471210": 12,
+        "178916010": 12,
+        "286331153": 26,
+        "286348629": 4,
+        "290787669": 4,
+        "353703189": 4,
+        "572662306": 16,
+        "572697258": 12,
+        "581575338": 12,
+        "707406378": 12,
+        "1431655765": 5051,
+        "2863311530": 1662,
+        "4294967295": 342
+      },
+      "witness": null,
+      "bySupport": {
+        "terminal": [
+          2,
+          4,
+          0,
+          0,
+          0
+        ],
+        "canonical": [
+          2,
+          4,
+          0,
+          0,
+          0
+        ],
+        "missed": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "minimum": {
+        "masks": 23,
+        "first": [
+          0,
+          1
+        ],
+        "tried": [
+          {
+            "inspected": 1,
+            "covers": 0
+          },
+          {
+            "inspected": 32,
+            "covers": 0
+          },
+          {
+            "inspected": 496,
+            "covers": 1
+          }
+        ]
+      }
+    }
+  },
+  "union": {
+    "masks": 47,
+    "first": [
+      0,
+      1,
+      30,
+      31
+    ],
+    "tried": [
+      {
+        "inspected": 1,
+        "covers": 0
+      },
+      {
+        "inspected": 32,
+        "covers": 0
+      },
+      {
+        "inspected": 496,
+        "covers": 0
+      },
+      {
+        "inspected": 4960,
+        "covers": 0
+      },
+      {
+        "inspected": 35960,
+        "covers": 1
+      }
+    ]
+  },
+  "adversarial": [
+    {
+      "row": 0,
+      "truth": 0,
+      "shape": 1,
+      "failed": 1,
+      "wrong": 6,
+      "streamFailed": true
+    },
+    {
+      "row": 1,
+      "truth": 1,
+      "shape": 2,
+      "failed": 2,
+      "wrong": 6,
+      "streamFailed": true
+    },
+    {
+      "row": 2,
+      "truth": 0,
+      "shape": 4,
+      "failed": 4,
+      "wrong": 6,
+      "streamFailed": true
+    },
+    {
+      "row": 3,
+      "truth": 2,
+      "shape": 8,
+      "failed": 8,
+      "wrong": 6,
+      "streamFailed": true
+    },
+    {
+      "row": 4,
+      "truth": 0,
+      "shape": 16,
+      "failed": 16,
+      "wrong": 6,
+      "streamFailed": true
+    },
+    {
+      "row": 5,
+      "truth": 4,
+      "shape": 32,
+      "failed": 32,
+      "wrong": 6,
+      "streamFailed": true
+    },
+    {
+      "row": 6,
+      "truth": 0,
+      "shape": 64,
+      "failed": 64,
+      "wrong": 6,
+      "streamFailed": true
+    },
+    {
+      "row": 7,
+      "truth": 8,
+      "shape": 128,
+      "failed": 128,
+      "wrong": 6,
+      "streamFailed": true
+    },
+    {
+      "row": 8,
+      "truth": 0,
+      "shape": 256,
+      "failed": 256,
+      "wrong": 6,
+      "streamFailed": true
+    },
+    {
+      "row": 9,
+      "truth": 16,
+      "shape": 512,
+      "failed": 512,
+      "wrong": 6,
+      "streamFailed": true
+    },
+    {
+      "row": 10,
+      "truth": 0,
+      "shape": 1024,
+      "failed": 1024,
+      "wrong": 6,
+      "streamFailed": true
+    },
+    {
+      "row": 11,
+      "truth": 32,
+      "shape": 2048,
+      "failed": 2048,
+      "wrong": 6,
+      "streamFailed": true
+    },
+    {
+      "row": 12,
+      "truth": 0,
+      "shape": 4096,
+      "failed": 4096,
+      "wrong": 6,
+      "streamFailed": true
+    },
+    {
+      "row": 13,
+      "truth": 64,
+      "shape": 8192,
+      "failed": 8192,
+      "wrong": 6,
+      "streamFailed": true
+    },
+    {
+      "row": 14,
+      "truth": 0,
+      "shape": 16384,
+      "failed": 16384,
+      "wrong": 6,
+      "streamFailed": true
+    },
+    {
+      "row": 15,
+      "truth": 128,
+      "shape": 32768,
+      "failed": 32768,
+      "wrong": 6,
+      "streamFailed": true
+    },
+    {
+      "row": 16,
+      "truth": 0,
+      "shape": 65536,
+      "failed": 65536,
+      "wrong": 6,
+      "streamFailed": true
+    },
+    {
+      "row": 17,
+      "truth": 256,
+      "shape": 131072,
+      "failed": 131072,
+      "wrong": 6,
+      "streamFailed": true
+    },
+    {
+      "row": 18,
+      "truth": 0,
+      "shape": 262144,
+      "failed": 262144,
+      "wrong": 6,
+      "streamFailed": true
+    },
+    {
+      "row": 19,
+      "truth": 512,
+      "shape": 524288,
+      "failed": 524288,
+      "wrong": 6,
+      "streamFailed": true
+    },
+    {
+      "row": 20,
+      "truth": 0,
+      "shape": 1048576,
+      "failed": 1048576,
+      "wrong": 6,
+      "streamFailed": true
+    },
+    {
+      "row": 21,
+      "truth": 1024,
+      "shape": 2097152,
+      "failed": 2097152,
+      "wrong": 6,
+      "streamFailed": true
+    },
+    {
+      "row": 22,
+      "truth": 0,
+      "shape": 4194304,
+      "failed": 4194304,
+      "wrong": 6,
+      "streamFailed": true
+    },
+    {
+      "row": 23,
+      "truth": 2048,
+      "shape": 8388608,
+      "failed": 8388608,
+      "wrong": 6,
+      "streamFailed": true
+    },
+    {
+      "row": 24,
+      "truth": 0,
+      "shape": 16777216,
+      "failed": 16777216,
+      "wrong": 6,
+      "streamFailed": true
+    },
+    {
+      "row": 25,
+      "truth": 4096,
+      "shape": 33554432,
+      "failed": 33554432,
+      "wrong": 6,
+      "streamFailed": true
+    },
+    {
+      "row": 26,
+      "truth": 0,
+      "shape": 67108864,
+      "failed": 67108864,
+      "wrong": 6,
+      "streamFailed": true
+    },
+    {
+      "row": 27,
+      "truth": 8192,
+      "shape": 134217728,
+      "failed": 134217728,
+      "wrong": 6,
+      "streamFailed": true
+    },
+    {
+      "row": 28,
+      "truth": 0,
+      "shape": 268435456,
+      "failed": 268435456,
+      "wrong": 6,
+      "streamFailed": true
+    },
+    {
+      "row": 29,
+      "truth": 16384,
+      "shape": 536870912,
+      "failed": 536870912,
+      "wrong": 6,
+      "streamFailed": true
+    },
+    {
+      "row": 30,
+      "truth": 0,
+      "shape": 1073741824,
+      "failed": 1073741824,
+      "wrong": 6,
+      "streamFailed": true
+    },
+    {
+      "row": 31,
+      "truth": 32768,
+      "shape": 2147483648,
+      "failed": 2147483648,
+      "wrong": 6,
+      "streamFailed": true
+    }
+  ]
+}
