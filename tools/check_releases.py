@@ -68,6 +68,50 @@ def registrations(cfg):
     before(seal, added("M37", "benchmarks/M37-discovery.json"))
 
 
+def sixth_history(cfg):
+    """Audit both M49 branches. M50's first panel predates the M49 merge."""
+    history = {}
+    for name, record in cfg["inventory"].items():
+        key = record["stage"]
+        first = added(key, name)
+        require(first == record["commit"], f"incorrect introduction: {name}")
+        history[name] = first
+        for data in (git("show", f"{first}:{name}"), released(key, name), (ROOT/name).read_bytes()):
+            raw = gzip.decompress(data) if name.endswith(".gz") else data
+            require(sha256(raw).hexdigest() == record["sha256"], f"different {name}")
+
+    def chain(*sequence):
+        commits = [history.get(k, k) for k in sequence]
+        for a, b in zip(commits, commits[1:]):
+            before(a, b)
+
+    for n, stem in enumerate(("overlap", "local", "recode", "magnitudes"), 45):
+        sequence = [f"refs/tags/M{n-1}", f"experiments/m{n}.json"]
+        if n == 48:
+            sequence.append("experiments/m48_candidates.json.gz")
+        chain(*sequence, f"results/M{n}.json", f"experiments/m{n}_{stem}.json",
+              f"benchmarks/M{n}-{stem}.json")
+    chain("refs/tags/M48", "experiments/m49.json", "experiments/m49_first.json.gz",
+          "experiments/m49_successor.json", "results/M49-delivery.json.gz", "results/M49.json")
+    for label in ("tails", "frames"):
+        chain("results/M49-delivery.json.gz", f"experiments/m49_{label}.json",
+              f"benchmarks/M49-{label}.json", "experiments/m49_cross.json")
+    a, b = "independent/m49/", "independent/m50/"
+    # The transfer protocol disclosed partial successor observations. It was
+    # committed before the final table but after the frozen open shapes.
+    chain("refs/tags/M48", a+"protocol.json", a+"predictions.json", a+"transfer.json",
+          a+"results.json", a+"transfer-results.json", a+"delivery.json", a+"first.json",
+          a+"service.json", a+"delivery-results.json", "experiments/m49_cross.json",
+          "benchmarks/M49-cross.json")
+    chain(a+"delivery-results.json", b+"protocol.json", b+"results.json", b+"challenge.json",
+          b+"extra-results.json", "experiments/m50.json", "results/M50.json")
+    chain("refs/tags/M49", b+"extra-results.json")
+    for cohort in ("formula", "routed", "uniform"):
+        for w in ("repeat", "change", "blocks"):
+            chain(b+"protocol.json", f"{b}{cohort}-{w}.json", b+"results.json")
+        chain(b+"challenge.json", f"{b}extra-{cohort}.json", "experiments/m50.json")
+
+
 def main():
     first = parse((ROOT/"experiments/checkpoints.json").read_bytes())
     second = spec("M19")["checkpoints"]
@@ -75,9 +119,11 @@ def main():
     fourth = spec("M31")["checkpoints"]
     cfg = spec("M44")
     fifth = cfg["checkpoints"]
-    refs = first | second | third | fourth | fifth
-    require(len(refs) == sum(map(len, (first, second, third, fourth, fifth))), "duplicated stage")
-    require(set(refs) == {f"M{i}" for i in range(44)}, "missing M0–M43 record")
+    sixth = spec("M51")
+    sets = (first, second, third, fourth, fifth, sixth["checkpoints"])
+    refs = {k: v for batch in sets for k, v in batch.items()}
+    require(len(refs) == sum(map(len, sets)), "duplicated stage")
+    require(set(refs) == {f"M{i}" for i in range(51)}, "missing M0–M50 record")
     raw_count = 0
     prior = None
     for i in range(len(refs)):
@@ -109,8 +155,10 @@ def main():
             data = gzip.decompress(blob) if name.endswith(".gz") else canonical(parse(blob))
             require(sha256(data).hexdigest() == expected, f"altered diagnostic: {path}")
     registrations(cfg)
+    sixth_history(sixth)
     print(f"Verified {len(refs)} tags, ancestry, reports, {raw_count} raw files, "
-          f"{len(supplements)} supplements and {len(cfg['registrations'])} registered inputs.")
+          f"{len(supplements)} supplements, {len(cfg['registrations'])} fifth-campaign inputs "
+          f"and {len(sixth['inventory'])} sixth-campaign records.")
 
 
 if __name__ == "__main__":

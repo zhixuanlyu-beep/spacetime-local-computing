@@ -43,7 +43,7 @@ def main():
         files = [Path("results") / name for name in sorted(produced)]
         files.extend(Path("docs") / name
                      for name in ("report.html", "explorer.html", "atlas.html", "fieldbook.html",
-                                  "laboratory.html"))
+                                  "laboratory.html", "conditions.html"))
         for file in files:
             if payload(clean / file) != payload(ROOT / file):
                 raise ValueError(f"rebuild differs: {file}")
