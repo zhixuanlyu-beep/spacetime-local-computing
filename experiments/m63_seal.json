@@ -1,0 +1,13 @@
+{
+  "files": {
+    "experiments/m57_programs.json.gz": "eb492d473269da2fdb23ca1bbdfe35a90ec3c4331bc185dd6f63ae51b5cc5093",
+    "experiments/m63.json": "a66648ee32eeedd186ad0ae5fa8763947c93fdc20b736ac63a341022dea08530",
+    "stlocal/finite_inputs.py": "c673a41a60df82b88e823af80b08436118479fe912bba225143e3d0c5bd09452",
+    "stlocal/finite_store.py": "17a8160d05659fde56c0cbf2a2851afba0803fe659bf5b049a3cdab08e88aa02",
+    "stlocal/finite_trial.py": "de3aa341ecd8fa0b99a8fc3f966dbe7964af99461613d89e661bdac0e41f0ea7",
+    "stlocal/switch_inputs.py": "57d8cab43766ecf7447d80c6076dd27bbd16f2dc6a142fe816fafb74e884495e",
+    "stlocal/switch_oracle.py": "b71d51437ab51fb7390171e8b164d09edbee5f4060e370afbb6894b2df922394",
+    "stlocal/switch_store.py": "7cdc588d3388975069d447ebfa457ccca1d7798f6bc4005628a6e07a34587e6a"
+  },
+  "root": "d0601432ed5fa1c4b497405357e4156cd53a394cdd37dcb10453957205594fc0"
+}
