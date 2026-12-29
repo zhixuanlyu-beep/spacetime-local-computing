@@ -1,0 +1,17 @@
+{
+  "counts": {
+    "columns_recovered": 7872,
+    "conditions": 1968,
+    "different_inverse": 0,
+    "runs": 3936,
+    "unequal_work": 1860
+  },
+  "devices": 164,
+  "ordered_runs_sha256": "6230eaf8b6fda187822c8490c25dcdc90a5a3da773eab87f775a53825de55d4b",
+  "protocol": "69a8ebb453dd3ca502680a73d985adbe548d5e2d262d08dfb340b074010b11f0",
+  "responses": {
+    "minus": 176,
+    "plus": 176,
+    "zero": 88
+  }
+}

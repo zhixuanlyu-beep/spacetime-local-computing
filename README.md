@@ -4,6 +4,8 @@
 
 [第六份报告](SIXTH_REPORT.md) · [下载单页实验室](https://github.com/zhixuanlyu-beep/spacetime-local-computing/raw/refs/tags/M51/docs/conditions.html) · [复现说明](docs/REPLICATION.md) · [后续计划](FOLLOW_UP.md) · [全部阶段](PLAN.md)
 
+**第七轮进展**　[探测站何时能自己写下相位信号](docs/M52.md)。零态开关下，656 组中有 88 组第一次写入就能区分输入相位。换成正负本征态各有 176 组，亮暗方向可以翻转。
+
 **第六轮结论**　[相位能否被一个站读出，程序能否连续服务，保留它能否省工作](SIXTH_REPORT.md)，三项可以分别检验。先在[六组离线实验](docs/M51.md)中试着让位置记录消失，或把首解预算切换成总费用。
 
 [换了一批请求，哪些程序值得留下](docs/M50.md)。在同一批 48 张表的 45 个条件中，固定整图按近期复用间隔到期，44 个条件比最佳分组省。唯一反例是随机表分块、容量 62。学习分组没有同时达到命中和严格节省的要求。
@@ -19,6 +21,7 @@
 [把两种物质位置送到同一台局部分束器](docs/M45.md)。保留位置记录会遮住条纹，沿相邻边传回记录并撤销可以恢复。72 种固定装置下，任意两条等长输入的场重叠只可能取 −1、−1/2、0、1/2、1。长度不同有反例。
 
 ```sh
+python -m stlocal.detector_probe 2 4 --word 8 --site 7 --switch minus
 python -m stlocal.online_probe routed change 124 --job 73 --length 11
 python -m stlocal.delivery_probe raw/direct/IC-S --tail 4550 --seed 1 --tape 0
 python -m stlocal.holdout_probe tilted/20/off/joint --word 1011 --mask 0xfac

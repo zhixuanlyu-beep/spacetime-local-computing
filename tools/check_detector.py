@@ -120,11 +120,29 @@ def ratio(n, den):
     return [n//factor, den//factor]
 
 
+def inventory(geometry):
+    result = set()
+    for domain in ("additional", "exhaustive"):
+        for s, t in geometry[domain]:
+            n = s+t-2
+            words = range(2**n)
+            if domain == "additional":
+                mask = 2**n-1
+                odd = int(("10"*((n+1)//2))[-n:], 2)
+                words = (0, mask, odd, mask-odd)
+            result.update(f"{s}/{t}/{word}/{site}" for word in words
+                          for site in range(s+4, s+t+2))
+    return result
+
+
 def verify(records, visits):
     counts = Counter()
     for key, device in records.items():
         s, t, seed, x = map(int, key.split("/"))
         counts["devices"] += 1
+        if set(device["effects"]) != {"z/0", "z/1", "k1/0", "k1/1"}:
+            raise ValueError(f"missing setting at {key}")
+        responds = False
         for setting, stored in device["effects"].items():
             clock, q = setting.split("/")
             for mix, name in ((True, "scatter"), (False, "swap")):
@@ -136,14 +154,20 @@ def verify(records, visits):
                     if any(a[2] or a[3] for a in rows):
                         raise ValueError("control interference")
                     continue
-                values = []
+                values, signals = [], []
                 for u, v, a, b, d in rows:
                     mean = ratio(u+v, 2*d)
                     pure = [ratio(u+v+2*z, 2*d) for z in (a, -b, -a, b)]
-                    counts["phase_sensitive"] += len({tuple(r) for r in pure}) > 1
+                    signals.append(len({tuple(r) for r in pure}) > 1)
+                    counts["phase_sensitive"] += signals[-1]
+                    counts["complete"] += [1, 1] in pure and [0, 1] in pure
                     values.append({"pure": pure, "mixed": mean})
+                responds |= any(signals)
+                counts["responding"] += any(signals)
+                counts["loses_response"] += any(x and not y for x, y in zip(signals, signals[1:]))
                 if stored["readings"] != values:
                     raise ValueError(f"different probabilities at {key}, {setting}")
+        counts["devices_responding"] += responds
     return dict(counts)
 
 
@@ -154,8 +178,11 @@ def main():
     raw = gzip.decompress((ROOT/"results"/name).read_bytes())
     if sha256(raw).hexdigest() != doc["raw_sha256"][name]:
         raise ValueError("changed effects archive")
-    counts = verify(json.loads(raw), cfg["geometry"]["visits"])
-    for field in ("devices", "phase_sensitive"):
+    records = json.loads(raw)
+    if set(records) != inventory(cfg["geometry"]):
+        raise ValueError("unexpected geometry")
+    counts = verify(records, cfg["geometry"]["visits"])
+    for field in ("devices", "phase_sensitive", "complete", "responding"):
         if counts[field] != doc["result"]["counts"][field]:
             raise ValueError(f"different summary: {field}")
     if counts["swap"] != counts["scatter"] or counts["scatter"] != doc["result"]["counts"]["observations"]:

@@ -1,6 +1,6 @@
 # 路线图
 
-M0 至 M51 已完成。[首轮报告](REPORT.md)、[第二份报告](SECOND_REPORT.md)、[第三份报告](THIRD_REPORT.md)、[第四份报告](FOURTH_REPORT.md)、[第五份报告](FIFTH_REPORT.md)和[第六份报告](SIXTH_REPORT.md)给出结论与反例。[后续计划](FOLLOW_UP.md)优先检验由站点自己触发读出和保存信息的条件，再考察能否改变后续接弦。后文保留各轮原设计。每阶段先冻结问题、预算和失败判据，再做实验。M0 至 M51 有[同名标签](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags)。各阶段的独立实现另有可重放记录。
+M0 至 M52 已完成。[首轮报告](REPORT.md)、[第二份报告](SECOND_REPORT.md)、[第三份报告](THIRD_REPORT.md)、[第四份报告](FOURTH_REPORT.md)、[第五份报告](FIFTH_REPORT.md)和[第六份报告](SIXTH_REPORT.md)给出结论与反例。[后续计划](FOLLOW_UP.md)优先检验由站点自己触发读出和保存信息的条件，再考察能否改变后续接弦。后文保留各轮原设计。每阶段先冻结问题、预算和失败判据，再做实验。M0 至 M52 有[同名标签](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags)。各阶段的独立实现另有可重放记录。
 
 | 阶段 | 交付和通过条件 | 状态 |
 |---|---|---|
@@ -56,6 +56,7 @@ M0 至 M51 已完成。[首轮报告](REPORT.md)、[第二份报告](SECOND_REPO
 | M49 | [首解交付和输出结构](docs/M49.md) | 主实验 1,333 个首解通过。[独立检查](independent/m49/README.md)发现 64 个更长程序逃过两行筛查 |
 | M50 | [在线保留与到期](docs/M50.md) | 主实验中整图在 25/27 个条件下达到最低价。补测后固定策略在 44/45 个条件下严格省过分组。 |
 | M51 | [第六轮复核与离线实验室](docs/M51.md) | 72 份记录，六个可操作的观察与反例，另有[第六份报告](SIXTH_REPORT.md) |
+| M52 | [局部触发与首访相位](docs/M52.md) | 164 个装置中 121 个可在九次写入内看见相位，首次响应可由来路与开关预测。 |
 
 ## 第二轮顺序
 

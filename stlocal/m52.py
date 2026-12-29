@@ -15,7 +15,12 @@ def census(entries):
     onset, per_visit = Counter(), Counter()
     example = None
     best, difference = None, Fraction(-1)
-    for key, group in entries.items():
+    # Archived JSON sorts keys. Break ties in the declared preparation order
+    # even if a reader reconstructs from that archive.
+    setup = spec("M52")["preparation"]
+    settings = [f"{clock}/{q}" for clock, q in product(setup["clocks"], setup["q"])]
+    for key in sorted(entries, key=lambda k: tuple(map(int, k.split("/")))):
+        group = entries[key]
         counts["devices"] += 1
         a, b = group["frontiers"]
         counts["genuinely_reordered"] += sum(int(r["different_inverse"]) for r in (a, b))
@@ -24,7 +29,8 @@ def census(entries):
             counts["frontier_pairs"] += 1
             counts["unequal_work"] += h > l
             counts["max_extra_work"] = max(counts["max_extra_work"], h-l)
-        for p, row in group["effects"].items():
+        for p in settings:
+            row = group["effects"][p]
             counts["conditions"] += 1
             counts["input_columns_recovered"] += 2*2*2  # two instruments, two orders, two inputs
             counts["explicit_inputs_recovered"] += 8*row["explicit"]
