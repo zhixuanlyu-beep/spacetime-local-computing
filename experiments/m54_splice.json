@@ -1,0 +1,18 @@
+{
+  "stage": "M54-splice",
+  "kind": "Supplement after observing M54. Permanent shape and clock cuts left identical material and D effects on every sampled visit despite different F effects. A permanent cut changes many cycles. Isolate one change of connection and test why the local records can agree.",
+  "primary_sha256": "82635f791f1616de8e2b9a70bae3c3de8f404e97d748d3e43a3e4eddfeeb0fdd",
+  "controls": [
+    "base",
+    "clock",
+    "feedback",
+    "clock_feedback"
+  ],
+  "pins": [
+    0,
+    1
+  ],
+  "domain": "All M54 devices, preparations, five visit pairs, two grant priorities and exact inverses. On the first pair only, externally pin the geometric selector to h=0 or h=1. Keep all information in g, including the same material drive and local output XOR where enabled. Respect the complementary second visit. At the local shared close release this intervention. The test harness supplies the inverse setting on replay. All later controls follow the unmodified local rules of the selected arm.",
+  "forecast": "The port may change at the first close, while later chord choice can change at the second opening. Compare the two pins at the same input, reporting matter, D and phase contrast effects separately. The forced opening is excluded from evidence of downstream change. With no clock shifts no downstream material, port, switch or chord effect may change. With no port feedback the very next opening should agree, though later material interference can still differ. Check all effects by a separate Fourier reconstruction.",
+  "observer": "Test whether each unoccupied chamber map commutes with X_g and whether occupation acts first by X_g, for all four q and all field basis vectors. For any family of such maps show how to factor their common field action out of the marginal material/record experiment. Compare the three M54 permanent variants shape, clock and clock_feedback and give a separating observable when access to their chamber is restored. Distinguish this algebraic result from all finite checks and do not claim completeness of the sufficient commutation test."
+}
