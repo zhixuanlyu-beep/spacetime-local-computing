@@ -15,6 +15,7 @@ REQUIRES = {
     35: (27,), 36: (2, 21, 26), 37: (2, 34), 38: (2,), 39: (2,), 40: (2, 39), 41: (2, 40),
     42: (2, 39, 41), 44: tuple(range(1, 44)),
     47: (2, 42), 48: (2, 38, 41), 50: (36,), 51: tuple(range(1, 51)), 53: (52,),
+    57: (2, 21, 26, 36),
 }
 
 
@@ -42,7 +43,7 @@ def batch(mode, stages, workers):
     # Start long independent branches early. No timing enters any evidence.
     order = tuple(dict.fromkeys(("M2", "M39", "M40", "M41", "M42", "M27", "M35", "M49", "M23",
                                 "M38", "M29", "M28", "M17", "M20", "M21",
-                                "M52", "M53", "M54", "M55", *stages)))
+                                "M52", "M53", "M54", "M55", "M56", "M57", *stages)))
     pending = {s for s in stages}
     active = {}
     with ProcessPoolExecutor(max_workers=min(workers, len(stages)),
