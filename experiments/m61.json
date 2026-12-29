@@ -1,0 +1,96 @@
+{
+  "stage": "M61",
+  "version": 1,
+  "question": "Can a separate observer actually take and store a local read, without a globally specified interrogation pulse, after the matched-path mechanism of M60? What work and records remain at reuse?",
+  "prior": "Use the matched family of the M60 supplement, never the original two-site search. Start with empty data delays, slow path with exactly three initial zeros including the edge to B, fast exterior all zero. No controls selected by clock values, amplitudes, counters, global flags or measurement outcomes. Do not infer a conscious observer, irreversible measurement, gravitational dynamics or that initial wiring is free.",
+  "control": "Give each pair of potentially conflicting instructions a reversible permit. At a site require all incident permissions, execute the local involution or local detector gate and transfer all permissions to neighbours. For reverse require the opposite orientation and apply the adjoint. Initialize according to an M60 matched sweep followed by M (splitter and latch), O (read into adjacent memory), E (clear latch with retained output), but do not use a global sweep counter, completion condition or branch label as a physical guard. Connect both triangles, fast and slow paths, M to the three stations touching its two edges, O and E each to the two stations on the last fast edge, and M O E pairwise. Audit liveness, local commutation and the min/max work to each observed read.",
+  "marker": "One separate transported marker bit per fast occupation position including both delay lines. It undergoes the same neighbour exchanges and shifts, independently of occupations. Whenever any of M O E is permitted it uses only the marker on the last edge to enable its operation. In the main panel seed one marker on that edge. Test different launch positions and all or no markers separately. No mark is attached to a branch of the unknown state. Copying a which-path value is an explicit additional operation.",
+  "readout": "M acts on the last two fast occupations: Hadamard in the ordered 10,01 subspace, identity on 00,11. It XORs the resulting last bit into a clean latch. O can see the marker and latch, not the particle, chamber or clock. Capacity r>0: XOR latch into slot zero of an r-bit observer, then rotate the slots left by r-1 adjacent swaps, with the newest bit last. Capacity zero is echo: O stores nothing. E XORs the still-local last bit into the latch again. Respect this order when inverting. Preserve records in the state. Report the first overwrite, aliases, work and cases when old records change later interference. Distinguish a fresh latch from clearing the observer.",
+  "state": "Initial data is P10 + i^j P01 with equal magnitudes. A center is a shift eigenstate k=0..3 or a localized position z; retain the coherent Fourier sectors of z. Other hands have k=0. Preserve exact amplitudes (including radicals for mixed occupation sectors), norm and all auxiliary bits. Sample probabilities after local O, check the latch after E. Do not project or reset the state at a readout.",
+  "primary": {
+    "s": 3,
+    "t": 4,
+    "word": 0,
+    "prefixes": [
+      "0",
+      "1"
+    ],
+    "hands": [
+      "k0",
+      "k1",
+      "k2",
+      "k3",
+      "z"
+    ],
+    "phases": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "capacities": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "reads": 6
+  },
+  "transfer": {
+    "layouts": [
+      [
+        4,
+        5,
+        1
+      ],
+      [
+        5,
+        6,
+        5
+      ],
+      [
+        6,
+        8,
+        21
+      ]
+    ],
+    "prefixes": "all t-3 bit strings",
+    "hands": [
+      "k1"
+    ],
+    "phases": [
+      1,
+      3
+    ],
+    "capacities": [
+      1,
+      3
+    ],
+    "reads": 6
+  },
+  "offset": {
+    "s": 3,
+    "t": 4,
+    "word": 0,
+    "prefix": "1",
+    "hands": [
+      "k1",
+      "z"
+    ],
+    "phases": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "capacities": [
+      3
+    ],
+    "markers": "all nine single-marker starting positions, all ones, no marker",
+    "reads": 6,
+    "dense_reads": 18,
+    "absent_observer_permits": 54
+  },
+  "audit": "For every trial run two free priorities (low and high) and stop after the associated E. Compare every O read of the latch and memory, marker fire indices, and count physical storage/transfer costs. The requested number of records or absence horizon is an audit boundary only. Reverse using opposite priority and just the frontier counts. Check exact input recovery. On s=3,t=4 also explore every reachable permission orientation, both directions and simultaneous pairs. Check bounds on legal work and, separately from the local simulator, solve the once-per-return phase and record recurrence. Keep all timing and control failures.",
+  "prediction": "For a single marker starting on the last edge, the r-th activation of O occurs at its rL-th permission, L=t+5. First right-hand probability for k1, phase i is 0 when P ends in 1, 1/2 when P ends in 0. A zero marker must not create reads. Up to capacity the observer's joint record must agree with fresh storage. Subsequently the retained register can encode parities rather than the history. Compare against the no-record echo and distinguish where change is observable. Verify that activation does not require seeing the word or selecting a turn externally. Give explicit counterexamples to stronger claims."
+}
