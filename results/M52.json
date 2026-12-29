@@ -1,0 +1,67 @@
+{
+  "format": 1,
+  "protocol": "4700fe58b00c10a539d1d1507c873c4642c1d9d51db73ace858209eca9225347",
+  "raw_sha256": {
+    "M52-records.json.gz": "14d87b634a0e0836228aab989c5902ee30cd0e2952f6f3d73089cc8e52e11593"
+  },
+  "result": {
+    "by_visit": {
+      "1": 88,
+      "2": 112,
+      "3": 116,
+      "4": 148,
+      "5": 144,
+      "6": 148,
+      "7": 216,
+      "8": 288,
+      "9": 328
+    },
+    "counts": {
+      "clock_changed": 424,
+      "clock_contrasts": 2952,
+      "complete": 174,
+      "conditions": 656,
+      "devices": 164,
+      "explicit_inputs_recovered": 448,
+      "frontier_pairs": 1476,
+      "genuinely_reordered": 328,
+      "input_columns_recovered": 5248,
+      "max_extra_work": 54,
+      "observations": 5904,
+      "off_diagonal": 1588,
+      "out_of_entrance": 2952,
+      "phase_sensitive": 1588,
+      "q_changed": 506,
+      "q_contrasts": 2952,
+      "responding": 365,
+      "unequal_work": 1476
+    },
+    "example": [
+      "2/4/0/7",
+      "z/0",
+      1
+    ],
+    "first_response": {
+      "1": 88,
+      "2": 24,
+      "3": 20,
+      "4": 48,
+      "5": 4,
+      "7": 68,
+      "8": 74,
+      "9": 39
+    },
+    "local_basis_checks": 32,
+    "max_span": [
+      1,
+      1
+    ],
+    "max_span_example": [
+      "2/4/0/7",
+      "z/0",
+      1
+    ],
+    "pass": true
+  },
+  "stage": "M52"
+}
