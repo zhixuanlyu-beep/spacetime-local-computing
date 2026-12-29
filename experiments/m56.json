@@ -1,0 +1,74 @@
+{
+  "stage": "M56",
+  "version": 1,
+  "question": "Can program discovery find a safe contract for the requested continuations, recover from a failed first choice, and still increase coverage at the same total work? Which correct limited services would a requirement of canonical open outputs reject?",
+  "scope": "A designed finite stress test inspired by the two-cell M49 tail failures, with new guarded compositions. The search sees executable structures, standalone probes and requested successor checks only. No claim of unbiased sampling from untyped trees, generalization to arbitrary successors, identical native syntax, or a common physical price per event.",
+  "engines": [
+    "IC-S",
+    "IC-P",
+    "reversible"
+  ],
+  "grammar": {
+    "width": 4,
+    "predicates": "Choose consecutive address positions in cyclic order starting at 0,1,2,3 for lengths 2 and 3. For length 4 start only at 0. Include every binary assignment in that order. An address satisfies a predicate iff all selected bits match. Address x0 is the MSB. The finite task set is the 64 distinct indicators. Truth-table bit i corresponds to integer address i.",
+    "slots": [
+      "front",
+      "back",
+      "typed",
+      "negative"
+    ],
+    "order": "Sort 256 candidates by increasing SHA-256 of ASCII M56/1/{start}/{length}/{assignment-decimal}/{slot}. Tie-break by (start,length,assignment,slot). All engines share this order. Placement is fixed before any new behavior is measured. Do not pass predicate truth or slot to the learner. Record each prefix even for invalid programs and repeated truths.",
+    "IC": "Native four-address direct IC boundary. Construct the condition as a nested selector tree of the literal address bits ending in framed 1, with off-branches framed 0. Select the on/off result with one more native selector. In the typed slot choose NOT y if on, y otherwise. In front replace only the on arm by a raw connector for NOT y. In back replace only the off arm by a raw connector for y. Negative selects constant zero on the on arm. The primitive slots are structures to try, their semantics must be measured. S raw(u) is [gamma,1,y,[gamma,2,framed u,framed 1]] for u=1 on and 0 off. P raw(t) is [gamma,0,[gamma,2,t,framed 0],framed 0] with t the corresponding typed arm. Encode a selector as in stlocal.selectors.gate. No decoder between the discovered output and its continuation.",
+    "gates": "X around each negative address literal. Front implements the multi-control toggle directly by a CCX chain with length-2 zero scratch and reverses the compute. Typed uses reversed control order. Back computes the predicate on length-1 clean scratch, toggles y by CX and reverses the compute. Negative omits the reverse compute, retaining the address sign restoration. Check cleanliness at the boundary, including when the resulting value would have been correct. No immediate substitution from the truth-table library."
+  },
+  "contexts": {
+    "tap": "Y",
+    "left": "x0 ? 0 : Y",
+    "right": "x0 ? Y : 0",
+    "choose": "Y ? x1 : x3"
+  },
+  "service": "Discover output Y = y XOR f(x) preserving x. A successor uses the indicated expression h(x,Y) to send arbitrary z to z XOR h while exporting x and Y. In IC, fan out Y for the successor and export and consume h as the second input of xor(z,h); in the backward network fan the incoming Y to both the core and successor. The gate program has a real event-wise inverse from its terminal state. IC reversal is a separately loaded functional inverse. Full acceptance checks all 32 (x,y) rows (ID 2*x+y), both z, FIFO and LIFO. Return on the other schedule from every decodable actual output. A wrong result, missing output, failure to restore the exact input, or residual scratch fails the entire row.",
+  "requests": {
+    "tap": [
+      "tap"
+    ],
+    "left": [
+      "left"
+    ],
+    "right": [
+      "right"
+    ],
+    "choose": [
+      "choose"
+    ],
+    "both": [
+      "left",
+      "right"
+    ],
+    "all": [
+      "tap",
+      "left",
+      "right",
+      "choose"
+    ]
+  },
+  "protocol": "Commit the grammar, contexts, demands, costs and policy logic before execution. Commit all lowered structures and the candidate order before the first additional probe. Compute the standalone classifications, open masks and estimated scope; seal them before connecting the new successors. Then run every successful candidate in every context, keeping failed rows. These exhaustive reference replays are not advisory input for strategies. Publish both complete reference and separately metered discovery transcripts.",
+  "contracts": "The standalone probe tests all x,y with two orders. Classify by observations only. For IC open each output by removing just the decoders. Compare the entire reduced net with ordered framed literals for (x,Y) on all 32 rows and both schedules, checking all cells and wires. A canonical open form suffices for the registered typed consumers under the M49 finite-frame conditions. For gates the successful standalone boundary is already a clean bit interface. Record false permits and false refusals by successor and by requested bundle. Unselected payloads in left/right may be erased, so also test a conjectural filter looking only at rows whose branch uses Y. Never use a filter alone as final acceptance.",
+  "strategies": {
+    "first": "Only the first standalone success for each table is eligible, pay for validation; no retry.",
+    "full": "Continue to the next candidate on failure. Validate one entire requested successor at a time and stop after the first failed successor.",
+    "stream": "As full but check one row at a time in row-ID order, stop at the first failed row.",
+    "two": "Probe rows 0 and 1 as a pair for each demanded successor before the rest. Skip the candidate at a failed pair, otherwise validate remaining rows as a batch per successor. No double charge.",
+    "learn": "As two, but retain the first missed failing row of any failed validation batch at that successor. Add its row ID to that successor's initial screen on all later candidates in the same run. The screen is a batch, not a ranked order. Count retained rows. Reset the list between engine and demand runs.",
+    "open": "Request the 32-row canonical open certificate before physical acceptance. Skip on any noncanonical row, then run full.",
+    "used": "Request open outputs only on rows where the requested branches can consume Y. For tap and choose require all rows, for left require x0=0 and for right x0=1. Validate all physical rows before accepting."
+  },
+  "cost": "Each demand runs independently in the same order. Always pay for the whole standalone probe of every reached candidate. On a solved truth skip later continuation tests. Charge both schedules and actual inverse attempts; count IC reductions or gate firings and, for resident gate validation, lane-return events in both directions. Standalone gate probes count firings as in M49. Open probes charge their measured forward reductions on both schedules, with zero additional events for a clean bit boundary. Record initial/peak cells or gate width separately. Do not add observer CPU time to event counts. One paid group is indivisible for delivery. At a cap, report spent partial cost on the interrupted candidate without delivering it. Report full-domain outcomes and paid prefixes at 1/4, 1/2, 3/4 and all of the full retry policy's work for the same engine and request. Include first IDs, retries, false decisions, all exclusions and exact delivered/missed target sets; do not compare different engines' events as one currency.",
+  "limits": {
+    "per_probe_work": 10000,
+    "per_probe_space": 10000,
+    "service_work": 20000,
+    "service_space": 20000
+  },
+  "decision": "Prefer a filter over full and row-by-row verification on this domain only where it delivers strictly more targets at the common half budget without losing any of the full-domain attainable targets. Preserve ties, failures, and reverse examples. A manifest only warrants the tested successor names; exclude every other name, including untested cases. Acceptance here does not certify arbitrary streams or stepwise invertibility of IC."
+}
