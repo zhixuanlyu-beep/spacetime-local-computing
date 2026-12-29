@@ -14,7 +14,7 @@ from .protocol import ROOT
 from .scope_grammar import lower, ordered, pack
 
 GRAMMAR = "f460375e25572f5bf0aa11ba3cbdf1787eb9ebfe9e7fdaa474434711d933ca1b"
-FROZEN = "TO_BIND_PROBE"
+FROZEN = "bb7b219fd2d2e0eef513acb69cd63b1611fb024bf95b31332f3cea28315c7858"
 RAW = ROOT/"experiments/m56_standalone.json.gz"
 
 
