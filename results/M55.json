@@ -1,0 +1,304 @@
+{
+  "format": 1,
+  "protocol": "1f9e3f6d8d896354d4973fe3f6a7010bcfae7eb82a0070f58df0947921cc26a6",
+  "raw_sha256": {
+    "M55-questions.json.gz": "ddd55f1790ace44c7ccc810fe0cb83ac421c80f800caf1d53c415b954f3e4a71"
+  },
+  "result": {
+    "catalogue": 405,
+    "counts": {
+      "pulses_each_way": 231339,
+      "replayed": 2916,
+      "visits": 26457
+    },
+    "groups": {
+      "all": 96,
+      "initial": 3,
+      "no_launch": 40,
+      "passive": 40
+    },
+    "markers": {
+      "L": 40,
+      "R": 40,
+      "none": 40
+    },
+    "pairs": {
+      "max_shortest": 8,
+      "proved": 36,
+      "separated": 7104
+    },
+    "precision": {
+      "0": {
+        "example": [
+          "none:01000000000000",
+          63,
+          30
+        ],
+        "kicks": {
+          "max": 9,
+          "min": 2,
+          "sum": 678
+        },
+        "launches": {
+          "max": 7,
+          "min": 0,
+          "sum": 407
+        },
+        "leaves": 96,
+        "lost_pairs": 0,
+        "preparations": {
+          "max": 12,
+          "min": 5,
+          "sum": 1108
+        },
+        "smallest_gap": "83/16384",
+        "visits": {
+          "max": 83,
+          "min": 24,
+          "sum": 7139
+        }
+      },
+      "1": {
+        "example": [
+          "none:000000010000000",
+          15,
+          39
+        ],
+        "kicks": {
+          "max": 6,
+          "min": 1,
+          "sum": 462
+        },
+        "launches": {
+          "max": 7,
+          "min": 0,
+          "sum": 328
+        },
+        "leaves": 75,
+        "lost_pairs": 54,
+        "preparations": {
+          "max": 12,
+          "min": 4,
+          "sum": 968
+        },
+        "smallest_gap": "5/256",
+        "visits": {
+          "max": 67,
+          "min": 19,
+          "sum": 4873
+        }
+      },
+      "2": {
+        "example": [
+          "R:001000000",
+          10,
+          13
+        ],
+        "kicks": {
+          "max": 6,
+          "min": 1,
+          "sum": 467
+        },
+        "launches": {
+          "max": 6,
+          "min": 0,
+          "sum": 381
+        },
+        "leaves": 96,
+        "lost_pairs": 0,
+        "preparations": {
+          "max": 10,
+          "min": 4,
+          "sum": 899
+        },
+        "smallest_gap": "1/128",
+        "visits": {
+          "max": 89,
+          "min": 15,
+          "sum": 5953
+        }
+      },
+      "3": {
+        "example": [
+          "R:001000000000",
+          2,
+          11
+        ],
+        "kicks": {
+          "max": 6,
+          "min": 1,
+          "sum": 355
+        },
+        "launches": {
+          "max": 5,
+          "min": 0,
+          "sum": 315
+        },
+        "leaves": 96,
+        "lost_pairs": 0,
+        "preparations": {
+          "max": 9,
+          "min": 4,
+          "sum": 752
+        },
+        "smallest_gap": "35/4096",
+        "visits": {
+          "max": 65,
+          "min": 15,
+          "sum": 5119
+        }
+      },
+      "4": {
+        "example": [
+          "none:000001000000",
+          3,
+          87
+        ],
+        "kicks": {
+          "max": 4,
+          "min": 1,
+          "sum": 280
+        },
+        "launches": {
+          "max": 3,
+          "min": 0,
+          "sum": 205
+        },
+        "leaves": 96,
+        "lost_pairs": 0,
+        "preparations": {
+          "max": 7,
+          "min": 4,
+          "sum": 662
+        },
+        "smallest_gap": "3/512",
+        "visits": {
+          "max": 56,
+          "min": 18,
+          "sum": 4079
+        }
+      },
+      "6": {
+        "example": [
+          "L:00000000100000",
+          16,
+          64
+        ],
+        "kicks": {
+          "max": 3,
+          "min": 1,
+          "sum": 177
+        },
+        "launches": {
+          "max": 2,
+          "min": 0,
+          "sum": 180
+        },
+        "leaves": 96,
+        "lost_pairs": 0,
+        "preparations": {
+          "max": 6,
+          "min": 4,
+          "sum": 591
+        },
+        "smallest_gap": "1/512",
+        "visits": {
+          "max": 39,
+          "min": 14,
+          "sum": 3010
+        }
+      },
+      "8": {
+        "example": [
+          "L:00000100000",
+          19,
+          16
+        ],
+        "kicks": {
+          "max": 3,
+          "min": 1,
+          "sum": 146
+        },
+        "launches": {
+          "max": 2,
+          "min": 0,
+          "sum": 170
+        },
+        "leaves": 96,
+        "lost_pairs": 0,
+        "preparations": {
+          "max": 6,
+          "min": 4,
+          "sum": 570
+        },
+        "smallest_gap": "1/2048",
+        "visits": {
+          "max": 29,
+          "min": 14,
+          "sum": 2430
+        }
+      },
+      "exact": {
+        "example": [
+          "L:00000100000",
+          16,
+          49
+        ],
+        "kicks": {
+          "max": 3,
+          "min": 1,
+          "sum": 146
+        },
+        "launches": {
+          "max": 2,
+          "min": 0,
+          "sum": 160
+        },
+        "leaves": 96,
+        "lost_pairs": 0,
+        "preparations": {
+          "max": 6,
+          "min": 4,
+          "sum": 560
+        },
+        "shots_99": {
+          "max": 93716592,
+          "min": 360538,
+          "sum": 9247653782
+        },
+        "smallest_gap": "1/2048",
+        "visits": {
+          "max": 29,
+          "min": 14,
+          "sum": 2420
+        },
+        "visits_99": {
+          "max": 1026556019,
+          "min": 2883677,
+          "sum": 101662296458
+        }
+      }
+    },
+    "sealed": "a3dd7eee4fa7bcab2b790dd14476933fffc422cd11388f91d82e4d1c11cecfc4",
+    "targets": 120,
+    "witness": {
+      "before_passive_separation": true,
+      "expected": [
+        "7/16",
+        "3/16"
+      ],
+      "ids": [
+        0,
+        72
+      ],
+      "passive": [
+        "none:0",
+        "none:00",
+        "none:000",
+        "none:0000"
+      ],
+      "question": "none:0001"
+    }
+  },
+  "stage": "M55"
+}
