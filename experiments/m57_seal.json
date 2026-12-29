@@ -1,0 +1,9 @@
+{
+  "files": {
+    "stlocal/finite_store.py": "17a8160d05659fde56c0cbf2a2851afba0803fe659bf5b049a3cdab08e88aa02",
+    "stlocal/finite_trial.py": "de3aa341ecd8fa0b99a8fc3f966dbe7964af99461613d89e661bdac0e41f0ea7",
+    "stlocal/finite_inputs.py": "c673a41a60df82b88e823af80b08436118479fe912bba225143e3d0c5bd09452",
+    "experiments/m57.json": "4b367f35e19718bf8788be9786c4ff3a6a8ed1ffd24b715537024ff37f412c8d"
+  },
+  "root": "fbc6e9acdd48773f69cfbfa582ce998ad22a7bc56381f5cbb80dbb8e87d8589c"
+}
