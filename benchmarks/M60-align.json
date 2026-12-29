@@ -1,0 +1,44 @@
+{
+  "registration": "e7b1ed7e9406955331e2cf47565a56d9fd10f810f5cf94c288e938171cbae3f8",
+  "sha256": "547a2dd3e89aca698b36fc15a1c117bffbf786f50a277cead3ec7a5b4fdf60aa",
+  "totals": {
+    "aligned": {
+      "actions": 1418916,
+      "different_orders": 204,
+      "idles": 131712,
+      "inputs": 4284,
+      "layouts": 204,
+      "return": 8568,
+      "universal": 204
+    },
+    "canonical": {
+      "actions": 980844,
+      "different_orders": 0,
+      "idles": 71680,
+      "inputs": 2046,
+      "layouts": 10,
+      "return": 4092,
+      "universal": 10
+    },
+    "long": {
+      "actions": 115614,
+      "different_orders": 0,
+      "idles": 1316,
+      "inputs": 20,
+      "layouts": 4,
+      "return": 40,
+      "universal": 4
+    },
+    "misaligned": {
+      "actions": 36460,
+      "delay_error": 1144,
+      "different_orders": 132,
+      "different_outcomes": 468,
+      "idles": 0,
+      "inputs": 1260,
+      "layouts": 168,
+      "return": 336,
+      "reverse": 2184
+    }
+  }
+}

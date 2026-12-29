@@ -1,6 +1,6 @@
 # 路线图
 
-M0 至 M59 已完成。[首轮报告](REPORT.md)、[第二份报告](SECOND_REPORT.md)、[第三份报告](THIRD_REPORT.md)、[第四份报告](FOURTH_REPORT.md)、[第五份报告](FIFTH_REPORT.md)、[第六份报告](SIXTH_REPORT.md)和[第七份报告](SEVENTH_REPORT.md)给出结论与反例。[后续计划](FOLLOW_UP.md)优先检验局部可逆规则能否去掉每两次访问的固定补偿，并把物质、钟与观察记录的因果方向分开。后文保留各轮原设计。每阶段先冻结问题、预算和失败判据，再做实验。M0 至 M59 有[同名标签](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags)。各阶段的独立实现另有可重放记录。
+M0 至 M60 已完成。[首轮报告](REPORT.md)、[第二份报告](SECOND_REPORT.md)、[第三份报告](THIRD_REPORT.md)、[第四份报告](FOURTH_REPORT.md)、[第五份报告](FIFTH_REPORT.md)、[第六份报告](SIXTH_REPORT.md)和[第七份报告](SEVENTH_REPORT.md)给出结论与反例。[后续计划](FOLLOW_UP.md)优先检验局部可逆规则能否去掉每两次访问的固定补偿，并把物质、钟与观察记录的因果方向分开。后文保留各轮原设计。每阶段先冻结问题、预算和失败判据，再做实验。M0 至 M60 有[同名标签](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags)。各阶段的独立实现另有可重放记录。
 
 | 阶段 | 交付和通过条件 | 状态 |
 |---|---|---|
@@ -64,6 +64,7 @@ M0 至 M59 已完成。[首轮报告](REPORT.md)、[第二份报告](SECOND_REPO
 | M57 | [有界在线记忆和保留成本](docs/M57.md) | 两批 96 张新表。162 个主条件整图都达到最低价，固定间隔规则只在 43 个最低。45/54 个相同前段无法一次预选总是最省的整图规则。 |
 | M58 | [第七轮复核与离线实验室](docs/M58.md) | 将 48 份输入与六组可重放实验对齐。保留第八次读出相同的装置，并排比较另一台。见[第七份报告](SEVENTH_REPORT.md)。 |
 | M59 | [物质流决定快慢站长期触发比](docs/M59.md) | 用三位局部延迟撤去配对补偿。相同粒子数给出 9/8 与 9/7，10,200 个物质整圈回返，双向闭包 80,036 个切面。 |
+| M60 | [不同事件数的相干回返与下一圈接弦](docs/M60.md) | 86 条相同地址发出 84 或 78 个实际动作。320 组干预中 144 组改变了后续开弦，96 组改变末钟。另证[任意占据输入的固定程序](docs/M60-align.md)。 |
 
 ## 第二轮顺序
 
