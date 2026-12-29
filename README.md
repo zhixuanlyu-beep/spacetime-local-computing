@@ -10,6 +10,8 @@
 
 [M61　谁来决定何时取读](docs/M61.md)。一枚独立标记让观察站自己取读。首次可在第 118 至 134 次许可间发生，结果一致。观察记忆装满后可能读到多次取读的奇偶。[整机回返](docs/M61-orbits.md)表明主例有 1、2、3 位记忆时，持续向前 24 圈即可恢复全部输入。
 
+[M62　如何预判找到的程序能接哪些后继](docs/M62.md)。只看分支会漏掉 IC-P 的 4 份失败。[局部端口规则](docs/M62-frames.md)解释了 153,600 次 IC 调用，在 732 棵新树上的预测也吻合。两种 IC 的检查费用低于逐行验证，门图没有额外收益。
+
 **第七轮结论**　[探测站何时能自己写下相位信号](docs/M52.md)。零态开关下，656 组中有 88 组第一次写入就能区分输入相位。换成正负本征态各有 176 组，亮暗方向可以翻转。
 
 [M53　把记录移出站以后](docs/M53.md)，外部仍能分辨来路。完整保留记录和只存奇偶，会改变后来粒子的干涉。一次比较中左输出从 55/64 降到 21/64。[返回时间公式](docs/M53-return.md)还能直接预测哪些历史可能出现。
@@ -39,6 +41,7 @@
 [把两种物质位置送到同一台局部分束器](docs/M45.md)。保留位置记录会遮住条纹，沿相邻边传回记录并撤销可以恢复。72 种固定装置下，任意两条等长输入的场重叠只可能取 −1、−1/2、0、1/2、1。长度不同有反例。
 
 ```sh
+python -m stlocal.demand_probe --id 14 --context nested --x 2 --y 0 --z 0
 python -m stlocal.latch_probe --phase 1 --capacity 3 --reads 6
 python -m stlocal.return_probe --matched
 python -m stlocal.stream_probe --bits 101 --visits 56
@@ -264,7 +267,7 @@ python -m stlocal.probe binary_08 10
 ## 复核证据
 
 - [M0 实验协议](docs/PROTOCOL.md) 和[冻结清单](experiments/protocol.json) 给出输入、预算与判定准则。
-- `python -m stlocal verify` 重新计算 M1 至 M61 的 Python 实验，核对 JSON、解压后的原始记录与离线报告。`python -m stlocal run` 会重建这些文件。
+- `python -m stlocal verify` 重新计算 M1 至 M62 的 Python 实验，核对 JSON、解压后的原始记录与离线报告。`python -m stlocal run` 会重建这些文件。
 - 另可重建[首解交付](independent/m49/README.md)和[在线驻留](independent/m50/README.md)的独立实验。使用 Node.js 18 以上版本，无需安装额外依赖。可运行 `node independent/m49/run.cjs direct/IC-S 4550` 检查首个失败。
 - [复现指南](docs/REPLICATION.md) 说明如何从三份原始 IC 档案重建精简表、检查个别阶段及验证浏览器读数。
-- [阶段标签](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags) 保留 M0 至 M61 的代码和证据。七份综合报告分别对应 `M8`、`M19`、`M25`、`M31`、`M44`、`M51`、`M58`，`main` 是最近已推送阶段。
+- [阶段标签](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags) 保留 M0 至 M62 的代码和证据。七份综合报告分别对应 `M8`、`M19`、`M25`、`M31`、`M44`、`M51`、`M58`，`main` 是最近已推送阶段。

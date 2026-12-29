@@ -8,10 +8,14 @@ from .scope_policy import ALL, Meter, coverage, singletons
 
 
 def attempt(meter, engine, truth, name, table, policy):
-    mask = screen(policy, engine, truth, table)
+    if policy in ("port_open", "port_link"):
+        from .port_algebra import representatives
+        mask = representatives(truth, table)
+    else:
+        mask = screen(policy, engine, truth, table)
     rest = ALL
     if mask:
-        if policy == "connected":
+        if policy in ("connected", "port_link"):
             if meter.query("screen", name, mask):
                 return "reject"
             rest ^= mask

@@ -6,6 +6,7 @@ from itertools import product
 from .frame_rules import contract, pairs, reindex, rooted
 from .interaction import Circuit, E, G
 from .logic import bits_of
+from .demand import evaluate as boolean
 
 GARBAGE = "garbage or wrong cell accounting"
 
@@ -206,3 +207,32 @@ def predict(rep, term, truth, slot, opened):
     if residue:
         raise ArithmeticError("canonical reverse consumer has unaccounted cells")
     return [forward, back, fw, rev, 0]
+
+
+def potential(rep, term):
+    """Find the bad rows under each hypothetical raw connector. No physical data."""
+    groups = [0, 0]
+    visits = 0
+    for x in range(16):
+        addr = bits_of(x, 4)
+        for Y in (0, 1):
+            correct = boolean(term, addr+(Y,))[0]
+            sym, dust, _, n = evaluate(rep, term, addr, raw(rep, Y))
+            visits += n
+            fails = False
+            for z in (0, 1):
+                bit, extra, _ = output(rep, sym, z)
+                if dust+extra or bit != (z ^ correct):
+                    fails = True
+            if fails:
+                for f in (0, 1):
+                    groups[f] |= 1 << (2*x+(Y ^ f))
+    return {"potential": groups, "visits": visits}
+
+
+def representatives(truth, table):
+    masks = [0, 0]
+    for x in range(16):
+        bit = (truth >> x) & 1
+        masks[bit] |= (3 << (2*x)) & table["potential"][bit]
+    return sum(mask & -mask for mask in masks)

@@ -1,0 +1,1724 @@
+{
+  "challenge": {
+    "calls": 24288,
+    "errors": 0,
+    "events": 3726956,
+    "first": [],
+    "held_out_calls": 23424,
+    "residue": 30784,
+    "trees": 759
+  },
+  "engines": {
+    "IC-P": {
+      "local": 80,
+      "moves": 1468,
+      "primary": {
+        "calls": 76800,
+        "mismatches": 0,
+        "port_link_wrong": 0,
+        "port_open_wrong": 0,
+        "services": 600,
+        "work": 24349792
+      },
+      "screens": {
+        "both": {
+          "potential": [
+            4042260480,
+            4042260480
+          ],
+          "visits": 224
+        },
+        "cancel": {
+          "potential": [
+            4294967295,
+            4294967295
+          ],
+          "visits": 224
+        },
+        "copy": {
+          "potential": [
+            4294967295,
+            4294967295
+          ],
+          "visits": 128
+        },
+        "early": {
+          "potential": [
+            4294967295,
+            4294967295
+          ],
+          "visits": 416
+        },
+        "guard": {
+          "potential": [
+            4294967295,
+            4294967295
+          ],
+          "visits": 320
+        },
+        "idle": {
+          "potential": [
+            0,
+            0
+          ],
+          "visits": 32
+        },
+        "nested": {
+          "potential": [
+            4294967295,
+            4294967295
+          ],
+          "visits": 224
+        },
+        "prune": {
+          "potential": [
+            0,
+            0
+          ],
+          "visits": 224
+        },
+        "repeat": {
+          "potential": [
+            4294967295,
+            4294967295
+          ],
+          "visits": 128
+        },
+        "self": {
+          "potential": [
+            2863311530,
+            1431655765
+          ],
+          "visits": 128
+        }
+      },
+      "search": {
+        "both": {
+          "port_link": {
+            "available": 20,
+            "costs": {
+              "probe": 480000,
+              "screen": 61786,
+              "validate": 813696
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "reject": 8,
+              "skip": 32
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": true,
+            "prefixes": [
+              7,
+              14,
+              19,
+              20
+            ],
+            "retries": 8,
+            "robustness": {
+              "loss": 0,
+              "max": 10,
+              "min": 1,
+              "sum": 676,
+              "tie": 0,
+              "win": 128
+            },
+            "row_checks": {
+              "probe": 2560,
+              "screen": 48,
+              "validate": 606
+            },
+            "work": 1355482
+          },
+          "port_open": {
+            "available": 20,
+            "costs": {
+              "open": 6674,
+              "probe": 480000,
+              "validate": 859840
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "reject": 8,
+              "skip": 32
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": true,
+            "prefixes": [
+              7,
+              14,
+              19,
+              20
+            ],
+            "retries": 8,
+            "robustness": {
+              "loss": 0,
+              "max": 10,
+              "min": 2,
+              "sum": 713,
+              "tie": 0,
+              "win": 128
+            },
+            "row_checks": {
+              "open": 48,
+              "probe": 2560,
+              "validate": 640
+            },
+            "work": 1346514
+          }
+        },
+        "cancel": {
+          "port_link": {
+            "available": 20,
+            "costs": {
+              "probe": 480000,
+              "screen": 75960,
+              "validate": 764608
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "reject": 12,
+              "skip": 28
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": false,
+            "prefixes": [
+              7,
+              14,
+              19,
+              20
+            ],
+            "retries": 12,
+            "robustness": {
+              "loss": 0,
+              "max": 2,
+              "min": 0,
+              "sum": 98,
+              "tie": 40,
+              "win": 88
+            },
+            "row_checks": {
+              "probe": 2560,
+              "screen": 64,
+              "validate": 600
+            },
+            "work": 1320568
+          },
+          "port_open": {
+            "available": 20,
+            "costs": {
+              "open": 8572,
+              "probe": 480000,
+              "validate": 815104
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "reject": 12,
+              "skip": 28
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": false,
+            "prefixes": [
+              7,
+              14,
+              19,
+              20
+            ],
+            "retries": 12,
+            "robustness": {
+              "loss": 0,
+              "max": 3,
+              "min": 0,
+              "sum": 157,
+              "tie": 13,
+              "win": 115
+            },
+            "row_checks": {
+              "open": 64,
+              "probe": 2560,
+              "validate": 640
+            },
+            "work": 1303676
+          }
+        },
+        "copy": {
+          "port_link": {
+            "available": 20,
+            "costs": {
+              "probe": 480000,
+              "screen": 75838,
+              "validate": 750416
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "reject": 12,
+              "skip": 28
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": false,
+            "prefixes": [
+              7,
+              14,
+              20,
+              20
+            ],
+            "retries": 12,
+            "robustness": {
+              "loss": 0,
+              "max": 2,
+              "min": 0,
+              "sum": 96,
+              "tie": 42,
+              "win": 86
+            },
+            "row_checks": {
+              "probe": 2560,
+              "screen": 64,
+              "validate": 600
+            },
+            "work": 1306254
+          },
+          "port_open": {
+            "available": 20,
+            "costs": {
+              "open": 8572,
+              "probe": 480000,
+              "validate": 799744
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "reject": 12,
+              "skip": 28
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": true,
+            "prefixes": [
+              8,
+              15,
+              20,
+              20
+            ],
+            "retries": 12,
+            "robustness": {
+              "loss": 0,
+              "max": 3,
+              "min": 0,
+              "sum": 163,
+              "tie": 15,
+              "win": 113
+            },
+            "row_checks": {
+              "open": 64,
+              "probe": 2560,
+              "validate": 640
+            },
+            "work": 1288316
+          }
+        },
+        "early": {
+          "port_link": {
+            "available": 20,
+            "costs": {
+              "probe": 480000,
+              "screen": 93224,
+              "validate": 964848
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "reject": 12,
+              "skip": 28
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": false,
+            "prefixes": [
+              7,
+              14,
+              19,
+              20
+            ],
+            "retries": 12,
+            "robustness": {
+              "loss": 0,
+              "max": 2,
+              "min": 0,
+              "sum": 105,
+              "tie": 36,
+              "win": 92
+            },
+            "row_checks": {
+              "probe": 2560,
+              "screen": 64,
+              "validate": 600
+            },
+            "work": 1538072
+          },
+          "port_open": {
+            "available": 20,
+            "costs": {
+              "open": 8572,
+              "probe": 480000,
+              "validate": 1027584
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "reject": 12,
+              "skip": 28
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": false,
+            "prefixes": [
+              7,
+              14,
+              20,
+              20
+            ],
+            "retries": 12,
+            "robustness": {
+              "loss": 0,
+              "max": 3,
+              "min": 0,
+              "sum": 168,
+              "tie": 9,
+              "win": 119
+            },
+            "row_checks": {
+              "open": 64,
+              "probe": 2560,
+              "validate": 640
+            },
+            "work": 1516156
+          }
+        },
+        "guard": {
+          "port_link": {
+            "available": 20,
+            "costs": {
+              "probe": 480000,
+              "screen": 85672,
+              "validate": 882992
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "reject": 12,
+              "skip": 28
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": false,
+            "prefixes": [
+              7,
+              14,
+              19,
+              20
+            ],
+            "retries": 12,
+            "robustness": {
+              "loss": 0,
+              "max": 2,
+              "min": 0,
+              "sum": 101,
+              "tie": 38,
+              "win": 90
+            },
+            "row_checks": {
+              "probe": 2560,
+              "screen": 64,
+              "validate": 600
+            },
+            "work": 1448664
+          },
+          "port_open": {
+            "available": 20,
+            "costs": {
+              "open": 8572,
+              "probe": 480000,
+              "validate": 940544
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "reject": 12,
+              "skip": 28
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": false,
+            "prefixes": [
+              7,
+              14,
+              20,
+              20
+            ],
+            "retries": 12,
+            "robustness": {
+              "loss": 0,
+              "max": 3,
+              "min": 0,
+              "sum": 163,
+              "tie": 11,
+              "win": 117
+            },
+            "row_checks": {
+              "open": 64,
+              "probe": 2560,
+              "validate": 640
+            },
+            "work": 1429116
+          }
+        },
+        "idle": {
+          "port_link": {
+            "available": 20,
+            "costs": {
+              "probe": 480000,
+              "validate": 784448
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "skip": 40
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": false,
+            "prefixes": [
+              6,
+              12,
+              18,
+              20
+            ],
+            "retries": 0,
+            "robustness": {
+              "loss": 0,
+              "max": 0,
+              "min": 0,
+              "sum": 0,
+              "tie": 128,
+              "win": 0
+            },
+            "row_checks": {
+              "probe": 2560,
+              "validate": 640
+            },
+            "work": 1264448
+          },
+          "port_open": {
+            "available": 20,
+            "costs": {
+              "probe": 480000,
+              "validate": 784448
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "skip": 40
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": false,
+            "prefixes": [
+              6,
+              12,
+              18,
+              20
+            ],
+            "retries": 0,
+            "robustness": {
+              "loss": 0,
+              "max": 0,
+              "min": 0,
+              "sum": 0,
+              "tie": 128,
+              "win": 0
+            },
+            "row_checks": {
+              "probe": 2560,
+              "validate": 640
+            },
+            "work": 1264448
+          }
+        },
+        "nested": {
+          "port_link": {
+            "available": 20,
+            "costs": {
+              "probe": 480000,
+              "screen": 77528,
+              "validate": 795168
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "reject": 12,
+              "skip": 28
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": false,
+            "prefixes": [
+              7,
+              14,
+              19,
+              20
+            ],
+            "retries": 12,
+            "robustness": {
+              "loss": 0,
+              "max": 2,
+              "min": 0,
+              "sum": 89,
+              "tie": 44,
+              "win": 84
+            },
+            "row_checks": {
+              "probe": 2560,
+              "screen": 64,
+              "validate": 600
+            },
+            "work": 1352696
+          },
+          "port_open": {
+            "available": 20,
+            "costs": {
+              "open": 8572,
+              "probe": 480000,
+              "validate": 847104
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "reject": 12,
+              "skip": 28
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": false,
+            "prefixes": [
+              7,
+              14,
+              19,
+              20
+            ],
+            "retries": 12,
+            "robustness": {
+              "loss": 0,
+              "max": 3,
+              "min": 0,
+              "sum": 155,
+              "tie": 15,
+              "win": 113
+            },
+            "row_checks": {
+              "open": 64,
+              "probe": 2560,
+              "validate": 640
+            },
+            "work": 1335676
+          }
+        },
+        "prune": {
+          "port_link": {
+            "available": 20,
+            "costs": {
+              "probe": 480000,
+              "validate": 886848
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "skip": 40
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": false,
+            "prefixes": [
+              6,
+              12,
+              17,
+              20
+            ],
+            "retries": 0,
+            "robustness": {
+              "loss": 0,
+              "max": 0,
+              "min": 0,
+              "sum": 0,
+              "tie": 128,
+              "win": 0
+            },
+            "row_checks": {
+              "probe": 2560,
+              "validate": 640
+            },
+            "work": 1366848
+          },
+          "port_open": {
+            "available": 20,
+            "costs": {
+              "probe": 480000,
+              "validate": 886848
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "skip": 40
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": false,
+            "prefixes": [
+              6,
+              12,
+              17,
+              20
+            ],
+            "retries": 0,
+            "robustness": {
+              "loss": 0,
+              "max": 0,
+              "min": 0,
+              "sum": 0,
+              "tie": 128,
+              "win": 0
+            },
+            "row_checks": {
+              "probe": 2560,
+              "validate": 640
+            },
+            "work": 1366848
+          }
+        },
+        "repeat": {
+          "port_link": {
+            "available": 20,
+            "costs": {
+              "probe": 480000,
+              "screen": 73112,
+              "validate": 750736
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "reject": 12,
+              "skip": 28
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": false,
+            "prefixes": [
+              7,
+              14,
+              19,
+              20
+            ],
+            "retries": 12,
+            "robustness": {
+              "loss": 0,
+              "max": 2,
+              "min": 0,
+              "sum": 93,
+              "tie": 42,
+              "win": 86
+            },
+            "row_checks": {
+              "probe": 2560,
+              "screen": 64,
+              "validate": 600
+            },
+            "work": 1303848
+          },
+          "port_open": {
+            "available": 20,
+            "costs": {
+              "open": 8572,
+              "probe": 480000,
+              "validate": 799744
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "reject": 12,
+              "skip": 28
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": false,
+            "prefixes": [
+              7,
+              14,
+              19,
+              20
+            ],
+            "retries": 12,
+            "robustness": {
+              "loss": 0,
+              "max": 3,
+              "min": 0,
+              "sum": 160,
+              "tie": 11,
+              "win": 117
+            },
+            "row_checks": {
+              "open": 64,
+              "probe": 2560,
+              "validate": 640
+            },
+            "work": 1288316
+          }
+        },
+        "self": {
+          "port_link": {
+            "available": 20,
+            "costs": {
+              "probe": 480000,
+              "screen": 86672,
+              "validate": 748608
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "reject": 12,
+              "skip": 28
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": false,
+            "prefixes": [
+              8,
+              15,
+              20,
+              20
+            ],
+            "retries": 12,
+            "robustness": {
+              "loss": 0,
+              "max": 2,
+              "min": 0,
+              "sum": 122,
+              "tie": 22,
+              "win": 106
+            },
+            "row_checks": {
+              "probe": 2560,
+              "screen": 64,
+              "validate": 600
+            },
+            "work": 1315280
+          },
+          "port_open": {
+            "available": 20,
+            "costs": {
+              "open": 8700,
+              "probe": 480000,
+              "validate": 799744
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "reject": 12,
+              "skip": 28
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": false,
+            "prefixes": [
+              8,
+              15,
+              20,
+              20
+            ],
+            "retries": 12,
+            "robustness": {
+              "loss": 0,
+              "max": 4,
+              "min": 0,
+              "sum": 228,
+              "tie": 3,
+              "win": 125
+            },
+            "row_checks": {
+              "open": 64,
+              "probe": 2560,
+              "validate": 640
+            },
+            "work": 1288444
+          }
+        }
+      }
+    },
+    "IC-S": {
+      "local": 40,
+      "moves": 214,
+      "primary": {
+        "calls": 76800,
+        "mismatches": 0,
+        "port_link_wrong": 0,
+        "port_open_wrong": 0,
+        "services": 600,
+        "work": 15362240
+      },
+      "screens": {
+        "both": {
+          "potential": [
+            1347420160,
+            2694840320
+          ],
+          "visits": 224
+        },
+        "cancel": {
+          "potential": [
+            1431655765,
+            2863311530
+          ],
+          "visits": 224
+        },
+        "copy": {
+          "potential": [
+            1431655765,
+            2863311530
+          ],
+          "visits": 128
+        },
+        "early": {
+          "potential": [
+            1431655765,
+            2863311530
+          ],
+          "visits": 416
+        },
+        "guard": {
+          "potential": [
+            1426085120,
+            2852170240
+          ],
+          "visits": 320
+        },
+        "idle": {
+          "potential": [
+            0,
+            0
+          ],
+          "visits": 32
+        },
+        "nested": {
+          "potential": [
+            1431633920,
+            2863267840
+          ],
+          "visits": 224
+        },
+        "prune": {
+          "potential": [
+            0,
+            0
+          ],
+          "visits": 224
+        },
+        "repeat": {
+          "potential": [
+            1431655765,
+            2863311530
+          ],
+          "visits": 128
+        },
+        "self": {
+          "potential": [
+            1431655765,
+            2863311530
+          ],
+          "visits": 128
+        }
+      },
+      "search": {
+        "both": {
+          "port_link": {
+            "available": 20,
+            "costs": {
+              "probe": 278784,
+              "screen": 38556,
+              "validate": 482048
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "reject": 8,
+              "skip": 32
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": true,
+            "prefixes": [
+              7,
+              14,
+              19,
+              20
+            ],
+            "retries": 8,
+            "robustness": {
+              "loss": 0,
+              "max": 10,
+              "min": 1,
+              "sum": 643,
+              "tie": 0,
+              "win": 128
+            },
+            "row_checks": {
+              "probe": 2560,
+              "screen": 48,
+              "validate": 606
+            },
+            "work": 799388
+          },
+          "port_open": {
+            "available": 20,
+            "costs": {
+              "open": 3820,
+              "probe": 278784,
+              "validate": 509088
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "reject": 8,
+              "skip": 32
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": true,
+            "prefixes": [
+              7,
+              14,
+              19,
+              20
+            ],
+            "retries": 8,
+            "robustness": {
+              "loss": 0,
+              "max": 10,
+              "min": 2,
+              "sum": 697,
+              "tie": 0,
+              "win": 128
+            },
+            "row_checks": {
+              "open": 48,
+              "probe": 2560,
+              "validate": 640
+            },
+            "work": 791692
+          }
+        },
+        "cancel": {
+          "port_link": {
+            "available": 20,
+            "costs": {
+              "probe": 278784,
+              "screen": 50184,
+              "validate": 457376
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "reject": 12,
+              "skip": 28
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": false,
+            "prefixes": [
+              8,
+              15,
+              20,
+              20
+            ],
+            "retries": 12,
+            "robustness": {
+              "loss": 0,
+              "max": 2,
+              "min": 0,
+              "sum": 118,
+              "tie": 29,
+              "win": 99
+            },
+            "row_checks": {
+              "probe": 2560,
+              "screen": 64,
+              "validate": 600
+            },
+            "work": 786344
+          },
+          "port_open": {
+            "available": 20,
+            "costs": {
+              "open": 5040,
+              "probe": 278784,
+              "validate": 488448
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "reject": 12,
+              "skip": 28
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": false,
+            "prefixes": [
+              8,
+              15,
+              20,
+              20
+            ],
+            "retries": 12,
+            "robustness": {
+              "loss": 0,
+              "max": 3,
+              "min": 0,
+              "sum": 205,
+              "tie": 4,
+              "win": 124
+            },
+            "row_checks": {
+              "open": 64,
+              "probe": 2560,
+              "validate": 640
+            },
+            "work": 772272
+          }
+        },
+        "copy": {
+          "port_link": {
+            "available": 20,
+            "costs": {
+              "probe": 278784,
+              "screen": 48776,
+              "validate": 447776
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "reject": 12,
+              "skip": 28
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": false,
+            "prefixes": [
+              8,
+              15,
+              20,
+              20
+            ],
+            "retries": 12,
+            "robustness": {
+              "loss": 0,
+              "max": 2,
+              "min": 0,
+              "sum": 117,
+              "tie": 32,
+              "win": 96
+            },
+            "row_checks": {
+              "probe": 2560,
+              "screen": 64,
+              "validate": 600
+            },
+            "work": 775336
+          },
+          "port_open": {
+            "available": 20,
+            "costs": {
+              "open": 5040,
+              "probe": 278784,
+              "validate": 478208
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "reject": 12,
+              "skip": 28
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": false,
+            "prefixes": [
+              8,
+              15,
+              20,
+              20
+            ],
+            "retries": 12,
+            "robustness": {
+              "loss": 0,
+              "max": 3,
+              "min": 0,
+              "sum": 199,
+              "tie": 6,
+              "win": 122
+            },
+            "row_checks": {
+              "open": 64,
+              "probe": 2560,
+              "validate": 640
+            },
+            "work": 762032
+          }
+        },
+        "early": {
+          "port_link": {
+            "available": 20,
+            "costs": {
+              "probe": 278784,
+              "screen": 62568,
+              "validate": 572576
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "reject": 12,
+              "skip": 28
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": false,
+            "prefixes": [
+              8,
+              15,
+              20,
+              20
+            ],
+            "retries": 12,
+            "robustness": {
+              "loss": 0,
+              "max": 2,
+              "min": 0,
+              "sum": 124,
+              "tie": 26,
+              "win": 102
+            },
+            "row_checks": {
+              "probe": 2560,
+              "screen": 64,
+              "validate": 600
+            },
+            "work": 913928
+          },
+          "port_open": {
+            "available": 20,
+            "costs": {
+              "open": 5040,
+              "probe": 278784,
+              "validate": 611328
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "reject": 12,
+              "skip": 28
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": false,
+            "prefixes": [
+              8,
+              15,
+              20,
+              20
+            ],
+            "retries": 12,
+            "robustness": {
+              "loss": 0,
+              "max": 3,
+              "min": 0,
+              "sum": 218,
+              "tie": 3,
+              "win": 125
+            },
+            "row_checks": {
+              "open": 64,
+              "probe": 2560,
+              "validate": 640
+            },
+            "work": 895152
+          }
+        },
+        "guard": {
+          "port_link": {
+            "available": 20,
+            "costs": {
+              "probe": 278784,
+              "screen": 55224,
+              "validate": 526600
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "reject": 12,
+              "skip": 28
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": true,
+            "prefixes": [
+              8,
+              15,
+              20,
+              20
+            ],
+            "retries": 12,
+            "robustness": {
+              "loss": 0,
+              "max": 6,
+              "min": 1,
+              "sum": 457,
+              "tie": 0,
+              "win": 128
+            },
+            "row_checks": {
+              "probe": 2560,
+              "screen": 62,
+              "validate": 602
+            },
+            "work": 860608
+          },
+          "port_open": {
+            "available": 20,
+            "costs": {
+              "open": 4896,
+              "probe": 278784,
+              "validate": 560128
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "reject": 12,
+              "skip": 28
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": true,
+            "prefixes": [
+              8,
+              15,
+              20,
+              20
+            ],
+            "retries": 12,
+            "robustness": {
+              "loss": 0,
+              "max": 7,
+              "min": 1,
+              "sum": 532,
+              "tie": 0,
+              "win": 128
+            },
+            "row_checks": {
+              "open": 62,
+              "probe": 2560,
+              "validate": 640
+            },
+            "work": 843808
+          }
+        },
+        "idle": {
+          "port_link": {
+            "available": 20,
+            "costs": {
+              "probe": 278784,
+              "validate": 452704
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "skip": 40
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": false,
+            "prefixes": [
+              6,
+              12,
+              18,
+              20
+            ],
+            "retries": 0,
+            "robustness": {
+              "loss": 0,
+              "max": 0,
+              "min": 0,
+              "sum": 0,
+              "tie": 128,
+              "win": 0
+            },
+            "row_checks": {
+              "probe": 2560,
+              "validate": 640
+            },
+            "work": 731488
+          },
+          "port_open": {
+            "available": 20,
+            "costs": {
+              "probe": 278784,
+              "validate": 452704
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "skip": 40
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": false,
+            "prefixes": [
+              6,
+              12,
+              18,
+              20
+            ],
+            "retries": 0,
+            "robustness": {
+              "loss": 0,
+              "max": 0,
+              "min": 0,
+              "sum": 0,
+              "tie": 128,
+              "win": 0
+            },
+            "row_checks": {
+              "probe": 2560,
+              "validate": 640
+            },
+            "work": 731488
+          }
+        },
+        "nested": {
+          "port_link": {
+            "available": 20,
+            "costs": {
+              "probe": 278784,
+              "screen": 45480,
+              "validate": 477640
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "reject": 9,
+              "skip": 31
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": true,
+            "prefixes": [
+              7,
+              14,
+              19,
+              20
+            ],
+            "retries": 9,
+            "robustness": {
+              "loss": 0,
+              "max": 11,
+              "min": 2,
+              "sum": 664,
+              "tie": 0,
+              "win": 128
+            },
+            "row_checks": {
+              "probe": 2560,
+              "screen": 56,
+              "validate": 602
+            },
+            "work": 801904
+          },
+          "port_open": {
+            "available": 20,
+            "costs": {
+              "open": 4438,
+              "probe": 278784,
+              "validate": 508096
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "reject": 9,
+              "skip": 31
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": true,
+            "prefixes": [
+              7,
+              15,
+              20,
+              20
+            ],
+            "retries": 9,
+            "robustness": {
+              "loss": 0,
+              "max": 12,
+              "min": 2,
+              "sum": 745,
+              "tie": 0,
+              "win": 128
+            },
+            "row_checks": {
+              "open": 56,
+              "probe": 2560,
+              "validate": 640
+            },
+            "work": 791318
+          }
+        },
+        "prune": {
+          "port_link": {
+            "available": 20,
+            "costs": {
+              "probe": 278784,
+              "validate": 514144
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "skip": 40
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": false,
+            "prefixes": [
+              6,
+              12,
+              17,
+              20
+            ],
+            "retries": 0,
+            "robustness": {
+              "loss": 0,
+              "max": 0,
+              "min": 0,
+              "sum": 0,
+              "tie": 128,
+              "win": 0
+            },
+            "row_checks": {
+              "probe": 2560,
+              "validate": 640
+            },
+            "work": 792928
+          },
+          "port_open": {
+            "available": 20,
+            "costs": {
+              "probe": 278784,
+              "validate": 514144
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "skip": 40
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": false,
+            "prefixes": [
+              6,
+              12,
+              17,
+              20
+            ],
+            "retries": 0,
+            "robustness": {
+              "loss": 0,
+              "max": 0,
+              "min": 0,
+              "sum": 0,
+              "tie": 128,
+              "win": 0
+            },
+            "row_checks": {
+              "probe": 2560,
+              "validate": 640
+            },
+            "work": 792928
+          }
+        },
+        "repeat": {
+          "port_link": {
+            "available": 20,
+            "costs": {
+              "probe": 278784,
+              "screen": 49252,
+              "validate": 447776
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "reject": 12,
+              "skip": 28
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": false,
+            "prefixes": [
+              8,
+              15,
+              20,
+              20
+            ],
+            "retries": 12,
+            "robustness": {
+              "loss": 0,
+              "max": 2,
+              "min": 0,
+              "sum": 118,
+              "tie": 30,
+              "win": 98
+            },
+            "row_checks": {
+              "probe": 2560,
+              "screen": 64,
+              "validate": 600
+            },
+            "work": 775812
+          },
+          "port_open": {
+            "available": 20,
+            "costs": {
+              "open": 5040,
+              "probe": 278784,
+              "validate": 478208
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "reject": 12,
+              "skip": 28
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": false,
+            "prefixes": [
+              8,
+              15,
+              20,
+              20
+            ],
+            "retries": 12,
+            "robustness": {
+              "loss": 0,
+              "max": 3,
+              "min": 0,
+              "sum": 203,
+              "tie": 4,
+              "win": 124
+            },
+            "row_checks": {
+              "open": 64,
+              "probe": 2560,
+              "validate": 640
+            },
+            "work": 762032
+          }
+        },
+        "self": {
+          "port_link": {
+            "available": 20,
+            "costs": {
+              "probe": 278784,
+              "screen": 48680,
+              "validate": 447776
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "reject": 12,
+              "skip": 28
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": false,
+            "prefixes": [
+              8,
+              15,
+              20,
+              20
+            ],
+            "retries": 12,
+            "robustness": {
+              "loss": 0,
+              "max": 2,
+              "min": 0,
+              "sum": 116,
+              "tie": 32,
+              "win": 96
+            },
+            "row_checks": {
+              "probe": 2560,
+              "screen": 64,
+              "validate": 600
+            },
+            "work": 775240
+          },
+          "port_open": {
+            "available": 20,
+            "costs": {
+              "open": 5040,
+              "probe": 278784,
+              "validate": 478208
+            },
+            "decisions": {
+              "deliver": 20,
+              "invalid": 20,
+              "reject": 12,
+              "skip": 28
+            },
+            "failed_validations": 0,
+            "false_refusals": 0,
+            "preferred": false,
+            "prefixes": [
+              8,
+              15,
+              20,
+              20
+            ],
+            "retries": 12,
+            "robustness": {
+              "loss": 0,
+              "max": 3,
+              "min": 0,
+              "sum": 200,
+              "tie": 6,
+              "win": 122
+            },
+            "row_checks": {
+              "open": 64,
+              "probe": 2560,
+              "validate": 640
+            },
+            "work": 762032
+          }
+        }
+      }
+    }
+  },
+  "forecasts": "cff123f5f452fbccf5c0dd6852f60e45f2fd7257f5458ff6da523629c7816aec",
+  "protocol": "be2a9041f3b02ed914a52053fffbc0100e94ae5de29e01e44f241a6513c9ab60",
+  "raw_sha256": "027ee7195bd42c43dc2cd2b889f14fae21b26a0e4edcf3c6198db5a60fbaa9af"
+}
