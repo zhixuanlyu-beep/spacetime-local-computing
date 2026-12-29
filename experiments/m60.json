@@ -1,0 +1,57 @@
+{
+  "stage": "M60",
+  "version": 1,
+  "question": "Can two moving occupation basis states take different numbers of actual chord and center events under a single data-independent word of local unitary pulses, interfere after a material return and then change a subsequent connection?",
+  "prior": "M59. Same mirror ring, ordered material, delays and four physical hands. One turn takes L fast samples and J=L-m centers at each end. The terms m count actual cyclic rises. Keep the order of independent actions distinct from the physical two terms. Do not add amplitudes for different schedules.",
+  "panel": {
+    "s": 2,
+    "t": 4,
+    "words": "all 16 external words",
+    "basis": [
+      "110",
+      "101"
+    ],
+    "blocked": [
+      "110",
+      "100"
+    ],
+    "combined": [
+      "110",
+      "101",
+      "100"
+    ],
+    "delays": [
+      0,
+      0
+    ],
+    "primary_word": 0,
+    "second_turn_counter": "A.C"
+  },
+  "pulse": "One instruction x addresses one physical site. Swap every allowed M59 before/after pair at x, fixing all other states. Direction comes from the incident polarities and the guard, never from the experimenter. The paired partial bijection is disjoint. Use its linear extension, including the inverse if a pulse hits a post-state. Generate a common word offline, without using source amplitudes or clock data. Require only forward steps or genuine idle actions on these inputs during the forward word, actual material and orientation returns, and no out-of-period steps. Reverse the physical instruction word including idles. Check all four hands on all positional input columns of the two branches at orientation zero. Do not claim an autonomous issuer.",
+  "search": "Search combined, normal and inhibited supports for each direction. Nodes are tuples of down-sets, one per distinct geometry input. Propose a site if at least one branch moves and none reverse or exceed one material turn. Visit children by more simultaneous actions then increasing site, deterministic depth first with memoization. Stop on the first success or after exhausting reachable nodes. A cap of 250000 distinct product nodes per search means unresolved, not impossible. Retain failures. Prefer the same combined program for normal and inhibited trials. Compare the low and high legal single-branch extensions to every common endpoint, but never coherently sum orders.",
+  "fallback": "If a two-input support has no common unassisted word, run both known extensions using a coherent access control. Copy the distinguishing third position before routing to a clean local control, move that control by adjacent swaps on a dedicated one-bit line at every rim site, apply each pulse conditional on that local control, return it and uncompute it from the returned data before the final mixer. Account for all swaps, controlled pulses, cells and copies. If used, label this as an extra channel, never a bare schedule. A failing combined support alone need not trigger this fallback.",
+  "experiment": "Equal magnitude 110 and 101, multiply second term by i**r. A center hand is either a frequency eigenstate of the four-position shift with eigenvalue i**k or a localized position 0. Prepare all other hands uniformly (k=0). Propagate the physical pulses then mix the adjacent last two bits by a number-preserving Hadamard on 10,01. The plus output is 110. Follow by a normal second turn, with a fresh zero hand at A center, storing the old one by reversible exchange. Use the final hand and logged chord openings as downstream geometry observables. Restore using inverse words, unmix, and recover every input amplitude and auxiliary bit. All amplitudes exact over Gaussian integers with an explicit common scale. Log the steps where forward maps differ and actual active versus issued events.",
+  "phases": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "hands": [
+    "k0",
+    "k1",
+    "k2",
+    "k3",
+    "z"
+  ],
+  "controls": {
+    "normal": "Original ring. For normal eigenstate k, predict P(110)=[1+cos(pi/2*(r+k*(J101-J110)))]/2. For a localized hand use the actual overlap after shifts.",
+    "blind": "Before the first turn only, swap the third bit with an empty transparent rail. Transport both rails by exactly the same exchanges and shifts. Only the original rail drives the rise rule. Swap back at the shared return. At word 0 this suppresses exactly the B third and A sixth rise of 101, changing J=7 to J=8. The unblocked second turn uses normal rules. Verify the other branch remains unchanged.",
+    "clock": "Keep all routing, suppress the first-turn A center shift. Retain the other hands and the new second-turn counter.",
+    "mixer": "Omit final mixing, keep both terms.",
+    "tag": "Copy which input to a record before launch and retain it during interference.",
+    "undo": "Make the same record but reversibly uncompute it after return before the mixer.",
+    "mixed": "Compute the incoherent mean of separate launches. Do not extract a superposition by measuring the input."
+  },
+  "pass": "At word zero, require a normal data-independent forward-only pulse word for the unassisted claim. Require different first-turn action counts, exact interference versus all phases and measured clock overlaps, and at least one source with changed later particle and distinguishable second-turn connection or hand after the matched intervention. Test whether that intervention effect goes away with the clock or mixer removed. Do not imply that stopping clocks removes direct source-phase interference. Identify all uses of external timing, auxiliary space, special state preparation, finite catalogs and any failed schedules explicitly. No gravitational or scheduler-independent quantum spacetime claim."
+}
