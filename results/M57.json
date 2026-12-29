@@ -1,0 +1,6824 @@
+{
+  "format": 1,
+  "protocol": "4b367f35e19718bf8788be9786c4ff3a6a8ed1ffd24b715537024ff37f412c8d",
+  "raw_sha256": {
+    "M57-invoices.json.gz": "7d59bb209a6f182ad2e7daf7c8d6dfd94d30109296b4f27568e2c7638a6afc63"
+  },
+  "result": {
+    "conditions": {
+      "first/formula/124/large/pairs": {
+        "best": [
+          39036,
+          "shortest:lru"
+        ],
+        "eligible": [
+          "gap",
+          "lru"
+        ],
+        "gap_delta": {
+          "cold": -13577,
+          "group": -24718,
+          "lru": 15227,
+          "one": 3701
+        },
+        "group": [
+          78981,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          39036,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          39036,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          78981,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 67840,
+          "gap": 54263,
+          "lru": 39036,
+          "one": 50562
+        }
+      },
+      "first/formula/124/large/return": {
+        "best": [
+          59041,
+          "shortest:gap"
+        ],
+        "eligible": [
+          "gap",
+          "lru",
+          "one"
+        ],
+        "gap_delta": {
+          "cold": -11679,
+          "group": -37609,
+          "lru": -9281,
+          "one": -16013
+        },
+        "group": [
+          96650,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          59041,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          59041,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          96650,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 70720,
+          "gap": 59041,
+          "lru": 68322,
+          "one": 75054
+        }
+      },
+      "first/formula/124/large/runs": {
+        "best": [
+          32516,
+          "shortest:lru"
+        ],
+        "eligible": [
+          "gap",
+          "lru"
+        ],
+        "gap_delta": {
+          "cold": -30022,
+          "group": -38918,
+          "lru": 6954,
+          "one": -543
+        },
+        "group": [
+          78388,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          32516,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          32516,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          78388,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 69492,
+          "gap": 39470,
+          "lru": 32516,
+          "one": 40013
+        }
+      },
+      "first/formula/124/medium/pairs": {
+        "best": [
+          38996,
+          "shortest:lru"
+        ],
+        "eligible": [
+          "gap",
+          "lru"
+        ],
+        "gap_delta": {
+          "cold": -13088,
+          "group": -21576,
+          "lru": 15756,
+          "one": 4190
+        },
+        "group": [
+          76328,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          38996,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          38996,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          76328,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 67840,
+          "gap": 54752,
+          "lru": 38996,
+          "one": 50562
+        }
+      },
+      "first/formula/124/medium/return": {
+        "best": [
+          59750,
+          "shortest:gap"
+        ],
+        "eligible": [
+          "gap",
+          "lru",
+          "one"
+        ],
+        "gap_delta": {
+          "cold": -10970,
+          "group": -40245,
+          "lru": -8532,
+          "one": -15304
+        },
+        "group": [
+          99995,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          59750,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          59750,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          99995,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 70720,
+          "gap": 59750,
+          "lru": 68282,
+          "one": 75054
+        }
+      },
+      "first/formula/124/medium/runs": {
+        "best": [
+          32476,
+          "shortest:lru"
+        ],
+        "eligible": [
+          "gap",
+          "lru"
+        ],
+        "gap_delta": {
+          "cold": -29533,
+          "group": -31708,
+          "lru": 7483,
+          "one": -54
+        },
+        "group": [
+          71667,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          32476,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          32476,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          71667,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 69492,
+          "gap": 39959,
+          "lru": 32476,
+          "one": 40013
+        }
+      },
+      "first/formula/124/small/pairs": {
+        "best": [
+          47468,
+          "shortest:lru"
+        ],
+        "eligible": [
+          "lru"
+        ],
+        "gap_delta": {
+          "cold": -1479,
+          "group": -10799,
+          "lru": 18893,
+          "one": 15799
+        },
+        "group": [
+          77160,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          47468,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          47468,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          77160,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 67840,
+          "gap": 66361,
+          "lru": 47468,
+          "one": 50562
+        }
+      },
+      "first/formula/124/small/return": {
+        "best": [
+          69758,
+          "shortest:gap"
+        ],
+        "eligible": [
+          "gap",
+          "lru",
+          "one"
+        ],
+        "gap_delta": {
+          "cold": -962,
+          "group": -24448,
+          "lru": -3089,
+          "one": -5296
+        },
+        "group": [
+          94206,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          69758,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          69758,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          94206,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 70720,
+          "gap": 69758,
+          "lru": 72847,
+          "one": 75054
+        }
+      },
+      "first/formula/124/small/runs": {
+        "best": [
+          38661,
+          "shortest:lru"
+        ],
+        "eligible": [
+          "gap",
+          "lru"
+        ],
+        "gap_delta": {
+          "cold": -24244,
+          "group": -23568,
+          "lru": 6587,
+          "one": 5235
+        },
+        "group": [
+          68816,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          38661,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          38661,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          68816,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 69492,
+          "gap": 45248,
+          "lru": 38661,
+          "one": 40013
+        }
+      },
+      "first/formula/31/large/pairs": {
+        "best": [
+          50562,
+          "shortest:one"
+        ],
+        "eligible": [
+          "gap",
+          "lru"
+        ],
+        "gap_delta": {
+          "cold": -4746,
+          "group": -10931,
+          "lru": 12244,
+          "one": 12532
+        },
+        "group": [
+          74025,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          50562,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          50562,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          74025,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 67840,
+          "gap": 63094,
+          "lru": 50850,
+          "one": 50562
+        }
+      },
+      "first/formula/31/large/return": {
+        "best": [
+          70048,
+          "shortest:gap"
+        ],
+        "eligible": [
+          "gap",
+          "lru",
+          "one"
+        ],
+        "gap_delta": {
+          "cold": -672,
+          "group": -22974,
+          "lru": -5157,
+          "one": -5006
+        },
+        "group": [
+          93022,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          70048,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          70048,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          93022,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 70720,
+          "gap": 70048,
+          "lru": 75205,
+          "one": 75054
+        }
+      },
+      "first/formula/31/large/runs": {
+        "best": [
+          40013,
+          "shortest:one"
+        ],
+        "eligible": [
+          "gap",
+          "lru"
+        ],
+        "gap_delta": {
+          "cold": -18243,
+          "group": -13947,
+          "lru": 10886,
+          "one": 11236
+        },
+        "group": [
+          65196,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          40013,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          40013,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          65196,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 69492,
+          "gap": 51249,
+          "lru": 40363,
+          "one": 40013
+        }
+      },
+      "first/formula/31/medium/pairs": {
+        "best": [
+          50562,
+          "shortest:one"
+        ],
+        "eligible": [
+          "gap",
+          "lru"
+        ],
+        "gap_delta": {
+          "cold": -5063,
+          "group": -12981,
+          "lru": 11967,
+          "one": 12215
+        },
+        "group": [
+          75758,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          50562,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          50562,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          75758,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 67840,
+          "gap": 62777,
+          "lru": 50810,
+          "one": 50562
+        }
+      },
+      "first/formula/31/medium/return": {
+        "best": [
+          69561,
+          "shortest:gap"
+        ],
+        "eligible": [
+          "gap",
+          "lru",
+          "one"
+        ],
+        "gap_delta": {
+          "cold": -1159,
+          "group": -26745,
+          "lru": -5604,
+          "one": -5493
+        },
+        "group": [
+          96306,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          69561,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          69561,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          96306,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 70720,
+          "gap": 69561,
+          "lru": 75165,
+          "one": 75054
+        }
+      },
+      "first/formula/31/medium/runs": {
+        "best": [
+          40013,
+          "shortest:one"
+        ],
+        "eligible": [
+          "gap",
+          "lru"
+        ],
+        "gap_delta": {
+          "cold": -17817,
+          "group": -14617,
+          "lru": 11352,
+          "one": 11662
+        },
+        "group": [
+          66292,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          40013,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          40013,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          66292,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 69492,
+          "gap": 51675,
+          "lru": 40323,
+          "one": 40013
+        }
+      },
+      "first/formula/31/small/pairs": {
+        "best": [
+          50562,
+          "shortest:one"
+        ],
+        "eligible": [
+          "lru"
+        ],
+        "gap_delta": {
+          "cold": 1160,
+          "group": -8163,
+          "lru": 18206,
+          "one": 18438
+        },
+        "group": [
+          77163,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          50562,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          50562,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          77163,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 67840,
+          "gap": 69000,
+          "lru": 50794,
+          "one": 50562
+        }
+      },
+      "first/formula/31/small/return": {
+        "best": [
+          70720,
+          "shortest:cold"
+        ],
+        "eligible": [
+          "gap",
+          "lru",
+          "one"
+        ],
+        "gap_delta": {
+          "cold": 2402,
+          "group": -21093,
+          "lru": -2027,
+          "one": -1932
+        },
+        "group": [
+          94215,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          70720,
+          "shortest:cold"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          70720,
+          "shortest:cold"
+        ],
+        "passes": [],
+        "unrestricted": [
+          94215,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 70720,
+          "gap": 73122,
+          "lru": 75149,
+          "one": 75054
+        }
+      },
+      "first/formula/31/small/runs": {
+        "best": [
+          40013,
+          "shortest:one"
+        ],
+        "eligible": [
+          "gap",
+          "lru"
+        ],
+        "gap_delta": {
+          "cold": -19657,
+          "group": -18984,
+          "lru": 9528,
+          "one": 9822
+        },
+        "group": [
+          68819,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          40013,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          40013,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          68819,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 69492,
+          "gap": 49835,
+          "lru": 40307,
+          "one": 40013
+        }
+      },
+      "first/formula/62/large/pairs": {
+        "best": [
+          48909,
+          "shortest:lru"
+        ],
+        "eligible": [
+          "gap",
+          "lru"
+        ],
+        "gap_delta": {
+          "cold": -10453,
+          "group": -19406,
+          "lru": 8478,
+          "one": 6825
+        },
+        "group": [
+          76793,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          48909,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          48909,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          76793,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 67840,
+          "gap": 57387,
+          "lru": 48909,
+          "one": 50562
+        }
+      },
+      "first/formula/62/large/return": {
+        "best": [
+          66967,
+          "shortest:gap"
+        ],
+        "eligible": [
+          "gap",
+          "lru",
+          "one"
+        ],
+        "gap_delta": {
+          "cold": -3753,
+          "group": -30457,
+          "lru": -6743,
+          "one": -8087
+        },
+        "group": [
+          97424,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          66967,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          66967,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          97424,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 70720,
+          "gap": 66967,
+          "lru": 73710,
+          "one": 75054
+        }
+      },
+      "first/formula/62/large/runs": {
+        "best": [
+          39239,
+          "shortest:lru"
+        ],
+        "eligible": [
+          "gap",
+          "lru"
+        ],
+        "gap_delta": {
+          "cold": -25281,
+          "group": -26925,
+          "lru": 4972,
+          "one": 4198
+        },
+        "group": [
+          71136,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          39239,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          39239,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          71136,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 69492,
+          "gap": 44211,
+          "lru": 39239,
+          "one": 40013
+        }
+      },
+      "first/formula/62/medium/pairs": {
+        "best": [
+          48869,
+          "shortest:lru"
+        ],
+        "eligible": [
+          "gap",
+          "lru"
+        ],
+        "gap_delta": {
+          "cold": -11297,
+          "group": -21983,
+          "lru": 7674,
+          "one": 5981
+        },
+        "group": [
+          78526,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          48869,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          48869,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          78526,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 67840,
+          "gap": 56543,
+          "lru": 48869,
+          "one": 50562
+        }
+      },
+      "first/formula/62/medium/return": {
+        "best": [
+          66139,
+          "shortest:gap"
+        ],
+        "eligible": [
+          "gap",
+          "lru",
+          "one"
+        ],
+        "gap_delta": {
+          "cold": -4581,
+          "group": -34569,
+          "lru": -7531,
+          "one": -8915
+        },
+        "group": [
+          100708,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          66139,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          66139,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          100708,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 70720,
+          "gap": 66139,
+          "lru": 73670,
+          "one": 75054
+        }
+      },
+      "first/formula/62/medium/runs": {
+        "best": [
+          39199,
+          "shortest:lru"
+        ],
+        "eligible": [
+          "gap",
+          "lru"
+        ],
+        "gap_delta": {
+          "cold": -26125,
+          "group": -28865,
+          "lru": 4168,
+          "one": 3354
+        },
+        "group": [
+          72232,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          39199,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          39199,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          72232,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 69492,
+          "gap": 43367,
+          "lru": 39199,
+          "one": 40013
+        }
+      },
+      "first/formula/62/small/pairs": {
+        "best": [
+          48853,
+          "shortest:lru"
+        ],
+        "eligible": [
+          "lru"
+        ],
+        "gap_delta": {
+          "cold": -477,
+          "group": -9797,
+          "lru": 18510,
+          "one": 16801
+        },
+        "group": [
+          77160,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          48853,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          48853,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          77160,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 67840,
+          "gap": 67363,
+          "lru": 48853,
+          "one": 50562
+        }
+      },
+      "first/formula/62/small/return": {
+        "best": [
+          70720,
+          "shortest:cold"
+        ],
+        "eligible": [
+          "gap",
+          "lru",
+          "one"
+        ],
+        "gap_delta": {
+          "cold": 223,
+          "group": -23263,
+          "lru": -2699,
+          "one": -4111
+        },
+        "group": [
+          94206,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          70720,
+          "shortest:cold"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          70720,
+          "shortest:cold"
+        ],
+        "passes": [],
+        "unrestricted": [
+          94206,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 70720,
+          "gap": 70943,
+          "lru": 73642,
+          "one": 75054
+        }
+      },
+      "first/formula/62/small/runs": {
+        "best": [
+          39183,
+          "shortest:lru"
+        ],
+        "eligible": [
+          "gap",
+          "lru"
+        ],
+        "gap_delta": {
+          "cold": -22659,
+          "group": -21983,
+          "lru": 7650,
+          "one": 6820
+        },
+        "group": [
+          68816,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          39183,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          39183,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          68816,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 69492,
+          "gap": 46833,
+          "lru": 39183,
+          "one": 40013
+        }
+      },
+      "first/routed/124/large/pairs": {
+        "best": [
+          61319,
+          "shortest:lru"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -31067,
+          "group": -45929,
+          "lru": 6958,
+          "one": -557
+        },
+        "group": [
+          114206,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          61319,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          61319,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          114206,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 99344,
+          "gap": 68277,
+          "lru": 61319,
+          "one": 68834
+        }
+      },
+      "first/routed/124/large/return": {
+        "best": [
+          81362,
+          "shortest:gap"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -14590,
+          "group": -58893,
+          "lru": -14736,
+          "one": -18463
+        },
+        "group": [
+          140255,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          81362,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          81362,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          140255,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 95952,
+          "gap": 81362,
+          "lru": 96098,
+          "one": 99825
+        }
+      },
+      "first/routed/124/large/runs": {
+        "best": [
+          47469,
+          "shortest:lru"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -48879,
+          "group": -63663,
+          "lru": 2512,
+          "one": -2067
+        },
+        "group": [
+          113644,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          47469,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          47469,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          113644,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 98860,
+          "gap": 49981,
+          "lru": 47469,
+          "one": 52048
+        }
+      },
+      "first/routed/124/medium/pairs": {
+        "best": [
+          61279,
+          "shortest:lru"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -25023,
+          "group": -43724,
+          "lru": 13042,
+          "one": 5487
+        },
+        "group": [
+          118045,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          61279,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          61279,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          118045,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 99344,
+          "gap": 74321,
+          "lru": 61279,
+          "one": 68834
+        }
+      },
+      "first/routed/124/medium/return": {
+        "best": [
+          82789,
+          "shortest:gap"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -13163,
+          "group": -59430,
+          "lru": -13269,
+          "one": -17036
+        },
+        "group": [
+          142219,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          82789,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          82789,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          142219,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 95952,
+          "gap": 82789,
+          "lru": 96058,
+          "one": 99825
+        }
+      },
+      "first/routed/124/medium/runs": {
+        "best": [
+          47429,
+          "shortest:lru"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -47374,
+          "group": -56917,
+          "lru": 4057,
+          "one": -562
+        },
+        "group": [
+          108403,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          47429,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          47429,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          108403,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 98860,
+          "gap": 51486,
+          "lru": 47429,
+          "one": 52048
+        }
+      },
+      "first/routed/124/small/pairs": {
+        "best": [
+          62980,
+          "shortest:lru"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -3187,
+          "group": -16420,
+          "lru": 33177,
+          "one": 27323
+        },
+        "group": [
+          112577,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          62980,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          62980,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          112577,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 99344,
+          "gap": 96157,
+          "lru": 62980,
+          "one": 68834
+        }
+      },
+      "first/routed/124/small/return": {
+        "best": [
+          93627,
+          "shortest:gap"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -2325,
+          "group": -43309,
+          "lru": -3349,
+          "one": -6198
+        },
+        "group": [
+          136936,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          93627,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          93627,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          136936,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 95952,
+          "gap": 93627,
+          "lru": 96976,
+          "one": 99825
+        }
+      },
+      "first/routed/124/small/runs": {
+        "best": [
+          48864,
+          "shortest:lru"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -36962,
+          "group": -39276,
+          "lru": 13034,
+          "one": 9850
+        },
+        "group": [
+          101174,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          48864,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          48864,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          101174,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 98860,
+          "gap": 61898,
+          "lru": 48864,
+          "one": 52048
+        }
+      },
+      "first/routed/31/large/pairs": {
+        "best": [
+          68834,
+          "shortest:one"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -11974,
+          "group": -18052,
+          "lru": 18474,
+          "one": 18536
+        },
+        "group": [
+          105422,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          68834,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          68834,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          105422,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 99344,
+          "gap": 87370,
+          "lru": 68896,
+          "one": 68834
+        }
+      },
+      "first/routed/31/large/return": {
+        "best": [
+          95952,
+          "shortest:cold"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": 146,
+          "group": -35517,
+          "lru": -3789,
+          "one": -3727
+        },
+        "group": [
+          131615,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          95952,
+          "shortest:cold"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          95952,
+          "shortest:cold"
+        ],
+        "passes": [],
+        "unrestricted": [
+          131615,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 95952,
+          "gap": 96098,
+          "lru": 99887,
+          "one": 99825
+        }
+      },
+      "first/routed/31/large/runs": {
+        "best": [
+          52048,
+          "shortest:one"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -9335,
+          "group": -4561,
+          "lru": 37415,
+          "one": 37477
+        },
+        "group": [
+          94086,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          52048,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          52048,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          94086,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 98860,
+          "gap": 89525,
+          "lru": 52110,
+          "one": 52048
+        }
+      },
+      "first/routed/31/medium/pairs": {
+        "best": [
+          68834,
+          "shortest:one"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -8598,
+          "group": -18642,
+          "lru": 21890,
+          "one": 21912
+        },
+        "group": [
+          109388,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          68834,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          68834,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          109388,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 99344,
+          "gap": 90746,
+          "lru": 68856,
+          "one": 68834
+        }
+      },
+      "first/routed/31/medium/return": {
+        "best": [
+          95838,
+          "shortest:gap"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -114,
+          "group": -42391,
+          "lru": -4009,
+          "one": -3987
+        },
+        "group": [
+          138229,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          95838,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          95838,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          138229,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 95952,
+          "gap": 95838,
+          "lru": 99847,
+          "one": 99825
+        }
+      },
+      "first/routed/31/medium/runs": {
+        "best": [
+          52048,
+          "shortest:one"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -7964,
+          "group": -5673,
+          "lru": 38826,
+          "one": 38848
+        },
+        "group": [
+          96569,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          52048,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          52048,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          96569,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 98860,
+          "gap": 90896,
+          "lru": 52070,
+          "one": 52048
+        }
+      },
+      "first/routed/31/small/pairs": {
+        "best": [
+          68834,
+          "shortest:one"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": 683,
+          "group": -12557,
+          "lru": 31187,
+          "one": 31193
+        },
+        "group": [
+          112584,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          68834,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          68834,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          112584,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 99344,
+          "gap": 100027,
+          "lru": 68840,
+          "one": 68834
+        }
+      },
+      "first/routed/31/small/return": {
+        "best": [
+          95952,
+          "shortest:cold"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": 753,
+          "group": -40238,
+          "lru": -3126,
+          "one": -3120
+        },
+        "group": [
+          136943,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          95952,
+          "shortest:cold"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          95952,
+          "shortest:cold"
+        ],
+        "passes": [],
+        "unrestricted": [
+          136943,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 95952,
+          "gap": 96705,
+          "lru": 99831,
+          "one": 99825
+        }
+      },
+      "first/routed/31/small/runs": {
+        "best": [
+          52048,
+          "shortest:one"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -27607,
+          "group": -29928,
+          "lru": 19199,
+          "one": 19205
+        },
+        "group": [
+          101181,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          52048,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          52048,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          101181,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 98860,
+          "gap": 71253,
+          "lru": 52054,
+          "one": 52048
+        }
+      },
+      "first/routed/62/large/pairs": {
+        "best": [
+          68834,
+          "shortest:one"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -28306,
+          "group": -41046,
+          "lru": 2004,
+          "one": 2204
+        },
+        "group": [
+          112084,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          68834,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          68834,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          112084,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 99344,
+          "gap": 71038,
+          "lru": 69034,
+          "one": 68834
+        }
+      },
+      "first/routed/62/large/return": {
+        "best": [
+          91478,
+          "shortest:gap"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -4474,
+          "group": -43905,
+          "lru": -8362,
+          "one": -8347
+        },
+        "group": [
+          135383,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          91478,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          91478,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          135383,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 95952,
+          "gap": 91478,
+          "lru": 99840,
+          "one": 99825
+        }
+      },
+      "first/routed/62/large/runs": {
+        "best": [
+          52048,
+          "shortest:one"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -31026,
+          "group": -35172,
+          "lru": 15056,
+          "one": 15786
+        },
+        "group": [
+          103006,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          52048,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          52048,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          103006,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 98860,
+          "gap": 67834,
+          "lru": 52778,
+          "one": 52048
+        }
+      },
+      "first/routed/62/medium/pairs": {
+        "best": [
+          68834,
+          "shortest:one"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -22860,
+          "group": -39566,
+          "lru": 7490,
+          "one": 7650
+        },
+        "group": [
+          116050,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          68834,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          68834,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          116050,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 99344,
+          "gap": 76484,
+          "lru": 68994,
+          "one": 68834
+        }
+      },
+      "first/routed/62/medium/return": {
+        "best": [
+          91701,
+          "shortest:gap"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -4251,
+          "group": -50296,
+          "lru": -8099,
+          "one": -8124
+        },
+        "group": [
+          141997,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          91701,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          91701,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          141997,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 95952,
+          "gap": 91701,
+          "lru": 99800,
+          "one": 99825
+        }
+      },
+      "first/routed/62/medium/runs": {
+        "best": [
+          52048,
+          "shortest:one"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -31802,
+          "group": -38431,
+          "lru": 14320,
+          "one": 15010
+        },
+        "group": [
+          105489,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          52048,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          52048,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          105489,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 98860,
+          "gap": 67058,
+          "lru": 52738,
+          "one": 52048
+        }
+      },
+      "first/routed/62/small/pairs": {
+        "best": [
+          68834,
+          "shortest:one"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -3249,
+          "group": -16482,
+          "lru": 27117,
+          "one": 27261
+        },
+        "group": [
+          112577,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          68834,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          68834,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          112577,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 99344,
+          "gap": 96095,
+          "lru": 68978,
+          "one": 68834
+        }
+      },
+      "first/routed/62/small/return": {
+        "best": [
+          95345,
+          "shortest:gap"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -607,
+          "group": -41591,
+          "lru": -4439,
+          "one": -4480
+        },
+        "group": [
+          136936,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          95345,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          95345,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          136936,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 95952,
+          "gap": 95345,
+          "lru": 99784,
+          "one": 99825
+        }
+      },
+      "first/routed/62/small/runs": {
+        "best": [
+          52048,
+          "shortest:one"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -37022,
+          "group": -39336,
+          "lru": 9116,
+          "one": 9790
+        },
+        "group": [
+          101174,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          52048,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          52048,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          101174,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 98860,
+          "gap": 61838,
+          "lru": 52722,
+          "one": 52048
+        }
+      },
+      "first/uniform/124/large/pairs": {
+        "best": [
+          166120,
+          "shortest:one"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -35459,
+          "group": -116829,
+          "lru": 49418,
+          "one": 49541
+        },
+        "group": [
+          332490,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          166120,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          166120,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          332490,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 251120,
+          "gap": 215661,
+          "lru": 166243,
+          "one": 166120
+        }
+      },
+      "first/uniform/124/large/return": {
+        "best": [
+          223295,
+          "shortest:gap"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -18865,
+          "group": -182189,
+          "lru": -23619,
+          "one": -23344
+        },
+        "group": [
+          405484,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          223295,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          223295,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          405484,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 242160,
+          "gap": 223295,
+          "lru": 246914,
+          "one": 246639
+        }
+      },
+      "first/uniform/124/large/runs": {
+        "best": [
+          121636,
+          "shortest:one"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -69611,
+          "group": -115875,
+          "lru": 59334,
+          "one": 59457
+        },
+        "group": [
+          296968,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          121636,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          121636,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          296968,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 250704,
+          "gap": 181093,
+          "lru": 121759,
+          "one": 121636
+        }
+      },
+      "first/uniform/124/medium/pairs": {
+        "best": [
+          166120,
+          "shortest:one"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -22236,
+          "group": -96458,
+          "lru": 62681,
+          "one": 62764
+        },
+        "group": [
+          325342,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          166120,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          166120,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          325342,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 251120,
+          "gap": 228884,
+          "lru": 166203,
+          "one": 166120
+        }
+      },
+      "first/uniform/124/medium/return": {
+        "best": [
+          223223,
+          "shortest:gap"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -18937,
+          "group": -182250,
+          "lru": -23651,
+          "one": -23416
+        },
+        "group": [
+          405473,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          223223,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          223223,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          405473,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 242160,
+          "gap": 223223,
+          "lru": 246874,
+          "one": 246639
+        }
+      },
+      "first/uniform/124/medium/runs": {
+        "best": [
+          121636,
+          "shortest:one"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -72161,
+          "group": -111028,
+          "lru": 56824,
+          "one": 56907
+        },
+        "group": [
+          289571,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          121636,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          121636,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          289571,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 250704,
+          "gap": 178543,
+          "lru": 121719,
+          "one": 121636
+        }
+      },
+      "first/uniform/124/small/pairs": {
+        "best": [
+          166120,
+          "shortest:one"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -11739,
+          "group": -118326,
+          "lru": 73194,
+          "one": 73261
+        },
+        "group": [
+          357707,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          166120,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          166120,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          357707,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 251120,
+          "gap": 239381,
+          "lru": 166187,
+          "one": 166120
+        }
+      },
+      "first/uniform/124/small/return": {
+        "best": [
+          236796,
+          "shortest:gap"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -5364,
+          "group": -175225,
+          "lru": -10062,
+          "one": -9843
+        },
+        "group": [
+          412021,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          236796,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          236796,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          412021,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 242160,
+          "gap": 236796,
+          "lru": 246858,
+          "one": 246639
+        }
+      },
+      "first/uniform/124/small/runs": {
+        "best": [
+          121636,
+          "shortest:one"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -83418,
+          "group": -158901,
+          "lru": 45583,
+          "one": 45650
+        },
+        "group": [
+          326187,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          121636,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          121636,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          326187,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 250704,
+          "gap": 167286,
+          "lru": 121703,
+          "one": 121636
+        }
+      },
+      "first/uniform/31/large/pairs": {
+        "best": [
+          251120,
+          "shortest:cold"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": 1730,
+          "group": -114652,
+          "lru": 64,
+          "one": 126
+        },
+        "group": [
+          367502,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          251120,
+          "shortest:cold"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          251120,
+          "shortest:cold"
+        ],
+        "passes": [],
+        "unrestricted": [
+          367502,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 251120,
+          "gap": 252850,
+          "lru": 252786,
+          "one": 252724
+        }
+      },
+      "first/uniform/31/large/return": {
+        "best": [
+          242160,
+          "shortest:cold"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": 1730,
+          "group": -170408,
+          "lru": 64,
+          "one": 126
+        },
+        "group": [
+          414298,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          242160,
+          "shortest:cold"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          242160,
+          "shortest:cold"
+        ],
+        "passes": [],
+        "unrestricted": [
+          414298,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 242160,
+          "gap": 243890,
+          "lru": 243826,
+          "one": 243764
+        }
+      },
+      "first/uniform/31/large/runs": {
+        "best": [
+          250704,
+          "shortest:cold"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": 1730,
+          "group": -87134,
+          "lru": 64,
+          "one": 126
+        },
+        "group": [
+          339568,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          250704,
+          "shortest:cold"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          250704,
+          "shortest:cold"
+        ],
+        "passes": [],
+        "unrestricted": [
+          339568,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 250704,
+          "gap": 252434,
+          "lru": 252370,
+          "one": 252308
+        }
+      },
+      "first/uniform/31/medium/pairs": {
+        "best": [
+          251120,
+          "shortest:cold"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": 1658,
+          "group": -118684,
+          "lru": 32,
+          "one": 54
+        },
+        "group": [
+          371462,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          251120,
+          "shortest:cold"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          251120,
+          "shortest:cold"
+        ],
+        "passes": [],
+        "unrestricted": [
+          371462,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 251120,
+          "gap": 252778,
+          "lru": 252746,
+          "one": 252724
+        }
+      },
+      "first/uniform/31/medium/return": {
+        "best": [
+          242160,
+          "shortest:cold"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": 1658,
+          "group": -181771,
+          "lru": 32,
+          "one": 54
+        },
+        "group": [
+          425589,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          242160,
+          "shortest:cold"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          242160,
+          "shortest:cold"
+        ],
+        "passes": [],
+        "unrestricted": [
+          425589,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 242160,
+          "gap": 243818,
+          "lru": 243786,
+          "one": 243764
+        }
+      },
+      "first/uniform/31/medium/runs": {
+        "best": [
+          250704,
+          "shortest:cold"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": 1658,
+          "group": -90483,
+          "lru": 32,
+          "one": 54
+        },
+        "group": [
+          342845,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          250704,
+          "shortest:cold"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          250704,
+          "shortest:cold"
+        ],
+        "passes": [],
+        "unrestricted": [
+          342845,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 250704,
+          "gap": 252362,
+          "lru": 252330,
+          "one": 252308
+        }
+      },
+      "first/uniform/31/small/pairs": {
+        "best": [
+          251120,
+          "shortest:cold"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": 1618,
+          "group": -134289,
+          "lru": 8,
+          "one": 14
+        },
+        "group": [
+          387027,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          251120,
+          "shortest:cold"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          251120,
+          "shortest:cold"
+        ],
+        "passes": [],
+        "unrestricted": [
+          387027,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 251120,
+          "gap": 252738,
+          "lru": 252730,
+          "one": 252724
+        }
+      },
+      "first/uniform/31/small/return": {
+        "best": [
+          242160,
+          "shortest:cold"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": 1618,
+          "group": -183149,
+          "lru": 8,
+          "one": 14
+        },
+        "group": [
+          426927,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          242160,
+          "shortest:cold"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          242160,
+          "shortest:cold"
+        ],
+        "passes": [],
+        "unrestricted": [
+          426927,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 242160,
+          "gap": 243778,
+          "lru": 243770,
+          "one": 243764
+        }
+      },
+      "first/uniform/31/small/runs": {
+        "best": [
+          250704,
+          "shortest:cold"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": 1618,
+          "group": -109535,
+          "lru": 8,
+          "one": 14
+        },
+        "group": [
+          361857,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          250704,
+          "shortest:cold"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          250704,
+          "shortest:cold"
+        ],
+        "passes": [],
+        "unrestricted": [
+          361857,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 250704,
+          "gap": 252322,
+          "lru": 252314,
+          "one": 252308
+        }
+      },
+      "first/uniform/62/large/pairs": {
+        "best": [
+          250168,
+          "shortest:gap"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -952,
+          "group": -46398,
+          "lru": -2610,
+          "one": -2548
+        },
+        "group": [
+          296566,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          250168,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          250168,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          296566,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 251120,
+          "gap": 250168,
+          "lru": 252778,
+          "one": 252716
+        }
+      },
+      "first/uniform/62/large/return": {
+        "best": [
+          234731,
+          "shortest:gap"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -7429,
+          "group": -135818,
+          "lru": -8918,
+          "one": -8856
+        },
+        "group": [
+          370549,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          234731,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          234731,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          370549,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 242160,
+          "gap": 234731,
+          "lru": 243649,
+          "one": 243587
+        }
+      },
+      "first/uniform/62/large/runs": {
+        "best": [
+          249752,
+          "shortest:gap"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -952,
+          "group": -8622,
+          "lru": -2610,
+          "one": -2548
+        },
+        "group": [
+          258374,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          249752,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          249752,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          258374,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 250704,
+          "gap": 249752,
+          "lru": 252362,
+          "one": 252300
+        }
+      },
+      "first/uniform/62/medium/pairs": {
+        "best": [
+          250096,
+          "shortest:gap"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -1024,
+          "group": -50430,
+          "lru": -2642,
+          "one": -2620
+        },
+        "group": [
+          300526,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          250096,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          250096,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          300526,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 251120,
+          "gap": 250096,
+          "lru": 252738,
+          "one": 252716
+        }
+      },
+      "first/uniform/62/medium/return": {
+        "best": [
+          234659,
+          "shortest:gap"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -7501,
+          "group": -147181,
+          "lru": -8950,
+          "one": -8928
+        },
+        "group": [
+          381840,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          234659,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          234659,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          381840,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 242160,
+          "gap": 234659,
+          "lru": 243609,
+          "one": 243587
+        }
+      },
+      "first/uniform/62/medium/runs": {
+        "best": [
+          249680,
+          "shortest:gap"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -1024,
+          "group": -11971,
+          "lru": -2642,
+          "one": -2620
+        },
+        "group": [
+          261651,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          249680,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          249680,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          261651,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 250704,
+          "gap": 249680,
+          "lru": 252322,
+          "one": 252300
+        }
+      },
+      "first/uniform/62/small/pairs": {
+        "best": [
+          250056,
+          "shortest:gap"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -1064,
+          "group": -107651,
+          "lru": -2666,
+          "one": -2660
+        },
+        "group": [
+          357707,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          250056,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          250056,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          357707,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 251120,
+          "gap": 250056,
+          "lru": 252722,
+          "one": 252716
+        }
+      },
+      "first/uniform/62/small/return": {
+        "best": [
+          237866,
+          "shortest:gap"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -4294,
+          "group": -174155,
+          "lru": -5727,
+          "one": -5721
+        },
+        "group": [
+          412021,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          237866,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          237866,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          412021,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 242160,
+          "gap": 237866,
+          "lru": 243593,
+          "one": 243587
+        }
+      },
+      "first/uniform/62/small/runs": {
+        "best": [
+          249640,
+          "shortest:gap"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -1064,
+          "group": -76547,
+          "lru": -2666,
+          "one": -2660
+        },
+        "group": [
+          326187,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          249640,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          249640,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          326187,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 250704,
+          "gap": 249640,
+          "lru": 252306,
+          "one": 252300
+        }
+      },
+      "repeat/formula/124/large/pairs": {
+        "best": [
+          22535,
+          "shortest:lru"
+        ],
+        "eligible": [
+          "gap",
+          "lru",
+          "one"
+        ],
+        "gap_delta": {
+          "cold": -15858,
+          "group": -43775,
+          "lru": 21159,
+          "one": -189
+        },
+        "group": [
+          87469,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          22535,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          22535,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          87469,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 59552,
+          "gap": 43694,
+          "lru": 22535,
+          "one": 43883
+        }
+      },
+      "repeat/formula/124/large/return": {
+        "best": [
+          47260,
+          "shortest:gap"
+        ],
+        "eligible": [
+          "gap",
+          "lru",
+          "one"
+        ],
+        "gap_delta": {
+          "cold": -9156,
+          "group": -51606,
+          "lru": -4779,
+          "one": -13214
+        },
+        "group": [
+          98866,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          47260,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          47260,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          98866,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 56416,
+          "gap": 47260,
+          "lru": 52039,
+          "one": 60474
+        }
+      },
+      "repeat/formula/124/large/runs": {
+        "best": [
+          22826,
+          "shortest:lru"
+        ],
+        "eligible": [
+          "gap",
+          "lru",
+          "one"
+        ],
+        "gap_delta": {
+          "cold": -28290,
+          "group": -50000,
+          "lru": 10834,
+          "one": -771
+        },
+        "group": [
+          83660,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          22826,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          22826,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          83660,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 61950,
+          "gap": 33660,
+          "lru": 22826,
+          "one": 34431
+        }
+      },
+      "repeat/formula/124/medium/pairs": {
+        "best": [
+          22495,
+          "shortest:lru"
+        ],
+        "eligible": [
+          "gap",
+          "lru",
+          "one"
+        ],
+        "gap_delta": {
+          "cold": -15759,
+          "group": -38174,
+          "lru": 21298,
+          "one": -90
+        },
+        "group": [
+          81967,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          22495,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          22495,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          81967,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 59552,
+          "gap": 43793,
+          "lru": 22495,
+          "one": 43883
+        }
+      },
+      "repeat/formula/124/medium/return": {
+        "best": [
+          48026,
+          "shortest:gap"
+        ],
+        "eligible": [
+          "gap",
+          "lru",
+          "one"
+        ],
+        "gap_delta": {
+          "cold": -8390,
+          "group": -51300,
+          "lru": -3973,
+          "one": -12448
+        },
+        "group": [
+          99326,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          48026,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          48026,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          99326,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 56416,
+          "gap": 48026,
+          "lru": 51999,
+          "one": 60474
+        }
+      },
+      "repeat/formula/124/medium/runs": {
+        "best": [
+          22786,
+          "shortest:lru"
+        ],
+        "eligible": [
+          "gap",
+          "lru",
+          "one"
+        ],
+        "gap_delta": {
+          "cold": -28191,
+          "group": -39442,
+          "lru": 10973,
+          "one": -672
+        },
+        "group": [
+          73201,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          22786,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          22786,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          73201,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 61950,
+          "gap": 33759,
+          "lru": 22786,
+          "one": 34431
+        }
+      },
+      "repeat/formula/124/small/pairs": {
+        "best": [
+          40371,
+          "shortest:lru"
+        ],
+        "eligible": [
+          "gap",
+          "lru",
+          "one"
+        ],
+        "gap_delta": {
+          "cold": -1960,
+          "group": -21593,
+          "lru": 17221,
+          "one": 13709
+        },
+        "group": [
+          79185,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          40371,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          40371,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          79185,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 59552,
+          "gap": 57592,
+          "lru": 40371,
+          "one": 43883
+        }
+      },
+      "repeat/formula/124/small/return": {
+        "best": [
+          56416,
+          "shortest:cold"
+        ],
+        "eligible": [
+          "gap",
+          "lru",
+          "one"
+        ],
+        "gap_delta": {
+          "cold": 2148,
+          "group": -36277,
+          "lru": -1392,
+          "one": -1910
+        },
+        "group": [
+          94841,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          56416,
+          "shortest:cold"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          56416,
+          "shortest:cold"
+        ],
+        "passes": [],
+        "unrestricted": [
+          94841,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 56416,
+          "gap": 58564,
+          "lru": 59956,
+          "one": 60474
+        }
+      },
+      "repeat/formula/124/small/runs": {
+        "best": [
+          33262,
+          "shortest:lru"
+        ],
+        "eligible": [
+          "lru",
+          "one"
+        ],
+        "gap_delta": {
+          "cold": -22301,
+          "group": -29542,
+          "lru": 6387,
+          "one": 5218
+        },
+        "group": [
+          69191,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          33262,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          33262,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          69191,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 61950,
+          "gap": 39649,
+          "lru": 33262,
+          "one": 34431
+        }
+      },
+      "repeat/formula/31/large/pairs": {
+        "best": [
+          43883,
+          "shortest:one"
+        ],
+        "eligible": [
+          "gap",
+          "lru",
+          "one"
+        ],
+        "gap_delta": {
+          "cold": -9313,
+          "group": -27267,
+          "lru": 5771,
+          "one": 6356
+        },
+        "group": [
+          77506,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          43883,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          43883,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          77506,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 59552,
+          "gap": 50239,
+          "lru": 44468,
+          "one": 43883
+        }
+      },
+      "repeat/formula/31/large/return": {
+        "best": [
+          56416,
+          "shortest:cold"
+        ],
+        "eligible": [
+          "gap",
+          "lru",
+          "one"
+        ],
+        "gap_delta": {
+          "cold": 176,
+          "group": -37838,
+          "lru": -4459,
+          "one": -3882
+        },
+        "group": [
+          94430,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          56416,
+          "shortest:cold"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          56416,
+          "shortest:cold"
+        ],
+        "passes": [],
+        "unrestricted": [
+          94430,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 56416,
+          "gap": 56592,
+          "lru": 61051,
+          "one": 60474
+        }
+      },
+      "repeat/formula/31/large/runs": {
+        "best": [
+          34431,
+          "shortest:one"
+        ],
+        "eligible": [
+          "gap",
+          "lru",
+          "one"
+        ],
+        "gap_delta": {
+          "cold": -14034,
+          "group": -19328,
+          "lru": 13023,
+          "one": 13485
+        },
+        "group": [
+          67244,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          34431,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          34431,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          67244,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 61950,
+          "gap": 47916,
+          "lru": 34893,
+          "one": 34431
+        }
+      },
+      "repeat/formula/31/medium/pairs": {
+        "best": [
+          43883,
+          "shortest:one"
+        ],
+        "eligible": [
+          "gap",
+          "lru",
+          "one"
+        ],
+        "gap_delta": {
+          "cold": -9579,
+          "group": -29559,
+          "lru": 5545,
+          "one": 6090
+        },
+        "group": [
+          79532,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          43883,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          43883,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          79532,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 59552,
+          "gap": 49973,
+          "lru": 44428,
+          "one": 43883
+        }
+      },
+      "repeat/formula/31/medium/return": {
+        "best": [
+          56416,
+          "shortest:cold"
+        ],
+        "eligible": [
+          "gap",
+          "lru",
+          "one"
+        ],
+        "gap_delta": {
+          "cold": 805,
+          "group": -40167,
+          "lru": -3790,
+          "one": -3253
+        },
+        "group": [
+          97388,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          56416,
+          "shortest:cold"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          56416,
+          "shortest:cold"
+        ],
+        "passes": [],
+        "unrestricted": [
+          97388,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 56416,
+          "gap": 57221,
+          "lru": 61011,
+          "one": 60474
+        }
+      },
+      "repeat/formula/31/medium/runs": {
+        "best": [
+          34431,
+          "shortest:one"
+        ],
+        "eligible": [
+          "gap",
+          "lru",
+          "one"
+        ],
+        "gap_delta": {
+          "cold": -15256,
+          "group": -21618,
+          "lru": 11841,
+          "one": 12263
+        },
+        "group": [
+          68312,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          34431,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          34431,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          68312,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 61950,
+          "gap": 46694,
+          "lru": 34853,
+          "one": 34431
+        }
+      },
+      "repeat/formula/31/small/pairs": {
+        "best": [
+          43883,
+          "shortest:one"
+        ],
+        "eligible": [
+          "gap",
+          "lru",
+          "one"
+        ],
+        "gap_delta": {
+          "cold": -486,
+          "group": -20119,
+          "lru": 14654,
+          "one": 15183
+        },
+        "group": [
+          79185,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          43883,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          43883,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          79185,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 59552,
+          "gap": 59066,
+          "lru": 44412,
+          "one": 43883
+        }
+      },
+      "repeat/formula/31/small/return": {
+        "best": [
+          56416,
+          "shortest:cold"
+        ],
+        "eligible": [
+          "gap",
+          "lru",
+          "one"
+        ],
+        "gap_delta": {
+          "cold": 2384,
+          "group": -36042,
+          "lru": -2195,
+          "one": -1674
+        },
+        "group": [
+          94842,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          56416,
+          "shortest:cold"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          56416,
+          "shortest:cold"
+        ],
+        "passes": [],
+        "unrestricted": [
+          94842,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 56416,
+          "gap": 58800,
+          "lru": 60995,
+          "one": 60474
+        }
+      },
+      "repeat/formula/31/small/runs": {
+        "best": [
+          34431,
+          "shortest:one"
+        ],
+        "eligible": [
+          "lru",
+          "one"
+        ],
+        "gap_delta": {
+          "cold": -16000,
+          "group": -23241,
+          "lru": 11113,
+          "one": 11519
+        },
+        "group": [
+          69191,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          34431,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          34431,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          69191,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 61950,
+          "gap": 45950,
+          "lru": 34837,
+          "one": 34431
+        }
+      },
+      "repeat/formula/62/large/pairs": {
+        "best": [
+          40784,
+          "shortest:lru"
+        ],
+        "eligible": [
+          "gap",
+          "lru",
+          "one"
+        ],
+        "gap_delta": {
+          "cold": -15033,
+          "group": -37844,
+          "lru": 3735,
+          "one": 636
+        },
+        "group": [
+          82363,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          40784,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          40784,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          82363,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 59552,
+          "gap": 44519,
+          "lru": 40784,
+          "one": 43883
+        }
+      },
+      "repeat/formula/62/large/return": {
+        "best": [
+          53742,
+          "shortest:gap"
+        ],
+        "eligible": [
+          "gap",
+          "lru",
+          "one"
+        ],
+        "gap_delta": {
+          "cold": -2674,
+          "group": -44789,
+          "lru": -6200,
+          "one": -6732
+        },
+        "group": [
+          98531,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          53742,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          53742,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          98531,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 56416,
+          "gap": 53742,
+          "lru": 59942,
+          "one": 60474
+        }
+      },
+      "repeat/formula/62/large/runs": {
+        "best": [
+          32966,
+          "shortest:lru"
+        ],
+        "eligible": [
+          "gap",
+          "lru",
+          "one"
+        ],
+        "gap_delta": {
+          "cold": -26690,
+          "group": -39015,
+          "lru": 2294,
+          "one": 829
+        },
+        "group": [
+          74275,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          32966,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          32966,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          74275,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 61950,
+          "gap": 35260,
+          "lru": 32966,
+          "one": 34431
+        }
+      },
+      "repeat/formula/62/medium/pairs": {
+        "best": [
+          40744,
+          "shortest:lru"
+        ],
+        "eligible": [
+          "gap",
+          "lru",
+          "one"
+        ],
+        "gap_delta": {
+          "cold": -15129,
+          "group": -39254,
+          "lru": 3679,
+          "one": 540
+        },
+        "group": [
+          83677,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          40744,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          40744,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          83677,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 59552,
+          "gap": 44423,
+          "lru": 40744,
+          "one": 43883
+        }
+      },
+      "repeat/formula/62/medium/return": {
+        "best": [
+          53201,
+          "shortest:gap"
+        ],
+        "eligible": [
+          "gap",
+          "lru",
+          "one"
+        ],
+        "gap_delta": {
+          "cold": -3215,
+          "group": -48236,
+          "lru": -6701,
+          "one": -7273
+        },
+        "group": [
+          101437,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          53201,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          53201,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          101437,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 56416,
+          "gap": 53201,
+          "lru": 59902,
+          "one": 60474
+        }
+      },
+      "repeat/formula/62/medium/runs": {
+        "best": [
+          32926,
+          "shortest:lru"
+        ],
+        "eligible": [
+          "gap",
+          "lru",
+          "one"
+        ],
+        "gap_delta": {
+          "cold": -26786,
+          "group": -39682,
+          "lru": 2238,
+          "one": 733
+        },
+        "group": [
+          74846,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          32926,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          32926,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          74846,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 61950,
+          "gap": 35164,
+          "lru": 32926,
+          "one": 34431
+        }
+      },
+      "repeat/formula/62/small/pairs": {
+        "best": [
+          40948,
+          "shortest:lru"
+        ],
+        "eligible": [
+          "gap",
+          "lru",
+          "one"
+        ],
+        "gap_delta": {
+          "cold": -1960,
+          "group": -21593,
+          "lru": 16644,
+          "one": 13709
+        },
+        "group": [
+          79185,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          40948,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          40948,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          79185,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 59552,
+          "gap": 57592,
+          "lru": 40948,
+          "one": 43883
+        }
+      },
+      "repeat/formula/62/small/return": {
+        "best": [
+          56416,
+          "shortest:cold"
+        ],
+        "eligible": [
+          "gap",
+          "lru",
+          "one"
+        ],
+        "gap_delta": {
+          "cold": 2148,
+          "group": -36277,
+          "lru": -1354,
+          "one": -1910
+        },
+        "group": [
+          94841,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          56416,
+          "shortest:cold"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          56416,
+          "shortest:cold"
+        ],
+        "passes": [],
+        "unrestricted": [
+          94841,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 56416,
+          "gap": 58564,
+          "lru": 59918,
+          "one": 60474
+        }
+      },
+      "repeat/formula/62/small/runs": {
+        "best": [
+          33130,
+          "shortest:lru"
+        ],
+        "eligible": [
+          "lru",
+          "one"
+        ],
+        "gap_delta": {
+          "cold": -22134,
+          "group": -29375,
+          "lru": 6686,
+          "one": 5385
+        },
+        "group": [
+          69191,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          33130,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          33130,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          69191,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 61950,
+          "gap": 39816,
+          "lru": 33130,
+          "one": 34431
+        }
+      },
+      "repeat/routed/124/large/pairs": {
+        "best": [
+          62377,
+          "shortest:lru"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -30521,
+          "group": -38993,
+          "lru": 4014,
+          "one": -1612
+        },
+        "group": [
+          105384,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          62377,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          62377,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          105384,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 96912,
+          "gap": 66391,
+          "lru": 62377,
+          "one": 68003
+        }
+      },
+      "repeat/routed/124/large/return": {
+        "best": [
+          86944,
+          "shortest:gap"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -13072,
+          "group": -50463,
+          "lru": -13396,
+          "one": -17263
+        },
+        "group": [
+          137407,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          86944,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          86944,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          137407,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 100016,
+          "gap": 86944,
+          "lru": 100340,
+          "one": 104207
+        }
+      },
+      "repeat/routed/124/large/runs": {
+        "best": [
+          49103,
+          "shortest:gap"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -47133,
+          "group": -55343,
+          "lru": -1636,
+          "one": -3633
+        },
+        "group": [
+          104446,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          49103,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          49103,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          104446,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 96236,
+          "gap": 49103,
+          "lru": 50739,
+          "one": 52736
+        }
+      },
+      "repeat/routed/124/medium/pairs": {
+        "best": [
+          62337,
+          "shortest:lru"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -30929,
+          "group": -43183,
+          "lru": 3646,
+          "one": -2020
+        },
+        "group": [
+          109166,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          62337,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          62337,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          109166,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 96912,
+          "gap": 65983,
+          "lru": 62337,
+          "one": 68003
+        }
+      },
+      "repeat/routed/124/medium/return": {
+        "best": [
+          86852,
+          "shortest:gap"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -13164,
+          "group": -52942,
+          "lru": -13448,
+          "one": -17355
+        },
+        "group": [
+          139794,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          86852,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          86852,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          139794,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 100016,
+          "gap": 86852,
+          "lru": 100300,
+          "one": 104207
+        }
+      },
+      "repeat/routed/124/medium/runs": {
+        "best": [
+          49273,
+          "shortest:gap"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -46963,
+          "group": -52978,
+          "lru": -1426,
+          "one": -3463
+        },
+        "group": [
+          102251,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          49273,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          49273,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          102251,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 96236,
+          "gap": 49273,
+          "lru": 50699,
+          "one": 52736
+        }
+      },
+      "repeat/routed/124/small/pairs": {
+        "best": [
+          64587,
+          "shortest:lru"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -8647,
+          "group": -20046,
+          "lru": 23678,
+          "one": 20262
+        },
+        "group": [
+          108311,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          64587,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          64587,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          108311,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 96912,
+          "gap": 88265,
+          "lru": 64587,
+          "one": 68003
+        }
+      },
+      "repeat/routed/124/small/return": {
+        "best": [
+          98940,
+          "shortest:gap"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -1076,
+          "group": -39794,
+          "lru": -1657,
+          "one": -5267
+        },
+        "group": [
+          138734,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          98940,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          98940,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          138734,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 100016,
+          "gap": 98940,
+          "lru": 100597,
+          "one": 104207
+        }
+      },
+      "repeat/routed/124/small/runs": {
+        "best": [
+          51178,
+          "shortest:lru"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -38461,
+          "group": -39108,
+          "lru": 6597,
+          "one": 5039
+        },
+        "group": [
+          96883,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          51178,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          51178,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          96883,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 96236,
+          "gap": 57775,
+          "lru": 51178,
+          "one": 52736
+        }
+      },
+      "repeat/routed/31/large/pairs": {
+        "best": [
+          67955,
+          "shortest:one"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -11719,
+          "group": -15834,
+          "lru": 17156,
+          "one": 17238
+        },
+        "group": [
+          101027,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          67955,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          67955,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          101027,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 96912,
+          "gap": 85193,
+          "lru": 68037,
+          "one": 67955
+        }
+      },
+      "repeat/routed/31/large/return": {
+        "best": [
+          100016,
+          "shortest:cold"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": 85,
+          "group": -34209,
+          "lru": -3806,
+          "one": -3718
+        },
+        "group": [
+          134310,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          100016,
+          "shortest:cold"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          100016,
+          "shortest:cold"
+        ],
+        "passes": [],
+        "unrestricted": [
+          134310,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 100016,
+          "gap": 100101,
+          "lru": 103907,
+          "one": 103819
+        }
+      },
+      "repeat/routed/31/large/runs": {
+        "best": [
+          52688,
+          "shortest:one"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -17180,
+          "group": -9760,
+          "lru": 26297,
+          "one": 26368
+        },
+        "group": [
+          88816,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          52688,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          52688,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          88816,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 96236,
+          "gap": 79056,
+          "lru": 52759,
+          "one": 52688
+        }
+      },
+      "repeat/routed/31/medium/pairs": {
+        "best": [
+          67955,
+          "shortest:one"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -12802,
+          "group": -20599,
+          "lru": 16113,
+          "one": 16155
+        },
+        "group": [
+          104709,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          67955,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          67955,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          104709,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 96912,
+          "gap": 84110,
+          "lru": 67997,
+          "one": 67955
+        }
+      },
+      "repeat/routed/31/medium/return": {
+        "best": [
+          100016,
+          "shortest:cold"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": 305,
+          "group": -39682,
+          "lru": -3546,
+          "one": -3498
+        },
+        "group": [
+          140003,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          100016,
+          "shortest:cold"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          100016,
+          "shortest:cold"
+        ],
+        "passes": [],
+        "unrestricted": [
+          140003,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 100016,
+          "gap": 100321,
+          "lru": 103867,
+          "one": 103819
+        }
+      },
+      "repeat/routed/31/medium/runs": {
+        "best": [
+          52688,
+          "shortest:one"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -20595,
+          "group": -15681,
+          "lru": 22922,
+          "one": 22953
+        },
+        "group": [
+          91322,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          52688,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          52688,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          91322,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 96236,
+          "gap": 75641,
+          "lru": 52719,
+          "one": 52688
+        }
+      },
+      "repeat/routed/31/small/pairs": {
+        "best": [
+          67955,
+          "shortest:one"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -3329,
+          "group": -14761,
+          "lru": 25602,
+          "one": 25628
+        },
+        "group": [
+          108344,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          67955,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          67955,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          108344,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 96912,
+          "gap": 93583,
+          "lru": 67981,
+          "one": 67955
+        }
+      },
+      "repeat/routed/31/small/return": {
+        "best": [
+          100016,
+          "shortest:cold"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": 1815,
+          "group": -37480,
+          "lru": -2020,
+          "one": -1988
+        },
+        "group": [
+          139311,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          100016,
+          "shortest:cold"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          100016,
+          "shortest:cold"
+        ],
+        "passes": [],
+        "unrestricted": [
+          139311,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 100016,
+          "gap": 101831,
+          "lru": 103851,
+          "one": 103819
+        }
+      },
+      "repeat/routed/31/small/runs": {
+        "best": [
+          52688,
+          "shortest:one"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -19949,
+          "group": -20539,
+          "lru": 23584,
+          "one": 23599
+        },
+        "group": [
+          96826,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          52688,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          52688,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          96826,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 96236,
+          "gap": 76287,
+          "lru": 52703,
+          "one": 52688
+        }
+      },
+      "repeat/routed/62/large/pairs": {
+        "best": [
+          67597,
+          "shortest:lru"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -27287,
+          "group": -36574,
+          "lru": 2028,
+          "one": 1622
+        },
+        "group": [
+          106199,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          67597,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          67597,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          106199,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 96912,
+          "gap": 69625,
+          "lru": 67597,
+          "one": 68003
+        }
+      },
+      "repeat/routed/62/large/return": {
+        "best": [
+          95269,
+          "shortest:gap"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -4747,
+          "group": -38215,
+          "lru": -7726,
+          "one": -8938
+        },
+        "group": [
+          133484,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          95269,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          95269,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          133484,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 100016,
+          "gap": 95269,
+          "lru": 102995,
+          "one": 104207
+        }
+      },
+      "repeat/routed/62/large/runs": {
+        "best": [
+          52595,
+          "shortest:lru"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -30009,
+          "group": -30130,
+          "lru": 13632,
+          "one": 13491
+        },
+        "group": [
+          96357,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          52595,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          52595,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          96357,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 96236,
+          "gap": 66227,
+          "lru": 52595,
+          "one": 52736
+        }
+      },
+      "repeat/routed/62/medium/pairs": {
+        "best": [
+          67557,
+          "shortest:lru"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -28364,
+          "group": -41333,
+          "lru": 991,
+          "one": 545
+        },
+        "group": [
+          109881,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          67557,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          67557,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          109881,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 96912,
+          "gap": 68548,
+          "lru": 67557,
+          "one": 68003
+        }
+      },
+      "repeat/routed/62/medium/return": {
+        "best": [
+          95360,
+          "shortest:gap"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -4656,
+          "group": -43817,
+          "lru": -7595,
+          "one": -8847
+        },
+        "group": [
+          139177,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          95360,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          95360,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          139177,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 100016,
+          "gap": 95360,
+          "lru": 102955,
+          "one": 104207
+        }
+      },
+      "repeat/routed/62/medium/runs": {
+        "best": [
+          52555,
+          "shortest:lru"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -32009,
+          "group": -34636,
+          "lru": 11672,
+          "one": 11491
+        },
+        "group": [
+          98863,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          52555,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          52555,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          98863,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 96236,
+          "gap": 64227,
+          "lru": 52555,
+          "one": 52736
+        }
+      },
+      "repeat/routed/62/small/pairs": {
+        "best": [
+          67541,
+          "shortest:lru"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -7458,
+          "group": -18857,
+          "lru": 21913,
+          "one": 21451
+        },
+        "group": [
+          108311,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          67541,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          67541,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          108311,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 96912,
+          "gap": 89454,
+          "lru": 67541,
+          "one": 68003
+        }
+      },
+      "repeat/routed/62/small/return": {
+        "best": [
+          100016,
+          "shortest:cold"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": 463,
+          "group": -38255,
+          "lru": -2460,
+          "one": -3728
+        },
+        "group": [
+          138734,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          100016,
+          "shortest:cold"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          100016,
+          "shortest:cold"
+        ],
+        "passes": [],
+        "unrestricted": [
+          138734,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 100016,
+          "gap": 100479,
+          "lru": 102939,
+          "one": 104207
+        }
+      },
+      "repeat/routed/62/small/runs": {
+        "best": [
+          52539,
+          "shortest:lru"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -32047,
+          "group": -32694,
+          "lru": 11650,
+          "one": 11453
+        },
+        "group": [
+          96883,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          52539,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          52539,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          96883,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 96236,
+          "gap": 64189,
+          "lru": 52539,
+          "one": 52736
+        }
+      },
+      "repeat/uniform/124/large/pairs": {
+        "best": [
+          170934,
+          "shortest:lru"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -33624,
+          "group": -99017,
+          "lru": 55026,
+          "one": 54636
+        },
+        "group": [
+          324977,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          170934,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          170934,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          324977,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 259584,
+          "gap": 225960,
+          "lru": 170934,
+          "one": 171324
+        }
+      },
+      "repeat/uniform/124/large/return": {
+        "best": [
+          237021,
+          "shortest:gap"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -16291,
+          "group": -156121,
+          "lru": -19762,
+          "one": -20063
+        },
+        "group": [
+          393142,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          237021,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          237021,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          393142,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 253312,
+          "gap": 237021,
+          "lru": 256783,
+          "one": 257084
+        }
+      },
+      "repeat/uniform/124/large/runs": {
+        "best": [
+          125917,
+          "shortest:one"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -54164,
+          "group": -86581,
+          "lru": 81602,
+          "one": 81733
+        },
+        "group": [
+          294231,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          125917,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          125917,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          294231,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 261814,
+          "gap": 207650,
+          "lru": 126048,
+          "one": 125917
+        }
+      },
+      "repeat/uniform/124/medium/pairs": {
+        "best": [
+          170894,
+          "shortest:lru"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -30945,
+          "group": -97174,
+          "lru": 57745,
+          "one": 57315
+        },
+        "group": [
+          325813,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          170894,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          170894,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          325813,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 259584,
+          "gap": 228639,
+          "lru": 170894,
+          "one": 171324
+        }
+      },
+      "repeat/uniform/124/medium/return": {
+        "best": [
+          241949,
+          "shortest:gap"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -11363,
+          "group": -158831,
+          "lru": -14794,
+          "one": -15135
+        },
+        "group": [
+          400780,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          241949,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          241949,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          400780,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 253312,
+          "gap": 241949,
+          "lru": 256743,
+          "one": 257084
+        }
+      },
+      "repeat/uniform/124/medium/runs": {
+        "best": [
+          125917,
+          "shortest:one"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -56734,
+          "group": -86193,
+          "lru": 79072,
+          "one": 79163
+        },
+        "group": [
+          291273,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          125917,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          125917,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          291273,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 261814,
+          "gap": 205080,
+          "lru": 126008,
+          "one": 125917
+        }
+      },
+      "repeat/uniform/124/small/pairs": {
+        "best": [
+          170878,
+          "shortest:lru"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -4284,
+          "group": -97013,
+          "lru": 84422,
+          "one": 83976
+        },
+        "group": [
+          352313,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          170878,
+          "shortest:lru"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          170878,
+          "shortest:lru"
+        ],
+        "passes": [],
+        "unrestricted": [
+          352313,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 259584,
+          "gap": 255300,
+          "lru": 170878,
+          "one": 171324
+        }
+      },
+      "repeat/uniform/124/small/return": {
+        "best": [
+          245677,
+          "shortest:gap"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -7635,
+          "group": -159173,
+          "lru": -11050,
+          "one": -11407
+        },
+        "group": [
+          404850,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          245677,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          245677,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          404850,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 253312,
+          "gap": 245677,
+          "lru": 256727,
+          "one": 257084
+        }
+      },
+      "repeat/uniform/124/small/runs": {
+        "best": [
+          125917,
+          "shortest:one"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -86737,
+          "group": -150714,
+          "lru": 49085,
+          "one": 49160
+        },
+        "group": [
+          325791,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          125917,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          125917,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          325791,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 261814,
+          "gap": 175077,
+          "lru": 125992,
+          "one": 125917
+        }
+      },
+      "repeat/uniform/31/large/pairs": {
+        "best": [
+          259584,
+          "shortest:cold"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": 1730,
+          "group": -103294,
+          "lru": 64,
+          "one": 126
+        },
+        "group": [
+          364608,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          259584,
+          "shortest:cold"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          259584,
+          "shortest:cold"
+        ],
+        "passes": [],
+        "unrestricted": [
+          364608,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 259584,
+          "gap": 261314,
+          "lru": 261250,
+          "one": 261188
+        }
+      },
+      "repeat/uniform/31/large/return": {
+        "best": [
+          253312,
+          "shortest:cold"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": 1730,
+          "group": -152971,
+          "lru": 64,
+          "one": 126
+        },
+        "group": [
+          408013,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          253312,
+          "shortest:cold"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          253312,
+          "shortest:cold"
+        ],
+        "passes": [],
+        "unrestricted": [
+          408013,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 253312,
+          "gap": 255042,
+          "lru": 254978,
+          "one": 254916
+        }
+      },
+      "repeat/uniform/31/large/runs": {
+        "best": [
+          261814,
+          "shortest:cold"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": 1730,
+          "group": -80371,
+          "lru": 64,
+          "one": 126
+        },
+        "group": [
+          343915,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          261814,
+          "shortest:cold"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          261814,
+          "shortest:cold"
+        ],
+        "passes": [],
+        "unrestricted": [
+          343915,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 261814,
+          "gap": 263544,
+          "lru": 263480,
+          "one": 263418
+        }
+      },
+      "repeat/uniform/31/medium/pairs": {
+        "best": [
+          259584,
+          "shortest:cold"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": 1658,
+          "group": -114592,
+          "lru": 32,
+          "one": 54
+        },
+        "group": [
+          375834,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          259584,
+          "shortest:cold"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          259584,
+          "shortest:cold"
+        ],
+        "passes": [],
+        "unrestricted": [
+          375834,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 259584,
+          "gap": 261242,
+          "lru": 261210,
+          "one": 261188
+        }
+      },
+      "repeat/uniform/31/medium/return": {
+        "best": [
+          253312,
+          "shortest:cold"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": 1658,
+          "group": -172320,
+          "lru": 32,
+          "one": 54
+        },
+        "group": [
+          427290,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          253312,
+          "shortest:cold"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          253312,
+          "shortest:cold"
+        ],
+        "passes": [],
+        "unrestricted": [
+          427290,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 253312,
+          "gap": 254970,
+          "lru": 254938,
+          "one": 254916
+        }
+      },
+      "repeat/uniform/31/medium/runs": {
+        "best": [
+          261814,
+          "shortest:cold"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": 1658,
+          "group": -86983,
+          "lru": 32,
+          "one": 54
+        },
+        "group": [
+          350455,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          261814,
+          "shortest:cold"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          261814,
+          "shortest:cold"
+        ],
+        "passes": [],
+        "unrestricted": [
+          350455,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 261814,
+          "gap": 263472,
+          "lru": 263440,
+          "one": 263418
+        }
+      },
+      "repeat/uniform/31/small/pairs": {
+        "best": [
+          259584,
+          "shortest:cold"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": 1618,
+          "group": -128628,
+          "lru": 8,
+          "one": 14
+        },
+        "group": [
+          389830,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          259584,
+          "shortest:cold"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          259584,
+          "shortest:cold"
+        ],
+        "passes": [],
+        "unrestricted": [
+          389830,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 259584,
+          "gap": 261202,
+          "lru": 261194,
+          "one": 261188
+        }
+      },
+      "repeat/uniform/31/small/return": {
+        "best": [
+          253312,
+          "shortest:cold"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": 1618,
+          "group": -174048,
+          "lru": 8,
+          "one": 14
+        },
+        "group": [
+          428978,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          253312,
+          "shortest:cold"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          253312,
+          "shortest:cold"
+        ],
+        "passes": [],
+        "unrestricted": [
+          428978,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 253312,
+          "gap": 254930,
+          "lru": 254922,
+          "one": 254916
+        }
+      },
+      "repeat/uniform/31/small/runs": {
+        "best": [
+          261814,
+          "shortest:cold"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": 1618,
+          "group": -106696,
+          "lru": 8,
+          "one": 14
+        },
+        "group": [
+          370128,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          261814,
+          "shortest:cold"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          261814,
+          "shortest:cold"
+        ],
+        "passes": [],
+        "unrestricted": [
+          370128,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 261814,
+          "gap": 263432,
+          "lru": 263424,
+          "one": 263418
+        }
+      },
+      "repeat/uniform/62/large/pairs": {
+        "best": [
+          241916,
+          "shortest:one"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -7706,
+          "group": -37319,
+          "lru": 9900,
+          "one": 9962
+        },
+        "group": [
+          289197,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          241916,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          241916,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          289197,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 259584,
+          "gap": 251878,
+          "lru": 241978,
+          "one": 241916
+        }
+      },
+      "repeat/uniform/62/large/return": {
+        "best": [
+          247413,
+          "shortest:gap"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -5899,
+          "group": -110764,
+          "lru": -1866,
+          "one": -1804
+        },
+        "group": [
+          358177,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          247413,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          247413,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          358177,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 253312,
+          "gap": 247413,
+          "lru": 249279,
+          "one": 249217
+        }
+      },
+      "repeat/uniform/62/large/runs": {
+        "best": [
+          248426,
+          "shortest:one"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -8716,
+          "group": -3337,
+          "lru": 4610,
+          "one": 4672
+        },
+        "group": [
+          256435,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          248426,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          248426,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          256435,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 261814,
+          "gap": 253098,
+          "lru": 248488,
+          "one": 248426
+        }
+      },
+      "repeat/uniform/62/medium/pairs": {
+        "best": [
+          241916,
+          "shortest:one"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -7778,
+          "group": -48617,
+          "lru": 9868,
+          "one": 9890
+        },
+        "group": [
+          300423,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          241916,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          241916,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          300423,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 259584,
+          "gap": 251806,
+          "lru": 241938,
+          "one": 241916
+        }
+      },
+      "repeat/uniform/62/medium/return": {
+        "best": [
+          247341,
+          "shortest:gap"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -5971,
+          "group": -130113,
+          "lru": -1898,
+          "one": -1876
+        },
+        "group": [
+          377454,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          247341,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          247341,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          377454,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 253312,
+          "gap": 247341,
+          "lru": 249239,
+          "one": 249217
+        }
+      },
+      "repeat/uniform/62/medium/runs": {
+        "best": [
+          248426,
+          "shortest:one"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -8788,
+          "group": -9949,
+          "lru": 4578,
+          "one": 4600
+        },
+        "group": [
+          262975,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          248426,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          248426,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          262975,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 261814,
+          "gap": 253026,
+          "lru": 248448,
+          "one": 248426
+        }
+      },
+      "repeat/uniform/62/small/pairs": {
+        "best": [
+          241916,
+          "shortest:one"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -7818,
+          "group": -100547,
+          "lru": 9844,
+          "one": 9850
+        },
+        "group": [
+          352313,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          241916,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          241916,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          352313,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 259584,
+          "gap": 251766,
+          "lru": 241922,
+          "one": 241916
+        }
+      },
+      "repeat/uniform/62/small/return": {
+        "best": [
+          247301,
+          "shortest:gap"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -6011,
+          "group": -157549,
+          "lru": -1922,
+          "one": -1916
+        },
+        "group": [
+          404850,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          247301,
+          "shortest:gap"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          247301,
+          "shortest:gap"
+        ],
+        "passes": [],
+        "unrestricted": [
+          404850,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 253312,
+          "gap": 247301,
+          "lru": 249223,
+          "one": 249217
+        }
+      },
+      "repeat/uniform/62/small/runs": {
+        "best": [
+          248426,
+          "shortest:one"
+        ],
+        "eligible": [],
+        "gap_delta": {
+          "cold": -8828,
+          "group": -72805,
+          "lru": 4554,
+          "one": 4560
+        },
+        "group": [
+          325791,
+          "groups/no_book:lru"
+        ],
+        "limit": [
+          248426,
+          "shortest:one"
+        ],
+        "no_book": [],
+        "no_book_limit": [
+          248426,
+          "shortest:one"
+        ],
+        "passes": [],
+        "unrestricted": [
+          325791,
+          "groups/no_book:lru"
+        ],
+        "whole": {
+          "cold": 261814,
+          "gap": 252986,
+          "lru": 248432,
+          "one": 248426
+        }
+      }
+    },
+    "corpora": {
+      "first/formula": {
+        "covered": 5,
+        "draws": [
+          {
+            "draws": 8,
+            "permutations": 5760
+          },
+          {
+            "draws": 8,
+            "permutations": 5760
+          }
+        ],
+        "substitutions": 5,
+        "tables": 16
+      },
+      "first/routed": {
+        "covered": 0,
+        "draws": [
+          {
+            "draws": 8,
+            "permutations": 5760
+          },
+          {
+            "draws": 8,
+            "permutations": 5760
+          }
+        ],
+        "substitutions": 0,
+        "tables": 16
+      },
+      "first/uniform": {
+        "covered": 0,
+        "draws": [
+          {
+            "draws": 8,
+            "permutations": 5760
+          },
+          {
+            "draws": 8,
+            "permutations": 5760
+          }
+        ],
+        "substitutions": 0,
+        "tables": 16
+      },
+      "repeat/formula": {
+        "covered": 7,
+        "draws": [
+          {
+            "draws": 8,
+            "permutations": 5760
+          },
+          {
+            "draws": 11,
+            "duplicate": 3,
+            "permutations": 7920
+          }
+        ],
+        "substitutions": 8,
+        "tables": 16
+      },
+      "repeat/routed": {
+        "covered": 0,
+        "draws": [
+          {
+            "draws": 9,
+            "duplicate": 1,
+            "permutations": 6480
+          },
+          {
+            "draws": 8,
+            "permutations": 5760
+          }
+        ],
+        "substitutions": 0,
+        "tables": 16
+      },
+      "repeat/uniform": {
+        "covered": 0,
+        "draws": [
+          {
+            "draws": 8,
+            "permutations": 5760
+          },
+          {
+            "draws": 8,
+            "permutations": 5760
+          }
+        ],
+        "substitutions": 0,
+        "tables": 16
+      }
+    },
+    "counts": {
+      "access": 77422271,
+      "common_prefixes": 1566,
+      "gate_work": 67019085,
+      "hits": 3736004,
+      "jobs": 1503360,
+      "overflow": 0,
+      "runs": 4698,
+      "visits": 12807774
+    },
+    "families": {
+      "formula": {
+        "counts": {
+          "any_eligible": 54,
+          "any_learned": 0,
+          "any_no_book": 0,
+          "cold_best": 7,
+          "conditions": 54,
+          "eligible_gap": 48,
+          "eligible_lru": 54,
+          "eligible_one": 36,
+          "gap_beats_group": 54,
+          "gap_best": 11,
+          "gap_equal_cold": 0,
+          "gap_equal_group": 0,
+          "gap_equal_lru": 0,
+          "gap_equal_one": 0,
+          "gap_less_cold": 46,
+          "gap_less_group": 54,
+          "gap_less_lru": 18,
+          "gap_less_one": 24,
+          "gap_more_cold": 8,
+          "gap_more_group": 0,
+          "gap_more_lru": 36,
+          "gap_more_one": 30,
+          "learned_gap": 0,
+          "learned_lru": 0,
+          "learned_one": 0,
+          "lru_beats_group": 54,
+          "no_book_gap": 0,
+          "no_book_lru": 0,
+          "no_book_one": 0,
+          "one_beats_group": 54,
+          "whole_best": 54
+        },
+        "gap_exceptions": [],
+        "largest_gap_loss": [
+          21298,
+          "repeat/formula/124/medium/pairs"
+        ]
+      },
+      "routed": {
+        "counts": {
+          "any_eligible": 0,
+          "any_learned": 0,
+          "any_no_book": 0,
+          "cold_best": 6,
+          "conditions": 54,
+          "eligible_gap": 0,
+          "eligible_lru": 0,
+          "eligible_one": 0,
+          "gap_beats_group": 54,
+          "gap_best": 14,
+          "gap_equal_cold": 0,
+          "gap_equal_group": 0,
+          "gap_equal_lru": 0,
+          "gap_equal_one": 0,
+          "gap_less_cold": 47,
+          "gap_less_group": 54,
+          "gap_less_lru": 20,
+          "gap_less_one": 25,
+          "gap_more_cold": 7,
+          "gap_more_group": 0,
+          "gap_more_lru": 34,
+          "gap_more_one": 29,
+          "learned_gap": 0,
+          "learned_lru": 0,
+          "learned_one": 0,
+          "lru_beats_group": 54,
+          "no_book_gap": 0,
+          "no_book_lru": 0,
+          "no_book_one": 0,
+          "one_beats_group": 54,
+          "whole_best": 54
+        },
+        "gap_exceptions": [],
+        "largest_gap_loss": [
+          38848,
+          "first/routed/31/medium/runs"
+        ]
+      },
+      "uniform": {
+        "counts": {
+          "any_eligible": 0,
+          "any_learned": 0,
+          "any_no_book": 0,
+          "cold_best": 18,
+          "conditions": 54,
+          "eligible_gap": 0,
+          "eligible_lru": 0,
+          "eligible_one": 0,
+          "gap_beats_group": 54,
+          "gap_best": 18,
+          "gap_equal_cold": 0,
+          "gap_equal_group": 0,
+          "gap_equal_lru": 0,
+          "gap_equal_one": 0,
+          "gap_less_cold": 36,
+          "gap_less_group": 54,
+          "gap_less_lru": 18,
+          "gap_less_one": 18,
+          "gap_more_cold": 18,
+          "gap_more_group": 0,
+          "gap_more_lru": 36,
+          "gap_more_one": 36,
+          "learned_gap": 0,
+          "learned_lru": 0,
+          "learned_one": 0,
+          "lru_beats_group": 54,
+          "no_book_gap": 0,
+          "no_book_lru": 0,
+          "no_book_one": 0,
+          "one_beats_group": 54,
+          "whole_best": 54
+        },
+        "gap_exceptions": [],
+        "largest_gap_loss": [
+          84422,
+          "repeat/uniform/124/small/pairs"
+        ]
+      }
+    },
+    "programs": "db7e33f93c7404d8217f3e573e2f111741a9aa90c826e568663bbda0ba1355c9",
+    "seal": "7cac0369bc63834602c52871a15fd542f39fea78eca1ec121a7064169b671002",
+    "sensitivity": {
+      "first/0/ready": {
+        "any_eligible": 27,
+        "any_learned": 0,
+        "any_no_book": 2,
+        "cold_best": 10,
+        "conditions": 81,
+        "eligible_gap": 24,
+        "eligible_lru": 27,
+        "eligible_one": 9,
+        "gap_beats_group": 77,
+        "gap_best": 27,
+        "gap_equal_cold": 0,
+        "gap_equal_group": 0,
+        "gap_equal_lru": 9,
+        "gap_equal_one": 9,
+        "gap_less_cold": 71,
+        "gap_less_group": 77,
+        "gap_less_lru": 30,
+        "gap_less_one": 35,
+        "gap_more_cold": 10,
+        "gap_more_group": 4,
+        "gap_more_lru": 42,
+        "gap_more_one": 37,
+        "learned_gap": 0,
+        "learned_lru": 0,
+        "learned_one": 0,
+        "lru_beats_group": 79,
+        "no_book_gap": 0,
+        "no_book_lru": 2,
+        "no_book_one": 0,
+        "one_beats_group": 78,
+        "whole_best": 79
+      },
+      "first/0/trained": {
+        "any_eligible": 27,
+        "any_learned": 0,
+        "any_no_book": 2,
+        "cold_best": 10,
+        "conditions": 81,
+        "eligible_gap": 24,
+        "eligible_lru": 27,
+        "eligible_one": 9,
+        "gap_beats_group": 77,
+        "gap_best": 27,
+        "gap_equal_cold": 0,
+        "gap_equal_group": 0,
+        "gap_equal_lru": 9,
+        "gap_equal_one": 9,
+        "gap_less_cold": 71,
+        "gap_less_group": 77,
+        "gap_less_lru": 30,
+        "gap_less_one": 35,
+        "gap_more_cold": 10,
+        "gap_more_group": 4,
+        "gap_more_lru": 42,
+        "gap_more_one": 37,
+        "learned_gap": 0,
+        "learned_lru": 0,
+        "learned_one": 0,
+        "lru_beats_group": 79,
+        "no_book_gap": 0,
+        "no_book_lru": 2,
+        "no_book_one": 0,
+        "one_beats_group": 78,
+        "whole_best": 79
+      },
+      "first/1/ready": {
+        "any_eligible": 27,
+        "any_learned": 0,
+        "any_no_book": 0,
+        "cold_best": 13,
+        "conditions": 81,
+        "eligible_gap": 24,
+        "eligible_lru": 27,
+        "eligible_one": 9,
+        "gap_beats_group": 81,
+        "gap_best": 26,
+        "gap_equal_cold": 0,
+        "gap_equal_group": 0,
+        "gap_equal_lru": 0,
+        "gap_equal_one": 0,
+        "gap_less_cold": 66,
+        "gap_less_group": 81,
+        "gap_less_lru": 30,
+        "gap_less_one": 35,
+        "gap_more_cold": 15,
+        "gap_more_group": 0,
+        "gap_more_lru": 51,
+        "gap_more_one": 46,
+        "learned_gap": 0,
+        "learned_lru": 0,
+        "learned_one": 0,
+        "lru_beats_group": 81,
+        "no_book_gap": 0,
+        "no_book_lru": 0,
+        "no_book_one": 0,
+        "one_beats_group": 81,
+        "whole_best": 81
+      },
+      "first/1/trained": {
+        "any_eligible": 27,
+        "any_learned": 0,
+        "any_no_book": 0,
+        "cold_best": 13,
+        "conditions": 81,
+        "eligible_gap": 24,
+        "eligible_lru": 27,
+        "eligible_one": 9,
+        "gap_beats_group": 81,
+        "gap_best": 26,
+        "gap_equal_cold": 0,
+        "gap_equal_group": 0,
+        "gap_equal_lru": 0,
+        "gap_equal_one": 0,
+        "gap_less_cold": 66,
+        "gap_less_group": 81,
+        "gap_less_lru": 30,
+        "gap_less_one": 35,
+        "gap_more_cold": 15,
+        "gap_more_group": 0,
+        "gap_more_lru": 51,
+        "gap_more_one": 46,
+        "learned_gap": 0,
+        "learned_lru": 0,
+        "learned_one": 0,
+        "lru_beats_group": 81,
+        "no_book_gap": 0,
+        "no_book_lru": 0,
+        "no_book_one": 0,
+        "one_beats_group": 81,
+        "whole_best": 81
+      },
+      "first/4/ready": {
+        "any_eligible": 27,
+        "any_learned": 0,
+        "any_no_book": 0,
+        "cold_best": 33,
+        "conditions": 81,
+        "eligible_gap": 24,
+        "eligible_lru": 27,
+        "eligible_one": 9,
+        "gap_beats_group": 81,
+        "gap_best": 6,
+        "gap_equal_cold": 0,
+        "gap_equal_group": 0,
+        "gap_equal_lru": 0,
+        "gap_equal_one": 0,
+        "gap_less_cold": 40,
+        "gap_less_group": 81,
+        "gap_less_lru": 30,
+        "gap_less_one": 30,
+        "gap_more_cold": 41,
+        "gap_more_group": 0,
+        "gap_more_lru": 51,
+        "gap_more_one": 51,
+        "learned_gap": 0,
+        "learned_lru": 0,
+        "learned_one": 0,
+        "lru_beats_group": 81,
+        "no_book_gap": 0,
+        "no_book_lru": 0,
+        "no_book_one": 0,
+        "one_beats_group": 81,
+        "whole_best": 81
+      },
+      "first/4/trained": {
+        "any_eligible": 27,
+        "any_learned": 0,
+        "any_no_book": 0,
+        "cold_best": 33,
+        "conditions": 81,
+        "eligible_gap": 24,
+        "eligible_lru": 27,
+        "eligible_one": 9,
+        "gap_beats_group": 81,
+        "gap_best": 6,
+        "gap_equal_cold": 0,
+        "gap_equal_group": 0,
+        "gap_equal_lru": 0,
+        "gap_equal_one": 0,
+        "gap_less_cold": 40,
+        "gap_less_group": 81,
+        "gap_less_lru": 30,
+        "gap_less_one": 30,
+        "gap_more_cold": 41,
+        "gap_more_group": 0,
+        "gap_more_lru": 51,
+        "gap_more_one": 51,
+        "learned_gap": 0,
+        "learned_lru": 0,
+        "learned_one": 0,
+        "lru_beats_group": 81,
+        "no_book_gap": 0,
+        "no_book_lru": 0,
+        "no_book_one": 0,
+        "one_beats_group": 81,
+        "whole_best": 81
+      },
+      "repeat/0/ready": {
+        "any_eligible": 27,
+        "any_learned": 0,
+        "any_no_book": 2,
+        "cold_best": 10,
+        "conditions": 81,
+        "eligible_gap": 24,
+        "eligible_lru": 27,
+        "eligible_one": 27,
+        "gap_beats_group": 78,
+        "gap_best": 25,
+        "gap_equal_cold": 0,
+        "gap_equal_group": 0,
+        "gap_equal_lru": 9,
+        "gap_equal_one": 9,
+        "gap_less_cold": 71,
+        "gap_less_group": 78,
+        "gap_less_lru": 26,
+        "gap_less_one": 37,
+        "gap_more_cold": 10,
+        "gap_more_group": 3,
+        "gap_more_lru": 46,
+        "gap_more_one": 35,
+        "learned_gap": 0,
+        "learned_lru": 0,
+        "learned_one": 0,
+        "lru_beats_group": 79,
+        "no_book_gap": 0,
+        "no_book_lru": 2,
+        "no_book_one": 0,
+        "one_beats_group": 79,
+        "whole_best": 79
+      },
+      "repeat/0/trained": {
+        "any_eligible": 27,
+        "any_learned": 0,
+        "any_no_book": 2,
+        "cold_best": 10,
+        "conditions": 81,
+        "eligible_gap": 24,
+        "eligible_lru": 27,
+        "eligible_one": 27,
+        "gap_beats_group": 78,
+        "gap_best": 25,
+        "gap_equal_cold": 0,
+        "gap_equal_group": 0,
+        "gap_equal_lru": 9,
+        "gap_equal_one": 9,
+        "gap_less_cold": 71,
+        "gap_less_group": 78,
+        "gap_less_lru": 26,
+        "gap_less_one": 37,
+        "gap_more_cold": 10,
+        "gap_more_group": 3,
+        "gap_more_lru": 46,
+        "gap_more_one": 35,
+        "learned_gap": 0,
+        "learned_lru": 0,
+        "learned_one": 0,
+        "lru_beats_group": 79,
+        "no_book_gap": 0,
+        "no_book_lru": 2,
+        "no_book_one": 0,
+        "one_beats_group": 79,
+        "whole_best": 79
+      },
+      "repeat/1/ready": {
+        "any_eligible": 27,
+        "any_learned": 0,
+        "any_no_book": 0,
+        "cold_best": 18,
+        "conditions": 81,
+        "eligible_gap": 24,
+        "eligible_lru": 27,
+        "eligible_one": 27,
+        "gap_beats_group": 81,
+        "gap_best": 17,
+        "gap_equal_cold": 0,
+        "gap_equal_group": 0,
+        "gap_equal_lru": 0,
+        "gap_equal_one": 0,
+        "gap_less_cold": 63,
+        "gap_less_group": 81,
+        "gap_less_lru": 26,
+        "gap_less_one": 32,
+        "gap_more_cold": 18,
+        "gap_more_group": 0,
+        "gap_more_lru": 55,
+        "gap_more_one": 49,
+        "learned_gap": 0,
+        "learned_lru": 0,
+        "learned_one": 0,
+        "lru_beats_group": 81,
+        "no_book_gap": 0,
+        "no_book_lru": 0,
+        "no_book_one": 0,
+        "one_beats_group": 81,
+        "whole_best": 81
+      },
+      "repeat/1/trained": {
+        "any_eligible": 27,
+        "any_learned": 0,
+        "any_no_book": 0,
+        "cold_best": 18,
+        "conditions": 81,
+        "eligible_gap": 24,
+        "eligible_lru": 27,
+        "eligible_one": 27,
+        "gap_beats_group": 81,
+        "gap_best": 17,
+        "gap_equal_cold": 0,
+        "gap_equal_group": 0,
+        "gap_equal_lru": 0,
+        "gap_equal_one": 0,
+        "gap_less_cold": 63,
+        "gap_less_group": 81,
+        "gap_less_lru": 26,
+        "gap_less_one": 32,
+        "gap_more_cold": 18,
+        "gap_more_group": 0,
+        "gap_more_lru": 55,
+        "gap_more_one": 49,
+        "learned_gap": 0,
+        "learned_lru": 0,
+        "learned_one": 0,
+        "lru_beats_group": 81,
+        "no_book_gap": 0,
+        "no_book_lru": 0,
+        "no_book_one": 0,
+        "one_beats_group": 81,
+        "whole_best": 81
+      },
+      "repeat/4/ready": {
+        "any_eligible": 27,
+        "any_learned": 0,
+        "any_no_book": 0,
+        "cold_best": 25,
+        "conditions": 81,
+        "eligible_gap": 24,
+        "eligible_lru": 27,
+        "eligible_one": 27,
+        "gap_beats_group": 81,
+        "gap_best": 8,
+        "gap_equal_cold": 0,
+        "gap_equal_group": 0,
+        "gap_equal_lru": 0,
+        "gap_equal_one": 0,
+        "gap_less_cold": 50,
+        "gap_less_group": 81,
+        "gap_less_lru": 26,
+        "gap_less_one": 24,
+        "gap_more_cold": 31,
+        "gap_more_group": 0,
+        "gap_more_lru": 55,
+        "gap_more_one": 57,
+        "learned_gap": 0,
+        "learned_lru": 0,
+        "learned_one": 0,
+        "lru_beats_group": 81,
+        "no_book_gap": 0,
+        "no_book_lru": 0,
+        "no_book_one": 0,
+        "one_beats_group": 81,
+        "whole_best": 81
+      },
+      "repeat/4/trained": {
+        "any_eligible": 27,
+        "any_learned": 0,
+        "any_no_book": 0,
+        "cold_best": 25,
+        "conditions": 81,
+        "eligible_gap": 24,
+        "eligible_lru": 27,
+        "eligible_one": 27,
+        "gap_beats_group": 81,
+        "gap_best": 8,
+        "gap_equal_cold": 0,
+        "gap_equal_group": 0,
+        "gap_equal_lru": 0,
+        "gap_equal_one": 0,
+        "gap_less_cold": 50,
+        "gap_less_group": 81,
+        "gap_less_lru": 26,
+        "gap_less_one": 24,
+        "gap_more_cold": 31,
+        "gap_more_group": 0,
+        "gap_more_lru": 55,
+        "gap_more_one": 57,
+        "learned_gap": 0,
+        "learned_lru": 0,
+        "learned_one": 0,
+        "lru_beats_group": 81,
+        "no_book_gap": 0,
+        "no_book_lru": 0,
+        "no_book_one": 0,
+        "one_beats_group": 81,
+        "whole_best": 81
+      }
+    }
+  },
+  "stage": "M57"
+}
