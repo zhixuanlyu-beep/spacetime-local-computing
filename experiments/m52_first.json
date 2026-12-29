@@ -1,0 +1,22 @@
+{
+  "stage": "M52-first",
+  "kind": "Retrospective extension after observing M52, including 88 first-visit responses. Switch preparations plus and minus have not been run for this station.",
+  "primary_sha256": "82d0fd5674e319d21d1937cd0a86a99b062ec53f7381dc89410b11785383a87e",
+  "hypothesis": "Number the t fast vertices 0..N, N=t−1. Detector i is interior. f_j=1 means vertex j+1 acts before j. L requires f_1..f_(i−1) all zero and R requires f_i..f_(N−2) all one. On the first visit the D=1 effect on the two end inputs is [L,R,0,−L R w,2] in the M52 convention, reduced by the common divisor. w=1 if f_(N−1)=0 and w=<X_g> otherwise. In a uniformly enumerated fast orientation ensemble, response at a specified i with g=0 occurs with frequency 2^−(t−2). This doubles with either switch eigenstate. No monotonicity assumed on later visits.",
+  "interventions": {
+    "zero": 0,
+    "plus": 1,
+    "minus": -1
+  },
+  "policies": [
+    "low",
+    "high"
+  ],
+  "domain": "Use every M52 device, q, clock, and intervention. Only replace g=0 by an X eigenstate for plus and minus. For these three preparations trigger the detector once using each of two online permit priorities without a precomputed order. Undo using the opposite priority with remaining pulse counts. Verify norm, orthogonality, physical and permit reversibility plus equality with the formula and the unmodified M52 first visit where applicable. Preserve the earliest counterexample on failure. Keep later visits out of this law.",
+  "extension": {
+    "min_t": 4,
+    "max_t": 15,
+    "check": "Independently propagate two labels and a right-end sample on the first sweep of an open chain. Compare amplitudes of the two incoming components after the scatter and projection in each intervention, for all interior sites, every fast word. Check totals for every site and at most one responding site per word. Slow links cannot reach either material input before the first visit except through the two endpoints."
+  },
+  "limits": "The orientation law is a prediction at the first detector visit only, for the stated single-particle and field preparations. The simulator observes stops and provides the replay budget externally. It does not choose the local action from the analytical law."
+}
