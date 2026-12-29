@@ -1,0 +1,198 @@
+{
+  "stage": "M63",
+  "version": 1,
+  "question": "Can a causal, paid change of whole-program retention reduce loss from M57 preselection? How much remains even with perfect information immediately after the indistinguishable prefix?",
+  "scope": "M57 whole shortest programs and event prices. This tests bounded online reuse of an already supplied certified program. Compiler, observer and ex-post oracle are outside the service. No general cache optimality, machine-speed or infinite-stream claim.",
+  "freeze": "Commit this protocol. Commit the selector, billing, generator and hindsight solver before drawing new inputs. Seal their digests, M57 inputs and this protocol in experiments/m63_seal.json. The seed is SHA-256 of canonical JSON of the path to digest map. Pin the seed and never tune on the resulting streams. Commit all new truth tables, programs and request sequences before serving them. Preserve the two folds separately, including every failure, tie and nonfitting program.",
+  "families": [
+    "formula",
+    "routed",
+    "uniform"
+  ],
+  "folds": [
+    "first",
+    "repeat"
+  ],
+  "gates": [
+    31,
+    62,
+    124
+  ],
+  "banks": {
+    "single": [
+      1,
+      0,
+      3
+    ],
+    "small": [
+      4,
+      4,
+      10
+    ],
+    "medium": [
+      12,
+      16,
+      30
+    ],
+    "large": [
+      32,
+      32,
+      66
+    ]
+  },
+  "rules": [
+    "cold",
+    "one",
+    "gap",
+    "lru"
+  ],
+  "online": [
+    "switch",
+    "wait",
+    "many"
+  ],
+  "orders": {
+    "pairs": [
+      [
+        "pairs",
+        256
+      ]
+    ],
+    "runs": [
+      [
+        "runs",
+        256
+      ]
+    ],
+    "return": [
+      [
+        "return",
+        256
+      ]
+    ],
+    "drift": [
+      [
+        "pairs",
+        64
+      ],
+      [
+        "return",
+        64
+      ],
+      [
+        "runs",
+        64
+      ],
+      [
+        "return",
+        64
+      ]
+    ],
+    "rapid": [
+      [
+        "pairs",
+        16
+      ],
+      [
+        "return",
+        16
+      ],
+      [
+        "pairs",
+        16
+      ],
+      [
+        "return",
+        16
+      ],
+      [
+        "pairs",
+        16
+      ],
+      [
+        "return",
+        16
+      ],
+      [
+        "pairs",
+        16
+      ],
+      [
+        "return",
+        16
+      ],
+      [
+        "pairs",
+        16
+      ],
+      [
+        "return",
+        16
+      ],
+      [
+        "pairs",
+        16
+      ],
+      [
+        "return",
+        16
+      ],
+      [
+        "pairs",
+        16
+      ],
+      [
+        "return",
+        16
+      ],
+      [
+        "pairs",
+        16
+      ],
+      [
+        "return",
+        16
+      ]
+    ],
+    "offset": [
+      [
+        "return",
+        35
+      ],
+      [
+        "runs",
+        73
+      ],
+      [
+        "return",
+        53
+      ],
+      [
+        "pairs",
+        95
+      ]
+    ],
+    "rotation": [
+      [
+        "rotation",
+        256
+      ]
+    ]
+  },
+  "limits": {
+    "width": 6,
+    "functions_per_half": 8,
+    "prefix": 64,
+    "test": 256,
+    "temporary": 512,
+    "window": 16
+  },
+  "generation": "M57 families and exact essential input and permutation exclusion, starting with all 229 prior M57 exclusions and samples. Use separate seeds from the sealed root as in M57, with keys fold/family/tables, fold/family/prefix and fold/family/order. Draw all 16 tables for each case at once in that order. Reject duplicates across all new folds. A=0..7 and B=8..15. Reuse M57 lowering for shortest only, no learned book. Certify all 64 addresses and both dirty targets forward and inverse before admission. Confirm labels are distinct for distinct descriptions. Every comparison gets the same current-call material.",
+  "streams": "Shuffle A independently eight times to form a common 64-job prefix. For each continuation use one RNG for all indicated segments and concatenate. For each segment generate complete rounds until reaching its length, discard excess at that segment end. Pairs and runs shuffle B per round and assign lengths two, or an independent shuffle of 1,1,2,2,4,4,8,10 per round. Return shuffles all 16 with one request each per round. Rotation cycles the first four B items in a single random order for the whole segment. No boundary signal, suffix name, table index, price forecast, remaining length or future calls to controllers. Prefix bills and all packed words must match across the seven continuations. Verify truncated streams independently.",
+  "storage": "Only one active M57 Store, no layout or shared statistics. Triples give maximum resident tags, history entries, and 128-bit words. Same ceilings for fixed, switching and offline. Single has no history so gap is unavailable. The other banks include one additional paid word beyond the M57 active gap requirement. Try zero words and two words separately in feasibility tests. Modes are cold with no state, one with a tag, lru with the resident bank, gap with both banks if present. A noncold mode needs one extra bank control word. For an adaptive run reserve exactly one additional selector word. Only modes fitting the remaining allowance may be used. With no room for even the selector fall back to stateless cold. No free additional persistent state, counters, parallel stores, initial loading or retained inactive memory. Include packed control, slot and history images at every full window. Age counters local to each service store reset on migration.",
+  "selector": "A single 128-bit word packs previous eligible tag64, previous-eligible bit1, position4, eligible count5, adjacent eligible repeat count5, active mode2, next mode2, previous suggestion3 including unset. Start gap if available, cold otherwise. Use the previous completed window for the next 16 jobs. At each 16-job boundary reset counts but retain the immediately preceding eligible flag and tag if eligible. All counts include this request, and adjacency can cross a boundary. If there were no eligible calls suggest cold. Otherwise if at least one quarter of eligible calls repeated the immediately preceding eligible tag (adjacent requests), suggest one. Else suggest gap. Unavailable modes become cold. Primary switch follows the suggestion. wait changes only after two identical consecutive suggestions. many replaces one by lru. Do not switch at the last boundary unless another request arrives. No parameter fitting.",
+  "switching": "A different mode is activated before serving the first job after that decision. Clear and retire the entire outgoing store and initialize a fresh incoming one, starting empty. No tag, history, active hardware or age migrates for free. Charge three reconfiguration events in addition to full teardown and initialization. All modes pay the M57 shortest tariffs, including reserved teardown of every installation, actual rent, tag retirement, checks, history reads, updates, expirations, victims and 128-bit transfers at q=1. Charge the adaptive selector initial and final writes, one read and one write per request, three events per request for eligibility, adjacency and updating the packed statistic, and one per completed window for the suggestion plus one extra per window for wait. A mode change never avoids charging a scheduled service. Publish raw integer bills, hits, full switches, blocked admissions and forced releases. Reprice fixed actions at q=0 and q=4 as a sensitivity only.",
+  "offline": "All bounds at q=1. Independently run each available fixed rule from an empty bank on every nonempty interval of complete 16-job windows. Include initialization, complete cleanup, retirement and the full price of every invocation. Compute the cheapest segmentation by dynamic programming, allowing a paid reset even to the same rule at a window boundary, with 3 extra events per boundary. Perfect future and scheduling are free only in this benchmark. This is a lower bound on our paid strategies, not on arbitrary caching. Keep interval costs, optimal schedules, and reconstruct the realized policy segmentation for comparison. Check fixed charges against M57 and independently solve the DP in the opposite direction.",
+  "prefix": "For each seven-way continuation group also report three original orders separately. Find the minimum worst excess over the best fixed per tail when one fixed mode must be chosen before the tail. Repeat relative to the perfect segmentation oracle when a single common segmentation and active store must be kept through the 64th request but the complete tail is revealed before serving the 65th. Enumerate the start and mode of the last open prefix segment. Earlier retired segments pay their own optimum. Try every permitted end of that open segment and then an optimal free-knowledge suffix. Publish all witness costs and optimal prefix actions. Do not identify those conditional optima with the deployable adaptive algorithm.",
+  "decision": "Report per fold, gate capacity, bank and order. Compare the primary switch to every fixed mode, the best fixed mode in hindsight, both adaptive controls and the oracle. A win over hindsight requires strictly lower complete end-to-end cost including selector. Report the number and size of improvements and losses and the worst regret across continuations against both oracles. To replace prior fixed preselection robustly on a prefix group require strictly smaller maximum excess over best fixed than the best fixed ex-ante choice. Do not claim a universal improvement without all groups in both folds. Include examples with insufficient residence, no eligibility and harmful switching. Preserve the raw per-window expenses and observer-only summaries."
+}
