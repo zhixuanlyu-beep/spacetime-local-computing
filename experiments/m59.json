@@ -1,0 +1,71 @@
+{
+  "stage": "M59",
+  "version": 1,
+  "question": "Can identical bounded reversible local rules on the existing M43 mirror ring sustain different long-term fast/center ratios at fixed particle count, without externally matching the two controllers or compensating successive visits?",
+  "baseline": "Use the existing F W C or F W F C geometry, the same exterior orientation guards and exchanges of neighbouring fast-path occupations. The M43 complement bit fixes 3 F per 2 C. A permanent on/off mismatch is a negative control. No promotion of a global validity check or a visit budget to a local rule.",
+  "machine": "Remove the half bit and both input selectors. Each end delays its fast exterior bit stream by three one-bit cells. Every F rotates the incident bit through the local delay, ejecting the oldest bit. The first F of a visit attaches iff the most recent two samples including this one are 01. This motif cannot occur at the next sample. An extra F passes a real sample. C removes an actual chord if present; its inverse tests the older pair in the three cells. Each F and each C advances its own four-position hand by one. Clock values do not select a transition. All ordinary fast exchanges, shifts, chords, local hands and edge directions must be restored in reverse.",
+  "domain": "Use s,t >= 2, any exterior polarities, arbitrary binary occupations, and entry orientations as in M43. Each end delay is given oldest to newest. Its newest two bits must not be 01 at entry. This is a local boundary condition for a finished visit. If routing is disabled every queue is allowed. No repeated external refill. Keep the term matter limited to conserved travelling binary occupations. No superposition in this stage.",
+  "prediction": "Set L=t+5. In fast-path left-to-right numbering (B to A), read the edges with polarity 1 in decreasing index, B's three cells in order, edges with polarity 0 in increasing index, then A's three cells in order. This is A's proposed periodic input. Start just after B's cells for B. Let m be the cyclic number of 01 motifs (zero when routing is off). Predict L fast events and J=L-m closures per end, J actions at each slow site and W, a material/direction return with t*L+(s+4)*J actions, and fast:center=L:J indefinitely. Prove liveness and order independence or keep a counterexample. Do not require the hands to reset in one turn. Counts are for auditing and choosing stops only.",
+  "closure_sizes": [
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      2
+    ]
+  ],
+  "closure": "Start with all exterior polarities and all allowed delay and material words on these sizes. Take their union and visit every reachable cut modulo translation of passive hands. Check global directional validity without veto, nonempty forward and reverse choices, every local inverse and all same-direction commuting squares in each direction. Count unique states, transitions and squares. From each entrance run low and high freely to A's Jth closure, with opposite priority reverse to the entrance counts. Check predicted streams, local readings and counts. Record a shortest local ambiguity for the loss of the oldest cell if found.",
+  "cycle_sizes": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "cycles": "For each ordered pair of cycle_sizes take every exterior direction, empty queues and every occupation. Build precedence constraints separate from the local rule. Verify a full material period by draining its quotas, comparing local actions to that order. Count all cases by L, m and particle count. Check frequencies and returns on every case including zero and maximal occupancy.",
+  "larger": [
+    [
+      5,
+      6
+    ],
+    [
+      6,
+      9
+    ],
+    [
+      7,
+      14
+    ],
+    [
+      10,
+      23
+    ]
+  ],
+  "stress": "Use exterior words all zero, all one, even ones, odd ones. Empty delay, and fast-path strings of zeros, ones, alternating starting with one, or all the ones of the alternating string packed on the left. Run both priorities freely to A's 3J+1 closures and reverse. Keep unequal-work stops and compare every local read.",
+  "witness": {
+    "s": 2,
+    "t": 4,
+    "word": 0,
+    "strings": [
+      "110",
+      "101",
+      "011"
+    ],
+    "closures": 56,
+    "policies": [
+      "rise",
+      "off"
+    ],
+    "orders": [
+      "low",
+      "high"
+    ]
+  },
+  "witness_test": "Compare the two-particle strings at equal A center progress, with blank queues, actual hand readings and exact F counts. First two should differ (predicted 63,72 F for the enabled rule), first and third have the same rate. Disabling attachment should remove the rate difference. Keep all local readouts and a concrete event sequence with its reverse. Check permanently conflicting rates on the same geometry and on s=5,t=6, word 0, without the delay, via M43.",
+  "pass": "Require a genuinely different unbounded count ratio at fixed layout and mass with a finite local hand difference, plus local reversal, nonblocking continuation and no order dependence of the same local reading. A changed prefix cost alone fails. Retain contrary cases and distinguish a changed local grammar or stored information from an emergent physical law. Do not infer gravitation, time measured outside the system, quantum unitarity or that these three delay cells are universally minimal."
+}
