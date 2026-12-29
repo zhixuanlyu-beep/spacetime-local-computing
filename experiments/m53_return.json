@@ -1,0 +1,20 @@
+{
+  "stage": "M53-return",
+  "kind": "Retrospective after inspecting M53, including the eight history counts 2,3,5,8,13,21,34,55 for 2/4/0/7. This is an explanatory model and extended check, not a new blind test.",
+  "primary_sha256": "b5686629a649bf15be3aafbfce23a362f0d704e94d5b4ddc7aea77eaad10f0d4",
+  "geometry": "One particle on either end, one always-on scatterer with fresh records. N=t−1 material positions, detector i, lengths l=i and r=N−i. f_j is one when the right actor goes first. First left arrival a=1+sum f_j for 1≤j<i, right arrival b=1+sum(1−f_j) for i≤j<N−1. Every outgoing one causes a new hit l visits later and a zero chosen at a hit gives r. No hit forces a zero but does not restart the countdown.",
+  "language": "Nonzero two-column effect is the union of the two entrance languages. Test a finite automaton of two arrival countdowns with a dead symbol. For coincident first hits, H(n)=H(n−l)+H(n−r) starting from H(n≤0)=1 for the prefix beginning at the first hit. Predict all support sizes. Test exact lexicographic rank and unrank, and the reversible XOR encoding on valid and invalid labels. Record widths are for fixed-length, readable orthogonal histories, not an implementation cost.",
+  "phase": "Until both alternatives first hit together, a shared record must be all zeros. Predict that a common hit exists exactly at a=b+h r for integer h≥0. Before then only the right alternative samples an occupied F. Its candidate F passes are j*r+1 for j=0..h if f_(N−1)=1, or j*r for j=1..h otherwise. Retain only passes 1 mod 3. Take field overlap w against the same number of zero drives on the left. On a shared history at and beyond the common hit predict an off diagonal i (−1)^bit ((1+i)/2)^h w / 2^m where bit is the common hit outcome and m counts left-alternative hits including the common one. Otherwise predict zero. The diagonal entries are 2^−hits for surviving alternatives. Check the entire matrix for every archived history.",
+  "extension": {
+    "min_t": 4,
+    "max_t": 13,
+    "check": "All fast orientation words, all interior sites. Independently run an ordered open chain with labeled positions. Check first times, both return delays, common-hit criterion and occupied F sample passes by direct transport, with no field formula in that check. Truncate after the first joint hit or certify disjoint hits by a repeated pair of positions. Compare all registered M53 effects. Probe longer horizons and retain counterexamples.",
+    "lengths": [
+      8,
+      64,
+      256,
+      1024
+    ]
+  },
+  "limits": "One particle, fixed orthogonal record per visit, fixed examination horizon. Do not reuse the language for the single coherent parity bit. The codec may use a table, the length and the geometry. No claim of a local cost advantage, that a fixed-length index alone is a stream compressor or that histories of all devices are distinct."
+}
