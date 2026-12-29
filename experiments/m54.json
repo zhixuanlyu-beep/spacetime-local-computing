@@ -1,0 +1,88 @@
+{
+  "stage": "M54",
+  "version": 1,
+  "question": "Can the input phase of two nonadjacent material positions affect which chord is really attached at a later permitted F? Can the chamber also change later walking or record probabilities? Distinguish topology control, the actual two visits and clock feedback.",
+  "prior": "M43 imposed compensated chamber rules. M46 supplied coherent permits. M52 made an autonomous mixer and parity detector. M53 established backaction from retaining extra records. Use the M52 one-bit parity service here and keep its site fixed.",
+  "geometry": {
+    "rings": [
+      {
+        "s": 2,
+        "t": 4,
+        "words": [
+          0,
+          4,
+          8,
+          12
+        ],
+        "sites": [
+          6,
+          7
+        ]
+      },
+      {
+        "s": 2,
+        "t": 5,
+        "words": [
+          0,
+          20
+        ],
+        "sites": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "s": 5,
+        "t": 6,
+        "words": [
+          0
+        ],
+        "sites": [
+          12
+        ]
+      },
+      {
+        "s": 4,
+        "t": 7,
+        "words": [
+          341
+        ],
+        "sites": [
+          8
+        ]
+      }
+    ],
+    "pairs": 5,
+    "b": 0,
+    "clocks": [
+      "z",
+      "k1"
+    ],
+    "q": [
+      0,
+      1
+    ],
+    "phases": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "preparation": "M52 columns, single particle on first or last fast edge. Initial p=g=e=D=0. Test left and right by themselves, the four equal-weight relative quarter turns, an equal mixture and a persistent orthogonal initial position mark."
+  },
+  "controls": {
+    "base": "Ordinary M52 scatter, XOR D, material drives g on the first shared opening, g selects the branch, actual F and W update the clock. The final port updates g before the next opening.",
+    "tag": "Mark the initial right occupation on a spectator before any gate, retain it through all visits.",
+    "swap": "Replace the mixer with ordinary SWAP and keep the D write.",
+    "matter": "Disconnect occupation from the switch, leaving all other operations.",
+    "clock": "Disable F and W shifts of the internal clock while retaining all graph operations and q.",
+    "feedback": "Disable only the final port XOR into g.",
+    "clock_feedback": "Disable clock shifts and final feedback. Use this to distinguish an interaction of these two interventions from two individual effects.",
+    "shape": "Keep the occupation and feedback XORs into g but fix the first chamber branch to zero, regardless of g. The second visit still compensates. Compare the chamber output and later material outputs to base."
+  },
+  "execution": "For each device use the same five-pair ideal of M46, two opposite priorities and the local token test on every pulse. Verify both input columns reverse with independent inverse priorities. No gate reads a host counter. Counters delimit comparisons only. Include local event order identifiers, work and inverse digests for witness replay. Keep only one schedule copy of each probability. Never sum amplitudes over schedulings.",
+  "measurements": "Use Gaussian-integer columns. At each first A opening retain the pre-drive material u, g and joint gu. Compare actual new chord projection and the driven g with the predicted XOR, using their joint law. At each closing record p and updated g. At each scatter read the outgoing left occupation and D. Split actual active F firings between the two individual visits by selector, graph and half, never by counting issued wait pulses. Check F counts 1+h and 2−h and two C across the pair as operator identities in the entrance space. Record all local effect matrices, norms, orthogonality, charge and restoration.",
+  "checks": "Recompute independently in clock-frequency blocks with one chronological fast-path pass and the closed chamber at each sample. Compare all marginal matrices through the whole stream, including the tagged and SWAP controls. Keep this test distinct from actual pulse counts. Separate contrasts of unequal diagonal entries from off-diagonal phase responses. Test directly prepared superpositions at the first positive example.",
+  "decision": "Report a phase-dependent topology only with a nonzero four-phase contrast at the actual new F chord on the unchanged device. Mark, SWAP, matter disconnect and equal mixture must have zero such contrast. Locate its earliest occurrence in a concrete pulse replay, compare particle u and incoming switch g. For every setting report whether the whole response vector changes under each cut. Separate changed mean, changed phase contrasts and a changed pure probability. Evaluate the signed second difference base−clock−feedback+clock_feedback on phase contrasts. To claim reciprocal influence require that suppressing choice of the first chord changes a later detector or material reading at otherwise fixed inputs. Check prior visits, ties and failures. Do not equate first-visit F counts with long-run acceleration, or infer state-dependent total clock rate or gravity from a fixed 3:2 compensation."
+}
