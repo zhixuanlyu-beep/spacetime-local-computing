@@ -3,6 +3,7 @@ from argparse import ArgumentParser
 from fractions import Fraction
 import json
 from pathlib import Path
+from random import Random
 
 from .adaptive_study import Observer, allocation, certificate
 from .cover_replay import certificate as cover
@@ -70,7 +71,7 @@ def fixed_panel(book, name):
 
 
 def interrogate(book, *, target=None, replies=None, precision="exact",
-                adaptive=None, panel=None, question=None):
+                adaptive=None, panel=None, question=None, samples=None, seed=0):
     if (target is None) == (replies is None):
         raise ValueError("choose either a simulated target or external replies")
     if target is not None and target not in range(len(book["targets"])):
@@ -83,6 +84,10 @@ def interrogate(book, *, target=None, replies=None, precision="exact",
         raise ValueError("unknown precision")
     if (panel or adaptive is not None) and precision != "exact":
         raise ValueError("bounded errors require unrounded observations")
+    if samples is not None and (target is None or adaptive is None or type(samples) is not int
+                                or samples < 1):
+        raise ValueError("use a positive sample count with a simulated adaptive target")
+    rng = Random(seed) if samples is not None else None
     log = []
     result = {"transcript": log}
     seen = set()
@@ -92,6 +97,11 @@ def interrogate(book, *, target=None, replies=None, precision="exact",
             raise ValueError("outside registered catalogue")
         if replies is None:
             p = oracle(book["targets"][target], q)
+            if samples is not None:
+                probability = Fraction(p)
+                successes = sum(rng.randrange(probability.denominator) < probability.numerator
+                                for _ in range(samples))
+                p = str(Fraction(successes, samples))
         else:
             if q not in replies:
                 raise MissingReply(q)
@@ -120,9 +130,15 @@ def interrogate(book, *, target=None, replies=None, precision="exact",
             device = Observer(book, certificate())
             if adaptive not in device.choices:
                 raise ValueError("unregistered adaptive budget")
-            result["worst"] = allocation(device.choices[adaptive], device.gap)
+            result["hoeffding_bound"] = allocation(device.choices[adaptive], device.gap)
             result["require_abs_error_below"] = str(device.gap/2)
-            ids, _ = device.follow(adaptive, measure)
+            try:
+                ids, _ = device.follow(adaptive, measure)
+            except ValueError as exc:
+                if samples is None or not str(exc).startswith("replies inconsistent"):
+                    raise
+                ids = []
+                result["rejected"] = True
             result["labels"] = show(book, ids)
         else:
             rule = book["trees"][str(precision)]
@@ -133,6 +149,10 @@ def interrogate(book, *, target=None, replies=None, precision="exact",
     if replies is not None and replies.keys() != seen:
         raise ValueError("unrequested questions in transcript")
     result.update(preparations=len(log), visits=sum(len(q.split(":")[1]) for q, _ in log))
+    if samples is not None:
+        result["simulation"] = {"seed": seed, "samples_each": samples,
+                                "copies": samples*len(log),
+                                "visits": samples*result["visits"]}
     return result
 
 
@@ -148,19 +168,22 @@ def main():
     policy.add_argument("--question", help="e.g. none:0001")
     parser.add_argument("--precision", choices=[str(x) for x in spec("M55")["queries"]["precision"]],
                         default="exact")
+    parser.add_argument("--samples", type=int, help="Bernoulli copies per adaptive question")
+    parser.add_argument("--seed", type=int, default=0)
     args = parser.parse_args()
     precision = "exact" if args.precision == "exact" else int(args.precision)
     try:
         book = frozen(spec("M55"))
         if args.compare:
-            if args.panel or args.adaptive is not None:
+            if args.panel or args.adaptive is not None or args.samples is not None:
                 parser.error("--compare accepts an optional question and precision")
             result = compare(book, *args.compare, precision, args.question)
         else:
             data = None if args.replies is None else parse(args.replies.read_bytes())
             target = 0 if args.target is None and args.replies is None else args.target
             result = interrogate(book, target=target, replies=data, precision=precision,
-                                 adaptive=args.adaptive, panel=args.panel, question=args.question)
+                                 adaptive=args.adaptive, panel=args.panel, question=args.question,
+                                 samples=args.samples, seed=args.seed)
     except (OSError, ValueError, ZeroDivisionError) as exc:
         parser.error(str(exc))
     print(json.dumps(result, indent=2))

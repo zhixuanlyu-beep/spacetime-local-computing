@@ -41,7 +41,8 @@ def batch(mode, stages, workers):
         return
     # Start long independent branches early. No timing enters any evidence.
     order = tuple(dict.fromkeys(("M2", "M39", "M40", "M41", "M42", "M27", "M35", "M49", "M23",
-                                "M38", "M29", "M28", "M17", "M20", "M21", *stages)))
+                                "M38", "M29", "M28", "M17", "M20", "M21",
+                                "M52", "M53", "M54", "M55", *stages)))
     pending = {s for s in stages}
     active = {}
     with ProcessPoolExecutor(max_workers=min(workers, len(stages)),

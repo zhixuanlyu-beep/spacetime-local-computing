@@ -10,6 +10,8 @@
 
 [M54　输入相位能改变连接，连接能影响后来的粒子吗](docs/M54.md)。在设计的快慢环上能。首次连接被[单独改变一次](docs/M54-splice.md)后，一例中第八次粒子读数从 1 降到 0。关钟或断开反馈，后续物质差异消失。每对访问的快慢站总次数比仍为 3∶2。
 
+[M55　只从探测站辨认装置](docs/M55.md)。120 个候选中有 96 种可区分行为。[固定问题](docs/M55-margin.md)最少 29 题，[按读数追问](docs/M55-adaptive.md)最少 9 题。每题独立制备 912 次时，这套 9 题策略的[最差成功率](docs/M55-shots.md)为 99.0281%。
+
 **第六轮结论**　[相位能否被一个站读出，程序能否连续服务，保留它能否省工作](SIXTH_REPORT.md)，三项可以分别检验。先在[六组离线实验](docs/M51.md)中试着让位置记录消失，或把首解预算切换成总费用。
 
 [换了一批请求，哪些程序值得留下](docs/M50.md)。在同一批 48 张表的 45 个条件中，固定整图按近期复用间隔到期，44 个条件比最佳分组省。唯一反例是随机表分块、容量 62。学习分组没有同时达到命中和严格节省的要求。
@@ -25,6 +27,7 @@
 [把两种物质位置送到同一台局部分束器](docs/M45.md)。保留位置记录会遮住条纹，沿相邻边传回记录并撤销可以恢复。72 种固定装置下，任意两条等长输入的场重叠只可能取 −1、−1/2、0、1/2、1。长度不同有反例。
 
 ```sh
+python -m stlocal.question_probe --target 37 --adaptive 9 --samples 912 --seed 17
 python -m stlocal.feedback_probe --splice --trace
 python -m stlocal.history_probe 2 4 --word 4 --site 6 --clock k1 --phase 3
 python -m stlocal.detector_probe 2 4 --word 8 --site 7 --switch minus
@@ -242,7 +245,7 @@ python -m stlocal.probe binary_08 10
 ## 复核证据
 
 - [M0 实验协议](docs/PROTOCOL.md) 和[冻结清单](experiments/protocol.json) 给出输入、预算与判定准则。
-- `python -m stlocal verify` 重新计算 M1 至 M54 的 Python 实验，核对 JSON、解压后的原始记录与离线报告。`python -m stlocal run` 会重建这些文件。
+- `python -m stlocal verify` 重新计算 M1 至 M55 的 Python 实验，核对 JSON、解压后的原始记录与离线报告。`python -m stlocal run` 会重建这些文件。
 - 另可重建[首解交付](independent/m49/README.md)和[在线驻留](independent/m50/README.md)的独立实验。使用 Node.js 18 以上版本，无需安装额外依赖。可运行 `node independent/m49/run.cjs direct/IC-S 4550` 检查首个失败。
 - [复现指南](docs/REPLICATION.md) 说明如何从三份原始 IC 档案重建精简表、检查个别阶段及验证浏览器读数。
-- [阶段标签](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags) 保留 M0 至 M54 的代码和证据。六份综合报告分别对应 `M8`、`M19`、`M25`、`M31`、`M44`、`M51`，`main` 是最近已推送阶段。
+- [阶段标签](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags) 保留 M0 至 M55 的代码和证据。六份综合报告分别对应 `M8`、`M19`、`M25`、`M31`、`M44`、`M51`，`main` 是最近已推送阶段。
