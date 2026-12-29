@@ -11,8 +11,13 @@ from .pulse_order import SHARED
 CUTS = ("none", "matter", "shape", "clock", "feedback", "clock_feedback")
 
 
+def fixed_lane(mode):
+    return 0 if mode.cut == "shape" else getattr(mode, "pin", None)
+
+
 def lane(v, mode):
-    return 0 if mode.cut == "shape" else (v >> 1) & 1
+    fixed = fixed_lane(mode)
+    return (v >> 1) & 1 if fixed is None else fixed
 
 
 def sectors(ring, state, x, sel, b, mode, field):
@@ -47,6 +52,7 @@ def sectors(ring, state, x, sel, b, mode, field):
         raise ValueError("a physical pulse expects binary occupations")
     # g is conserved along the two interior chains. At a shared boundary
     # extract the value on the *inside* of the visit.
+    fixed = fixed_lane(mode)
     groups = ({}, {})
     for v, z in field.items():
         h = (v >> 1) & 1
@@ -54,7 +60,7 @@ def sectors(ring, state, x, sel, b, mode, field):
             h ^= u
         if final and back and mode.cut not in ("feedback", "clock_feedback"):
             h ^= v & 1
-        groups[0 if mode.cut == "shape" else h][v] = z
+        groups[h if fixed is None else fixed][v] = z
     for h, block in enumerate(groups):
         if not block:
             continue
@@ -66,8 +72,6 @@ def sectors(ring, state, x, sel, b, mode, field):
                    else ("X",) if role == "C" else (role,))
         for name in reversed(actions) if back else actions:
             if name in ("F", "W") and mode.cut in ("clock", "clock_feedback"):
-                continue
-            if name == "feed" and mode.cut == "clock_feedback":
                 continue
             block = gate(block, name, u, mode, back)
         yield other, block, sign, int(first or final)

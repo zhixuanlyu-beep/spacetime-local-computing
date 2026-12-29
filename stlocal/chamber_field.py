@@ -40,7 +40,7 @@ def cycle(word, mode):
     gates = []
     for half, label in word:
         if label in ("F", "W"):
-            if mode.cut != "clock":
+            if mode.cut not in ("clock", "clock_feedback"):
                 gates.append(label)
             if (half, label) == (0, "W") and mode.marker != "off":
                 gates.append("mark")
@@ -82,7 +82,7 @@ def gate(state, name, u, mode, back):
             if mode.cut != "matter":
                 v ^= u << 1
         elif name == "feed":
-            if mode.cut != "feedback":
+            if mode.cut not in ("feedback", "clock_feedback"):
                 v ^= p << 1
         elif name == "X":
             v ^= 1
@@ -106,7 +106,7 @@ def operator(words, mode, u, back=False):
     result = []
     for v in range(32):
         g = (v >> 1) & 1
-        branch = (g ^ ((v & 1) if mode.cut != "feedback" else 0)
+        branch = (g ^ ((v & 1) if mode.cut not in ("feedback", "clock_feedback") else 0)
                   if back else control(g, u, mode.cut))
         itinerary = words[first_chord(branch, mode.cut)]
         actions = ["drive", "H", *cycle(itinerary, mode), "H", "feed"]
@@ -123,11 +123,11 @@ def predicted(mode, u):
     for v in range(32):
         g = ((v >> 1) & 1) ^ (0 if mode.cut == "matter" else u)
         h = 0 if mode.cut == "shape" else g
-        delta = ((0, 0) if mode.cut == "clock" else (3, 2) if mode.cut == "straight"
+        delta = ((0, 0) if mode.cut in ("clock", "clock_feedback") else (3, 2) if mode.cut == "straight"
                  else (2+h, 3-h))
         out = {}
         for arm, port in product(range(2), repeat=2):
-            matched = g ^ (0 if mode.cut == "feedback" else port)
+            matched = g ^ (0 if mode.cut in ("feedback", "clock_feedback") else port)
             marker = (v >> 4) ^ (arm if mode.marker == "keep" else 0)
             clock = ((v >> 2)+delta[arm]) % 4
             index = port+2*matched+4*clock+16*marker

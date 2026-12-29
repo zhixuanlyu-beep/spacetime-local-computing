@@ -73,6 +73,16 @@ def examine(cases, group, name, control):
 
 
 def summary(cases, config):
+    # Use protocol order for all ties even when loading sorted archival JSON.
+    g = config["geometry"]
+    devices = [f"{r['s']}/{r['t']}/{w}/{x}" for r in g["rings"] for w in r["words"] for x in r["sites"]]
+    settings = [f"{clock}/{q}" for clock in g["clocks"] for q in g["q"]]
+    if set(devices) != cases.keys() or any(
+            set(settings) != case["effects"].keys() or any(
+                runs.keys() != config["controls"].keys() for runs in case["effects"].values())
+            for case in cases.values()):
+        raise ValueError("unexpected device, preparation or comparison")
+    cases = {k: {**cases[k], "effects": {s: cases[k]["effects"][s] for s in settings}} for k in devices}
     stats = {}
     for group, names in OBSERVATIONS.items():
         for name in names:

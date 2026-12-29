@@ -33,12 +33,12 @@ def add(out, key, value):
         del out[key]
 
 
-def advance(state, actor, n, detector, k, q, control):
+def advance(state, actor, n, detector, k, q, control, forced=None):
     out = defaultdict(complex)
     for (pos, p, g, d), z in state.items():
         if actor == n:
             a = g ^ int(control != "matter" and pos == n-1)
-            h = a if control != "shape" else 0
+            h = (a if control != "shape" else 0) if forced is None else forced
             f = 0 if control in ("clock", "clock_feedback") else k
             u = 1j**(f*(2+h) % 4)
             v = (1-2*p)*1j**((f*(3-h)+q) % 4)
@@ -78,7 +78,7 @@ def project(columns, scale, observation):
 
 
 @lru_cache(maxsize=2048)
-def sector(t, bits, site, k, q, control, pairs):
+def sector(t, bits, site, k, q, control, pairs, pin=None):
     # One factor of two per scattering and per contracted chamber. The
     # absolute sums in a projected inner product are bounded by 3*scale.
     if pairs > 6:
@@ -92,17 +92,18 @@ def sector(t, bits, site, k, q, control, pairs):
     def opening(pos, p, g, d):
         u = int(pos == n-1)
         a = g if control == "matter" else g ^ u
-        first = a if control != "shape" else 0
+        first = (a if control != "shape" else 0) if forced is None else forced
         return {"u": u, "g_in": g, "both": u*g, "drive": a, "chord": first,
                 "F1": 1+first, "F2": 2-first, "C": 2}
 
     for r in range(3*pairs):
+        forced = pin if r == 0 else None
         for actor in phase_order:
             if actor == n:
                 if r % 3:
                     continue
                 row = project(columns, scale, opening)
-            columns = [advance(v, actor, n, site, k, q, control) for v in columns]
+            columns = [advance(v, actor, n, site, k, q, control, forced) for v in columns]
             if actor == n or actor == site and control != "swap":
                 scale *= 4
             if actor == n:
@@ -127,10 +128,10 @@ def combine(rows, tagged):
     return result
 
 
-def predict(s, t, word, x, clock, q, control, pairs):
+def predict(s, t, word, x, clock, q, control, pairs, pin=None):
     if clock not in ("z", "k1") or not 1 <= x-s-3 < t-1 or not 0 <= word < 1 << (s+t-2):
         raise ValueError("bad configuration")
-    cases = [sector(t, word >> (s-1), x-s-3, k, q, "base" if control == "tag" else control, pairs)
+    cases = [sector(t, word >> (s-1), x-s-3, k, q, "base" if control == "tag" else control, pairs, pin)
              for k in (range(4) if clock == "z" else (1,))]
     return {group: [combine(rows, control == "tag") for rows in
                     zip(*(c[group] for c in cases), strict=True)] for group in cases[0]}

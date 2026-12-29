@@ -4,13 +4,23 @@ from hashlib import sha256
 from math import gcd, lcm
 
 from .chamber_field import Setting
-from .coherent_pulse import lane, weight
+from .coherent_pulse import fixed_lane, lane, weight
 from .evidence import canonical
 from .issuer_checks import front, kind
 from .local_issuer import Issuer
 from .pulse_order import SHARED, inverse_order, precedence, priority
 from .record_effects import I, ZERO, blocks, sample, total
 from .record_station import apply, incident
+
+
+@dataclass(frozen=True)
+class FirstPair(Setting):
+    """External intervention. The gate has no clock or pair index."""
+    pin: int = 0
+
+    def __post_init__(self):
+        if self.pin not in (0, 1) or self.cut == "shape":
+            raise ValueError("incompatible geometry intervention")
 
 
 def linear(*terms):
@@ -73,7 +83,8 @@ def before_open(columns, scale):
 
 def opened(columns, scale, mode, row):
     data = blocks(*columns, scale, lambda s, v: ((v >> 1) & 1, s.chords[0]))
-    if any(chord not in (-1, 1) or (chord == 1) != (g and mode.cut != "shape")
+    pin = fixed_lane(mode)
+    if any(chord not in (-1, 1) or (chord == 1) != (g if pin is None else pin)
            for g, chord in data):
         raise ArithmeticError("wrong physical chord")
     row["drive"] = selected(data, lambda g, chord: g)
@@ -81,7 +92,7 @@ def opened(columns, scale, mode, row):
     expect = row["g_in"]
     if mode.cut != "matter":
         expect = linear((1, expect), (1, row["u"]), (-2, row["both"]))
-    if row["drive"] != expect or row["chord"] != (ZERO if mode.cut == "shape" else expect):
+    if row["drive"] != expect or row["chord"] != (expect if pin is None else (ZERO, I)[pin]):
         raise ArithmeticError("joint material and switch law failed")
 
 
@@ -123,15 +134,21 @@ def validate(pairs, signals):
         prev = row["g_out"]
 
 
-def run(board, plan, seed, site, clock, q, control):
+def run(board, plan, seed, site, clock, q, control, pin=None):
     ring = board.ring
     initial = [incident(ring, seed, clock, a, control == "tag") for a in (0, 1)]
     mode = Setting(q, cut="none" if control in ("base", "tag", "swap") else control)
+    ordinary = mode
+    if pin is not None:
+        mode = FirstPair(q, cut=mode.cut, pin=pin)
+    forced_events = {}
     mix = control != "swap"
     columns, scale = initial, weight(initial[0])
     pairs, signals = [], []
     for event, frame in zip(plan.events, plan.frames, strict=True):
         x, _, sel = event
+        if mode is not ordinary:
+            forced_events[event] = mode
         first = x == ring.a.fast and sel == SHARED
         last = x == ring.a.center and sel == SHARED
         if first:
@@ -144,7 +161,7 @@ def run(board, plan, seed, site, clock, q, control):
         columns = [p for p, _ in outputs]
         if first or last or x == site:
             for packet in columns:
-                front(board, 0, frame, packet, fixed_first=mode.cut == "shape")
+                front(board, 0, frame, packet, forced=fixed_lane(mode))
                 if any(sum(state.material) != 1 for state in packet):
                     raise ArithmeticError("lost charge")
         if first:
@@ -155,17 +172,20 @@ def run(board, plan, seed, site, clock, q, control):
             signals.append(sample(columns, scale, ring.swaps[x], "xor", 0))
         if x in (ring.a.fast, ring.a.center):
             active(columns, scale, sel, mode, ring.switches[x][1], row)
+        if last:
+            mode = ordinary
     validate(pairs, signals)
     final = columns
     for event in plan.reverse:
+        mode = forced_events.get(event, ordinary)
         columns = [apply(ring, p, kind(event), 0, mode, site, mix, True)[0] for p in columns]
     if columns != initial:
         raise ArithmeticError("failed full reversal")
     return {"pairs": pairs, "detector": signals}, final
 
 
-def trial(board, schedules, seed, site, clock, q, control):
-    low, high = (run(board, plan, seed, site, clock, q, control) for plan in schedules)
+def trial(board, schedules, seed, site, clock, q, control, pin=None):
+    low, high = (run(board, plan, seed, site, clock, q, control, pin) for plan in schedules)
     if low != high:
         raise ArithmeticError(("scheduling dependence", seed, site, clock, q, control))
     return low[0]

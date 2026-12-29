@@ -1,0 +1,548 @@
+{
+  "after_observation": {
+    "feedback_different": 0,
+    "feedback_tested": 2048,
+    "none_different": 2048,
+    "none_tested": 2048
+  },
+  "cuts": {
+    "base": {
+      "chord": {
+        "changed": 157,
+        "changed_contrast": 110,
+        "changed_probability": 150,
+        "first": [
+          "2/4/0/6",
+          "k1/1",
+          2
+        ],
+        "max_gap": [
+          1,
+          1
+        ],
+        "per_visit": {
+          "2": 12,
+          "3": 54,
+          "4": 32,
+          "5": 52
+        },
+        "preparations": 62,
+        "total": 256,
+        "witness": [
+          "2/5/20/7",
+          "k1/0",
+          4,
+          0,
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "g_out": {
+        "changed": 122,
+        "changed_contrast": 32,
+        "changed_probability": 114,
+        "first": [
+          "2/4/0/6",
+          "k1/1",
+          1
+        ],
+        "max_gap": [
+          1,
+          1
+        ],
+        "per_visit": {
+          "1": 8,
+          "2": 32,
+          "3": 32,
+          "4": 14,
+          "5": 28
+        },
+        "preparations": 64,
+        "total": 320,
+        "witness": [
+          "2/4/0/6",
+          "k1/0",
+          3,
+          0,
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "left": {
+        "changed": 265,
+        "changed_contrast": 224,
+        "changed_probability": 265,
+        "first": [
+          "2/4/12/6",
+          "k1/0",
+          7
+        ],
+        "max_gap": [
+          1,
+          1
+        ],
+        "per_visit": {
+          "10": 26,
+          "11": 26,
+          "12": 26,
+          "13": 34,
+          "14": 47,
+          "15": 52,
+          "7": 8,
+          "8": 20,
+          "9": 26
+        },
+        "preparations": 56,
+        "total": 960,
+        "witness": [
+          "2/5/20/7",
+          "k1/0",
+          8,
+          0,
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "parity": {
+        "changed": 270,
+        "changed_contrast": 224,
+        "changed_probability": 266,
+        "first": [
+          "2/4/12/6",
+          "k1/0",
+          7
+        ],
+        "max_gap": [
+          13,
+          16
+        ],
+        "per_visit": {
+          "10": 28,
+          "11": 26,
+          "12": 26,
+          "13": 34,
+          "14": 47,
+          "15": 51,
+          "7": 8,
+          "8": 20,
+          "9": 26
+        },
+        "preparations": 53,
+        "total": 960,
+        "witness": [
+          "2/4/4/6",
+          "k1/0",
+          8,
+          3,
+          [
+            3,
+            64
+          ],
+          [
+            55,
+            64
+          ]
+        ]
+      },
+      "port": {
+        "changed": 114,
+        "changed_contrast": 68,
+        "changed_probability": 112,
+        "first": [
+          "2/4/0/6",
+          "k1/1",
+          1
+        ],
+        "max_gap": [
+          1,
+          1
+        ],
+        "per_visit": {
+          "1": 16,
+          "3": 28,
+          "4": 42,
+          "5": 26
+        },
+        "preparations": 58,
+        "total": 320,
+        "witness": [
+          "2/4/0/6",
+          "k1/1",
+          1,
+          0,
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "u": {
+        "changed": 50,
+        "changed_contrast": 42,
+        "changed_probability": 50,
+        "first": [
+          "2/4/0/6",
+          "k1/0",
+          4
+        ],
+        "max_gap": [
+          43,
+          64
+        ],
+        "per_visit": {
+          "4": 24,
+          "5": 26
+        },
+        "preparations": 26,
+        "total": 320,
+        "witness": [
+          "2/5/0/6",
+          "k1/0",
+          4,
+          0,
+          [
+            1413,
+            2048
+          ],
+          [
+            37,
+            2048
+          ]
+        ]
+      }
+    },
+    "clock": {
+      "chord": {
+        "changed": 0,
+        "changed_contrast": 0,
+        "changed_probability": 0,
+        "first": null,
+        "max_gap": [
+          0,
+          1
+        ],
+        "per_visit": {},
+        "preparations": 0,
+        "total": 256,
+        "witness": null
+      },
+      "g_out": {
+        "changed": 0,
+        "changed_contrast": 0,
+        "changed_probability": 0,
+        "first": null,
+        "max_gap": [
+          0,
+          1
+        ],
+        "per_visit": {},
+        "preparations": 0,
+        "total": 320,
+        "witness": null
+      },
+      "left": {
+        "changed": 0,
+        "changed_contrast": 0,
+        "changed_probability": 0,
+        "first": null,
+        "max_gap": [
+          0,
+          1
+        ],
+        "per_visit": {},
+        "preparations": 0,
+        "total": 960,
+        "witness": null
+      },
+      "parity": {
+        "changed": 0,
+        "changed_contrast": 0,
+        "changed_probability": 0,
+        "first": null,
+        "max_gap": [
+          0,
+          1
+        ],
+        "per_visit": {},
+        "preparations": 0,
+        "total": 960,
+        "witness": null
+      },
+      "port": {
+        "changed": 0,
+        "changed_contrast": 0,
+        "changed_probability": 0,
+        "first": null,
+        "max_gap": [
+          0,
+          1
+        ],
+        "per_visit": {},
+        "preparations": 0,
+        "total": 320,
+        "witness": null
+      },
+      "u": {
+        "changed": 0,
+        "changed_contrast": 0,
+        "changed_probability": 0,
+        "first": null,
+        "max_gap": [
+          0,
+          1
+        ],
+        "per_visit": {},
+        "preparations": 0,
+        "total": 320,
+        "witness": null
+      }
+    },
+    "clock_feedback": {
+      "chord": {
+        "changed": 0,
+        "changed_contrast": 0,
+        "changed_probability": 0,
+        "first": null,
+        "max_gap": [
+          0,
+          1
+        ],
+        "per_visit": {},
+        "preparations": 0,
+        "total": 256,
+        "witness": null
+      },
+      "g_out": {
+        "changed": 0,
+        "changed_contrast": 0,
+        "changed_probability": 0,
+        "first": null,
+        "max_gap": [
+          0,
+          1
+        ],
+        "per_visit": {},
+        "preparations": 0,
+        "total": 320,
+        "witness": null
+      },
+      "left": {
+        "changed": 0,
+        "changed_contrast": 0,
+        "changed_probability": 0,
+        "first": null,
+        "max_gap": [
+          0,
+          1
+        ],
+        "per_visit": {},
+        "preparations": 0,
+        "total": 960,
+        "witness": null
+      },
+      "parity": {
+        "changed": 0,
+        "changed_contrast": 0,
+        "changed_probability": 0,
+        "first": null,
+        "max_gap": [
+          0,
+          1
+        ],
+        "per_visit": {},
+        "preparations": 0,
+        "total": 960,
+        "witness": null
+      },
+      "port": {
+        "changed": 0,
+        "changed_contrast": 0,
+        "changed_probability": 0,
+        "first": null,
+        "max_gap": [
+          0,
+          1
+        ],
+        "per_visit": {},
+        "preparations": 0,
+        "total": 320,
+        "witness": null
+      },
+      "u": {
+        "changed": 0,
+        "changed_contrast": 0,
+        "changed_probability": 0,
+        "first": null,
+        "max_gap": [
+          0,
+          1
+        ],
+        "per_visit": {},
+        "preparations": 0,
+        "total": 320,
+        "witness": null
+      }
+    },
+    "feedback": {
+      "chord": {
+        "changed": 0,
+        "changed_contrast": 0,
+        "changed_probability": 0,
+        "first": null,
+        "max_gap": [
+          0,
+          1
+        ],
+        "per_visit": {},
+        "preparations": 0,
+        "total": 256,
+        "witness": null
+      },
+      "g_out": {
+        "changed": 0,
+        "changed_contrast": 0,
+        "changed_probability": 0,
+        "first": null,
+        "max_gap": [
+          0,
+          1
+        ],
+        "per_visit": {},
+        "preparations": 0,
+        "total": 320,
+        "witness": null
+      },
+      "left": {
+        "changed": 0,
+        "changed_contrast": 0,
+        "changed_probability": 0,
+        "first": null,
+        "max_gap": [
+          0,
+          1
+        ],
+        "per_visit": {},
+        "preparations": 0,
+        "total": 960,
+        "witness": null
+      },
+      "parity": {
+        "changed": 0,
+        "changed_contrast": 0,
+        "changed_probability": 0,
+        "first": null,
+        "max_gap": [
+          0,
+          1
+        ],
+        "per_visit": {},
+        "preparations": 0,
+        "total": 960,
+        "witness": null
+      },
+      "port": {
+        "changed": 196,
+        "changed_contrast": 109,
+        "changed_probability": 180,
+        "first": [
+          "2/4/0/6",
+          "k1/1",
+          1
+        ],
+        "max_gap": [
+          1,
+          1
+        ],
+        "per_visit": {
+          "1": 16,
+          "2": 48,
+          "3": 15,
+          "4": 56,
+          "5": 45
+        },
+        "preparations": 60,
+        "total": 320,
+        "witness": [
+          "2/4/0/6",
+          "k1/1",
+          1,
+          0,
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "u": {
+        "changed": 0,
+        "changed_contrast": 0,
+        "changed_probability": 0,
+        "first": null,
+        "max_gap": [
+          0,
+          1
+        ],
+        "per_visit": {},
+        "preparations": 0,
+        "total": 320,
+        "witness": null
+      }
+    }
+  },
+  "field": {
+    "clock": {
+      "commuting_columns": 128,
+      "drive_columns": 128
+    },
+    "clock_feedback": {
+      "commuting_columns": 128,
+      "drive_columns": 128
+    },
+    "feedback": {
+      "commuting_columns": 0,
+      "drive_columns": 128
+    },
+    "none": {
+      "commuting_columns": 0,
+      "drive_columns": 128
+    },
+    "shape": {
+      "commuting_columns": 128,
+      "drive_columns": 128
+    }
+  },
+  "observer": {
+    "different_chord": 316,
+    "different_port": 208,
+    "identical_detector_visits": 960,
+    "u": 320
+  },
+  "protocol": "962055a1efd1da97e7afb85117a02b04a2b574d1fe5517653f5537ede12d474f",
+  "raw_sha256": "66af8ef47ea7397ea4c640a127ca00b81481333b2506cbb6f4103331de63d525"
+}
