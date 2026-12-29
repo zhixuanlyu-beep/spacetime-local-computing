@@ -1,0 +1,155 @@
+{
+  "stage": "M62",
+  "version": 1,
+  "question": "Can a structural demand on Y, inferred solely from the requested mux tree, predict the charged physical failures of held-out cores better than Boolean influence or an unconditional open-frame requirement? Does this improve discovery after paying for the filter and a full physical check?",
+  "scope": "Transfer stress test for M56. Twenty new goals and ten new continuations, all designed, with the M56 raw connectors held fixed. No extrapolation to unseen connectors, unrestricted rewrites, other encodings or a random program population.",
+  "engines": [
+    "IC-S",
+    "IC-P",
+    "reversible"
+  ],
+  "grammar": {
+    "slots": [
+      "front",
+      "back",
+      "typed",
+      "negative"
+    ],
+    "tasks": "x0 is the high bit of four address bits. eq/i/j/k for (i,j)=(0,2),(1,3) selects the address pair equal to big-endian k in 0..3. xor/i/j/k for all i<j is xi XOR xj XOR k, k=0,1. Truth bit x is the toggle of y. Check that no table occurred in M56.",
+    "order": "Sort by SHA-256 of the ASCII string M62/1/{op}/{i}/{j}/{k}/{slot} using decimal digits and a string tie-break. Shared across engines.",
+    "IC": "M56 direct raw and typed slots and negative control, selecting on the new condition built from standard muxes. eq tests xi then xj. xor uses xi to choose between xj XOR (1-k) and xj XOR k. Standalone pass, clean output and canonical open check use the M56 protocol.",
+    "gates": "For eq, complement negative controls before and after using CCX. For xor, use two CX in index order and a final X if k=1. Typed reverses the control order. Front and typed target y directly. Back and negative compute into one blank bit, CX to y. Only back uncomputes. For each pair of equal consumer functions use the same hand-specified algebraic implementation. guard/early use two CCX, both/nested use CCX to a new blank bit then CCX then undo, idle/repeat use CX from x3, copy/self use CX from Y, prune/cancel have no effect. Check all scratch."
+  },
+  "contexts": {
+    "guard": [
+      1,
+      [
+        4,
+        [
+          2,
+          5,
+          6
+        ],
+        2
+      ],
+      5
+    ],
+    "early": [
+      4,
+      [
+        1,
+        [
+          2,
+          5,
+          6
+        ],
+        5
+      ],
+      [
+        1,
+        2,
+        5
+      ]
+    ],
+    "both": [
+      [
+        0,
+        2,
+        5
+      ],
+      4,
+      5
+    ],
+    "nested": [
+      0,
+      [
+        4,
+        2,
+        5
+      ],
+      5
+    ],
+    "idle": 3,
+    "repeat": [
+      4,
+      3,
+      3
+    ],
+    "copy": [
+      2,
+      4,
+      4
+    ],
+    "self": [
+      4,
+      4,
+      4
+    ],
+    "prune": [
+      0,
+      [
+        0,
+        5,
+        4
+      ],
+      5
+    ],
+    "cancel": [
+      4,
+      [
+        4,
+        5,
+        6
+      ],
+      5
+    ]
+  },
+  "pairs": [
+    [
+      "guard",
+      "early"
+    ],
+    [
+      "both",
+      "nested"
+    ],
+    [
+      "idle",
+      "repeat"
+    ],
+    [
+      "copy",
+      "self"
+    ],
+    [
+      "prune",
+      "cancel"
+    ]
+  ],
+  "consumer": "Integer leaves 0..3 address, 4=Y, 5=false, 6=true. Triples are mux(condition,yes,no), compiling recursively with physical fanout for every use, no folding. Export x,Y and z XOR h(x,Y). Connect before decoding as in M56, using a separate export/control fan and erasing unused control. Replay all 32 rows (row=2*x+y), both z and FIFO/LIFO, return on opposite order from each actual decoded output. Use an independent functional inverse network in IC, reverse cursor and gate events for reversible. Any wrong, missing, dirty, or unrecovered value fails the row.",
+  "predictors": {
+    "none": "Predict no failure given standalone success.",
+    "open": "Predict all noncanonical open rows as failing.",
+    "influence": "Restrict open failures to x for which h(x,0) differs from h(x,1).",
+    "demand": "Restrict open failures to visits to Y while evaluating the tree. Visit the selector and only the selected data branch at each mux. Visit means syntactic demand even when both payloads agree. Verify demand is independent of Y.",
+    "compressed": "Use the demand mask. For IC-S keep rows with f(x)=y, for IC-P all rows. Split by measured f(x), take the lowest numbered row in each nonempty class. Predict a whole class fails iff its representative open frame is abnormal. For clean reversible cores predict no failures. Neither slots nor known task labels enter the rule."
+  },
+  "protocol": "Commit the rules, then the complete lowered catalogue and predictor code before new standalone measurements. Seal measured open results and predicted masks before any connected run. Retain all failed predictions and the smallest witness by total initial cells of both IC nets (gate count for reversible), then order ID, consumer index and row. Count mismatched masks, false permits and false refusals both by service and row. For each equivalent pair retain the first changed example by the same size criterion summed over contexts. Treat full-service failure and mistakes caught during screening separately.",
+  "strategies": {
+    "full": "Pay for every row of this consumer in one group, retry later on failure.",
+    "stream": "As full, but sequential rows in increasing order stop on first failure.",
+    "open": "Pay both schedules for all open rows and reject on any abnormality.",
+    "influence": "As open restricted to the Boolean influence mask.",
+    "demand": "As open restricted to the structural demand mask.",
+    "compressed": "As demand restricted to the at most two representatives.",
+    "connected": "Try just the same representative rows in one physical batch, then pay for the remaining physical rows as a group on success. No repeated charge."
+  },
+  "accounting": "One independent run per consumer, engine and strategy in identical order. M56 Meter. Pay for each complete standalone probe even for invalids and duplicates. Skip solved goals. On every surviving candidate pay full connected verification before delivery. No transfer across contexts. Measure events within each engine, open calls, additional retries, paid validation failures, screen rejections, false refusals and false permits, plus coverage at 1,2,3,4 quarters of that consumer and engine's full-retry cost. At cutoff credit only completed checks. Reversible clean bits require no extra open event. Count IC reductions, gate firings and service cursor returns, not host analysis or description loading. Report tree visits separately. For discovery prefer a filter only where it improves half-budget coverage strictly over both full and stream without losing any attainable goals on the unlimited run. For the diagnostic retain mistakes even if eligibility is unchanged.",
+  "robustness": "After verification reprice all strategies under 128 additional orders sorted by SHA-256 of ASCII M62/reorder/{j}/{id}, j=0..127, id=1..80 in decimal. Replay candidate decisions, paying full standalone costs, skipping only already solved goals. No cross-program strategy memory. For each context and engine count improvements/ties/losses in half-budget coverage against the better of full and stream and track mean net difference as an integer sum.",
+  "limits": {
+    "per_probe_work": 10000,
+    "per_probe_space": 10000,
+    "service_work": 20000,
+    "service_space": 20000
+  }
+}
