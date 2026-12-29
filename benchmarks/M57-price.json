@@ -1,0 +1,97 @@
+{
+  "blocks": 54,
+  "design": "6a67ed52e4933b54b71af1c24755b63f755d17bbc15f74bf9a8495640fdba884",
+  "last": {
+    "ready": {
+      "all_retention": {
+        "count": 202,
+        "last": "137945/2048",
+        "witnesses": [
+          [
+            "repeat/uniform/124/large/runs",
+            "shortest:one"
+          ],
+          [
+            "repeat/uniform/124/medium/runs",
+            "shortest:one"
+          ],
+          [
+            "repeat/uniform/124/small/runs",
+            "shortest:one"
+          ]
+        ]
+      },
+      "grouped": {
+        "count": 4,
+        "last": "25927/33936",
+        "witnesses": [
+          [
+            "repeat/uniform/62/large/runs",
+            "groups/no_book:lru"
+          ]
+        ]
+      },
+      "learned": {
+        "count": 0,
+        "last": null,
+        "witnesses": []
+      }
+    },
+    "trained": {
+      "all_retention": {
+        "count": 202,
+        "last": "137945/2048",
+        "witnesses": [
+          [
+            "repeat/uniform/124/large/runs",
+            "shortest:one"
+          ],
+          [
+            "repeat/uniform/124/medium/runs",
+            "shortest:one"
+          ],
+          [
+            "repeat/uniform/124/small/runs",
+            "shortest:one"
+          ]
+        ]
+      },
+      "grouped": {
+        "count": 4,
+        "last": "25927/33936",
+        "witnesses": [
+          [
+            "repeat/uniform/62/large/runs",
+            "groups/no_book:lru"
+          ]
+        ]
+      },
+      "learned": {
+        "count": 0,
+        "last": null,
+        "witnesses": []
+      }
+    }
+  },
+  "lottery_improves": 45,
+  "sha256": "5b91b2ccdca82d566c3042807b9a43765876d0c37c219c055ece14e654d4a6bf",
+  "worst_mixed": [
+    "367420456/21545",
+    "first/uniform/124/medium"
+  ],
+  "worst_pure": [
+    23416,
+    "first/uniform/124/medium"
+  ],
+  "zero": [
+    "first/uniform/31/large",
+    "first/uniform/31/medium",
+    "first/uniform/31/small",
+    "first/uniform/62/large",
+    "first/uniform/62/medium",
+    "first/uniform/62/small",
+    "repeat/uniform/31/large",
+    "repeat/uniform/31/medium",
+    "repeat/uniform/31/small"
+  ]
+}
