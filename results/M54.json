@@ -1,0 +1,2796 @@
+{
+  "format": 1,
+  "protocol": "83fa5a4d3e29e9a35466da3b07127df06958764d7315c6e3786652722a16ee9c",
+  "raw_sha256": {
+    "M54-feedback.json.gz": "71effd8537222a96f83e7ef1e4701f41640ec50cc41cd6cbe3c1a61cab2374b3"
+  },
+  "result": {
+    "chord_response": true,
+    "counts": {
+      "column_recoveries": 2048,
+      "devices": 16,
+      "different_inverse": 32,
+      "preparations": 64,
+      "verified_detector_visits": 7680,
+      "verified_pairs": 2560
+    },
+    "direct_preparations": 8,
+    "observations": {
+      "both": {
+        "base": {
+          "active_preparations": 47,
+          "contrast": 131,
+          "contrast_onset": {
+            "2": 24,
+            "3": 3,
+            "4": 9,
+            "5": 11
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            2
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            2
+          ],
+          "maximum_contrast": [
+            37,
+            64
+          ],
+          "maximum_contrast_at": [
+            "2/4/0/7",
+            "k1/1",
+            3
+          ],
+          "mean": 247,
+          "probability": 247,
+          "total": 320,
+          "unequal_diagonal": 207
+        },
+        "clock": {
+          "active_preparations": 52,
+          "contrast": 151,
+          "contrast_onset": {
+            "2": 18,
+            "3": 22,
+            "4": 1,
+            "5": 11
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            2
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            2
+          ],
+          "maximum_contrast": [
+            667,
+            1024
+          ],
+          "maximum_contrast_at": [
+            "2/4/12/6",
+            "k1/1",
+            5
+          ],
+          "mean": 211,
+          "probability": 215,
+          "total": 320,
+          "unequal_diagonal": 205
+        },
+        "clock_feedback": {
+          "active_preparations": 52,
+          "contrast": 154,
+          "contrast_onset": {
+            "2": 23,
+            "3": 17,
+            "4": 1,
+            "5": 11
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            2
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            2
+          ],
+          "maximum_contrast": [
+            281,
+            512
+          ],
+          "maximum_contrast_at": [
+            "2/4/0/7",
+            "k1/0",
+            4
+          ],
+          "mean": 220,
+          "probability": 225,
+          "total": 320,
+          "unequal_diagonal": 217
+        },
+        "feedback": {
+          "active_preparations": 51,
+          "contrast": 142,
+          "contrast_onset": {
+            "2": 23,
+            "3": 4,
+            "4": 14,
+            "5": 10
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            2
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            2
+          ],
+          "maximum_contrast": [
+            667,
+            1024
+          ],
+          "maximum_contrast_at": [
+            "2/4/12/6",
+            "k1/1",
+            5
+          ],
+          "mean": 220,
+          "probability": 223,
+          "total": 320,
+          "unequal_diagonal": 211
+        },
+        "joint": {
+          "active_preparations": 52,
+          "contrast": 144,
+          "contrast_onset": {
+            "2": 18,
+            "3": 15,
+            "4": 8,
+            "5": 11
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            2
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            2
+          ],
+          "maximum_contrast": [
+            3,
+            2
+          ],
+          "maximum_contrast_at": [
+            "2/5/20/7",
+            "k1/1",
+            5
+          ],
+          "mean": 211,
+          "probability": 215,
+          "total": 320,
+          "unequal_diagonal": 204
+        },
+        "matter": {
+          "active_preparations": 49,
+          "contrast": 150,
+          "contrast_onset": {
+            "2": 20,
+            "3": 19,
+            "4": 8,
+            "5": 2
+          },
+          "first_contrast": [
+            "2/4/4/7",
+            "z/0",
+            2
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            2
+          ],
+          "maximum_contrast": [
+            53,
+            64
+          ],
+          "maximum_contrast_at": [
+            "2/4/12/6",
+            "k1/0",
+            4
+          ],
+          "mean": 171,
+          "probability": 200,
+          "total": 320,
+          "unequal_diagonal": 173
+        },
+        "shape": {
+          "active_preparations": 51,
+          "contrast": 130,
+          "contrast_onset": {
+            "2": 3,
+            "3": 33,
+            "4": 5,
+            "5": 10
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "k1/1",
+            2
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "k1/1",
+            2
+          ],
+          "maximum_contrast": [
+            13,
+            16
+          ],
+          "maximum_contrast_at": [
+            "2/5/0/8",
+            "k1/1",
+            3
+          ],
+          "mean": 164,
+          "probability": 176,
+          "total": 320,
+          "unequal_diagonal": 165
+        },
+        "swap": {
+          "active_preparations": 47,
+          "contrast": 131,
+          "contrast_onset": {
+            "2": 24,
+            "3": 3,
+            "4": 9,
+            "5": 11
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            2
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            2
+          ],
+          "maximum_contrast": [
+            37,
+            64
+          ],
+          "maximum_contrast_at": [
+            "2/4/0/7",
+            "k1/1",
+            3
+          ],
+          "mean": 243,
+          "probability": 244,
+          "total": 320,
+          "unequal_diagonal": 232
+        },
+        "tag": {
+          "active_preparations": 47,
+          "contrast": 131,
+          "contrast_onset": {
+            "2": 24,
+            "3": 3,
+            "4": 9,
+            "5": 11
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            2
+          ],
+          "first_probability": [
+            "2/4/0/7",
+            "z/0",
+            2
+          ],
+          "maximum_contrast": [
+            37,
+            64
+          ],
+          "maximum_contrast_at": [
+            "2/4/0/7",
+            "k1/1",
+            3
+          ],
+          "mean": 0,
+          "probability": 131,
+          "total": 320,
+          "unequal_diagonal": 0
+        }
+      },
+      "chord": {
+        "base": {
+          "active_preparations": 48,
+          "contrast": 125,
+          "contrast_onset": {
+            "1": 12,
+            "2": 3,
+            "3": 12,
+            "4": 10,
+            "5": 11
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            1
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "mean": 316,
+          "probability": 316,
+          "total": 320,
+          "unequal_diagonal": 206
+        },
+        "clock": {
+          "active_preparations": 52,
+          "contrast": 141,
+          "contrast_onset": {
+            "2": 18,
+            "3": 12,
+            "4": 11,
+            "5": 11
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            2
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            2
+          ],
+          "maximum_contrast": [
+            71,
+            64
+          ],
+          "maximum_contrast_at": [
+            "5/6/0/12",
+            "k1/1",
+            4
+          ],
+          "mean": 210,
+          "probability": 214,
+          "total": 320,
+          "unequal_diagonal": 199
+        },
+        "clock_feedback": {
+          "active_preparations": 52,
+          "contrast": 151,
+          "contrast_onset": {
+            "2": 23,
+            "3": 13,
+            "4": 5,
+            "5": 11
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            2
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            2
+          ],
+          "maximum_contrast": [
+            267,
+            256
+          ],
+          "maximum_contrast_at": [
+            "5/6/0/12",
+            "k1/0",
+            4
+          ],
+          "mean": 217,
+          "probability": 222,
+          "total": 320,
+          "unequal_diagonal": 215
+        },
+        "feedback": {
+          "active_preparations": 51,
+          "contrast": 141,
+          "contrast_onset": {
+            "2": 23,
+            "3": 4,
+            "4": 14,
+            "5": 10
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            2
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            2
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/4/4/6",
+            "k1/1",
+            2
+          ],
+          "mean": 216,
+          "probability": 220,
+          "total": 320,
+          "unequal_diagonal": 206
+        },
+        "joint": {
+          "active_preparations": 52,
+          "contrast": 144,
+          "contrast_onset": {
+            "2": 18,
+            "3": 15,
+            "4": 8,
+            "5": 11
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            2
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            2
+          ],
+          "maximum_contrast": [
+            3,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/5/20/7",
+            "k1/1",
+            5
+          ],
+          "mean": 209,
+          "probability": 214,
+          "total": 320,
+          "unequal_diagonal": 202
+        },
+        "matter": {
+          "active_preparations": 48,
+          "contrast": 125,
+          "contrast_onset": {
+            "1": 12,
+            "2": 3,
+            "3": 12,
+            "4": 10,
+            "5": 11
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            1
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "mean": 240,
+          "probability": 246,
+          "total": 320,
+          "unequal_diagonal": 206
+        },
+        "shape": {
+          "active_preparations": 48,
+          "contrast": 125,
+          "contrast_onset": {
+            "1": 12,
+            "2": 3,
+            "3": 12,
+            "4": 10,
+            "5": 11
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            1
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "mean": 316,
+          "probability": 316,
+          "total": 320,
+          "unequal_diagonal": 206
+        },
+        "swap": {
+          "active_preparations": 48,
+          "contrast": 125,
+          "contrast_onset": {
+            "1": 12,
+            "2": 3,
+            "3": 12,
+            "4": 10,
+            "5": 11
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            1
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "mean": 194,
+          "probability": 211,
+          "total": 320,
+          "unequal_diagonal": 195
+        },
+        "tag": {
+          "active_preparations": 48,
+          "contrast": 125,
+          "contrast_onset": {
+            "1": 12,
+            "2": 3,
+            "3": 12,
+            "4": 10,
+            "5": 11
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "first_probability": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "mean": 0,
+          "probability": 125,
+          "total": 320,
+          "unequal_diagonal": 0
+        }
+      },
+      "drive": {
+        "base": {
+          "active_preparations": 48,
+          "contrast": 125,
+          "contrast_onset": {
+            "1": 12,
+            "2": 3,
+            "3": 12,
+            "4": 10,
+            "5": 11
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            1
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "mean": 316,
+          "probability": 316,
+          "total": 320,
+          "unequal_diagonal": 206
+        },
+        "clock": {
+          "active_preparations": 52,
+          "contrast": 141,
+          "contrast_onset": {
+            "2": 18,
+            "3": 12,
+            "4": 11,
+            "5": 11
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            2
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            2
+          ],
+          "maximum_contrast": [
+            71,
+            64
+          ],
+          "maximum_contrast_at": [
+            "5/6/0/12",
+            "k1/1",
+            4
+          ],
+          "mean": 210,
+          "probability": 214,
+          "total": 320,
+          "unequal_diagonal": 199
+        },
+        "clock_feedback": {
+          "active_preparations": 52,
+          "contrast": 151,
+          "contrast_onset": {
+            "2": 23,
+            "3": 13,
+            "4": 5,
+            "5": 11
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            2
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            2
+          ],
+          "maximum_contrast": [
+            267,
+            256
+          ],
+          "maximum_contrast_at": [
+            "5/6/0/12",
+            "k1/0",
+            4
+          ],
+          "mean": 217,
+          "probability": 222,
+          "total": 320,
+          "unequal_diagonal": 215
+        },
+        "feedback": {
+          "active_preparations": 51,
+          "contrast": 141,
+          "contrast_onset": {
+            "2": 23,
+            "3": 4,
+            "4": 14,
+            "5": 10
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            2
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            2
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/4/4/6",
+            "k1/1",
+            2
+          ],
+          "mean": 216,
+          "probability": 220,
+          "total": 320,
+          "unequal_diagonal": 206
+        },
+        "joint": {
+          "active_preparations": 52,
+          "contrast": 144,
+          "contrast_onset": {
+            "2": 18,
+            "3": 15,
+            "4": 8,
+            "5": 11
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            2
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            2
+          ],
+          "maximum_contrast": [
+            3,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/5/20/7",
+            "k1/1",
+            5
+          ],
+          "mean": 209,
+          "probability": 214,
+          "total": 320,
+          "unequal_diagonal": 202
+        },
+        "matter": {
+          "active_preparations": 48,
+          "contrast": 125,
+          "contrast_onset": {
+            "1": 12,
+            "2": 3,
+            "3": 12,
+            "4": 10,
+            "5": 11
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            1
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "mean": 240,
+          "probability": 246,
+          "total": 320,
+          "unequal_diagonal": 206
+        },
+        "shape": {
+          "active_preparations": 51,
+          "contrast": 119,
+          "contrast_onset": {
+            "2": 3,
+            "3": 22,
+            "4": 16,
+            "5": 10
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "k1/1",
+            2
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "k1/1",
+            2
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/5/20/7",
+            "k1/0",
+            5
+          ],
+          "mean": 166,
+          "probability": 174,
+          "total": 320,
+          "unequal_diagonal": 164
+        },
+        "swap": {
+          "active_preparations": 48,
+          "contrast": 125,
+          "contrast_onset": {
+            "1": 12,
+            "2": 3,
+            "3": 12,
+            "4": 10,
+            "5": 11
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            1
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "mean": 194,
+          "probability": 211,
+          "total": 320,
+          "unequal_diagonal": 195
+        },
+        "tag": {
+          "active_preparations": 48,
+          "contrast": 125,
+          "contrast_onset": {
+            "1": 12,
+            "2": 3,
+            "3": 12,
+            "4": 10,
+            "5": 11
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "first_probability": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "mean": 0,
+          "probability": 125,
+          "total": 320,
+          "unequal_diagonal": 0
+        }
+      },
+      "g_in": {
+        "base": {
+          "active_preparations": 32,
+          "contrast": 62,
+          "contrast_onset": {
+            "3": 6,
+            "4": 18,
+            "5": 8
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/1",
+            3
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            2
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/4/0/7",
+            "k1/0",
+            4
+          ],
+          "mean": 255,
+          "probability": 255,
+          "total": 320,
+          "unequal_diagonal": 123
+        },
+        "clock": {
+          "active_preparations": 40,
+          "contrast": 100,
+          "contrast_onset": {
+            "2": 6,
+            "3": 12,
+            "4": 18,
+            "5": 4
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            2
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            2
+          ],
+          "maximum_contrast": [
+            81,
+            64
+          ],
+          "maximum_contrast_at": [
+            "5/6/0/12",
+            "k1/0",
+            4
+          ],
+          "mean": 174,
+          "probability": 186,
+          "total": 320,
+          "unequal_diagonal": 188
+        },
+        "clock_feedback": {
+          "active_preparations": 40,
+          "contrast": 112,
+          "contrast_onset": {
+            "2": 12,
+            "3": 12,
+            "4": 12,
+            "5": 4
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            2
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            2
+          ],
+          "maximum_contrast": [
+            81,
+            64
+          ],
+          "maximum_contrast_at": [
+            "5/6/0/12",
+            "k1/0",
+            4
+          ],
+          "mean": 195,
+          "probability": 204,
+          "total": 320,
+          "unequal_diagonal": 211
+        },
+        "feedback": {
+          "active_preparations": 40,
+          "contrast": 103,
+          "contrast_onset": {
+            "2": 12,
+            "3": 12,
+            "4": 3,
+            "5": 13
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            2
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            2
+          ],
+          "maximum_contrast": [
+            81,
+            64
+          ],
+          "maximum_contrast_at": [
+            "5/6/0/12",
+            "k1/0",
+            4
+          ],
+          "mean": 195,
+          "probability": 204,
+          "total": 320,
+          "unequal_diagonal": 204
+        },
+        "joint": {
+          "active_preparations": 40,
+          "contrast": 94,
+          "contrast_onset": {
+            "2": 6,
+            "3": 12,
+            "4": 12,
+            "5": 10
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            2
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            2
+          ],
+          "maximum_contrast": [
+            81,
+            64
+          ],
+          "maximum_contrast_at": [
+            "5/6/0/12",
+            "k1/0",
+            4
+          ],
+          "mean": 174,
+          "probability": 186,
+          "total": 320,
+          "unequal_diagonal": 184
+        },
+        "matter": {
+          "active_preparations": 32,
+          "contrast": 62,
+          "contrast_onset": {
+            "3": 6,
+            "4": 18,
+            "5": 8
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/1",
+            3
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/1",
+            3
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/4/0/7",
+            "k1/0",
+            4
+          ],
+          "mean": 151,
+          "probability": 151,
+          "total": 320,
+          "unequal_diagonal": 123
+        },
+        "shape": {
+          "active_preparations": 40,
+          "contrast": 85,
+          "contrast_onset": {
+            "2": 3,
+            "3": 6,
+            "4": 24,
+            "5": 7
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "k1/1",
+            2
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "k1/1",
+            2
+          ],
+          "maximum_contrast": [
+            15,
+            8
+          ],
+          "maximum_contrast_at": [
+            "5/6/0/12",
+            "k1/1",
+            3
+          ],
+          "mean": 144,
+          "probability": 149,
+          "total": 320,
+          "unequal_diagonal": 147
+        },
+        "swap": {
+          "active_preparations": 32,
+          "contrast": 62,
+          "contrast_onset": {
+            "3": 6,
+            "4": 18,
+            "5": 8
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/1",
+            3
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/1",
+            3
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/4/0/7",
+            "k1/0",
+            4
+          ],
+          "mean": 115,
+          "probability": 124,
+          "total": 320,
+          "unequal_diagonal": 110
+        },
+        "tag": {
+          "active_preparations": 32,
+          "contrast": 62,
+          "contrast_onset": {
+            "3": 6,
+            "4": 18,
+            "5": 8
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/1",
+            3
+          ],
+          "first_probability": [
+            "2/4/0/7",
+            "z/1",
+            3
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/4/0/7",
+            "k1/0",
+            4
+          ],
+          "mean": 0,
+          "probability": 62,
+          "total": 320,
+          "unequal_diagonal": 0
+        }
+      },
+      "g_out": {
+        "base": {
+          "active_preparations": 41,
+          "contrast": 95,
+          "contrast_onset": {
+            "2": 6,
+            "3": 18,
+            "4": 8,
+            "5": 9
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/1",
+            2
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            1
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/4/0/7",
+            "k1/0",
+            3
+          ],
+          "mean": 319,
+          "probability": 319,
+          "total": 320,
+          "unequal_diagonal": 165
+        },
+        "clock": {
+          "active_preparations": 45,
+          "contrast": 141,
+          "contrast_onset": {
+            "1": 6,
+            "2": 12,
+            "3": 18,
+            "4": 4,
+            "5": 5
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            1
+          ],
+          "maximum_contrast": [
+            81,
+            64
+          ],
+          "maximum_contrast_at": [
+            "5/6/0/12",
+            "k1/0",
+            3
+          ],
+          "mean": 230,
+          "probability": 244,
+          "total": 320,
+          "unequal_diagonal": 240
+        },
+        "clock_feedback": {
+          "active_preparations": 49,
+          "contrast": 161,
+          "contrast_onset": {
+            "1": 12,
+            "2": 12,
+            "3": 12,
+            "4": 4,
+            "5": 9
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            1
+          ],
+          "maximum_contrast": [
+            81,
+            64
+          ],
+          "maximum_contrast_at": [
+            "5/6/0/12",
+            "k1/0",
+            3
+          ],
+          "mean": 251,
+          "probability": 264,
+          "total": 320,
+          "unequal_diagonal": 267
+        },
+        "feedback": {
+          "active_preparations": 46,
+          "contrast": 149,
+          "contrast_onset": {
+            "1": 12,
+            "2": 12,
+            "3": 3,
+            "4": 13,
+            "5": 6
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            1
+          ],
+          "maximum_contrast": [
+            81,
+            64
+          ],
+          "maximum_contrast_at": [
+            "5/6/0/12",
+            "k1/0",
+            3
+          ],
+          "mean": 251,
+          "probability": 262,
+          "total": 320,
+          "unequal_diagonal": 260
+        },
+        "joint": {
+          "active_preparations": 48,
+          "contrast": 142,
+          "contrast_onset": {
+            "1": 6,
+            "2": 12,
+            "3": 12,
+            "4": 10,
+            "5": 8
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            1
+          ],
+          "maximum_contrast": [
+            2,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/5/20/7",
+            "k1/1",
+            5
+          ],
+          "mean": 230,
+          "probability": 245,
+          "total": 320,
+          "unequal_diagonal": 240
+        },
+        "matter": {
+          "active_preparations": 41,
+          "contrast": 95,
+          "contrast_onset": {
+            "2": 6,
+            "3": 18,
+            "4": 8,
+            "5": 9
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/1",
+            2
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/1",
+            2
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/4/0/7",
+            "k1/0",
+            3
+          ],
+          "mean": 199,
+          "probability": 203,
+          "total": 320,
+          "unequal_diagonal": 165
+        },
+        "shape": {
+          "active_preparations": 44,
+          "contrast": 120,
+          "contrast_onset": {
+            "1": 3,
+            "2": 6,
+            "3": 24,
+            "4": 7,
+            "5": 4
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "k1/1",
+            1
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "k1/1",
+            1
+          ],
+          "maximum_contrast": [
+            15,
+            8
+          ],
+          "maximum_contrast_at": [
+            "5/6/0/12",
+            "k1/1",
+            2
+          ],
+          "mean": 188,
+          "probability": 198,
+          "total": 320,
+          "unequal_diagonal": 190
+        },
+        "swap": {
+          "active_preparations": 41,
+          "contrast": 95,
+          "contrast_onset": {
+            "2": 6,
+            "3": 18,
+            "4": 8,
+            "5": 9
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/1",
+            2
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/1",
+            2
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/4/0/7",
+            "k1/0",
+            3
+          ],
+          "mean": 161,
+          "probability": 174,
+          "total": 320,
+          "unequal_diagonal": 157
+        },
+        "tag": {
+          "active_preparations": 41,
+          "contrast": 95,
+          "contrast_onset": {
+            "2": 6,
+            "3": 18,
+            "4": 8,
+            "5": 9
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/1",
+            2
+          ],
+          "first_probability": [
+            "2/4/0/7",
+            "z/1",
+            2
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/4/0/7",
+            "k1/0",
+            3
+          ],
+          "mean": 0,
+          "probability": 95,
+          "total": 320,
+          "unequal_diagonal": 0
+        }
+      },
+      "left": {
+        "base": {
+          "active_preparations": 48,
+          "contrast": 514,
+          "contrast_onset": {
+            "1": 16,
+            "10": 5,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "3": 4,
+            "4": 4,
+            "7": 10,
+            "8": 3,
+            "9": 3
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            1
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "mean": 924,
+          "probability": 924,
+          "total": 960,
+          "unequal_diagonal": 763
+        },
+        "clock": {
+          "active_preparations": 48,
+          "contrast": 443,
+          "contrast_onset": {
+            "10": 2,
+            "13": 1,
+            "4": 8,
+            "5": 12,
+            "6": 4,
+            "7": 5,
+            "8": 14,
+            "9": 2
+          },
+          "first_contrast": [
+            "2/4/12/6",
+            "z/0",
+            4
+          ],
+          "first_probability": [
+            "2/4/12/6",
+            "z/0",
+            4
+          ],
+          "maximum_contrast": [
+            159,
+            128
+          ],
+          "maximum_contrast_at": [
+            "2/4/12/6",
+            "k1/1",
+            12
+          ],
+          "mean": 467,
+          "probability": 539,
+          "total": 960,
+          "unequal_diagonal": 493
+        },
+        "clock_feedback": {
+          "active_preparations": 48,
+          "contrast": 443,
+          "contrast_onset": {
+            "10": 2,
+            "13": 1,
+            "4": 8,
+            "5": 12,
+            "6": 4,
+            "7": 5,
+            "8": 14,
+            "9": 2
+          },
+          "first_contrast": [
+            "2/4/12/6",
+            "z/0",
+            4
+          ],
+          "first_probability": [
+            "2/4/12/6",
+            "z/0",
+            4
+          ],
+          "maximum_contrast": [
+            159,
+            128
+          ],
+          "maximum_contrast_at": [
+            "2/4/12/6",
+            "k1/1",
+            12
+          ],
+          "mean": 467,
+          "probability": 539,
+          "total": 960,
+          "unequal_diagonal": 493
+        },
+        "feedback": {
+          "active_preparations": 48,
+          "contrast": 349,
+          "contrast_onset": {
+            "10": 7,
+            "11": 7,
+            "13": 1,
+            "7": 13,
+            "8": 16,
+            "9": 4
+          },
+          "first_contrast": [
+            "2/4/8/7",
+            "z/0",
+            7
+          ],
+          "first_probability": [
+            "2/4/8/7",
+            "z/0",
+            7
+          ],
+          "maximum_contrast": [
+            191,
+            256
+          ],
+          "maximum_contrast_at": [
+            "2/4/12/6",
+            "k1/1",
+            12
+          ],
+          "mean": 372,
+          "probability": 411,
+          "total": 960,
+          "unequal_diagonal": 394
+        },
+        "joint": {
+          "active_preparations": 48,
+          "contrast": 349,
+          "contrast_onset": {
+            "10": 7,
+            "11": 7,
+            "13": 1,
+            "7": 13,
+            "8": 16,
+            "9": 4
+          },
+          "first_contrast": [
+            "2/4/8/7",
+            "z/0",
+            7
+          ],
+          "first_probability": [
+            "2/4/8/7",
+            "z/0",
+            7
+          ],
+          "maximum_contrast": [
+            191,
+            256
+          ],
+          "maximum_contrast_at": [
+            "2/4/12/6",
+            "k1/1",
+            12
+          ],
+          "mean": 372,
+          "probability": 411,
+          "total": 960,
+          "unequal_diagonal": 394
+        },
+        "matter": {
+          "active_preparations": 52,
+          "contrast": 587,
+          "contrast_onset": {
+            "1": 8,
+            "2": 16,
+            "3": 4,
+            "4": 4,
+            "5": 8,
+            "6": 4,
+            "8": 7,
+            "9": 1
+          },
+          "first_contrast": [
+            "2/4/8/7",
+            "z/0",
+            1
+          ],
+          "first_probability": [
+            "2/4/8/7",
+            "z/0",
+            1
+          ],
+          "maximum_contrast": [
+            2961,
+            2048
+          ],
+          "maximum_contrast_at": [
+            "2/4/12/6",
+            "k1/1",
+            12
+          ],
+          "mean": 563,
+          "probability": 693,
+          "total": 960,
+          "unequal_diagonal": 593
+        },
+        "shape": {
+          "active_preparations": 48,
+          "contrast": 443,
+          "contrast_onset": {
+            "10": 2,
+            "13": 1,
+            "4": 8,
+            "5": 12,
+            "6": 4,
+            "7": 5,
+            "8": 14,
+            "9": 2
+          },
+          "first_contrast": [
+            "2/4/12/6",
+            "z/0",
+            4
+          ],
+          "first_probability": [
+            "2/4/12/6",
+            "z/0",
+            4
+          ],
+          "maximum_contrast": [
+            159,
+            128
+          ],
+          "maximum_contrast_at": [
+            "2/4/12/6",
+            "k1/1",
+            12
+          ],
+          "mean": 467,
+          "probability": 539,
+          "total": 960,
+          "unequal_diagonal": 493
+        },
+        "swap": {
+          "active_preparations": 48,
+          "contrast": 514,
+          "contrast_onset": {
+            "1": 16,
+            "10": 5,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "3": 4,
+            "4": 4,
+            "7": 10,
+            "8": 3,
+            "9": 3
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            1
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "mean": 870,
+          "probability": 886,
+          "total": 960,
+          "unequal_diagonal": 869
+        },
+        "tag": {
+          "active_preparations": 48,
+          "contrast": 514,
+          "contrast_onset": {
+            "1": 16,
+            "10": 5,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "3": 4,
+            "4": 4,
+            "7": 10,
+            "8": 3,
+            "9": 3
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "first_probability": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "mean": 0,
+          "probability": 514,
+          "total": 960,
+          "unequal_diagonal": 0
+        }
+      },
+      "parity": {
+        "base": {
+          "active_preparations": 50,
+          "contrast": 520,
+          "contrast_onset": {
+            "1": 16,
+            "10": 7,
+            "11": 1,
+            "13": 2,
+            "3": 4,
+            "4": 4,
+            "7": 10,
+            "8": 3,
+            "9": 3
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            1
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "mean": 956,
+          "probability": 956,
+          "total": 960,
+          "unequal_diagonal": 723
+        },
+        "clock": {
+          "active_preparations": 52,
+          "contrast": 436,
+          "contrast_onset": {
+            "10": 6,
+            "13": 1,
+            "4": 8,
+            "5": 8,
+            "6": 4,
+            "7": 5,
+            "8": 14,
+            "9": 6
+          },
+          "first_contrast": [
+            "2/4/12/6",
+            "z/0",
+            4
+          ],
+          "first_probability": [
+            "2/4/12/6",
+            "z/0",
+            4
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/5/20/7",
+            "k1/0",
+            10
+          ],
+          "mean": 480,
+          "probability": 541,
+          "total": 960,
+          "unequal_diagonal": 507
+        },
+        "clock_feedback": {
+          "active_preparations": 52,
+          "contrast": 436,
+          "contrast_onset": {
+            "10": 6,
+            "13": 1,
+            "4": 8,
+            "5": 8,
+            "6": 4,
+            "7": 5,
+            "8": 14,
+            "9": 6
+          },
+          "first_contrast": [
+            "2/4/12/6",
+            "z/0",
+            4
+          ],
+          "first_probability": [
+            "2/4/12/6",
+            "z/0",
+            4
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/5/20/7",
+            "k1/0",
+            10
+          ],
+          "mean": 480,
+          "probability": 541,
+          "total": 960,
+          "unequal_diagonal": 507
+        },
+        "feedback": {
+          "active_preparations": 52,
+          "contrast": 357,
+          "contrast_onset": {
+            "10": 11,
+            "11": 7,
+            "13": 1,
+            "7": 13,
+            "8": 16,
+            "9": 4
+          },
+          "first_contrast": [
+            "2/4/8/7",
+            "z/0",
+            7
+          ],
+          "first_probability": [
+            "2/4/8/7",
+            "z/0",
+            7
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/5/20/7",
+            "k1/0",
+            10
+          ],
+          "mean": 379,
+          "probability": 428,
+          "total": 960,
+          "unequal_diagonal": 393
+        },
+        "joint": {
+          "active_preparations": 52,
+          "contrast": 357,
+          "contrast_onset": {
+            "10": 11,
+            "11": 7,
+            "13": 1,
+            "7": 13,
+            "8": 16,
+            "9": 4
+          },
+          "first_contrast": [
+            "2/4/8/7",
+            "z/0",
+            7
+          ],
+          "first_probability": [
+            "2/4/8/7",
+            "z/0",
+            7
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/5/20/7",
+            "k1/0",
+            10
+          ],
+          "mean": 379,
+          "probability": 428,
+          "total": 960,
+          "unequal_diagonal": 393
+        },
+        "matter": {
+          "active_preparations": 52,
+          "contrast": 590,
+          "contrast_onset": {
+            "1": 8,
+            "2": 16,
+            "3": 4,
+            "4": 4,
+            "5": 8,
+            "6": 4,
+            "8": 7,
+            "9": 1
+          },
+          "first_contrast": [
+            "2/4/8/7",
+            "z/0",
+            1
+          ],
+          "first_probability": [
+            "2/4/8/7",
+            "z/0",
+            1
+          ],
+          "maximum_contrast": [
+            4259,
+            4096
+          ],
+          "maximum_contrast_at": [
+            "2/4/12/7",
+            "k1/1",
+            13
+          ],
+          "mean": 607,
+          "probability": 727,
+          "total": 960,
+          "unequal_diagonal": 633
+        },
+        "shape": {
+          "active_preparations": 52,
+          "contrast": 436,
+          "contrast_onset": {
+            "10": 6,
+            "13": 1,
+            "4": 8,
+            "5": 8,
+            "6": 4,
+            "7": 5,
+            "8": 14,
+            "9": 6
+          },
+          "first_contrast": [
+            "2/4/12/6",
+            "z/0",
+            4
+          ],
+          "first_probability": [
+            "2/4/12/6",
+            "z/0",
+            4
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/5/20/7",
+            "k1/0",
+            10
+          ],
+          "mean": 480,
+          "probability": 541,
+          "total": 960,
+          "unequal_diagonal": 507
+        },
+        "swap": {
+          "active_preparations": 50,
+          "contrast": 520,
+          "contrast_onset": {
+            "1": 16,
+            "10": 7,
+            "11": 1,
+            "13": 2,
+            "3": 4,
+            "4": 4,
+            "7": 10,
+            "8": 3,
+            "9": 3
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            1
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "mean": 885,
+          "probability": 905,
+          "total": 960,
+          "unequal_diagonal": 820
+        },
+        "tag": {
+          "active_preparations": 50,
+          "contrast": 520,
+          "contrast_onset": {
+            "1": 16,
+            "10": 7,
+            "11": 1,
+            "13": 2,
+            "3": 4,
+            "4": 4,
+            "7": 10,
+            "8": 3,
+            "9": 3
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "first_probability": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "mean": 0,
+          "probability": 520,
+          "total": 960,
+          "unequal_diagonal": 0
+        }
+      },
+      "port": {
+        "base": {
+          "active_preparations": 48,
+          "contrast": 115,
+          "contrast_onset": {
+            "1": 3,
+            "2": 13,
+            "3": 10,
+            "4": 16,
+            "5": 6
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "k1/1",
+            1
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            1
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/4/0/7",
+            "k1/1",
+            1
+          ],
+          "mean": 318,
+          "probability": 318,
+          "total": 320,
+          "unequal_diagonal": 153
+        },
+        "clock": {
+          "active_preparations": 48,
+          "contrast": 115,
+          "contrast_onset": {
+            "1": 3,
+            "2": 13,
+            "3": 10,
+            "4": 16,
+            "5": 6
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "k1/1",
+            1
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            1
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/4/0/7",
+            "k1/1",
+            1
+          ],
+          "mean": 259,
+          "probability": 265,
+          "total": 320,
+          "unequal_diagonal": 153
+        },
+        "clock_feedback": {
+          "active_preparations": 48,
+          "contrast": 115,
+          "contrast_onset": {
+            "1": 3,
+            "2": 13,
+            "3": 10,
+            "4": 16,
+            "5": 6
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "k1/1",
+            1
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            1
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/4/0/7",
+            "k1/1",
+            1
+          ],
+          "mean": 279,
+          "probability": 285,
+          "total": 320,
+          "unequal_diagonal": 153
+        },
+        "feedback": {
+          "active_preparations": 49,
+          "contrast": 147,
+          "contrast_onset": {
+            "2": 31,
+            "3": 3,
+            "4": 10,
+            "5": 5
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            2
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            2
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/4/4/6",
+            "k1/1",
+            2
+          ],
+          "mean": 207,
+          "probability": 221,
+          "total": 320,
+          "unequal_diagonal": 188
+        },
+        "joint": {
+          "active_preparations": 49,
+          "contrast": 147,
+          "contrast_onset": {
+            "2": 31,
+            "3": 3,
+            "4": 10,
+            "5": 5
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            2
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            2
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/4/4/6",
+            "k1/1",
+            2
+          ],
+          "mean": 210,
+          "probability": 224,
+          "total": 320,
+          "unequal_diagonal": 188
+        },
+        "matter": {
+          "active_preparations": 48,
+          "contrast": 115,
+          "contrast_onset": {
+            "1": 3,
+            "2": 13,
+            "3": 10,
+            "4": 16,
+            "5": 6
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "k1/1",
+            1
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "k1/1",
+            1
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/4/0/7",
+            "k1/1",
+            1
+          ],
+          "mean": 180,
+          "probability": 201,
+          "total": 320,
+          "unequal_diagonal": 153
+        },
+        "shape": {
+          "active_preparations": 48,
+          "contrast": 115,
+          "contrast_onset": {
+            "1": 3,
+            "2": 13,
+            "3": 10,
+            "4": 16,
+            "5": 6
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "k1/1",
+            1
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "k1/1",
+            1
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/4/0/7",
+            "k1/1",
+            1
+          ],
+          "mean": 207,
+          "probability": 222,
+          "total": 320,
+          "unequal_diagonal": 153
+        },
+        "swap": {
+          "active_preparations": 48,
+          "contrast": 115,
+          "contrast_onset": {
+            "1": 3,
+            "2": 13,
+            "3": 10,
+            "4": 16,
+            "5": 6
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "k1/1",
+            1
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "k1/1",
+            1
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/4/0/7",
+            "k1/1",
+            1
+          ],
+          "mean": 162,
+          "probability": 186,
+          "total": 320,
+          "unequal_diagonal": 161
+        },
+        "tag": {
+          "active_preparations": 48,
+          "contrast": 115,
+          "contrast_onset": {
+            "1": 3,
+            "2": 13,
+            "3": 10,
+            "4": 16,
+            "5": 6
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "k1/1",
+            1
+          ],
+          "first_probability": [
+            "2/4/0/7",
+            "k1/1",
+            1
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/4/0/7",
+            "k1/1",
+            1
+          ],
+          "mean": 0,
+          "probability": 115,
+          "total": 320,
+          "unequal_diagonal": 0
+        }
+      },
+      "u": {
+        "base": {
+          "active_preparations": 44,
+          "contrast": 141,
+          "contrast_onset": {
+            "1": 12,
+            "2": 12,
+            "4": 13,
+            "5": 7
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            1
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "mean": 308,
+          "probability": 308,
+          "total": 320,
+          "unequal_diagonal": 250
+        },
+        "clock": {
+          "active_preparations": 45,
+          "contrast": 114,
+          "contrast_onset": {
+            "3": 28,
+            "4": 13,
+            "5": 4
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            3
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            3
+          ],
+          "maximum_contrast": [
+            95,
+            128
+          ],
+          "maximum_contrast_at": [
+            "2/4/12/6",
+            "k1/1",
+            5
+          ],
+          "mean": 119,
+          "probability": 140,
+          "total": 320,
+          "unequal_diagonal": 128
+        },
+        "clock_feedback": {
+          "active_preparations": 45,
+          "contrast": 114,
+          "contrast_onset": {
+            "3": 28,
+            "4": 13,
+            "5": 4
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            3
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            3
+          ],
+          "maximum_contrast": [
+            95,
+            128
+          ],
+          "maximum_contrast_at": [
+            "2/4/12/6",
+            "k1/1",
+            5
+          ],
+          "mean": 119,
+          "probability": 140,
+          "total": 320,
+          "unequal_diagonal": 128
+        },
+        "feedback": {
+          "active_preparations": 45,
+          "contrast": 78,
+          "contrast_onset": {
+            "4": 33,
+            "5": 12
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            4
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            4
+          ],
+          "maximum_contrast": [
+            229,
+            256
+          ],
+          "maximum_contrast_at": [
+            "2/4/12/6",
+            "k1/1",
+            5
+          ],
+          "mean": 80,
+          "probability": 95,
+          "total": 320,
+          "unequal_diagonal": 88
+        },
+        "joint": {
+          "active_preparations": 45,
+          "contrast": 78,
+          "contrast_onset": {
+            "4": 33,
+            "5": 12
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            4
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            4
+          ],
+          "maximum_contrast": [
+            229,
+            256
+          ],
+          "maximum_contrast_at": [
+            "2/4/12/6",
+            "k1/1",
+            5
+          ],
+          "mean": 80,
+          "probability": 95,
+          "total": 320,
+          "unequal_diagonal": 88
+        },
+        "matter": {
+          "active_preparations": 48,
+          "contrast": 156,
+          "contrast_onset": {
+            "2": 20,
+            "3": 20,
+            "4": 8
+          },
+          "first_contrast": [
+            "2/4/4/7",
+            "z/0",
+            2
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            2
+          ],
+          "maximum_contrast": [
+            53,
+            64
+          ],
+          "maximum_contrast_at": [
+            "2/4/12/6",
+            "k1/0",
+            4
+          ],
+          "mean": 148,
+          "probability": 188,
+          "total": 320,
+          "unequal_diagonal": 160
+        },
+        "shape": {
+          "active_preparations": 45,
+          "contrast": 114,
+          "contrast_onset": {
+            "3": 28,
+            "4": 13,
+            "5": 4
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            3
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            3
+          ],
+          "maximum_contrast": [
+            95,
+            128
+          ],
+          "maximum_contrast_at": [
+            "2/4/12/6",
+            "k1/1",
+            5
+          ],
+          "mean": 119,
+          "probability": 140,
+          "total": 320,
+          "unequal_diagonal": 128
+        },
+        "swap": {
+          "active_preparations": 44,
+          "contrast": 141,
+          "contrast_onset": {
+            "1": 12,
+            "2": 12,
+            "4": 13,
+            "5": 7
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "first_probability": [
+            "2/4/0/6",
+            "z/0",
+            1
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "mean": 256,
+          "probability": 268,
+          "total": 320,
+          "unequal_diagonal": 262
+        },
+        "tag": {
+          "active_preparations": 44,
+          "contrast": 141,
+          "contrast_onset": {
+            "1": 12,
+            "2": 12,
+            "4": 13,
+            "5": 7
+          },
+          "first_contrast": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "first_probability": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "maximum_contrast": [
+            1,
+            1
+          ],
+          "maximum_contrast_at": [
+            "2/4/0/7",
+            "z/0",
+            1
+          ],
+          "mean": 0,
+          "probability": 141,
+          "total": 320,
+          "unequal_diagonal": 0
+        }
+      }
+    },
+    "reverse_influence": true
+  },
+  "stage": "M54"
+}

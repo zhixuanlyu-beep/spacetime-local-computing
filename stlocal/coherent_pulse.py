@@ -7,6 +7,13 @@ Off the schedule the operator is defined separately on basis columns.
 from .chamber_field import accumulate, gate, norm
 from .pulse_order import SHARED
 
+# M54. The composite cut disables the two operations independently.
+CUTS = ("none", "matter", "shape", "clock", "feedback", "clock_feedback")
+
+
+def lane(v, mode):
+    return 0 if mode.cut == "shape" else (v >> 1) & 1
+
 
 def sectors(ring, state, x, sel, b, mode, field):
     """Yield blocks (configuration, field, direction, H count).
@@ -17,7 +24,7 @@ def sectors(ring, state, x, sel, b, mode, field):
     if type(x) is not int or x not in range(ring.n) or sel not in (SHARED, 0, 1):
         raise ValueError("unknown pulse")
     if (mode.q not in range(4) or b not in (0, 1) or mode.marker != "off"
-            or mode.cut != "none"):
+            or mode.cut not in CUTS):
         raise ValueError("invalid analyzer or B selector")
     ones, zeros, mask = ring.rules[x]
     back = state.black & mask == zeros
@@ -43,11 +50,11 @@ def sectors(ring, state, x, sel, b, mode, field):
     groups = ({}, {})
     for v, z in field.items():
         h = (v >> 1) & 1
-        if first and not back:
+        if first and not back and mode.cut != "matter":
             h ^= u
-        if final and back:
+        if final and back and mode.cut not in ("feedback", "clock_feedback"):
             h ^= v & 1
-        groups[h][v] = z
+        groups[0 if mode.cut == "shape" else h][v] = z
     for h, block in enumerate(groups):
         if not block:
             continue
@@ -58,6 +65,10 @@ def sectors(ring, state, x, sel, b, mode, field):
         actions = (("drive", "H", "F") if first else ("X", "q", "H", "feed") if final
                    else ("X",) if role == "C" else (role,))
         for name in reversed(actions) if back else actions:
+            if name in ("F", "W") and mode.cut in ("clock", "clock_feedback"):
+                continue
+            if name == "feed" and mode.cut == "clock_feedback":
+                continue
             block = gate(block, name, u, mode, back)
         yield other, block, sign, int(first or final)
 
@@ -74,7 +85,7 @@ def step(ring, packet, pulse, b, mode, *, expect=None, unscale=False):
     for state, field in packet.items():
         for other, block, sign, exponent in sectors(ring, state, x, sel, b, mode, field):
             if expect is not None:
-                waiting = sel != SHARED and all(((v >> 1) & 1) != sel for v in block)
+                waiting = sel != SHARED and all(lane(v, mode) != sel for v in block)
                 if sign != (0 if waiting else expect):
                     raise ArithmeticError(("unexpected pulse direction", x, sel, sign))
             powers.add(exponent)

@@ -153,11 +153,11 @@ TRIANGLES = (
 )
 
 
-def front(board, b, tokens, packet):
+def front(board, b, tokens, packet, *, fixed_first=False):
     """Read-only validation after issuing. Never feed this information back."""
     ring = board.ring
     for state, field in packet.items():
-        for h in {(v >> 1) & 1 for v in field}:
+        for h in ({0} if fixed_first else {(v >> 1) & 1 for v in field}):
             for side, choice, r in ((0, h, tokens.positions[h]), (1, b, tokens.positions[2])):
                 actual = ((state.half >> side) & 1, ring.code(state, side), state.chords[side])
                 if actual != TRIANGLES[choice][r]:
