@@ -1,0 +1,452 @@
+{
+  "format": 1,
+  "protocol": "5325e9744ed9c17d3ea6fe7d907a72a0437c644bfc764722150ff50dc2fcd847",
+  "raw_sha256": {
+    "M53-histories.json.gz": "25a41c60cae569ef52f1ebd411f4dd58ce6c768972cd99ffddeffc58d4beef46"
+  },
+  "result": {
+    "capacities": [
+      {
+        "arcs": 1,
+        "diamonds": 0,
+        "external": 0,
+        "first_refusal": 2,
+        "flags": 2,
+        "hops_to_full": 0,
+        "max_accepted": 1,
+        "max_with_D_free": 0
+      },
+      {
+        "arcs": 3,
+        "diamonds": 0,
+        "external": 1,
+        "first_refusal": 3,
+        "flags": 4,
+        "hops_to_full": 1,
+        "max_accepted": 2,
+        "max_with_D_free": 1
+      },
+      {
+        "arcs": 8,
+        "diamonds": 1,
+        "external": 2,
+        "first_refusal": 4,
+        "flags": 8,
+        "hops_to_full": 3,
+        "max_accepted": 3,
+        "max_with_D_free": 2
+      },
+      {
+        "arcs": 20,
+        "diamonds": 5,
+        "external": 3,
+        "first_refusal": 5,
+        "flags": 16,
+        "hops_to_full": 6,
+        "max_accepted": 4,
+        "max_with_D_free": 3
+      },
+      {
+        "arcs": 48,
+        "diamonds": 18,
+        "external": 4,
+        "first_refusal": 6,
+        "flags": 32,
+        "hops_to_full": 10,
+        "max_accepted": 5,
+        "max_with_D_free": 4
+      },
+      {
+        "arcs": 112,
+        "diamonds": 56,
+        "external": 5,
+        "first_refusal": 7,
+        "flags": 64,
+        "hops_to_full": 15,
+        "max_accepted": 6,
+        "max_with_D_free": 5
+      },
+      {
+        "arcs": 256,
+        "diamonds": 160,
+        "external": 6,
+        "first_refusal": 8,
+        "flags": 128,
+        "hops_to_full": 21,
+        "max_accepted": 7,
+        "max_with_D_free": 6
+      },
+      {
+        "arcs": 576,
+        "diamonds": 432,
+        "external": 7,
+        "first_refusal": 9,
+        "flags": 256,
+        "hops_to_full": 28,
+        "max_accepted": 8,
+        "max_with_D_free": 7
+      },
+      {
+        "arcs": 1280,
+        "diamonds": 1120,
+        "external": 8,
+        "first_refusal": 10,
+        "flags": 512,
+        "hops_to_full": 36,
+        "max_accepted": 9,
+        "max_with_D_free": 8
+      }
+    ],
+    "classes": [
+      {
+        "both": 2,
+        "full": 2,
+        "latest": 2,
+        "length": 1,
+        "parity": 2
+      },
+      {
+        "both": 4,
+        "full": 4,
+        "latest": 2,
+        "length": 2,
+        "parity": 2
+      },
+      {
+        "both": 4,
+        "full": 8,
+        "latest": 2,
+        "length": 3,
+        "parity": 2
+      },
+      {
+        "both": 4,
+        "full": 16,
+        "latest": 2,
+        "length": 4,
+        "parity": 2
+      },
+      {
+        "both": 4,
+        "full": 32,
+        "latest": 2,
+        "length": 5,
+        "parity": 2
+      },
+      {
+        "both": 4,
+        "full": 64,
+        "latest": 2,
+        "length": 6,
+        "parity": 2
+      },
+      {
+        "both": 4,
+        "full": 128,
+        "latest": 2,
+        "length": 7,
+        "parity": 2
+      },
+      {
+        "both": 4,
+        "full": 256,
+        "latest": 2,
+        "length": 8,
+        "parity": 2
+      }
+    ],
+    "contrasts": {
+      "fresh/echo/left": {
+        "comparisons": 768,
+        "conditions": 92,
+        "effects": 478,
+        "example": [
+          "2/4/4/6",
+          "k1/0",
+          8,
+          3,
+          [
+            21,
+            64
+          ],
+          [
+            55,
+            64
+          ]
+        ],
+        "first": {
+          "2": 8,
+          "3": 36,
+          "4": 12,
+          "5": 20,
+          "6": 8,
+          "7": 8
+        },
+        "maximum": [
+          17,
+          32
+        ],
+        "probabilities": 439
+      },
+      "xor/echo/left": {
+        "comparisons": 768,
+        "conditions": 64,
+        "effects": 284,
+        "example": [
+          "2/5/0/8",
+          "k1/1",
+          8,
+          0,
+          [
+            93,
+            256
+          ],
+          [
+            13,
+            256
+          ]
+        ],
+        "first": {
+          "2": 8,
+          "3": 16,
+          "4": 12,
+          "5": 4,
+          "6": 8,
+          "7": 4,
+          "8": 12
+        },
+        "maximum": [
+          5,
+          16
+        ],
+        "probabilities": 256
+      },
+      "xor/fresh/left": {
+        "comparisons": 768,
+        "conditions": 92,
+        "effects": 394,
+        "example": [
+          "2/4/4/6",
+          "k1/0",
+          8,
+          3,
+          [
+            55,
+            64
+          ],
+          [
+            21,
+            64
+          ]
+        ],
+        "first": {
+          "3": 20,
+          "4": 16,
+          "5": 28,
+          "6": 16,
+          "7": 4,
+          "8": 8
+        },
+        "maximum": [
+          17,
+          32
+        ],
+        "probabilities": 375
+      },
+      "xor/fresh/parity": {
+        "comparisons": 768,
+        "conditions": 94,
+        "effects": 403,
+        "example": [
+          "2/5/20/7",
+          "k1/0",
+          8,
+          0,
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "first": {
+          "3": 20,
+          "4": 16,
+          "5": 28,
+          "6": 16,
+          "7": 8,
+          "8": 6
+        },
+        "maximum": [
+          1,
+          2
+        ],
+        "probabilities": 361
+      }
+    },
+    "counts": {
+      "columns_restored": 1152,
+      "conditions": 96,
+      "devices": 24,
+      "different_inverses": 48,
+      "history_effects": 13080,
+      "hops_each_way_per_preparation": 1728
+    },
+    "left_disturbed": true,
+    "service_passed": true,
+    "support_histograms": [
+      {
+        "1": 4,
+        "2": 92
+      },
+      {
+        "2": 4,
+        "3": 72,
+        "4": 20
+      },
+      {
+        "2": 4,
+        "4": 12,
+        "5": 60,
+        "6": 4,
+        "7": 16
+      },
+      {
+        "12": 16,
+        "4": 4,
+        "5": 4,
+        "6": 8,
+        "7": 8,
+        "8": 52,
+        "9": 4
+      },
+      {
+        "11": 4,
+        "12": 4,
+        "13": 48,
+        "14": 4,
+        "20": 16,
+        "4": 4,
+        "7": 4,
+        "9": 12
+      },
+      {
+        "10": 4,
+        "12": 4,
+        "13": 8,
+        "15": 4,
+        "18": 4,
+        "21": 52,
+        "33": 16,
+        "8": 4
+      },
+      {
+        "14": 4,
+        "16": 4,
+        "19": 8,
+        "23": 4,
+        "27": 4,
+        "31": 4,
+        "34": 48,
+        "54": 16,
+        "8": 4
+      },
+      {
+        "16": 4,
+        "19": 4,
+        "22": 4,
+        "28": 8,
+        "31": 4,
+        "40": 4,
+        "46": 4,
+        "55": 48,
+        "88": 16
+      }
+    ],
+    "witness": {
+      "discarded_rho_only": [
+        1,
+        1,
+        0,
+        0,
+        2
+      ],
+      "exported": {
+        "D": [
+          0,
+          1
+        ],
+        "external": [
+          1,
+          2
+        ],
+        "flags": 2,
+        "rho": [
+          1,
+          1,
+          0,
+          0,
+          2
+        ]
+      },
+      "inverse_with_all_qubits": true,
+      "returned": {
+        "D": [
+          1,
+          2
+        ],
+        "external": [
+          0,
+          1
+        ],
+        "flags": 1,
+        "rho": [
+          1,
+          1,
+          0,
+          0,
+          2
+        ]
+      },
+      "unwritten": {
+        "D": [
+          0,
+          1
+        ],
+        "external": [
+          0,
+          1
+        ],
+        "flags": 0,
+        "rho": [
+          1,
+          1,
+          1,
+          0,
+          2
+        ]
+      },
+      "written": {
+        "D": [
+          1,
+          2
+        ],
+        "external": [
+          0,
+          1
+        ],
+        "flags": 1,
+        "rho": [
+          1,
+          1,
+          0,
+          0,
+          2
+        ]
+      }
+    }
+  },
+  "stage": "M53"
+}
