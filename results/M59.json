@@ -1,0 +1,175 @@
+{
+  "format": 1,
+  "protocol": "83e0308b06f1385038337077451e6976b32664049b0ec1531c0caba801631101",
+  "raw_sha256": {
+    "M59-streams.json.gz": "dc981758244b40de99cc1d95cdcbd86e0dccc8e8ce86649228bcaf6c09d7da45"
+  },
+  "result": {
+    "blocked_steps": [
+      24,
+      24,
+      36,
+      36
+    ],
+    "bounds": "Require a genuinely different unbounded count ratio at fixed layout and mass with a finite local hand difference, plus local reversal, nonblocking continuation and no order dependence of the same local reading. A changed prefix cost alone fails. Retain contrary cases and distinguish a changed local grammar or stored information from an emergent physical law. Do not infer gravitation, time measured outside the system, quantum unitarity or that these three delay cells are universally minimal.",
+    "closure": {
+      "cuts": 80036,
+      "edges": [
+        168448,
+        168448
+      ],
+      "roots": 2016,
+      "squares": [
+        112412,
+        112412
+      ]
+    },
+    "fast_center_count": [
+      [
+        7,
+        6,
+        60
+      ],
+      [
+        7,
+        7,
+        60
+      ],
+      [
+        8,
+        6,
+        60
+      ],
+      [
+        8,
+        7,
+        300
+      ],
+      [
+        8,
+        8,
+        120
+      ],
+      [
+        9,
+        7,
+        600
+      ],
+      [
+        9,
+        8,
+        1080
+      ],
+      [
+        9,
+        9,
+        240
+      ],
+      [
+        10,
+        7,
+        240
+      ],
+      [
+        10,
+        8,
+        3600
+      ],
+      [
+        10,
+        9,
+        3360
+      ],
+      [
+        10,
+        10,
+        480
+      ]
+    ],
+    "free_pairs": 2016,
+    "free_reordered": 4032,
+    "free_unequal": 672,
+    "returns": 10200,
+    "stress_pairs": 64,
+    "stress_unequal": 18,
+    "witnesses": {
+      "off": {
+        "011": {
+          "center": 56,
+          "events": [
+            564,
+            564
+          ],
+          "fast": 56,
+          "hands": [
+            0,
+            0
+          ]
+        },
+        "101": {
+          "center": 56,
+          "events": [
+            564,
+            564
+          ],
+          "fast": 56,
+          "hands": [
+            0,
+            0
+          ]
+        },
+        "110": {
+          "center": 56,
+          "events": [
+            564,
+            564
+          ],
+          "fast": 56,
+          "hands": [
+            0,
+            0
+          ]
+        }
+      },
+      "rise": {
+        "011": {
+          "center": 56,
+          "events": [
+            592,
+            592
+          ],
+          "fast": 63,
+          "hands": [
+            3,
+            0
+          ]
+        },
+        "101": {
+          "center": 56,
+          "events": [
+            630,
+            630
+          ],
+          "fast": 72,
+          "hands": [
+            0,
+            0
+          ]
+        },
+        "110": {
+          "center": 56,
+          "events": [
+            594,
+            594
+          ],
+          "fast": 63,
+          "hands": [
+            3,
+            0
+          ]
+        }
+      }
+    }
+  },
+  "stage": "M59"
+}
