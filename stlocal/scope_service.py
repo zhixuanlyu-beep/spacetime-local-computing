@@ -15,7 +15,7 @@ from .resident import Resident, State
 class ServiceIC(NativeIC):
     """Decode the value only after the registered consumer has been connected."""
 
-    def __init__(self, tree, rep, name, inverse=False):
+    def __init__(self, tree, rep, name, inverse=False, dual=False):
         self.rep = rep
         self.outputs = 6
         self.kinds = [-1]*self.outputs
@@ -47,7 +47,14 @@ class ServiceIC(NativeIC):
             control = banks[4].popleft()
         else:
             y, control = self.fan(y, 2)
-        if name == "tap":
+        if dual:
+            if name not in ("left", "right"):
+                raise ValueError("no dual wiring for this consumer")
+            source = banks[0].popleft()
+            if name == "left":
+                source = self.mux(source, self.literal(0), self.literal(1))
+            term = self.mux(control, source, self.literal(0))
+        elif name == "tap":
             term = control
         elif name == "left":
             term = self.mux(banks[0].popleft(), self.literal(0), control)
@@ -63,13 +70,16 @@ class ServiceIC(NativeIC):
         self.validate()
 
 
-def connect(core, name):
+def connect(core, name, dual=False):
     y, z = core.width-1, core.width
     controlled = Gate("CCX", (0, y, z))
     tails = {"tap": (Gate("CX", (y, z)),),
              "left": (Gate("CX", (y, z)), controlled),
              "right": (controlled,),
              "choose": (Gate("CX", (3, z)), Gate("CCX", (y, 1, z)), Gate("CCX", (y, 3, z)))}
+    if dual:
+        controlled = Gate("CCX", (y, 0, z))
+        tails = {"left": (controlled, Gate("CX", (y, z))), "right": (controlled,)}
     return Resident(Program(4, core.scratch, 2, core.gates+tails[name], ()), 1)
 
 
@@ -107,16 +117,16 @@ def interaction(machines, row, direction, other, limits, bill):
     return [code(out), code(back), bill["forward"]-fw, bill["reverse"]-rev]
 
 
-def service(engine, candidate, truth, name, limits):
+def service(engine, candidate, truth, name, limits, *, dual=False):
     resident = engine == "reversible"
     bill = Counter()
     if resident:
-        machine = connect(candidate, name)
+        machine = connect(candidate, name, dual)
         space = machine.resources()
         if space["data_bits"]+space["cursor_bits"] > limits["service_space"]:
             raise Cutoff("resident service space")
     else:
-        pair = tuple(ServiceIC(candidate, engine[-1], name, inv) for inv in (False, True))
+        pair = tuple(ServiceIC(candidate, engine[-1], name, inv, dual) for inv in (False, True))
         space = {"initial": [len(net.kinds)-net.outputs for net in pair]}
     trials, work, bad, first = [], [], 0, None
     for i in range(32):

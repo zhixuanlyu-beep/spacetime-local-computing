@@ -63,7 +63,7 @@ def measurement(cfg, probes, records):
             "maximum": dict(space), "patterns": dict(states)}
 
 
-def outcomes(cfg, engine, probes, records, goals):
+def outcomes(cfg, probes, records, goals):
     requests, logs = {}, {}
     for request in cfg["requests"]:
         summary, log = summarize(probes, records, cfg, request, goals)
@@ -79,7 +79,7 @@ def artifacts():
     for engine in cfg["engines"]:
         probes = primary[engine]
         records = connected(cfg, engine, probes)
-        summary[engine], log = outcomes(cfg, engine, probes, records, tasks)
+        summary[engine], log = outcomes(cfg, probes, records, tasks)
         archive[engine] = {"services": records, "logs": log}
     result = {"grammar": GRAMMAR, "standalone": FROZEN, "contexts": list(cfg["contexts"]),
               "target_count": len(tasks), "engines": summary}

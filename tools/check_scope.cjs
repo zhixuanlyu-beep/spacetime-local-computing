@@ -32,7 +32,7 @@ function order() {
   return tasks.sort((a,b)=>a.rank<b.rank?-1:1);
 }
 
-function consumer(rep,tree,task,reverse) {
+function consumer(rep,tree,task,reverse,dual=false) {
   const w=new Wiring(rep,6), sources=range(6).map(()=>w.literal());
   const counts=[1,1,1,1,Number(reverse)];
   function count(t) {
@@ -48,7 +48,11 @@ function consumer(rep,tree,task,reverse) {
   if(reverse)readY=inputs[4].shift();
   else [y,readY]=w.fan(y,2);
   let term;
-  switch(task){
+  if(dual){
+    const addr=inputs[0].shift();
+    const yes=task==="left"?w.choose(addr,w.literal(0),w.literal(1)):addr;
+    term=w.choose(readY,yes,w.literal(0));
+  } else switch(task){
     case "tap": term=readY;break;
     case "left": term=w.choose(inputs[0].shift(),w.literal(0),readY);break;
     case "right": term=w.choose(inputs[0].shift(),readY,w.literal(0));break;
@@ -61,12 +65,13 @@ function consumer(rep,tree,task,reverse) {
   return w.check();
 }
 
-function gates(p,task) {
+function gates(p,task,dual=false) {
   const y=4+p.scratch,z=y+1;
   const suffix={tap:[[y,z]],left:[[y,z],[0,y,z]],right:[[0,y,z]],
     choose:[[3,z],[y,1,z],[3,y,z]]};
   const word=p.gates.map(g=>g.slice(1));
   if(!task)return device(y+1,word);
+  if(dual){suffix.left=[[y,0,z],[y,z]];suffix.right=[[y,0,z]];}
   return device(z+1,word.concat(suffix[task]));
 }
 
@@ -151,11 +156,11 @@ function target(truth,task,bits){
   return encode([a,b,c,d,Y,z^g[task]]);
 }
 
-function checkConnected(engine,t,truth,task,record,reduce){
+function checkConnected(engine,t,truth,task,record,reduce,dual=false){
   const ic=engine!=="reversible", rep=engine.at(-1);
-  const fw=ic?consumer(rep,t,task,false):gates(t,task);
-  const rev=ic?consumer(rep,t,task,true):null;
-  let bad=0,maxF=0,maxB=0;
+  const fw=ic?consumer(rep,t,task,false,dual):gates(t,task,dual);
+  const rev=ic?consumer(rep,t,task,true,dual):null;
+  let bad=0,maxF=0,maxB=0,first=null;
   for(const r of range(32)){
     let work=0;
     for(const j of range(4)){
@@ -172,7 +177,11 @@ function checkConnected(engine,t,truth,task,record,reduce){
       const actual=record.trials[r][j];
       if(!result.every((v,i)=>v===actual[i]))
         same(result,actual,engine+" "+truth+" "+task+" row "+slot+" lifo "+lifo);
-      if(result[0]!==expect||result[1]!==slot)bad=(bad|(1<<r))>>>0;
+      if(result[0]!==expect||result[1]!==slot){
+        bad=(bad|(1<<r))>>>0;
+        if(!first)first={input:slot,policy:lifo?"lifo":"fifo",expected:expect,
+                         actual:result[0],recovered:result[1]};
+      }
       work+=result[2]+result[3];
     }
     same(work,record.cost[r]);
@@ -185,6 +194,7 @@ function checkConnected(engine,t,truth,task,record,reduce){
     same(record.space.boundary_moves,fw.width);
   }
   same(bad,record.bad);
+  same(first,record.first);
 }
 
 function main(){
@@ -194,6 +204,7 @@ function main(){
   same(digest(log),read("results/M56.json").raw_sha256[rawName]);
   same(digest(raw("experiments/m56_programs.json.gz")),source.grammar);
   same(digest(raw("experiments/m56_standalone.json.gz")),source.standalone);
+  const alternate=read("benchmarks/M56-wiring.json.gz");
   const entries=order();
   same(entries.map(x=>x.id),fixture.order);
   same([...new Set(entries.map(x=>x.truth))].sort((a,b)=>a-b),fixture.goals);
@@ -210,9 +221,24 @@ function main(){
         checkConnected(engine,t,task.truth,name,service[name],reduce);
         calls+=128;
       }
+      for(const name of ["left","right"])
+        checkConnected(engine,t,task.truth,name,alternate[engine].cases[String(j+1)][name],reduce,true);
+    }
+    if(engine!=="reversible"){
+      let count=0;
+      for(const slot of ["front","back","typed"]){
+        const tree=fixture.programs[engine][entries.findIndex(t=>t.slot===slot)];
+        for(const bit of [0,1])for(const side of ["left","right"])for(const mode of [0,1]){
+          const key=[slot,bit,side,mode].join("/");
+          const kernel=[tree[0],tree[1],5+bit,tree[3]];
+          checkConnected(engine,kernel,65535*bit,side,alternate[engine].small[key],reduce,!!mode);
+          count++;
+        }
+      }
+      same(count,Object.keys(alternate[engine].small).length);
     }
     same(calls,source.engines[engine].audit.performance.calls);
-    console.log("M56 independent wiring OK",engine,entries.length,calls);
+    console.log("M56 independent wiring OK",engine,entries.length,calls,"dual",calls/2);
   }
 }
 if(require.main===module)main();

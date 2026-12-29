@@ -1,0 +1,1517 @@
+{
+  "engines": {
+    "IC-P": {
+      "left": {
+        "counts": {
+          "calls": 24576,
+          "cost_dual": 2826240,
+          "cost_original": 2646016,
+          "fixed": 0,
+          "joint_pass": 64,
+          "kernel_checks": 384,
+          "kernel_mismatch": 0,
+          "new_bad": 128,
+          "new_bad_rows": 2048,
+          "new_uncovered": 24,
+          "old_bad": 104,
+          "old_bad_rows": 1024,
+          "predicted_wrong": 0
+        },
+        "lost": [
+          [
+            26,
+            1280,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 34,
+              "input": 32,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            28,
+            4096,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 50,
+              "input": 48,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            29,
+            2560,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 38,
+              "input": 36,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            54,
+            17408,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 42,
+              "input": 40,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            57,
+            40960,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 54,
+              "input": 52,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            80,
+            512,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 38,
+              "input": 36,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            101,
+            8704,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 38,
+              "input": 36,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            108,
+            32768,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 62,
+              "input": 60,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            110,
+            49152,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 58,
+              "input": 56,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            120,
+            768,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 34,
+              "input": 32,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            129,
+            34816,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 46,
+              "input": 44,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            142,
+            12288,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 50,
+              "input": 48,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            151,
+            16384,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 58,
+              "input": 56,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            155,
+            43520,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 38,
+              "input": 36,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            168,
+            2048,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 46,
+              "input": 44,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            169,
+            3072,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 42,
+              "input": 40,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            172,
+            3840,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 34,
+              "input": 32,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            187,
+            4352,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 34,
+              "input": 32,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            213,
+            8192,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 54,
+              "input": 52,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            214,
+            256,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 34,
+              "input": 32,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            224,
+            1024,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 42,
+              "input": 40,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            242,
+            20480,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 50,
+              "input": 48,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            246,
+            21760,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 34,
+              "input": 32,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            256,
+            61440,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 50,
+              "input": 48,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ]
+        ],
+        "new": {
+          "constraints": [
+            3,
+            12,
+            48,
+            192,
+            768,
+            3072,
+            12288,
+            49152,
+            196608,
+            786432,
+            3145728,
+            12582912,
+            50331648,
+            201326592,
+            805306368,
+            3221225472
+          ],
+          "mask": 1431655765,
+          "rows": [
+            0,
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ],
+          "size": 16,
+          "states": 17
+        },
+        "old": {
+          "constraints": [
+            3,
+            12,
+            48,
+            192,
+            768,
+            3072,
+            12288,
+            49152
+          ],
+          "mask": 21845,
+          "rows": [
+            0,
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14
+          ],
+          "size": 8,
+          "states": 9
+        }
+      },
+      "right": {
+        "counts": {
+          "calls": 24576,
+          "cost_dual": 2646016,
+          "cost_original": 2646016,
+          "fixed": 0,
+          "joint_pass": 64,
+          "kernel_checks": 384,
+          "kernel_mismatch": 0,
+          "new_bad": 128,
+          "new_bad_rows": 2048,
+          "new_uncovered": 24,
+          "old_bad": 104,
+          "old_bad_rows": 1024,
+          "predicted_wrong": 0
+        },
+        "lost": [
+          [
+            20,
+            160,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 22,
+              "input": 20,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            35,
+            10,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 6,
+              "input": 4,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            50,
+            68,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 10,
+              "input": 8,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            55,
+            1,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 2,
+              "input": 0,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            63,
+            80,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 18,
+              "input": 16,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            66,
+            16,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 18,
+              "input": 16,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            82,
+            3,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 2,
+              "input": 0,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            93,
+            8,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 14,
+              "input": 12,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            100,
+            34,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 6,
+              "input": 4,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            103,
+            2,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 6,
+              "input": 4,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            112,
+            64,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 26,
+              "input": 24,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            127,
+            192,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 26,
+              "input": 24,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            137,
+            5,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 2,
+              "input": 0,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            153,
+            240,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 18,
+              "input": 16,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            182,
+            85,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 2,
+              "input": 0,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            183,
+            48,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 18,
+              "input": 16,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            193,
+            15,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 2,
+              "input": 0,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            198,
+            4,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 10,
+              "input": 8,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            202,
+            136,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 14,
+              "input": 12,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            215,
+            12,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 10,
+              "input": 8,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            222,
+            32,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 22,
+              "input": 20,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            230,
+            170,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 6,
+              "input": 4,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            234,
+            17,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 2,
+              "input": 0,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ],
+          [
+            249,
+            128,
+            {
+              "actual": "garbage or wrong cell accounting",
+              "expected": 30,
+              "input": 28,
+              "policy": "fifo",
+              "recovered": null
+            }
+          ]
+        ],
+        "new": {
+          "constraints": [
+            3,
+            12,
+            48,
+            192,
+            768,
+            3072,
+            12288,
+            49152,
+            196608,
+            786432,
+            3145728,
+            12582912,
+            50331648,
+            201326592,
+            805306368,
+            3221225472
+          ],
+          "mask": 1431655765,
+          "rows": [
+            0,
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ],
+          "size": 16,
+          "states": 17
+        },
+        "old": {
+          "constraints": [
+            196608,
+            786432,
+            3145728,
+            12582912,
+            50331648,
+            201326592,
+            805306368,
+            3221225472
+          ],
+          "mask": 1431633920,
+          "rows": [
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ],
+          "size": 8,
+          "states": 9
+        }
+      }
+    },
+    "IC-S": {
+      "left": {
+        "counts": {
+          "calls": 24576,
+          "cost_dual": 1687552,
+          "cost_original": 1589248,
+          "fixed": 0,
+          "joint_pass": 64,
+          "kernel_checks": 384,
+          "kernel_mismatch": 0,
+          "new_bad": 128,
+          "new_bad_rows": 1024,
+          "new_uncovered": 24,
+          "old_bad": 104,
+          "old_bad_rows": 512,
+          "predicted_wrong": 0
+        },
+        "lost": [
+          [
+            26,
+            1280,
+            {
+              "actual": 32,
+              "expected": 33,
+              "input": 35,
+              "policy": "fifo",
+              "recovered": 34
+            }
+          ],
+          [
+            28,
+            4096,
+            {
+              "actual": 48,
+              "expected": 49,
+              "input": 51,
+              "policy": "fifo",
+              "recovered": 50
+            }
+          ],
+          [
+            29,
+            2560,
+            {
+              "actual": 36,
+              "expected": 37,
+              "input": 39,
+              "policy": "fifo",
+              "recovered": 38
+            }
+          ],
+          [
+            54,
+            17408,
+            {
+              "actual": 40,
+              "expected": 41,
+              "input": 43,
+              "policy": "fifo",
+              "recovered": 42
+            }
+          ],
+          [
+            57,
+            40960,
+            {
+              "actual": 52,
+              "expected": 53,
+              "input": 55,
+              "policy": "fifo",
+              "recovered": 54
+            }
+          ],
+          [
+            80,
+            512,
+            {
+              "actual": 36,
+              "expected": 37,
+              "input": 39,
+              "policy": "fifo",
+              "recovered": 38
+            }
+          ],
+          [
+            101,
+            8704,
+            {
+              "actual": 36,
+              "expected": 37,
+              "input": 39,
+              "policy": "fifo",
+              "recovered": 38
+            }
+          ],
+          [
+            108,
+            32768,
+            {
+              "actual": 60,
+              "expected": 61,
+              "input": 63,
+              "policy": "fifo",
+              "recovered": 62
+            }
+          ],
+          [
+            110,
+            49152,
+            {
+              "actual": 56,
+              "expected": 57,
+              "input": 59,
+              "policy": "fifo",
+              "recovered": 58
+            }
+          ],
+          [
+            120,
+            768,
+            {
+              "actual": 32,
+              "expected": 33,
+              "input": 35,
+              "policy": "fifo",
+              "recovered": 34
+            }
+          ],
+          [
+            129,
+            34816,
+            {
+              "actual": 44,
+              "expected": 45,
+              "input": 47,
+              "policy": "fifo",
+              "recovered": 46
+            }
+          ],
+          [
+            142,
+            12288,
+            {
+              "actual": 48,
+              "expected": 49,
+              "input": 51,
+              "policy": "fifo",
+              "recovered": 50
+            }
+          ],
+          [
+            151,
+            16384,
+            {
+              "actual": 56,
+              "expected": 57,
+              "input": 59,
+              "policy": "fifo",
+              "recovered": 58
+            }
+          ],
+          [
+            155,
+            43520,
+            {
+              "actual": 36,
+              "expected": 37,
+              "input": 39,
+              "policy": "fifo",
+              "recovered": 38
+            }
+          ],
+          [
+            168,
+            2048,
+            {
+              "actual": 44,
+              "expected": 45,
+              "input": 47,
+              "policy": "fifo",
+              "recovered": 46
+            }
+          ],
+          [
+            169,
+            3072,
+            {
+              "actual": 40,
+              "expected": 41,
+              "input": 43,
+              "policy": "fifo",
+              "recovered": 42
+            }
+          ],
+          [
+            172,
+            3840,
+            {
+              "actual": 32,
+              "expected": 33,
+              "input": 35,
+              "policy": "fifo",
+              "recovered": 34
+            }
+          ],
+          [
+            187,
+            4352,
+            {
+              "actual": 32,
+              "expected": 33,
+              "input": 35,
+              "policy": "fifo",
+              "recovered": 34
+            }
+          ],
+          [
+            213,
+            8192,
+            {
+              "actual": 52,
+              "expected": 53,
+              "input": 55,
+              "policy": "fifo",
+              "recovered": 54
+            }
+          ],
+          [
+            214,
+            256,
+            {
+              "actual": 32,
+              "expected": 33,
+              "input": 35,
+              "policy": "fifo",
+              "recovered": 34
+            }
+          ],
+          [
+            224,
+            1024,
+            {
+              "actual": 40,
+              "expected": 41,
+              "input": 43,
+              "policy": "fifo",
+              "recovered": 42
+            }
+          ],
+          [
+            242,
+            20480,
+            {
+              "actual": 48,
+              "expected": 49,
+              "input": 51,
+              "policy": "fifo",
+              "recovered": 50
+            }
+          ],
+          [
+            246,
+            21760,
+            {
+              "actual": 32,
+              "expected": 33,
+              "input": 35,
+              "policy": "fifo",
+              "recovered": 34
+            }
+          ],
+          [
+            256,
+            61440,
+            {
+              "actual": 48,
+              "expected": 49,
+              "input": 51,
+              "policy": "fifo",
+              "recovered": 50
+            }
+          ]
+        ],
+        "new": {
+          "constraints": [
+            2,
+            8,
+            32,
+            128,
+            512,
+            2048,
+            8192,
+            32768,
+            131072,
+            524288,
+            2097152,
+            8388608,
+            33554432,
+            134217728,
+            536870912,
+            2147483648,
+            5592405,
+            89458005,
+            286348629,
+            353703189,
+            1145328981,
+            1162167621,
+            1347768405,
+            1364283729,
+            1414812756,
+            1426085205,
+            1426412805,
+            1431328080,
+            1431634005,
+            1431638289,
+            1431651396,
+            1431655680
+          ],
+          "mask": 2863312555,
+          "rows": [
+            0,
+            1,
+            3,
+            5,
+            7,
+            9,
+            10,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29,
+            31
+          ],
+          "size": 18,
+          "states": 57
+        },
+        "old": {
+          "constraints": [
+            2,
+            8,
+            32,
+            128,
+            512,
+            2048,
+            8192,
+            32768,
+            85,
+            4369,
+            17476,
+            21760
+          ],
+          "mask": 44715,
+          "rows": [
+            0,
+            1,
+            3,
+            5,
+            7,
+            9,
+            10,
+            11,
+            13,
+            15
+          ],
+          "size": 10,
+          "states": 13
+        }
+      },
+      "right": {
+        "counts": {
+          "calls": 24576,
+          "cost_dual": 1589248,
+          "cost_original": 1589248,
+          "fixed": 0,
+          "joint_pass": 64,
+          "kernel_checks": 384,
+          "kernel_mismatch": 0,
+          "new_bad": 128,
+          "new_bad_rows": 1024,
+          "new_uncovered": 24,
+          "old_bad": 104,
+          "old_bad_rows": 512,
+          "predicted_wrong": 0
+        },
+        "lost": [
+          [
+            20,
+            160,
+            {
+              "actual": 20,
+              "expected": 21,
+              "input": 23,
+              "policy": "fifo",
+              "recovered": 22
+            }
+          ],
+          [
+            35,
+            10,
+            {
+              "actual": 4,
+              "expected": 5,
+              "input": 7,
+              "policy": "fifo",
+              "recovered": 6
+            }
+          ],
+          [
+            50,
+            68,
+            {
+              "actual": 8,
+              "expected": 9,
+              "input": 11,
+              "policy": "fifo",
+              "recovered": 10
+            }
+          ],
+          [
+            55,
+            1,
+            {
+              "actual": 0,
+              "expected": 1,
+              "input": 3,
+              "policy": "fifo",
+              "recovered": 2
+            }
+          ],
+          [
+            63,
+            80,
+            {
+              "actual": 16,
+              "expected": 17,
+              "input": 19,
+              "policy": "fifo",
+              "recovered": 18
+            }
+          ],
+          [
+            66,
+            16,
+            {
+              "actual": 16,
+              "expected": 17,
+              "input": 19,
+              "policy": "fifo",
+              "recovered": 18
+            }
+          ],
+          [
+            82,
+            3,
+            {
+              "actual": 0,
+              "expected": 1,
+              "input": 3,
+              "policy": "fifo",
+              "recovered": 2
+            }
+          ],
+          [
+            93,
+            8,
+            {
+              "actual": 12,
+              "expected": 13,
+              "input": 15,
+              "policy": "fifo",
+              "recovered": 14
+            }
+          ],
+          [
+            100,
+            34,
+            {
+              "actual": 4,
+              "expected": 5,
+              "input": 7,
+              "policy": "fifo",
+              "recovered": 6
+            }
+          ],
+          [
+            103,
+            2,
+            {
+              "actual": 4,
+              "expected": 5,
+              "input": 7,
+              "policy": "fifo",
+              "recovered": 6
+            }
+          ],
+          [
+            112,
+            64,
+            {
+              "actual": 24,
+              "expected": 25,
+              "input": 27,
+              "policy": "fifo",
+              "recovered": 26
+            }
+          ],
+          [
+            127,
+            192,
+            {
+              "actual": 24,
+              "expected": 25,
+              "input": 27,
+              "policy": "fifo",
+              "recovered": 26
+            }
+          ],
+          [
+            137,
+            5,
+            {
+              "actual": 0,
+              "expected": 1,
+              "input": 3,
+              "policy": "fifo",
+              "recovered": 2
+            }
+          ],
+          [
+            153,
+            240,
+            {
+              "actual": 16,
+              "expected": 17,
+              "input": 19,
+              "policy": "fifo",
+              "recovered": 18
+            }
+          ],
+          [
+            182,
+            85,
+            {
+              "actual": 0,
+              "expected": 1,
+              "input": 3,
+              "policy": "fifo",
+              "recovered": 2
+            }
+          ],
+          [
+            183,
+            48,
+            {
+              "actual": 16,
+              "expected": 17,
+              "input": 19,
+              "policy": "fifo",
+              "recovered": 18
+            }
+          ],
+          [
+            193,
+            15,
+            {
+              "actual": 0,
+              "expected": 1,
+              "input": 3,
+              "policy": "fifo",
+              "recovered": 2
+            }
+          ],
+          [
+            198,
+            4,
+            {
+              "actual": 8,
+              "expected": 9,
+              "input": 11,
+              "policy": "fifo",
+              "recovered": 10
+            }
+          ],
+          [
+            202,
+            136,
+            {
+              "actual": 12,
+              "expected": 13,
+              "input": 15,
+              "policy": "fifo",
+              "recovered": 14
+            }
+          ],
+          [
+            215,
+            12,
+            {
+              "actual": 8,
+              "expected": 9,
+              "input": 11,
+              "policy": "fifo",
+              "recovered": 10
+            }
+          ],
+          [
+            222,
+            32,
+            {
+              "actual": 20,
+              "expected": 21,
+              "input": 23,
+              "policy": "fifo",
+              "recovered": 22
+            }
+          ],
+          [
+            230,
+            170,
+            {
+              "actual": 4,
+              "expected": 5,
+              "input": 7,
+              "policy": "fifo",
+              "recovered": 6
+            }
+          ],
+          [
+            234,
+            17,
+            {
+              "actual": 0,
+              "expected": 1,
+              "input": 3,
+              "policy": "fifo",
+              "recovered": 2
+            }
+          ],
+          [
+            249,
+            128,
+            {
+              "actual": 28,
+              "expected": 29,
+              "input": 31,
+              "policy": "fifo",
+              "recovered": 30
+            }
+          ]
+        ],
+        "new": {
+          "constraints": [
+            2,
+            8,
+            32,
+            128,
+            512,
+            2048,
+            8192,
+            32768,
+            131072,
+            524288,
+            2097152,
+            8388608,
+            33554432,
+            134217728,
+            536870912,
+            2147483648,
+            5592405,
+            89458005,
+            286348629,
+            353703189,
+            1145328981,
+            1162167621,
+            1347768405,
+            1364283729,
+            1414812756,
+            1426085205,
+            1426412805,
+            1431328080,
+            1431634005,
+            1431638289,
+            1431651396,
+            1431655680
+          ],
+          "mask": 2863312555,
+          "rows": [
+            0,
+            1,
+            3,
+            5,
+            7,
+            9,
+            10,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29,
+            31
+          ],
+          "size": 18,
+          "states": 57
+        },
+        "old": {
+          "constraints": [
+            131072,
+            524288,
+            2097152,
+            8388608,
+            33554432,
+            134217728,
+            536870912,
+            2147483648,
+            5570560,
+            286326784,
+            1145307136,
+            1426063360
+          ],
+          "mask": 2930442240,
+          "rows": [
+            16,
+            17,
+            19,
+            21,
+            23,
+            25,
+            26,
+            27,
+            29,
+            31
+          ],
+          "size": 10,
+          "states": 13
+        }
+      }
+    },
+    "reversible": {
+      "left": {
+        "counts": {
+          "calls": 24576,
+          "cost_dual": 786432,
+          "cost_original": 786432,
+          "fixed": 0,
+          "joint_pass": 192,
+          "new_bad": 0,
+          "new_bad_rows": 0,
+          "new_uncovered": 0,
+          "old_bad": 0,
+          "old_bad_rows": 0,
+          "predicted_wrong": 0
+        },
+        "lost": [],
+        "new": {
+          "constraints": [],
+          "mask": 0,
+          "rows": [],
+          "size": 0,
+          "states": 1
+        },
+        "old": {
+          "constraints": [],
+          "mask": 0,
+          "rows": [],
+          "size": 0,
+          "states": 1
+        }
+      },
+      "right": {
+        "counts": {
+          "calls": 24576,
+          "cost_dual": 737280,
+          "cost_original": 737280,
+          "fixed": 0,
+          "joint_pass": 192,
+          "new_bad": 0,
+          "new_bad_rows": 0,
+          "new_uncovered": 0,
+          "old_bad": 0,
+          "old_bad_rows": 0,
+          "predicted_wrong": 0
+        },
+        "lost": [],
+        "new": {
+          "constraints": [],
+          "mask": 0,
+          "rows": [],
+          "size": 0,
+          "states": 1
+        },
+        "old": {
+          "constraints": [],
+          "mask": 0,
+          "rows": [],
+          "size": 0,
+          "states": 1
+        }
+      }
+    }
+  },
+  "prediction": "92b65f816bdce3a8c7329991636f346c9613601612d6c73d7db9e3a70a75be7d",
+  "protocol": "288289394c45a0f6ab2ba9e7ff9c81c5b64160a24ebc4c5ab5493a5c1cf1295d",
+  "raw_sha256": "57b8d893f58f29a88b94c09590a3385191d38fc60ea7cc802bbc11c0667d69cb"
+}

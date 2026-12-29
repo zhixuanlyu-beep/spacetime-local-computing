@@ -31,6 +31,8 @@ class Meter:
     def __init__(self, probes, services, names):
         self._probes = probes
         self._services = services
+        if not names or len(set(names)) != len(names) or "open" in names:
+            raise ValueError("invalid demand")
         self.names = names
         self.log = []
         self.total = 0
@@ -40,7 +42,9 @@ class Meter:
         self.total += amount
 
     def probe(self, position):
-        if position != len(self.log)+1:
+        if self.log and "result" not in self.record:
+            raise ValueError("previous candidate has not finished")
+        if position != len(self.log)+1 or position > len(self._probes):
             raise ValueError("nonsequential standalone probe")
         self.pos = position
         self.seen = Counter()
@@ -51,7 +55,9 @@ class Meter:
         return entry["truth"]
 
     def query(self, phase, name, mask):
-        if not 0 < mask <= ALL or self.seen[name] & mask:
+        if not self.log or "result" in self.record:
+            raise ValueError("no active candidate")
+        if type(mask) is not int or not 0 < mask <= ALL or self.seen[name] & mask:
             raise ValueError("empty, out of range or duplicate group")
         if self.record["truth"] is None:
             raise ValueError("invalid standalone core")
@@ -68,7 +74,10 @@ class Meter:
         return failed
 
     def finish(self, result, added=None):
-        if result == "deliver" and (any(self.seen[name] != ALL for name in self.names)
+        if not self.log or "result" in self.record:
+            raise ValueError("no active candidate")
+        if result == "deliver" and (self.record["truth"] is None
+                                    or any(self.seen[name] != ALL for name in self.names)
                                     or any(line[-1] for line in self.record["charges"])):
             raise ArithmeticError("cannot deliver an unverified service")
         self.record.update(result=result, end=self.total)
