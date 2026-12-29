@@ -1,0 +1,3950 @@
+{
+  "format": 1,
+  "protocol": "a45c78d538b3a5ec803dc47c72d58468eff1560f2d0111ace20c19a8912cde85",
+  "raw_sha256": {
+    "M56-contracts.json.gz": "819635c348a0bd75ff9306e3af5e3b5f39fe568718a5c85ffd8106e1e61957e4"
+  },
+  "result": {
+    "contexts": [
+      "tap",
+      "left",
+      "right",
+      "choose"
+    ],
+    "engines": {
+      "IC-P": {
+        "audit": {
+          "bad_rows": 2048,
+          "contexts": {
+            "choose": {
+              "bad_rows": 2048,
+              "calls": 24576,
+              "failures": 128,
+              "forward": 4435968,
+              "not_restored": 0,
+              "returns": 16384,
+              "reverse": 2867200,
+              "undecodable": 8192,
+              "work": 7303168
+            },
+            "left": {
+              "bad_rows": 1024,
+              "calls": 24576,
+              "failures": 104,
+              "forward": 4393984,
+              "not_restored": 0,
+              "returns": 20480,
+              "reverse": 3460096,
+              "undecodable": 4096,
+              "work": 7854080
+            },
+            "right": {
+              "bad_rows": 1024,
+              "calls": 24576,
+              "failures": 104,
+              "forward": 4393984,
+              "not_restored": 0,
+              "returns": 20480,
+              "reverse": 3445760,
+              "undecodable": 4096,
+              "work": 7839744
+            },
+            "tap": {
+              "bad_rows": 2048,
+              "calls": 24576,
+              "failures": 128,
+              "forward": 4036608,
+              "not_restored": 0,
+              "returns": 16384,
+              "reverse": 2473984,
+              "undecodable": 8192,
+              "work": 6510592
+            }
+          },
+          "counts": {
+            "ok": 192,
+            "target": 64
+          },
+          "distinct": 64,
+          "maximum": {
+            "initial": 160,
+            "peak": 172
+          },
+          "noncanonical": 128,
+          "open_events": 1036288,
+          "patterns": {
+            "0000": 80,
+            "0010": 24,
+            "0100": 24,
+            "1111": 64
+          },
+          "peak_probe": 133,
+          "performance": {
+            "bad_rows": 6144,
+            "calls": 98304,
+            "failures": 464,
+            "forward": 17260544,
+            "not_restored": 0,
+            "returns": 73728,
+            "reverse": 12247040,
+            "undecodable": 24576,
+            "work": 29507584
+          },
+          "probe_events": 1745184,
+          "standalone": 192
+        },
+        "requests": {
+          "all": {
+            "attainable": 64,
+            "filters": {
+              "open": {
+                "miss": 0,
+                "permit": 64,
+                "refuse": 0,
+                "reject": 128
+              },
+              "standalone": {
+                "miss": 128,
+                "permit": 64,
+                "refuse": 0,
+                "reject": 0
+              },
+              "two": {
+                "miss": 64,
+                "permit": 64,
+                "refuse": 0,
+                "reject": 64
+              },
+              "used": {
+                "miss": 0,
+                "permit": 64,
+                "refuse": 0,
+                "reject": 128
+              }
+            },
+            "policies": {
+              "first": {
+                "available": 20,
+                "decisions": {
+                  "deliver": 20,
+                  "failed": 44,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 44,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1745184,
+                  "validate": 4755180
+                },
+                "prefixes": [
+                  14,
+                  20,
+                  20,
+                  20
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 6500364
+              },
+              "full": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 66,
+                  "invalid": 64,
+                  "skip": 62
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1745184,
+                  "validate": 12609380
+                },
+                "prefixes": [
+                  16,
+                  30,
+                  45,
+                  64
+                ],
+                "retained": 0,
+                "retries": 66,
+                "work": 14354564
+              },
+              "learn": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 14,
+                  "invalid": 64,
+                  "reject": 52,
+                  "skip": 62
+                },
+                "escaped": 14,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1745184,
+                  "screen": 2313544,
+                  "validate": 9406376
+                },
+                "prefixes": [
+                  17,
+                  32,
+                  49,
+                  64
+                ],
+                "retained": 22,
+                "retries": 66,
+                "work": 13465104
+              },
+              "open": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "reject": 66,
+                  "skip": 62
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "open": 690904,
+                  "probe": 1745184,
+                  "validate": 10436608
+                },
+                "prefixes": [
+                  18,
+                  34,
+                  53,
+                  64
+                ],
+                "retained": 0,
+                "retries": 66,
+                "work": 12872696
+              },
+              "stream": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 66,
+                  "invalid": 64,
+                  "skip": 62
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1745184,
+                  "validate": 11030378
+                },
+                "prefixes": [
+                  18,
+                  34,
+                  53,
+                  64
+                ],
+                "retained": 0,
+                "retries": 66,
+                "work": 12775562
+              },
+              "two": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 37,
+                  "invalid": 64,
+                  "reject": 29,
+                  "skip": 62
+                },
+                "escaped": 37,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1745184,
+                  "screen": 1073382,
+                  "validate": 11064746
+                },
+                "prefixes": [
+                  17,
+                  31,
+                  47,
+                  64
+                ],
+                "retained": 8,
+                "retries": 66,
+                "work": 13883312
+              },
+              "used": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "reject": 66,
+                  "skip": 62
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "open": 690904,
+                  "probe": 1745184,
+                  "validate": 10436608
+                },
+                "prefixes": [
+                  18,
+                  34,
+                  53,
+                  64
+                ],
+                "retained": 0,
+                "retries": 66,
+                "work": 12872696
+              }
+            },
+            "preferred": []
+          },
+          "both": {
+            "attainable": 64,
+            "filters": {
+              "open": {
+                "miss": 0,
+                "permit": 64,
+                "refuse": 0,
+                "reject": 128
+              },
+              "standalone": {
+                "miss": 128,
+                "permit": 64,
+                "refuse": 0,
+                "reject": 0
+              },
+              "two": {
+                "miss": 64,
+                "permit": 64,
+                "refuse": 0,
+                "reject": 64
+              },
+              "used": {
+                "miss": 0,
+                "permit": 64,
+                "refuse": 0,
+                "reject": 128
+              }
+            },
+            "policies": {
+              "first": {
+                "available": 20,
+                "decisions": {
+                  "deliver": 20,
+                  "failed": 44,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 44,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1745184,
+                  "validate": 3880620
+                },
+                "prefixes": [
+                  13,
+                  20,
+                  20,
+                  20
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 5625804
+              },
+              "full": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 66,
+                  "invalid": 64,
+                  "skip": 62
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1745184,
+                  "validate": 8557670
+                },
+                "prefixes": [
+                  17,
+                  27,
+                  42,
+                  64
+                ],
+                "retained": 0,
+                "retries": 66,
+                "work": 10302854
+              },
+              "learn": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 14,
+                  "invalid": 64,
+                  "reject": 52,
+                  "skip": 62
+                },
+                "escaped": 14,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1745184,
+                  "screen": 1870888,
+                  "validate": 4897620
+                },
+                "prefixes": [
+                  18,
+                  35,
+                  57,
+                  64
+                ],
+                "retained": 18,
+                "retries": 66,
+                "work": 8513692
+              },
+              "open": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "reject": 66,
+                  "skip": 62
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "open": 690904,
+                  "probe": 1745184,
+                  "validate": 5292032
+                },
+                "prefixes": [
+                  22,
+                  41,
+                  64,
+                  64
+                ],
+                "retained": 0,
+                "retries": 66,
+                "work": 7728120
+              },
+              "stream": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 66,
+                  "invalid": 64,
+                  "skip": 62
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1745184,
+                  "validate": 6543074
+                },
+                "prefixes": [
+                  19,
+                  36,
+                  59,
+                  64
+                ],
+                "retained": 0,
+                "retries": 66,
+                "work": 8288258
+              },
+              "two": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 37,
+                  "invalid": 64,
+                  "reject": 29,
+                  "skip": 62
+                },
+                "escaped": 37,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1745184,
+                  "screen": 570006,
+                  "validate": 6992680
+                },
+                "prefixes": [
+                  18,
+                  31,
+                  50,
+                  64
+                ],
+                "retained": 4,
+                "retries": 66,
+                "work": 9307870
+              },
+              "used": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "reject": 66,
+                  "skip": 62
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "open": 690904,
+                  "probe": 1745184,
+                  "validate": 5292032
+                },
+                "prefixes": [
+                  22,
+                  41,
+                  64,
+                  64
+                ],
+                "retained": 0,
+                "retries": 66,
+                "work": 7728120
+              }
+            },
+            "preferred": [
+              "open",
+              "used"
+            ]
+          },
+          "choose": {
+            "attainable": 64,
+            "filters": {
+              "open": {
+                "miss": 0,
+                "permit": 64,
+                "refuse": 0,
+                "reject": 128
+              },
+              "standalone": {
+                "miss": 128,
+                "permit": 64,
+                "refuse": 0,
+                "reject": 0
+              },
+              "two": {
+                "miss": 64,
+                "permit": 64,
+                "refuse": 0,
+                "reject": 64
+              },
+              "used": {
+                "miss": 0,
+                "permit": 64,
+                "refuse": 0,
+                "reject": 128
+              }
+            },
+            "policies": {
+              "first": {
+                "available": 20,
+                "decisions": {
+                  "deliver": 20,
+                  "failed": 44,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 44,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1745184,
+                  "validate": 2522364
+                },
+                "prefixes": [
+                  13,
+                  18,
+                  20,
+                  20
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 4267548
+              },
+              "full": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 66,
+                  "invalid": 64,
+                  "skip": 62
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1745184,
+                  "validate": 5166344
+                },
+                "prefixes": [
+                  17,
+                  27,
+                  42,
+                  64
+                ],
+                "retained": 0,
+                "retries": 66,
+                "work": 6911528
+              },
+              "learn": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 14,
+                  "invalid": 64,
+                  "reject": 52,
+                  "skip": 62
+                },
+                "escaped": 14,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1745184,
+                  "screen": 1947312,
+                  "validate": 2120752
+                },
+                "prefixes": [
+                  18,
+                  34,
+                  55,
+                  64
+                ],
+                "retained": 16,
+                "retries": 66,
+                "work": 5813248
+              },
+              "open": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "reject": 66,
+                  "skip": 62
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "open": 690904,
+                  "probe": 1745184,
+                  "validate": 2768896
+                },
+                "prefixes": [
+                  22,
+                  41,
+                  63,
+                  64
+                ],
+                "retained": 0,
+                "retries": 66,
+                "work": 5204984
+              },
+              "stream": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 66,
+                  "invalid": 64,
+                  "skip": 62
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1745184,
+                  "validate": 3442204
+                },
+                "prefixes": [
+                  22,
+                  40,
+                  64,
+                  64
+                ],
+                "retained": 0,
+                "retries": 66,
+                "work": 5187388
+              },
+              "two": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 37,
+                  "invalid": 64,
+                  "reject": 29,
+                  "skip": 62
+                },
+                "escaped": 37,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1745184,
+                  "screen": 313384,
+                  "validate": 4026780
+                },
+                "prefixes": [
+                  18,
+                  31,
+                  52,
+                  64
+                ],
+                "retained": 2,
+                "retries": 66,
+                "work": 6085348
+              },
+              "used": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "reject": 66,
+                  "skip": 62
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "open": 690904,
+                  "probe": 1745184,
+                  "validate": 2768896
+                },
+                "prefixes": [
+                  22,
+                  41,
+                  63,
+                  64
+                ],
+                "retained": 0,
+                "retries": 66,
+                "work": 5204984
+              }
+            },
+            "preferred": [
+              "open",
+              "used"
+            ]
+          },
+          "left": {
+            "attainable": 64,
+            "filters": {
+              "open": {
+                "miss": 0,
+                "permit": 64,
+                "refuse": 24,
+                "reject": 104
+              },
+              "standalone": {
+                "miss": 104,
+                "permit": 88,
+                "refuse": 0,
+                "reject": 0
+              },
+              "two": {
+                "miss": 40,
+                "permit": 88,
+                "refuse": 0,
+                "reject": 64
+              },
+              "used": {
+                "miss": 0,
+                "permit": 88,
+                "refuse": 0,
+                "reject": 104
+              }
+            },
+            "policies": {
+              "first": {
+                "available": 29,
+                "decisions": {
+                  "deliver": 29,
+                  "failed": 35,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 35,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1745184,
+                  "validate": 2653112
+                },
+                "prefixes": [
+                  16,
+                  25,
+                  29,
+                  29
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 4398296
+              },
+              "full": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 50,
+                  "invalid": 64,
+                  "skip": 78
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1745184,
+                  "validate": 4674980
+                },
+                "prefixes": [
+                  17,
+                  30,
+                  45,
+                  64
+                ],
+                "retained": 0,
+                "retries": 50,
+                "work": 6420164
+              },
+              "learn": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 7,
+                  "invalid": 64,
+                  "reject": 43,
+                  "skip": 78
+                },
+                "escaped": 7,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1745184,
+                  "screen": 1017626,
+                  "validate": 2301890
+                },
+                "prefixes": [
+                  21,
+                  40,
+                  61,
+                  64
+                ],
+                "retained": 9,
+                "retries": 50,
+                "work": 5064700
+              },
+              "open": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "reject": 66,
+                  "skip": 62
+                },
+                "escaped": 0,
+                "false_refusals": 13,
+                "phases": {
+                  "open": 690904,
+                  "probe": 1745184,
+                  "validate": 2646016
+                },
+                "prefixes": [
+                  21,
+                  38,
+                  60,
+                  64
+                ],
+                "retained": 0,
+                "retries": 66,
+                "work": 5082104
+              },
+              "stream": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 50,
+                  "invalid": 64,
+                  "skip": 78
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1745184,
+                  "validate": 2923060
+                },
+                "prefixes": [
+                  23,
+                  44,
+                  64,
+                  64
+                ],
+                "retained": 0,
+                "retries": 50,
+                "work": 4668244
+              },
+              "two": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 24,
+                  "invalid": 64,
+                  "reject": 26,
+                  "skip": 78
+                },
+                "escaped": 24,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1745184,
+                  "screen": 270284,
+                  "validate": 3454134
+                },
+                "prefixes": [
+                  20,
+                  35,
+                  56,
+                  64
+                ],
+                "retained": 2,
+                "retries": 50,
+                "work": 5469602
+              },
+              "used": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "reject": 50,
+                  "skip": 78
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "open": 299288,
+                  "probe": 1745184,
+                  "validate": 2690000
+                },
+                "prefixes": [
+                  24,
+                  44,
+                  64,
+                  64
+                ],
+                "retained": 0,
+                "retries": 50,
+                "work": 4734472
+              }
+            },
+            "preferred": []
+          },
+          "right": {
+            "attainable": 64,
+            "filters": {
+              "open": {
+                "miss": 0,
+                "permit": 64,
+                "refuse": 24,
+                "reject": 104
+              },
+              "standalone": {
+                "miss": 104,
+                "permit": 88,
+                "refuse": 0,
+                "reject": 0
+              },
+              "two": {
+                "miss": 104,
+                "permit": 88,
+                "refuse": 0,
+                "reject": 0
+              },
+              "used": {
+                "miss": 0,
+                "permit": 88,
+                "refuse": 0,
+                "reject": 104
+              }
+            },
+            "policies": {
+              "first": {
+                "available": 27,
+                "decisions": {
+                  "deliver": 27,
+                  "failed": 37,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 37,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1745184,
+                  "validate": 2645812
+                },
+                "prefixes": [
+                  13,
+                  24,
+                  27,
+                  27
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 4390996
+              },
+              "full": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 52,
+                  "invalid": 64,
+                  "skip": 76
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1745184,
+                  "validate": 4753184
+                },
+                "prefixes": [
+                  16,
+                  31,
+                  44,
+                  64
+                ],
+                "retained": 0,
+                "retries": 52,
+                "work": 6498368
+              },
+              "learn": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 7,
+                  "invalid": 64,
+                  "reject": 45,
+                  "skip": 76
+                },
+                "escaped": 7,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1745184,
+                  "screen": 1099880,
+                  "validate": 2271528
+                },
+                "prefixes": [
+                  19,
+                  40,
+                  61,
+                  64
+                ],
+                "retained": 9,
+                "retries": 52,
+                "work": 5116592
+              },
+              "open": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "reject": 66,
+                  "skip": 62
+                },
+                "escaped": 0,
+                "false_refusals": 11,
+                "phases": {
+                  "open": 690904,
+                  "probe": 1745184,
+                  "validate": 2646016
+                },
+                "prefixes": [
+                  21,
+                  39,
+                  61,
+                  64
+                ],
+                "retained": 0,
+                "retries": 66,
+                "work": 5082104
+              },
+              "stream": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 52,
+                  "invalid": 64,
+                  "skip": 76
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1745184,
+                  "validate": 4132116
+                },
+                "prefixes": [
+                  18,
+                  34,
+                  50,
+                  64
+                ],
+                "retained": 0,
+                "retries": 52,
+                "work": 5877300
+              },
+              "two": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 52,
+                  "invalid": 64,
+                  "skip": 76
+                },
+                "escaped": 52,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1745184,
+                  "screen": 306192,
+                  "validate": 4446992
+                },
+                "prefixes": [
+                  16,
+                  31,
+                  44,
+                  64
+                ],
+                "retained": 2,
+                "retries": 52,
+                "work": 6498368
+              },
+              "used": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "reject": 52,
+                  "skip": 76
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "open": 309792,
+                  "probe": 1745184,
+                  "validate": 2683504
+                },
+                "prefixes": [
+                  24,
+                  44,
+                  64,
+                  64
+                ],
+                "retained": 0,
+                "retries": 52,
+                "work": 4738480
+              }
+            },
+            "preferred": [
+              "learn",
+              "open",
+              "used"
+            ]
+          },
+          "tap": {
+            "attainable": 64,
+            "filters": {
+              "open": {
+                "miss": 0,
+                "permit": 64,
+                "refuse": 0,
+                "reject": 128
+              },
+              "standalone": {
+                "miss": 128,
+                "permit": 64,
+                "refuse": 0,
+                "reject": 0
+              },
+              "two": {
+                "miss": 64,
+                "permit": 64,
+                "refuse": 0,
+                "reject": 64
+              },
+              "used": {
+                "miss": 0,
+                "permit": 64,
+                "refuse": 0,
+                "reject": 128
+              }
+            },
+            "policies": {
+              "first": {
+                "available": 20,
+                "decisions": {
+                  "deliver": 20,
+                  "failed": 44,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 44,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1745184,
+                  "validate": 2236140
+                },
+                "prefixes": [
+                  13,
+                  18,
+                  20,
+                  20
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 3981324
+              },
+              "full": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 66,
+                  "invalid": 64,
+                  "skip": 62
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1745184,
+                  "validate": 4548452
+                },
+                "prefixes": [
+                  17,
+                  27,
+                  42,
+                  64
+                ],
+                "retained": 0,
+                "retries": 66,
+                "work": 6293636
+              },
+              "learn": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 14,
+                  "invalid": 64,
+                  "reject": 52,
+                  "skip": 62
+                },
+                "escaped": 14,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1745184,
+                  "screen": 1707400,
+                  "validate": 1834920
+                },
+                "prefixes": [
+                  18,
+                  34,
+                  55,
+                  64
+                ],
+                "retained": 16,
+                "retries": 66,
+                "work": 5287504
+              },
+              "open": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "reject": 66,
+                  "skip": 62
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "open": 690904,
+                  "probe": 1745184,
+                  "validate": 2375680
+                },
+                "prefixes": [
+                  22,
+                  40,
+                  62,
+                  64
+                ],
+                "retained": 0,
+                "retries": 66,
+                "work": 4811768
+              },
+              "stream": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 66,
+                  "invalid": 64,
+                  "skip": 62
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1745184,
+                  "validate": 2969450
+                },
+                "prefixes": [
+                  22,
+                  40,
+                  64,
+                  64
+                ],
+                "retained": 0,
+                "retries": 66,
+                "work": 4714634
+              },
+              "two": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 37,
+                  "invalid": 64,
+                  "reject": 29,
+                  "skip": 62
+                },
+                "escaped": 37,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1745184,
+                  "screen": 279622,
+                  "validate": 3493290
+                },
+                "prefixes": [
+                  18,
+                  31,
+                  52,
+                  64
+                ],
+                "retained": 2,
+                "retries": 66,
+                "work": 5518096
+              },
+              "used": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "reject": 66,
+                  "skip": 62
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "open": 690904,
+                  "probe": 1745184,
+                  "validate": 2375680
+                },
+                "prefixes": [
+                  22,
+                  40,
+                  62,
+                  64
+                ],
+                "retained": 0,
+                "retries": 66,
+                "work": 4811768
+              }
+            },
+            "preferred": []
+          }
+        }
+      },
+      "IC-S": {
+        "audit": {
+          "bad_rows": 1024,
+          "contexts": {
+            "choose": {
+              "bad_rows": 1024,
+              "calls": 24576,
+              "failures": 128,
+              "forward": 2516992,
+              "not_restored": 2048,
+              "returns": 24576,
+              "reverse": 2514944,
+              "undecodable": 0,
+              "work": 5031936
+            },
+            "left": {
+              "bad_rows": 512,
+              "calls": 24576,
+              "failures": 104,
+              "forward": 2397184,
+              "not_restored": 1024,
+              "returns": 24576,
+              "reverse": 2417664,
+              "undecodable": 0,
+              "work": 4814848
+            },
+            "right": {
+              "bad_rows": 512,
+              "calls": 24576,
+              "failures": 104,
+              "forward": 2397184,
+              "not_restored": 1024,
+              "returns": 24576,
+              "reverse": 2417664,
+              "undecodable": 0,
+              "work": 4814848
+            },
+            "tap": {
+              "bad_rows": 1024,
+              "calls": 24576,
+              "failures": 128,
+              "forward": 2156544,
+              "not_restored": 2048,
+              "returns": 24576,
+              "reverse": 2172928,
+              "undecodable": 0,
+              "work": 4329472
+            }
+          },
+          "counts": {
+            "ok": 192,
+            "target": 64
+          },
+          "distinct": 64,
+          "maximum": {
+            "initial": 106,
+            "peak": 116
+          },
+          "noncanonical": 128,
+          "open_events": 579584,
+          "patterns": {
+            "0000": 80,
+            "0010": 24,
+            "0100": 24,
+            "1111": 64
+          },
+          "peak_probe": 91,
+          "performance": {
+            "bad_rows": 3072,
+            "calls": 98304,
+            "failures": 464,
+            "forward": 9467904,
+            "not_restored": 6144,
+            "returns": 98304,
+            "reverse": 9523200,
+            "undecodable": 0,
+            "work": 18991104
+          },
+          "probe_events": 1016096,
+          "standalone": 192
+        },
+        "requests": {
+          "all": {
+            "attainable": 64,
+            "filters": {
+              "open": {
+                "miss": 0,
+                "permit": 64,
+                "refuse": 0,
+                "reject": 128
+              },
+              "standalone": {
+                "miss": 128,
+                "permit": 64,
+                "refuse": 0,
+                "reject": 0
+              },
+              "two": {
+                "miss": 64,
+                "permit": 64,
+                "refuse": 0,
+                "reject": 64
+              },
+              "used": {
+                "miss": 0,
+                "permit": 64,
+                "refuse": 0,
+                "reject": 128
+              }
+            },
+            "policies": {
+              "first": {
+                "available": 20,
+                "decisions": {
+                  "deliver": 20,
+                  "failed": 44,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 44,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1016096,
+                  "validate": 2943496
+                },
+                "prefixes": [
+                  14,
+                  20,
+                  20,
+                  20
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 3959592
+              },
+              "full": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 66,
+                  "invalid": 64,
+                  "skip": 62
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1016096,
+                  "validate": 7738712
+                },
+                "prefixes": [
+                  16,
+                  29,
+                  45,
+                  64
+                ],
+                "retained": 0,
+                "retries": 66,
+                "work": 8754808
+              },
+              "learn": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 16,
+                  "invalid": 64,
+                  "reject": 50,
+                  "skip": 62
+                },
+                "escaped": 16,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1016096,
+                  "screen": 1577516,
+                  "validate": 5583428
+                },
+                "prefixes": [
+                  17,
+                  32,
+                  49,
+                  64
+                ],
+                "retained": 24,
+                "retries": 66,
+                "work": 8177040
+              },
+              "open": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "reject": 66,
+                  "skip": 62
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "open": 385716,
+                  "probe": 1016096,
+                  "validate": 6258688
+                },
+                "prefixes": [
+                  18,
+                  35,
+                  54,
+                  64
+                ],
+                "retained": 0,
+                "retries": 66,
+                "work": 7660500
+              },
+              "stream": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 66,
+                  "invalid": 64,
+                  "skip": 62
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1016096,
+                  "validate": 6631772
+                },
+                "prefixes": [
+                  18,
+                  35,
+                  54,
+                  64
+                ],
+                "retained": 0,
+                "retries": 66,
+                "work": 7647868
+              },
+              "two": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 37,
+                  "invalid": 64,
+                  "reject": 29,
+                  "skip": 62
+                },
+                "escaped": 37,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1016096,
+                  "screen": 670036,
+                  "validate": 6622924
+                },
+                "prefixes": [
+                  17,
+                  31,
+                  49,
+                  64
+                ],
+                "retained": 8,
+                "retries": 66,
+                "work": 8309056
+              },
+              "used": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "reject": 66,
+                  "skip": 62
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "open": 385716,
+                  "probe": 1016096,
+                  "validate": 6258688
+                },
+                "prefixes": [
+                  18,
+                  35,
+                  54,
+                  64
+                ],
+                "retained": 0,
+                "retries": 66,
+                "work": 7660500
+              }
+            },
+            "preferred": []
+          },
+          "both": {
+            "attainable": 64,
+            "filters": {
+              "open": {
+                "miss": 0,
+                "permit": 64,
+                "refuse": 0,
+                "reject": 128
+              },
+              "standalone": {
+                "miss": 128,
+                "permit": 64,
+                "refuse": 0,
+                "reject": 0
+              },
+              "two": {
+                "miss": 64,
+                "permit": 64,
+                "refuse": 0,
+                "reject": 64
+              },
+              "used": {
+                "miss": 0,
+                "permit": 64,
+                "refuse": 0,
+                "reject": 128
+              }
+            },
+            "policies": {
+              "first": {
+                "available": 20,
+                "decisions": {
+                  "deliver": 20,
+                  "failed": 44,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 44,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1016096,
+                  "validate": 2321272
+                },
+                "prefixes": [
+                  13,
+                  20,
+                  20,
+                  20
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 3337368
+              },
+              "full": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 66,
+                  "invalid": 64,
+                  "skip": 62
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1016096,
+                  "validate": 5151460
+                },
+                "prefixes": [
+                  17,
+                  27,
+                  42,
+                  64
+                ],
+                "retained": 0,
+                "retries": 66,
+                "work": 6167556
+              },
+              "learn": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 16,
+                  "invalid": 64,
+                  "reject": 50,
+                  "skip": 62
+                },
+                "escaped": 16,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1016096,
+                  "screen": 1308516,
+                  "validate": 2872124
+                },
+                "prefixes": [
+                  18,
+                  34,
+                  55,
+                  64
+                ],
+                "retained": 20,
+                "retries": 66,
+                "work": 5196736
+              },
+              "open": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "reject": 66,
+                  "skip": 62
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "open": 385716,
+                  "probe": 1016096,
+                  "validate": 3178496
+                },
+                "prefixes": [
+                  22,
+                  42,
+                  64,
+                  64
+                ],
+                "retained": 0,
+                "retries": 66,
+                "work": 4580308
+              },
+              "stream": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 66,
+                  "invalid": 64,
+                  "skip": 62
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1016096,
+                  "validate": 3920484
+                },
+                "prefixes": [
+                  19,
+                  36,
+                  59,
+                  64
+                ],
+                "retained": 0,
+                "retries": 66,
+                "work": 4936580
+              },
+              "two": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 37,
+                  "invalid": 64,
+                  "reject": 29,
+                  "skip": 62
+                },
+                "escaped": 37,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1016096,
+                  "screen": 365812,
+                  "validate": 4133248
+                },
+                "prefixes": [
+                  18,
+                  31,
+                  51,
+                  64
+                ],
+                "retained": 4,
+                "retries": 66,
+                "work": 5515156
+              },
+              "used": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "reject": 66,
+                  "skip": 62
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "open": 385716,
+                  "probe": 1016096,
+                  "validate": 3178496
+                },
+                "prefixes": [
+                  22,
+                  42,
+                  64,
+                  64
+                ],
+                "retained": 0,
+                "retries": 66,
+                "work": 4580308
+              }
+            },
+            "preferred": [
+              "open",
+              "used"
+            ]
+          },
+          "choose": {
+            "attainable": 64,
+            "filters": {
+              "open": {
+                "miss": 0,
+                "permit": 64,
+                "refuse": 0,
+                "reject": 128
+              },
+              "standalone": {
+                "miss": 128,
+                "permit": 64,
+                "refuse": 0,
+                "reject": 0
+              },
+              "two": {
+                "miss": 64,
+                "permit": 64,
+                "refuse": 0,
+                "reject": 64
+              },
+              "used": {
+                "miss": 0,
+                "permit": 64,
+                "refuse": 0,
+                "reject": 128
+              }
+            },
+            "policies": {
+              "first": {
+                "available": 20,
+                "decisions": {
+                  "deliver": 20,
+                  "failed": 44,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 44,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1016096,
+                  "validate": 1666404
+                },
+                "prefixes": [
+                  13,
+                  18,
+                  20,
+                  20
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 2682500
+              },
+              "full": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 66,
+                  "invalid": 64,
+                  "skip": 62
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1016096,
+                  "validate": 3378032
+                },
+                "prefixes": [
+                  17,
+                  27,
+                  42,
+                  64
+                ],
+                "retained": 0,
+                "retries": 66,
+                "work": 4394128
+              },
+              "learn": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 16,
+                  "invalid": 64,
+                  "reject": 50,
+                  "skip": 62
+                },
+                "escaped": 16,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1016096,
+                  "screen": 1384812,
+                  "validate": 1229792
+                },
+                "prefixes": [
+                  18,
+                  34,
+                  57,
+                  64
+                ],
+                "retained": 18,
+                "retries": 66,
+                "work": 3630700
+              },
+              "open": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "reject": 66,
+                  "skip": 62
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "open": 385716,
+                  "probe": 1016096,
+                  "validate": 1654784
+                },
+                "prefixes": [
+                  23,
+                  45,
+                  64,
+                  64
+                ],
+                "retained": 0,
+                "retries": 66,
+                "work": 3056596
+              },
+              "stream": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 66,
+                  "invalid": 64,
+                  "skip": 62
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1016096,
+                  "validate": 2088096
+                },
+                "prefixes": [
+                  23,
+                  42,
+                  64,
+                  64
+                ],
+                "retained": 0,
+                "retries": 66,
+                "work": 3104192
+              },
+              "two": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 37,
+                  "invalid": 64,
+                  "reject": 29,
+                  "skip": 62
+                },
+                "escaped": 37,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1016096,
+                  "screen": 215316,
+                  "validate": 2439132
+                },
+                "prefixes": [
+                  18,
+                  32,
+                  56,
+                  64
+                ],
+                "retained": 2,
+                "retries": 66,
+                "work": 3670544
+              },
+              "used": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "reject": 66,
+                  "skip": 62
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "open": 385716,
+                  "probe": 1016096,
+                  "validate": 1654784
+                },
+                "prefixes": [
+                  23,
+                  45,
+                  64,
+                  64
+                ],
+                "retained": 0,
+                "retries": 66,
+                "work": 3056596
+              }
+            },
+            "preferred": [
+              "open",
+              "used"
+            ]
+          },
+          "left": {
+            "attainable": 64,
+            "filters": {
+              "open": {
+                "miss": 0,
+                "permit": 64,
+                "refuse": 24,
+                "reject": 104
+              },
+              "standalone": {
+                "miss": 104,
+                "permit": 88,
+                "refuse": 0,
+                "reject": 0
+              },
+              "two": {
+                "miss": 40,
+                "permit": 88,
+                "refuse": 0,
+                "reject": 64
+              },
+              "used": {
+                "miss": 0,
+                "permit": 88,
+                "refuse": 0,
+                "reject": 104
+              }
+            },
+            "policies": {
+              "first": {
+                "available": 29,
+                "decisions": {
+                  "deliver": 29,
+                  "failed": 35,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 35,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1016096,
+                  "validate": 1595232
+                },
+                "prefixes": [
+                  16,
+                  25,
+                  29,
+                  29
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 2611328
+              },
+              "full": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 50,
+                  "invalid": 64,
+                  "skip": 78
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1016096,
+                  "validate": 2821536
+                },
+                "prefixes": [
+                  17,
+                  30,
+                  45,
+                  64
+                ],
+                "retained": 0,
+                "retries": 50,
+                "work": 3837632
+              },
+              "learn": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 9,
+                  "invalid": 64,
+                  "reject": 41,
+                  "skip": 78
+                },
+                "escaped": 9,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1016096,
+                  "screen": 748636,
+                  "validate": 1320252
+                },
+                "prefixes": [
+                  21,
+                  39,
+                  60,
+                  64
+                ],
+                "retained": 11,
+                "retries": 50,
+                "work": 3084984
+              },
+              "open": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "reject": 66,
+                  "skip": 62
+                },
+                "escaped": 0,
+                "false_refusals": 13,
+                "phases": {
+                  "open": 385716,
+                  "probe": 1016096,
+                  "validate": 1589248
+                },
+                "prefixes": [
+                  21,
+                  39,
+                  61,
+                  64
+                ],
+                "retained": 0,
+                "retries": 66,
+                "work": 2991060
+              },
+              "stream": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 50,
+                  "invalid": 64,
+                  "skip": 78
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1016096,
+                  "validate": 1749792
+                },
+                "prefixes": [
+                  24,
+                  45,
+                  64,
+                  64
+                ],
+                "retained": 0,
+                "retries": 50,
+                "work": 2765888
+              },
+              "two": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 24,
+                  "invalid": 64,
+                  "reject": 26,
+                  "skip": 78
+                },
+                "escaped": 24,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1016096,
+                  "screen": 180136,
+                  "validate": 2027508
+                },
+                "prefixes": [
+                  20,
+                  36,
+                  57,
+                  64
+                ],
+                "retained": 2,
+                "retries": 50,
+                "work": 3223740
+              },
+              "used": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "reject": 50,
+                  "skip": 78
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "open": 167172,
+                  "probe": 1016096,
+                  "validate": 1582776
+                },
+                "prefixes": [
+                  24,
+                  45,
+                  64,
+                  64
+                ],
+                "retained": 0,
+                "retries": 50,
+                "work": 2766044
+              }
+            },
+            "preferred": []
+          },
+          "right": {
+            "attainable": 64,
+            "filters": {
+              "open": {
+                "miss": 0,
+                "permit": 64,
+                "refuse": 24,
+                "reject": 104
+              },
+              "standalone": {
+                "miss": 104,
+                "permit": 88,
+                "refuse": 0,
+                "reject": 0
+              },
+              "two": {
+                "miss": 104,
+                "permit": 88,
+                "refuse": 0,
+                "reject": 0
+              },
+              "used": {
+                "miss": 0,
+                "permit": 88,
+                "refuse": 0,
+                "reject": 104
+              }
+            },
+            "policies": {
+              "first": {
+                "available": 27,
+                "decisions": {
+                  "deliver": 27,
+                  "failed": 37,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 37,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1016096,
+                  "validate": 1595256
+                },
+                "prefixes": [
+                  13,
+                  24,
+                  27,
+                  27
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 2611352
+              },
+              "full": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 52,
+                  "invalid": 64,
+                  "skip": 76
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1016096,
+                  "validate": 2873784
+                },
+                "prefixes": [
+                  16,
+                  31,
+                  43,
+                  64
+                ],
+                "retained": 0,
+                "retries": 52,
+                "work": 3889880
+              },
+              "learn": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 11,
+                  "invalid": 64,
+                  "reject": 41,
+                  "skip": 76
+                },
+                "escaped": 11,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1016096,
+                  "screen": 901276,
+                  "validate": 1276464
+                },
+                "prefixes": [
+                  19,
+                  39,
+                  58,
+                  64
+                ],
+                "retained": 13,
+                "retries": 52,
+                "work": 3193836
+              },
+              "open": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "reject": 66,
+                  "skip": 62
+                },
+                "escaped": 0,
+                "false_refusals": 11,
+                "phases": {
+                  "open": 385716,
+                  "probe": 1016096,
+                  "validate": 1589248
+                },
+                "prefixes": [
+                  22,
+                  40,
+                  62,
+                  64
+                ],
+                "retained": 0,
+                "retries": 66,
+                "work": 2991060
+              },
+              "stream": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 52,
+                  "invalid": 64,
+                  "skip": 76
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1016096,
+                  "validate": 2427328
+                },
+                "prefixes": [
+                  18,
+                  36,
+                  52,
+                  64
+                ],
+                "retained": 0,
+                "retries": 52,
+                "work": 3443424
+              },
+              "two": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 52,
+                  "invalid": 64,
+                  "skip": 76
+                },
+                "escaped": 52,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1016096,
+                  "screen": 183160,
+                  "validate": 2690624
+                },
+                "prefixes": [
+                  16,
+                  31,
+                  43,
+                  64
+                ],
+                "retained": 2,
+                "retries": 52,
+                "work": 3889880
+              },
+              "used": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "reject": 52,
+                  "skip": 76
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "open": 170448,
+                  "probe": 1016096,
+                  "validate": 1583784
+                },
+                "prefixes": [
+                  24,
+                  46,
+                  64,
+                  64
+                ],
+                "retained": 0,
+                "retries": 52,
+                "work": 2770328
+              }
+            },
+            "preferred": [
+              "learn",
+              "open",
+              "used"
+            ]
+          },
+          "tap": {
+            "attainable": 64,
+            "filters": {
+              "open": {
+                "miss": 0,
+                "permit": 64,
+                "refuse": 0,
+                "reject": 128
+              },
+              "standalone": {
+                "miss": 128,
+                "permit": 64,
+                "refuse": 0,
+                "reject": 0
+              },
+              "two": {
+                "miss": 64,
+                "permit": 64,
+                "refuse": 0,
+                "reject": 64
+              },
+              "used": {
+                "miss": 0,
+                "permit": 64,
+                "refuse": 0,
+                "reject": 128
+              }
+            },
+            "policies": {
+              "first": {
+                "available": 20,
+                "decisions": {
+                  "deliver": 20,
+                  "failed": 44,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 44,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1016096,
+                  "validate": 1433096
+                },
+                "prefixes": [
+                  13,
+                  18,
+                  20,
+                  20
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 2449192
+              },
+              "full": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 66,
+                  "invalid": 64,
+                  "skip": 62
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1016096,
+                  "validate": 2905432
+                },
+                "prefixes": [
+                  17,
+                  27,
+                  42,
+                  64
+                ],
+                "retained": 0,
+                "retries": 66,
+                "work": 3921528
+              },
+              "learn": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 16,
+                  "invalid": 64,
+                  "reject": 50,
+                  "skip": 62
+                },
+                "escaped": 16,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1016096,
+                  "screen": 1192236,
+                  "validate": 1058372
+                },
+                "prefixes": [
+                  18,
+                  34,
+                  56,
+                  64
+                ],
+                "retained": 18,
+                "retries": 66,
+                "work": 3266704
+              },
+              "open": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "reject": 66,
+                  "skip": 62
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "open": 385716,
+                  "probe": 1016096,
+                  "validate": 1425408
+                },
+                "prefixes": [
+                  23,
+                  43,
+                  64,
+                  64
+                ],
+                "retained": 0,
+                "retries": 66,
+                "work": 2827220
+              },
+              "stream": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 66,
+                  "invalid": 64,
+                  "skip": 62
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1016096,
+                  "validate": 1798492
+                },
+                "prefixes": [
+                  23,
+                  42,
+                  64,
+                  64
+                ],
+                "retained": 0,
+                "retries": 66,
+                "work": 2814588
+              },
+              "two": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "failed": 37,
+                  "invalid": 64,
+                  "reject": 29,
+                  "skip": 62
+                },
+                "escaped": 37,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 1016096,
+                  "screen": 185732,
+                  "validate": 2097868
+                },
+                "prefixes": [
+                  18,
+                  32,
+                  55,
+                  64
+                ],
+                "retained": 2,
+                "retries": 66,
+                "work": 3299696
+              },
+              "used": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "reject": 66,
+                  "skip": 62
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "open": 385716,
+                  "probe": 1016096,
+                  "validate": 1425408
+                },
+                "prefixes": [
+                  23,
+                  43,
+                  64,
+                  64
+                ],
+                "retained": 0,
+                "retries": 66,
+                "work": 2827220
+              }
+            },
+            "preferred": [
+              "open",
+              "used"
+            ]
+          }
+        }
+      },
+      "reversible": {
+        "audit": {
+          "bad_rows": 0,
+          "contexts": {
+            "choose": {
+              "bad_rows": 0,
+              "calls": 24576,
+              "failures": 0,
+              "forward": 417792,
+              "not_restored": 0,
+              "returns": 24576,
+              "reverse": 417792,
+              "undecodable": 0,
+              "work": 835584
+            },
+            "left": {
+              "bad_rows": 0,
+              "calls": 24576,
+              "failures": 0,
+              "forward": 393216,
+              "not_restored": 0,
+              "returns": 24576,
+              "reverse": 393216,
+              "undecodable": 0,
+              "work": 786432
+            },
+            "right": {
+              "bad_rows": 0,
+              "calls": 24576,
+              "failures": 0,
+              "forward": 368640,
+              "not_restored": 0,
+              "returns": 24576,
+              "reverse": 368640,
+              "undecodable": 0,
+              "work": 737280
+            },
+            "tap": {
+              "bad_rows": 0,
+              "calls": 24576,
+              "failures": 0,
+              "forward": 368640,
+              "not_restored": 0,
+              "returns": 24576,
+              "reverse": 368640,
+              "undecodable": 0,
+              "work": 737280
+            }
+          },
+          "counts": {
+            "W": 64,
+            "ok": 192
+          },
+          "distinct": 64,
+          "maximum": {
+            "boundary_moves": 9,
+            "cursor_bits": 27,
+            "data_bits": 9,
+            "gate_events": 18,
+            "gate_sites": 18,
+            "lane_count": 9,
+            "scratch_bits": 3
+          },
+          "noncanonical": 0,
+          "open_events": 0,
+          "patterns": {
+            "1111": 192
+          },
+          "peak_probe": 8,
+          "performance": {
+            "bad_rows": 0,
+            "calls": 98304,
+            "failures": 0,
+            "forward": 1548288,
+            "not_restored": 0,
+            "returns": 98304,
+            "reverse": 1548288,
+            "undecodable": 0,
+            "work": 3096576
+          },
+          "probe_events": 106496,
+          "standalone": 192
+        },
+        "requests": {
+          "all": {
+            "attainable": 64,
+            "filters": {
+              "open": {
+                "miss": 0,
+                "permit": 192,
+                "refuse": 0,
+                "reject": 0
+              },
+              "standalone": {
+                "miss": 0,
+                "permit": 192,
+                "refuse": 0,
+                "reject": 0
+              },
+              "two": {
+                "miss": 0,
+                "permit": 192,
+                "refuse": 0,
+                "reject": 0
+              },
+              "used": {
+                "miss": 0,
+                "permit": 192,
+                "refuse": 0,
+                "reject": 0
+              }
+            },
+            "policies": {
+              "first": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 106496,
+                  "validate": 1015808
+                },
+                "prefixes": [
+                  16,
+                  34,
+                  50,
+                  64
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 1122304
+              },
+              "full": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 106496,
+                  "validate": 1015808
+                },
+                "prefixes": [
+                  16,
+                  34,
+                  50,
+                  64
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 1122304
+              },
+              "learn": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 106496,
+                  "screen": 63488,
+                  "validate": 952320
+                },
+                "prefixes": [
+                  16,
+                  34,
+                  50,
+                  64
+                ],
+                "retained": 8,
+                "retries": 0,
+                "work": 1122304
+              },
+              "open": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "open": 0,
+                  "probe": 106496,
+                  "validate": 1015808
+                },
+                "prefixes": [
+                  16,
+                  34,
+                  50,
+                  64
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 1122304
+              },
+              "stream": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 106496,
+                  "validate": 1015808
+                },
+                "prefixes": [
+                  16,
+                  34,
+                  50,
+                  64
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 1122304
+              },
+              "two": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 106496,
+                  "screen": 63488,
+                  "validate": 952320
+                },
+                "prefixes": [
+                  16,
+                  34,
+                  50,
+                  64
+                ],
+                "retained": 8,
+                "retries": 0,
+                "work": 1122304
+              },
+              "used": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "open": 0,
+                  "probe": 106496,
+                  "validate": 1015808
+                },
+                "prefixes": [
+                  16,
+                  34,
+                  50,
+                  64
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 1122304
+              }
+            },
+            "preferred": []
+          },
+          "both": {
+            "attainable": 64,
+            "filters": {
+              "open": {
+                "miss": 0,
+                "permit": 192,
+                "refuse": 0,
+                "reject": 0
+              },
+              "standalone": {
+                "miss": 0,
+                "permit": 192,
+                "refuse": 0,
+                "reject": 0
+              },
+              "two": {
+                "miss": 0,
+                "permit": 192,
+                "refuse": 0,
+                "reject": 0
+              },
+              "used": {
+                "miss": 0,
+                "permit": 192,
+                "refuse": 0,
+                "reject": 0
+              }
+            },
+            "policies": {
+              "first": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 106496,
+                  "validate": 499712
+                },
+                "prefixes": [
+                  17,
+                  36,
+                  52,
+                  64
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 606208
+              },
+              "full": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 106496,
+                  "validate": 499712
+                },
+                "prefixes": [
+                  17,
+                  36,
+                  52,
+                  64
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 606208
+              },
+              "learn": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 106496,
+                  "screen": 31232,
+                  "validate": 468480
+                },
+                "prefixes": [
+                  17,
+                  36,
+                  52,
+                  64
+                ],
+                "retained": 4,
+                "retries": 0,
+                "work": 606208
+              },
+              "open": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "open": 0,
+                  "probe": 106496,
+                  "validate": 499712
+                },
+                "prefixes": [
+                  17,
+                  36,
+                  52,
+                  64
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 606208
+              },
+              "stream": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 106496,
+                  "validate": 499712
+                },
+                "prefixes": [
+                  17,
+                  36,
+                  52,
+                  64
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 606208
+              },
+              "two": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 106496,
+                  "screen": 31232,
+                  "validate": 468480
+                },
+                "prefixes": [
+                  17,
+                  36,
+                  52,
+                  64
+                ],
+                "retained": 4,
+                "retries": 0,
+                "work": 606208
+              },
+              "used": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "open": 0,
+                  "probe": 106496,
+                  "validate": 499712
+                },
+                "prefixes": [
+                  17,
+                  36,
+                  52,
+                  64
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 606208
+              }
+            },
+            "preferred": []
+          },
+          "choose": {
+            "attainable": 64,
+            "filters": {
+              "open": {
+                "miss": 0,
+                "permit": 192,
+                "refuse": 0,
+                "reject": 0
+              },
+              "standalone": {
+                "miss": 0,
+                "permit": 192,
+                "refuse": 0,
+                "reject": 0
+              },
+              "two": {
+                "miss": 0,
+                "permit": 192,
+                "refuse": 0,
+                "reject": 0
+              },
+              "used": {
+                "miss": 0,
+                "permit": 192,
+                "refuse": 0,
+                "reject": 0
+              }
+            },
+            "policies": {
+              "first": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 106496,
+                  "validate": 274432
+                },
+                "prefixes": [
+                  19,
+                  38,
+                  55,
+                  64
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 380928
+              },
+              "full": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 106496,
+                  "validate": 274432
+                },
+                "prefixes": [
+                  19,
+                  38,
+                  55,
+                  64
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 380928
+              },
+              "learn": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 106496,
+                  "screen": 17152,
+                  "validate": 257280
+                },
+                "prefixes": [
+                  19,
+                  38,
+                  55,
+                  64
+                ],
+                "retained": 2,
+                "retries": 0,
+                "work": 380928
+              },
+              "open": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "open": 0,
+                  "probe": 106496,
+                  "validate": 274432
+                },
+                "prefixes": [
+                  19,
+                  38,
+                  55,
+                  64
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 380928
+              },
+              "stream": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 106496,
+                  "validate": 274432
+                },
+                "prefixes": [
+                  19,
+                  38,
+                  55,
+                  64
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 380928
+              },
+              "two": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 106496,
+                  "screen": 17152,
+                  "validate": 257280
+                },
+                "prefixes": [
+                  19,
+                  38,
+                  55,
+                  64
+                ],
+                "retained": 2,
+                "retries": 0,
+                "work": 380928
+              },
+              "used": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "open": 0,
+                  "probe": 106496,
+                  "validate": 274432
+                },
+                "prefixes": [
+                  19,
+                  38,
+                  55,
+                  64
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 380928
+              }
+            },
+            "preferred": []
+          },
+          "left": {
+            "attainable": 64,
+            "filters": {
+              "open": {
+                "miss": 0,
+                "permit": 192,
+                "refuse": 0,
+                "reject": 0
+              },
+              "standalone": {
+                "miss": 0,
+                "permit": 192,
+                "refuse": 0,
+                "reject": 0
+              },
+              "two": {
+                "miss": 0,
+                "permit": 192,
+                "refuse": 0,
+                "reject": 0
+              },
+              "used": {
+                "miss": 0,
+                "permit": 192,
+                "refuse": 0,
+                "reject": 0
+              }
+            },
+            "policies": {
+              "first": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 106496,
+                  "validate": 258048
+                },
+                "prefixes": [
+                  19,
+                  39,
+                  55,
+                  64
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 364544
+              },
+              "full": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 106496,
+                  "validate": 258048
+                },
+                "prefixes": [
+                  19,
+                  39,
+                  55,
+                  64
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 364544
+              },
+              "learn": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 106496,
+                  "screen": 16128,
+                  "validate": 241920
+                },
+                "prefixes": [
+                  19,
+                  39,
+                  55,
+                  64
+                ],
+                "retained": 2,
+                "retries": 0,
+                "work": 364544
+              },
+              "open": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "open": 0,
+                  "probe": 106496,
+                  "validate": 258048
+                },
+                "prefixes": [
+                  19,
+                  39,
+                  55,
+                  64
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 364544
+              },
+              "stream": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 106496,
+                  "validate": 258048
+                },
+                "prefixes": [
+                  19,
+                  39,
+                  55,
+                  64
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 364544
+              },
+              "two": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 106496,
+                  "screen": 16128,
+                  "validate": 241920
+                },
+                "prefixes": [
+                  19,
+                  39,
+                  55,
+                  64
+                ],
+                "retained": 2,
+                "retries": 0,
+                "work": 364544
+              },
+              "used": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "open": 0,
+                  "probe": 106496,
+                  "validate": 258048
+                },
+                "prefixes": [
+                  19,
+                  39,
+                  55,
+                  64
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 364544
+              }
+            },
+            "preferred": []
+          },
+          "right": {
+            "attainable": 64,
+            "filters": {
+              "open": {
+                "miss": 0,
+                "permit": 192,
+                "refuse": 0,
+                "reject": 0
+              },
+              "standalone": {
+                "miss": 0,
+                "permit": 192,
+                "refuse": 0,
+                "reject": 0
+              },
+              "two": {
+                "miss": 0,
+                "permit": 192,
+                "refuse": 0,
+                "reject": 0
+              },
+              "used": {
+                "miss": 0,
+                "permit": 192,
+                "refuse": 0,
+                "reject": 0
+              }
+            },
+            "policies": {
+              "first": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 106496,
+                  "validate": 241664
+                },
+                "prefixes": [
+                  19,
+                  39,
+                  55,
+                  64
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 348160
+              },
+              "full": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 106496,
+                  "validate": 241664
+                },
+                "prefixes": [
+                  19,
+                  39,
+                  55,
+                  64
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 348160
+              },
+              "learn": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 106496,
+                  "screen": 15104,
+                  "validate": 226560
+                },
+                "prefixes": [
+                  19,
+                  39,
+                  55,
+                  64
+                ],
+                "retained": 2,
+                "retries": 0,
+                "work": 348160
+              },
+              "open": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "open": 0,
+                  "probe": 106496,
+                  "validate": 241664
+                },
+                "prefixes": [
+                  19,
+                  39,
+                  55,
+                  64
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 348160
+              },
+              "stream": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 106496,
+                  "validate": 241664
+                },
+                "prefixes": [
+                  19,
+                  39,
+                  55,
+                  64
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 348160
+              },
+              "two": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 106496,
+                  "screen": 15104,
+                  "validate": 226560
+                },
+                "prefixes": [
+                  19,
+                  39,
+                  55,
+                  64
+                ],
+                "retained": 2,
+                "retries": 0,
+                "work": 348160
+              },
+              "used": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "open": 0,
+                  "probe": 106496,
+                  "validate": 241664
+                },
+                "prefixes": [
+                  19,
+                  39,
+                  55,
+                  64
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 348160
+              }
+            },
+            "preferred": []
+          },
+          "tap": {
+            "attainable": 64,
+            "filters": {
+              "open": {
+                "miss": 0,
+                "permit": 192,
+                "refuse": 0,
+                "reject": 0
+              },
+              "standalone": {
+                "miss": 0,
+                "permit": 192,
+                "refuse": 0,
+                "reject": 0
+              },
+              "two": {
+                "miss": 0,
+                "permit": 192,
+                "refuse": 0,
+                "reject": 0
+              },
+              "used": {
+                "miss": 0,
+                "permit": 192,
+                "refuse": 0,
+                "reject": 0
+              }
+            },
+            "policies": {
+              "first": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 106496,
+                  "validate": 241664
+                },
+                "prefixes": [
+                  19,
+                  39,
+                  55,
+                  64
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 348160
+              },
+              "full": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 106496,
+                  "validate": 241664
+                },
+                "prefixes": [
+                  19,
+                  39,
+                  55,
+                  64
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 348160
+              },
+              "learn": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 106496,
+                  "screen": 15104,
+                  "validate": 226560
+                },
+                "prefixes": [
+                  19,
+                  39,
+                  55,
+                  64
+                ],
+                "retained": 2,
+                "retries": 0,
+                "work": 348160
+              },
+              "open": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "open": 0,
+                  "probe": 106496,
+                  "validate": 241664
+                },
+                "prefixes": [
+                  19,
+                  39,
+                  55,
+                  64
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 348160
+              },
+              "stream": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 106496,
+                  "validate": 241664
+                },
+                "prefixes": [
+                  19,
+                  39,
+                  55,
+                  64
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 348160
+              },
+              "two": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "probe": 106496,
+                  "screen": 15104,
+                  "validate": 226560
+                },
+                "prefixes": [
+                  19,
+                  39,
+                  55,
+                  64
+                ],
+                "retained": 2,
+                "retries": 0,
+                "work": 348160
+              },
+              "used": {
+                "available": 64,
+                "decisions": {
+                  "deliver": 64,
+                  "invalid": 64,
+                  "skip": 128
+                },
+                "escaped": 0,
+                "false_refusals": 0,
+                "phases": {
+                  "open": 0,
+                  "probe": 106496,
+                  "validate": 241664
+                },
+                "prefixes": [
+                  19,
+                  39,
+                  55,
+                  64
+                ],
+                "retained": 0,
+                "retries": 0,
+                "work": 348160
+              }
+            },
+            "preferred": []
+          }
+        }
+      }
+    },
+    "grammar": "f460375e25572f5bf0aa11ba3cbdf1787eb9ebfe9e7fdaa474434711d933ca1b",
+    "standalone": "bb7b219fd2d2e0eef513acb69cd63b1611fb024bf95b31332f3cea28315c7858",
+    "target_count": 64
+  },
+  "stage": "M56"
+}
