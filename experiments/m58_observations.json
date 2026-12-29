@@ -1,0 +1,37 @@
+{
+  "stage": "M58-observations",
+  "origin": "While checking the M58 reader, comparing the eighth visit of the default M54 example to the 1-to-0 witness failed. Keep this null result. Reproduce both previously published splices separately from their actual inputs and schedules; the second row is an additional retrospective test. No change to M54 raw records.",
+  "trials": [
+    {
+      "key": "2/4/0/7",
+      "setting": "k1/1",
+      "sites": 10,
+      "phase": 1,
+      "first_change": 14,
+      "at_eight": [
+        "25/64",
+        "25/64"
+      ],
+      "at_change": [
+        "1437/4096",
+        "1149/4096"
+      ]
+    },
+    {
+      "key": "2/5/20/7",
+      "setting": "k1/0",
+      "sites": 11,
+      "phase": 0,
+      "first_change": 8,
+      "at_eight": [
+        "1",
+        "0"
+      ],
+      "at_change": [
+        "1",
+        "0"
+      ]
+    }
+  ],
+  "checks": "Address both cases by s/t/word/site and clock/analyser. Compare first-zero with first-one at identical phases. Keep actual low-order positions of both detector writes and the F opening events. A later opening cannot cause an earlier detector response."
+}
