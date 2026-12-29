@@ -1,0 +1,316 @@
+{
+  "stage": "M58",
+  "version": 1,
+  "scope": "Seventh retrospective synthesis. Rebuild an offline laboratory and state precisely what data, auxiliary memory, controls and inverse access each result needs. No new blind claims. Previously reported supplemental evidence stays separate.",
+  "checkpoints": {
+    "M51": {
+      "commit": "bb4793aa9a018ef836e87df6c2b1c5a12de4b0f2",
+      "sha256": "b46bf39481ff578720358215c37860c6fc023bd9b10515855c8842199f79beba"
+    },
+    "M52": {
+      "commit": "2130e192206289f297e98c8ac31c82315d89ce07",
+      "sha256": "e29c280129fe6942cf0274b52055de10766e006a98f54bd56898cb6c56e34b1d"
+    },
+    "M53": {
+      "commit": "f5fbc8d11cb3a324acb15fc3b78910d5ac563854",
+      "sha256": "d25d5bf4756f3a3237e44f21a4f8edf15146d6fbe5b65f2f04d6204a2fd99140"
+    },
+    "M54": {
+      "commit": "ad852def1629b32aaf9204fcbc8572001f172e07",
+      "sha256": "f485759bf928aa50eaace906782180f3b6e1db950f609a68d6c7c5a8b5adb1ec"
+    },
+    "M55": {
+      "commit": "1b192821d2c364a93ce065134f06cbcc114a919e",
+      "sha256": "4bc2b9a2cfdc059ae50dd9a2d5f92ee54cb451590393b7c83d4e269bc8ab70ed"
+    },
+    "M56": {
+      "commit": "98fcbdc1d7ca07982bb330ba4acf5a44c5003530",
+      "sha256": "6e568a6427a75bf22e2241f03718e4c7d3f1627fe618b1de5b0302c4683a5977"
+    },
+    "M57": {
+      "commit": "0dcd2fbe0a6e7caa20a8606e26e970b80682a310",
+      "sha256": "0f8029843c210ea30d12dc08b8b50e0ae57f6c1b5ad6bfc77b7bee0036fd4cac"
+    }
+  },
+  "inventory": {
+    "benchmarks/M52-first.json": {
+      "stage": "M52",
+      "commit": "2130e192206289f297e98c8ac31c82315d89ce07",
+      "sha256": "0ffecbfb22339e9bb6b56e1b797483849e847ca15622f424c79447faf1a38127"
+    },
+    "experiments/m52.json": {
+      "stage": "M52",
+      "commit": "9a97fb0b1c67d036c3a0834f70aef09a6971802b",
+      "sha256": "4700fe58b00c10a539d1d1507c873c4642c1d9d51db73ace858209eca9225347"
+    },
+    "experiments/m52_first.json": {
+      "stage": "M52",
+      "commit": "ff76ef43c914b549da5d54b93baf9f219966e13c",
+      "sha256": "69a8ebb453dd3ca502680a73d985adbe548d5e2d262d08dfb340b074010b11f0"
+    },
+    "results/M52-records.json.gz": {
+      "stage": "M52",
+      "commit": "5a6add2552cdcead25d4209a078cec6a01d9a7c4",
+      "sha256": "14d87b634a0e0836228aab989c5902ee30cd0e2952f6f3d73089cc8e52e11593"
+    },
+    "results/M52.json": {
+      "stage": "M52",
+      "commit": "5a6add2552cdcead25d4209a078cec6a01d9a7c4",
+      "sha256": "82d0fd5674e319d21d1937cd0a86a99b062ec53f7381dc89410b11785383a87e"
+    },
+    "benchmarks/M53-return.json": {
+      "stage": "M53",
+      "commit": "e14b09106787204af75f70c14b0136cc792991e3",
+      "sha256": "d8b3f99170713f7bf33408705f9f1910a70d0655cfdfe0154a785339d081ee2d"
+    },
+    "experiments/m53.json": {
+      "stage": "M53",
+      "commit": "b245a14a661658419c9ce6b07e68fbc1c974660c",
+      "sha256": "5325e9744ed9c17d3ea6fe7d907a72a0437c644bfc764722150ff50dc2fcd847"
+    },
+    "experiments/m53_return.json": {
+      "stage": "M53",
+      "commit": "dd5bdf0025d154fdb2272a198aabcb369be3a86e",
+      "sha256": "2658e9bf77a8f3e6936149a392c2c9f88195a8f662ece7641bf306dc8641b475"
+    },
+    "results/M53-histories.json.gz": {
+      "stage": "M53",
+      "commit": "71f740f0ae09fb7178392d70d76c0b05c7b820c9",
+      "sha256": "25a41c60cae569ef52f1ebd411f4dd58ce6c768972cd99ffddeffc58d4beef46"
+    },
+    "results/M53.json": {
+      "stage": "M53",
+      "commit": "71f740f0ae09fb7178392d70d76c0b05c7b820c9",
+      "sha256": "b5686629a649bf15be3aafbfce23a362f0d704e94d5b4ddc7aea77eaad10f0d4"
+    },
+    "benchmarks/M54-splice.json": {
+      "stage": "M54",
+      "commit": "c45cec65570e6bf25306bb85f1f1e4f23aeb5fb9",
+      "sha256": "ca94b89cc4d71b3d9aaa93578b5daa783f776acf00c4af1d90c21f6716c0cc41"
+    },
+    "benchmarks/M54-splice.json.gz": {
+      "stage": "M54",
+      "commit": "c45cec65570e6bf25306bb85f1f1e4f23aeb5fb9",
+      "sha256": "66af8ef47ea7397ea4c640a127ca00b81481333b2506cbb6f4103331de63d525"
+    },
+    "experiments/m54.json": {
+      "stage": "M54",
+      "commit": "35d5abecd460a0c758bf9a004939f154f829cf62",
+      "sha256": "83fa5a4d3e29e9a35466da3b07127df06958764d7315c6e3786652722a16ee9c"
+    },
+    "experiments/m54_splice.json": {
+      "stage": "M54",
+      "commit": "4c11396c44a29ce46a456af68036403200ece007",
+      "sha256": "962055a1efd1da97e7afb85117a02b04a2b574d1fe5517653f5537ede12d474f"
+    },
+    "results/M54-feedback.json.gz": {
+      "stage": "M54",
+      "commit": "e3afa1a9d1c3526b7a1b6d78bce217e59e22f695",
+      "sha256": "71effd8537222a96f83e7ef1e4701f41640ec50cc41cd6cbe3c1a61cab2374b3"
+    },
+    "results/M54.json": {
+      "stage": "M54",
+      "commit": "e3afa1a9d1c3526b7a1b6d78bce217e59e22f695",
+      "sha256": "82635f791f1616de8e2b9a70bae3c3de8f404e97d748d3e43a3e4eddfeeb0fdd"
+    },
+    "benchmarks/M55-adaptive-replay.json.gz": {
+      "stage": "M55",
+      "commit": "a98c42eef23eb9b20a53fd497909d9007b116fcc",
+      "sha256": "cc1b33a8a7481502053fbe0d799353bf2868961266581ba4841d1b8b66d694ca"
+    },
+    "benchmarks/M55-adaptive.json.gz": {
+      "stage": "M55",
+      "commit": "a98c42eef23eb9b20a53fd497909d9007b116fcc",
+      "sha256": "579405109d2a37f2f799ca6dc786a1a59d89a7ea1a819543f211115d8a155668"
+    },
+    "benchmarks/M55-cover.json.gz": {
+      "stage": "M55",
+      "commit": "a9438ce8f8e034a54f23bee3caedd87b13d9db4f",
+      "sha256": "3dd1194c3725e41ab369d138d682528fa8ae987a68a3573d249b14e5619bda19"
+    },
+    "benchmarks/M55-margin.json": {
+      "stage": "M55",
+      "commit": "a9438ce8f8e034a54f23bee3caedd87b13d9db4f",
+      "sha256": "ea88ef36d51cd31d4d85c5ca6e4c5cbd8f66534c62cdd17a224bb5aa326101bc"
+    },
+    "benchmarks/M55-margin.json.gz": {
+      "stage": "M55",
+      "commit": "a9438ce8f8e034a54f23bee3caedd87b13d9db4f",
+      "sha256": "cdc049d8654b32ef8f15173b7ce95e0f84be93ecf68fc6e27379fe5a860c49ce"
+    },
+    "benchmarks/M55-panel-extra.json.gz": {
+      "stage": "M55",
+      "commit": "7293a4e37eecab636f9b78ae9d80b042f102187a",
+      "sha256": "0f02959f5d5cd5c3c7038630d8ad4269ca9cc8f0deecd71e6329380821bb2a86"
+    },
+    "benchmarks/M55-shots.json": {
+      "stage": "M55",
+      "commit": "1b192821d2c364a93ce065134f06cbcc114a919e",
+      "sha256": "82f42c319b3e69b325c66a400b94b2aed0eda728d33549f90e3173eccbcfa2e6"
+    },
+    "benchmarks/M55-shots.json.gz": {
+      "stage": "M55",
+      "commit": "1b192821d2c364a93ce065134f06cbcc114a919e",
+      "sha256": "633fc59ce7bf3cbbe81723b1684bdeae58d686d082050eeea383c53851f1a50c"
+    },
+    "experiments/m55.json": {
+      "stage": "M55",
+      "commit": "db8f8ee76521186b665d21f287c933d7711c5ae0",
+      "sha256": "1f9e3f6d8d896354d4973fe3f6a7010bcfae7eb82a0070f58df0947921cc26a6"
+    },
+    "experiments/m55_adaptive.json": {
+      "stage": "M55",
+      "commit": "fee6b08467b3149d47da3dbbb3bbf96f5396c55c",
+      "sha256": "ac2b7d4828f2fce94f3b9f4e02ab7c1e80a858cc9b96330be08c1cf468b949dc"
+    },
+    "experiments/m55_margin.json": {
+      "stage": "M55",
+      "commit": "e15c5d386aded0166465c17bd48ef4ab7a2a3f2e",
+      "sha256": "b96f1e00ddd4c0737045e24abcead805036cf078cc3831cc33b9cc0a83999a80"
+    },
+    "experiments/m55_questions.json.gz": {
+      "stage": "M55",
+      "commit": "db4a3614a383549a0c5c70a05394b742aea68685",
+      "sha256": "a3dd7eee4fa7bcab2b790dd14476933fffc422cd11388f91d82e4d1c11cecfc4"
+    },
+    "experiments/m55_shots.json": {
+      "stage": "M55",
+      "commit": "2df1000dbb204c0242799c54a1ff7ad3fbabce43",
+      "sha256": "dbdb8e4d1a2d1b6e19e6105dcabaf255b7e71a5f438dfc4079997aedc9539fae"
+    },
+    "results/M55-questions.json.gz": {
+      "stage": "M55",
+      "commit": "1a0c486efbd9dd6f2475bd6122d14baf3d2ebd71",
+      "sha256": "ddd55f1790ace44c7ccc810fe0cb83ac421c80f800caf1d53c415b954f3e4a71"
+    },
+    "results/M55.json": {
+      "stage": "M55",
+      "commit": "1a0c486efbd9dd6f2475bd6122d14baf3d2ebd71",
+      "sha256": "362f0aeee59e148718b5b7eb2ff34abb42721d6cee78238c05677b5ebe98a028"
+    },
+    "benchmarks/M56-wiring.json": {
+      "stage": "M56",
+      "commit": "98fcbdc1d7ca07982bb330ba4acf5a44c5003530",
+      "sha256": "dcf598ba7663e16ee5fb11bc1374985ee476059e7f0ab755629e3652df8764a4"
+    },
+    "benchmarks/M56-wiring.json.gz": {
+      "stage": "M56",
+      "commit": "98fcbdc1d7ca07982bb330ba4acf5a44c5003530",
+      "sha256": "57b8d893f58f29a88b94c09590a3385191d38fc60ea7cc802bbc11c0667d69cb"
+    },
+    "experiments/m56.json": {
+      "stage": "M56",
+      "commit": "acb4adb3f6c94dc68c5ca75e8ed95d2807255eb8",
+      "sha256": "a45c78d538b3a5ec803dc47c72d58468eff1560f2d0111ace20c19a8912cde85"
+    },
+    "experiments/m56_predictions.json.gz": {
+      "stage": "M56",
+      "commit": "86f542cb8d213237d2a6f214a2d2668f180ad473",
+      "sha256": "92b65f816bdce3a8c7329991636f346c9613601612d6c73d7db9e3a70a75be7d"
+    },
+    "experiments/m56_programs.json.gz": {
+      "stage": "M56",
+      "commit": "d630c292ad5a9f33b3c9ef01db7b7494dd947611",
+      "sha256": "f460375e25572f5bf0aa11ba3cbdf1787eb9ebfe9e7fdaa474434711d933ca1b"
+    },
+    "experiments/m56_standalone.json.gz": {
+      "stage": "M56",
+      "commit": "046184e4f552585623de67dcf74761d5681eb5f8",
+      "sha256": "bb7b219fd2d2e0eef513acb69cd63b1611fb024bf95b31332f3cea28315c7858"
+    },
+    "experiments/m56_wiring.json": {
+      "stage": "M56",
+      "commit": "414b4f7afa2aba871b785254ee573c6c07932d9e",
+      "sha256": "288289394c45a0f6ab2ba9e7ff9c81c5b64160a24ebc4c5ab5493a5c1cf1295d"
+    },
+    "results/M56-contracts.json.gz": {
+      "stage": "M56",
+      "commit": "b38a82f3bc3b5cccc229e728a122d901253fa3c3",
+      "sha256": "819635c348a0bd75ff9306e3af5e3b5f39fe568718a5c85ffd8106e1e61957e4"
+    },
+    "results/M56.json": {
+      "stage": "M56",
+      "commit": "b38a82f3bc3b5cccc229e728a122d901253fa3c3",
+      "sha256": "d4e310e99036770b5c120474a976c77ea723c821a8d485a844acdac510a9933b"
+    },
+    "benchmarks/M57-price.json": {
+      "stage": "M57",
+      "commit": "0dcd2fbe0a6e7caa20a8606e26e970b80682a310",
+      "sha256": "3e7507c36b8d69ec4cd89a74aa7b12deb3f12d6c7521496e9471a802c7a0e6ba"
+    },
+    "benchmarks/M57-price.json.gz": {
+      "stage": "M57",
+      "commit": "0dcd2fbe0a6e7caa20a8606e26e970b80682a310",
+      "sha256": "5b91b2ccdca82d566c3042807b9a43765876d0c37c219c055ece14e654d4a6bf"
+    },
+    "experiments/m57.json": {
+      "stage": "M57",
+      "commit": "b395fb25f8bbea31465b28a218b9498d16ca9a2b",
+      "sha256": "4b367f35e19718bf8788be9786c4ff3a6a8ed1ffd24b715537024ff37f412c8d"
+    },
+    "experiments/m57_price.json": {
+      "stage": "M57",
+      "commit": "09f42ca63eed6ea9970d457386d2f6e0c3aaf431",
+      "sha256": "6a67ed52e4933b54b71af1c24755b63f755d17bbc15f74bf9a8495640fdba884"
+    },
+    "experiments/m57_programs.json.gz": {
+      "stage": "M57",
+      "commit": "7db352a8ad2ef333736454ba554574902ef434fe",
+      "sha256": "db7e33f93c7404d8217f3e573e2f111741a9aa90c826e568663bbda0ba1355c9"
+    },
+    "experiments/m57_seal.json": {
+      "stage": "M57",
+      "commit": "e53fa513e75c9bb9b5d0c5d32fe35760ac312889",
+      "sha256": "7cac0369bc63834602c52871a15fd542f39fea78eca1ec121a7064169b671002"
+    },
+    "results/M57-invoices.json.gz": {
+      "stage": "M57",
+      "commit": "2550278619ef549cdda79f638358c6b922968bf0",
+      "sha256": "7d59bb209a6f182ad2e7daf7c8d6dfd94d30109296b4f27568e2c7638a6afc63"
+    },
+    "results/M57.json": {
+      "stage": "M57",
+      "commit": "2550278619ef549cdda79f638358c6b922968bf0",
+      "sha256": "979427f3acbf4df5f5b5224522a590c2523193ef72217b3febd4ff65a1b767c1"
+    }
+  },
+  "digest": "Checkpoint SHA-256 values use canonical JSON for result reports. Inventory uses exact bytes, after decompressing gzip inputs. Git ancestry and file-addition checks require the full clone; rebuilding the public panels requires no Git, network or benchmark directory. Only primary outputs, frozen experiment inputs and executable local rules may supply numbers to the generated page.",
+  "panels": {
+    "record": "M52. Provide all 164 locations, four preparations, nine local writes and both work frontiers. Vary relative phase and compare the stationary mixer with a tag or passive swap. Verify the four probabilities, mixed state and schedule differences against the full effect matrices.",
+    "history": "M53. Compare coherent parity, fresh records and immediate undo on all 24 configurations. Recover the full history distribution, marginal odd mass, support and left-output probabilities. Check the link to M52 on every shared input and account for displaced records.",
+    "feedback": "M54. Record the actual open-pair and detector effects and conditional updates at F. Verify the five pair budgets and the overlapping M53 observables. Re-evolve an explicitly scoped one-pair intervention and both reverse arms for the default eight-site experiment. Keep the distinction between internal state response and the externally specified ratio.",
+    "identify": "M55. Use the prior sealed 120 labels and 405 questions. Every exact response is dyadic, store with an exact common integer scale. Expose arbitrary pair comparisons, launch markers and phase pulse positions, and all observed costs of the original exact interrogation traces. Recompute the finite indistinguishability classes and a maximum uniform-error threshold from all labels. Do not infer all-word equivalence from finite tests.",
+    "wiring": "M56. Recount every paid delivery and failed retry across all engines, demands and budgets. Inspect actual core outputs and returns on selected original consumers; re-run the dual connections as a specifically labelled post-study. No implicit certification outside the exact tested suffix.",
+    "residency": "M57. Reprice all 4,698 receipts without a floating-point comparison. Show the selected and least expensive program, all ties, hits, base fee and access load. Display the three continuations and the least worst commitment regret of four whole policies. Verify exact integral bills and common-state lengths."
+  },
+  "reader": {
+    "path": "docs/observatory.html",
+    "wired_examples": [
+      100,
+      26,
+      20,
+      2,
+      17
+    ],
+    "switch_setting": [
+      "2/4/0/7",
+      "k1/1"
+    ],
+    "switch_modes": [
+      "base",
+      "matter",
+      "feedback",
+      "clock",
+      "clock_feedback",
+      "tag"
+    ],
+    "default_price": "1",
+    "price_limit": 100,
+    "default_question": "none:0001",
+    "targets": [
+      0,
+      72
+    ]
+  },
+  "boundaries": "Timing of a local write differs from timing of a query or reset. Known devices and finite candidate grammars remain separate from new samples. No proof of autonomous observation, emergent gravity, universal advantage or common runtime. Keep ordered labels, reversible witnesses and scope exclusions explicit."
+}
