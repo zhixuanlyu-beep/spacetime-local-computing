@@ -1,0 +1,77 @@
+{
+  "stage": "M60-align",
+  "reason": "Registered after seeing the M60 two-site-slow-path results and the 10 capped searches. Test a different family. Keep all original outcomes. Do not attribute a guarantee on a new layout to an exhausted or capped old one.",
+  "hypothesis": "A fixed pulse sequence, independent of occupations and amplitudes, returns every fast binary input on a family of mirror rings. The two three-bit local delays are empty and all fast exterior polarity bits are zero. For a slow path of s sites, including the center edges the initial polarities are (1, internal word in low-bit-first order, 0). Let d be the number of zeros in that list. Propose d=3. At a sweep k, B's rise k should emerge on the left after d sweeps; A sees the input delayed by three regardless of t. Diagnose both shorter and longer paths.",
+  "program": "One sweep uses each station exactly once. Issue F_B through F_A in increasing path order, W_A then W_B, the s interior slow stations in their original path order (test both low and high topological choices) then C_A and C_B. Each pulse is the original two-way source/image swap. Genuine idle instructions count. Use L=t+5 sweeps. Count backward pulses, first failed action or final disagreement and retain failure examples. A success needs only forward/idle motion, correct station counts, directions, all occupations, delay and hand return up to the predicted shifts. Reverse the very same word, including idles. If an unplanned backward pulse occurs, stop that candidate and keep the failure. Never condition instructions on hidden data.",
+  "suite": {
+    "canonical": {
+      "s": 3,
+      "t": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "slow": [
+        0
+      ],
+      "data": "all binary words"
+    },
+    "aligned": {
+      "s": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "t": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "slow": "all d=3, keep the canonical subset separate",
+      "data": "all binary words"
+    },
+    "misaligned": {
+      "s": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "t": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "slow": "all d!=3",
+      "data": "all binary words"
+    },
+    "long": {
+      "s": 3,
+      "t": [
+        12,
+        23,
+        50,
+        80
+      ],
+      "slow": [
+        0
+      ],
+      "data": "all zero, all one, first bit only, alternating starting with one, final bit only"
+    }
+  },
+  "extra": "For each schedule prefix on each successful input compare both end streams, record the active and idle counts, check the leftward slow delay relationship after every sweep, and retain both order totals. Cross-check with an independent reconstruction from event counts and local polarities. On s=3 t=4 word=0 show the phase and intervention results using the same address sequence for the entire eight-dimensional matter input space, empty delay registers and the four hands. Distinguish the guarantee on the allowed entrance subspace from the involution on arbitrary physical states. Preserve detection of all failures and avoid claims of global optimality outside this program family."
+}
