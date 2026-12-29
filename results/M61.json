@@ -1,0 +1,125 @@
+{
+  "format": 1,
+  "protocol": "b7a69a4a1d1e9a7c8a867c43b8dad0df4135a025105f720f0e704196f54054cd",
+  "raw_sha256": {
+    "M61-observer.json.gz": "c90ef2d53be9276215c2b4074dfd5fddd31b3c5bb9bc1aa635c0a01a6ed06313"
+  },
+  "result": {
+    "audit": {
+      "degrees": [
+        [
+          [
+            1,
+            14
+          ],
+          [
+            2,
+            92
+          ],
+          [
+            3,
+            114
+          ],
+          [
+            4,
+            28
+          ]
+        ],
+        [
+          [
+            1,
+            14
+          ],
+          [
+            2,
+            92
+          ],
+          [
+            3,
+            114
+          ],
+          [
+            4,
+            28
+          ]
+        ]
+      ],
+      "edges": [
+        652,
+        652
+      ],
+      "links": 23,
+      "maximum_degree": 6,
+      "squares": [
+        602,
+        602
+      ],
+      "states": 248
+    },
+    "first": [
+      1,
+      [
+        [
+          0,
+          1,
+          0
+        ]
+      ]
+    ],
+    "groups": {
+      "offset": 88,
+      "primary": 160,
+      "transfer": 176
+    },
+    "limits": "Use the matched family of the M60 supplement, never the original two-site search. Start with empty data delays, slow path with exactly three initial zeros including the edge to B, fast exterior all zero. No controls selected by clock values, amplitudes, counters, global flags or measurement outcomes. Do not infer a conscious observer, irreversible measurement, gravitational dynamics or that initial wiring is free.",
+    "records": {
+      "primary": {
+        "echo_changed": 106,
+        "echo_tests": 720,
+        "fresh": 240,
+        "reused": 480,
+        "stale": 446
+      },
+      "transfer": {
+        "fresh": 352,
+        "reused": 704,
+        "stale": 660
+      }
+    },
+    "totals": {
+      "different_stops": 424,
+      "different_work": 2592,
+      "irrational": 24,
+      "pairs": 424,
+      "reads": 2592,
+      "reordered": 848
+    },
+    "work": [
+      [
+        118,
+        134
+      ],
+      [
+        244,
+        260
+      ],
+      [
+        370,
+        386
+      ],
+      [
+        496,
+        512
+      ],
+      [
+        622,
+        638
+      ],
+      [
+        748,
+        764
+      ]
+    ]
+  },
+  "stage": "M61"
+}
