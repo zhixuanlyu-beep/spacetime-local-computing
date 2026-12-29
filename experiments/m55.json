@@ -1,0 +1,66 @@
+{
+  "stage": "M55",
+  "version": 1,
+  "question": "Can a finite-hypothesis observer distinguish physically different preparations or controllers given only new copies and the one-bit detector outcome? Which ambiguities survive every allowed local probe?",
+  "scope": "The hypothesis family is known and includes M54 settings already studied. This is identification with active questions in that family, not discovery of unknown physics. Predictions may use the family. The target-facing learner receives only replies to the chosen questions. Seal the decision trees, question order, predicted answers and proposed separating example in Git before the physical oracle runs.",
+  "device": {
+    "s": 2,
+    "t": 4,
+    "word": 0,
+    "site": 7,
+    "b": 0,
+    "types": [
+      "base/z/0",
+      "base/z/1",
+      "base/k1/0",
+      "base/k1/1",
+      "feedback/z/0",
+      "feedback/k1/0",
+      "matter/k1/0",
+      "shape/k1/0",
+      "clock/z/1",
+      "clock_feedback/k1/0"
+    ],
+    "angles": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "marker": [
+      "none",
+      "L",
+      "R"
+    ],
+    "preparation": "M52 equal-weight end positions with hidden quarter-turn phase. In this geometry both positions reach the first station together. Hidden L or R toggles its own initially blank local record by the corresponding incident occupation before that first mixing. The two labeled sockets are distinct stationary bits. No observer has direct read access to them."
+  },
+  "queries": {
+    "initial": [
+      "none:0",
+      "none:00",
+      "none:000"
+    ],
+    "launch": [
+      "none",
+      "L",
+      "R"
+    ],
+    "horizon": 15,
+    "precision": [
+      "exact",
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      8
+    ],
+    "interventions": "At the first detector contact only, a chosen launch socket toggles by its own incident occupation. Correctly addressed it undoes the initial mark, otherwise it can add a mark. No action at a socket thereafter. A nonempty binary word at the station supplies a phase i on the right incident edge when the next bit is 1, identity on 0, just before scattering. The detector still writes its parity every visit. Only the final probability of D=1 is returned, on a fresh preparation. Distinguish a same-prefix extension of 000 from a new launch."
+  },
+  "catalogue": "For each length 1 through 15 ask the all-zero word and each one-hot binary word, at each launch setting. Include a passive all-zero only no-launch comparison. Select the first strict example by length then word then hypothesis order. Require same none:0,00,000 and all passive outputs through that length, but different output after one kick beyond the initial three, with no relaunch. If none, report the shortest nonzero extension separating an initial pair.",
+  "rule": "Initial three baseline questions on every target even when some are redundant. At each subsequent node use the catalogue question that minimizes the largest nonempty child, then sum of squared child sizes, then word length, launch order and lexicographic word. Stop when none splits the node. Count physically distinct candidate labels for the decision rule. The target simulator never controls the next query. Use quantization to b fractional bits by rounding to the nearest dyadic with ties upward and include exact comparison. Preserve every unresolved pair vs. the exact catalogue, give its earliest exact witness and report the smallest nonzero spacing seen in the selected questions.",
+  "resources": "Count each requested probability as a new preparation and sum all input lengths (including repeats on each path). Include launch actions and nonzero kicks. For the exact policy give a sufficient finite-shot Bernoulli bound per decision node, based on its minimum distinct gap and Hoeffding plus a union bound for 99 percent success per target path. Also report largest cost across the family. No finite shot guarantee for rounding at a threshold. No sampled data is represented as exact.",
+  "validation": "Verify every distinct requested target/query combination along the actual trees at all registered precisions, plus the proposed witness, by coherent pure-state propagation with M46 permits and exact inverse. Verify returned answer against the sealed prediction at full precision even on a low-precision path. Keep the physical implementation independent of the contracted prediction. Include at least one failure of a lower precision if present. Confirm all archived answers, traces and gates on rerun.",
+  "equivalence": "Admissible words for exact equivalence are all finite nonempty binary words, with one allowed launch option at the start. Use the M54 commutation argument for the three particle-equivalent controllers. Test each other pair for a separating catalogue witness. If additional indistinguishable pairs remain, try to certify equality algebraically or supply a longer witness as a separate extension, otherwise label unresolved. An exact same finite transcript alone cannot certify all-word equivalence. Retain passive ambiguity and information hidden in a spectator outside the permitted interface."
+}
