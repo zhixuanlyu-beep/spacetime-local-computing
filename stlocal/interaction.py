@@ -29,7 +29,7 @@ class Reduction:
 
 
 def reduce_graph(kinds, wires, outputs, *, limit=2_000_000, live_limit=250_000, trace=None,
-                 policy="fifo", meter=None):
+                 policy="fifo", meter=None, boundary=None):
     """Consume a fresh net. New pairs join the tail, with FIFO by default."""
     if policy not in ("fifo", "lifo"):
         raise ValueError("unknown IC scheduler")
@@ -107,6 +107,9 @@ def reduce_graph(kinds, wires, outputs, *, limit=2_000_000, live_limit=250_000, 
             replace_port(y + 1, s + 6)
             replace_port(y + 2, s + 9)
 
+    if boundary is not None:
+        # Inspect the surviving port graph at normal form, before any decoding.
+        return boundary(kinds, wires, outputs, live, peak, work)
     if live != outputs or len(kinds) - outputs != live + 2 * work:
         raise ValueError("garbage or wrong cell accounting")
     observed = []
