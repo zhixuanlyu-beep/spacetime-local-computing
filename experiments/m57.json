@@ -1,0 +1,76 @@
+{
+  "stage": "M57",
+  "version": 1,
+  "question": "Does the M50 whole-program gap recommendation survive new six-input tables, unseen request orders, bounded online decision state and paid table accesses? When, if ever, should learned multi-output grouping replace it?",
+  "prior": "M50 is a retrospective choice on the M36 tables. Reuse M21 no_book and learned unchanged, M26 program compilation, M36 grouping and M50 event tariffs. No new book or workload-adaptive tuning. Future-aware analysis and all observer logs are unavailable to the online controller. Report paired comparisons on these finite panels without a claim of random universality or hardware speed.",
+  "freeze": "Commit this design. Then commit stlocal/finite_store.py (online controller), stlocal/finite_trial.py (billing and policy list) and stlocal/finite_inputs.py (draws and lowering) before drawing any new function or request. Freeze their SHA-256 values and this protocol in experiments/m57_seal.json. The seed root is SHA-256 of the UTF-8 concatenation of the lowercase file digests in the above order, protocol last. Seed each Random with the integer SHA-256 of ASCII root+'/'+label. Log corrections as separate changes; never change the seed or discard a family, failure, miss or timeout. Publish the compiled tasks and orders before executing the panel. Replication uses the same policies on a second fresh draw without tuning.",
+  "families": [
+    "formula",
+    "routed",
+    "uniform"
+  ],
+  "folds": [
+    "first",
+    "repeat"
+  ],
+  "orders": [
+    "pairs",
+    "runs",
+    "return"
+  ],
+  "gates": [
+    31,
+    62,
+    124
+  ],
+  "banks": {
+    "small": [
+      4,
+      4,
+      0
+    ],
+    "medium": [
+      12,
+      16,
+      4
+    ],
+    "large": [
+      32,
+      32,
+      16
+    ]
+  },
+  "limits": {
+    "width": 6,
+    "functions_per_half": 8,
+    "prefix": 64,
+    "test": 256,
+    "temporary": 512,
+    "bundle_nodes": 4,
+    "bundle_gates": 12
+  },
+  "samples": "Use M36 sampling and canonical exclusion under all source permutations. Start with M36's prior exclusions plus all M36 training and held-out tasks (also used by M50). Within each fold draw every family's 8 A tasks then every family's 8 B tasks from the same respective fold/family/tables stream. Exclude all earlier draws including across folds. Program compilation never sees fold, family, request order or capacity. Preserve evidence for essential-variable tests, duplicate rejections and decision tables.",
+  "streams": "The common prefix of each fold/family concatenates eight independent Random.shuffle permutations of A from fold/family/prefix. The following 256 requests use independent fold/family/order streams. In pairs, shuffle B for 16 rounds, serve every task twice consecutively. In runs, shuffle B for 8 rounds, each round shuffle the eight lengths [1,1,2,2,4,4,8,10] independently and assign in positional order. In return, for each of 16 rounds shuffle A+B and visit each once. Never mark a transition or reset the store. The prefix is scored. All jobs must work on every address and both target values.",
+  "methods": [
+    "shortest",
+    "parts/no_book",
+    "parts/learned",
+    "groups/no_book",
+    "groups/learned"
+  ],
+  "rules": [
+    "cold",
+    "gap",
+    "lru",
+    "one"
+  ],
+  "controls": "For every method try all four rules. For both grouped layouts also ban multi-output residency in turn under each noncold rule, and for groups/learned additionally ban macro residency separately. Keep the same program, fee, cleanup and layout. Cold means no resident programs and no history. Every method gets the same bank limits. A method not needing a bank may omit it; no reallocation in the primary trial. The learned book always stays fixed.",
+  "inputs": "External immutable current-request material is the current truth, its canonical M26 program descriptions and decision graph. Plain whole uses shortest without a learned book. Parts use single chunks. Groups take the longest M36 legal chunk at each step, with macros and the final node single. Each job runs forward and does the actual reverse cleanup. Test each bound program on all 128 input/dirty-target pairs, check temporary and parent cleanliness and run the inverse. Treat dead temporaries as errors. Account for every request's visits, including cleanup. Host compilation, proof computation and label provision are outside the service price. No free persistent table-index, layout or history dictionary. Do not use the test set to choose the book, grouping, label width or policy.",
+  "words": "Bounded persistent decision state in 128-bit words. Bank triples are resident slots R, direct-mapped history slots H, direct-mapped layout slots L. A noncold controller may use one control word plus R resident words; gap adds H history words. Grouped and learned methods may additionally use 4L layout words. Total upper bounds 9,45,129 words. No age or history survives elsewhere. Scratch for a scan, the current request and observer-only traces are outside this bound. Each write and each read costs one metadata access. Initialize and retire every allocated word, including empty slots. Invalidate a removed resident by zeroing its word before reuse, overwrite direct-mapped replacements in place. Charge final resident tag removal and installation teardown. Report allocated bits separately from gate occupancy.",
+  "encoding": "Use exact 64-bit truth for layout identity. Program labels are the first 64 bits (big endian) of SHA-256 of canonical complete descriptions including gates, ordered pins and witnesses. Check injectivity on the complete finite corpus; stop on conflicting descriptions, no security claim. A resident word packs tag64, gate count7, last visit16, deadline16; occupancy is a control bit. A history word packs tag64 and last visit16 (zero is empty). Control holds invocation number16, current request start16 (completed invocations), and up to 32 occupancy bits. 320 jobs of at most 125 calls do not wrap. Check every packed field. Deadlines must fit. Direct index history by low tag bits. Index layout by low bits of the first 64 bits of SHA-256 of the big-endian eight truth bytes. Each layout slot packs valid1, truth64, up to 63 chunk-end flags, macro count4 and at most ten ordered (first6, length-minus-one2, key8, three wire numbers7 each) substitutions. Overflow bypasses caching. Reconstruct and check the exact boundaries and macro binding on every layout hit.",
+  "access": "For each noncold request read and write control once to mark its start. Per noncold invocation read and write control once. Read each occupied tag once to check expiry, occupancy, matching and oldest resident. Clear expired rows before rent. Each additional LRU victim after the first requires another read of every remaining tag. On a hit refresh last and write the tag. On admission write the lowest free slot. For gap, read and overwrite the single indexed history word on each eligible call. Different history tags are misses. Use the resident's last use on a hit. Lookup each eligible layout once per request, first read one header word and on a hit read the other three. On a miss pay again for the uncached plan and learned scan and write all four words if cacheable. With L=0 always plan again. No cache for plain shortest or parts/no_book.",
+  "admission": "Only unbanned programs fitting the gate limit are eligible. one and lru admit eligible misses, evicting oldest first until both tag and gate capacity fit; one retains at most one eligible program. gap forbids eviction of unexpired entries. On a different-request previous use at distance d, set the deadline to now+min(P-3,2d). Admit only if d+3<P and vacant tag and gate space suffice. Same-request hits maintain the prior deadline. Expiry is strict now>deadline. No history on cold, lru or one. Start empty, fully retire at the end. Controller input is the current call, eligibility, tag and current program length and costs; no task family, future horizon, table index, response, phase or global physical clock.",
+  "prices": "Retain M50 structural cost P=1+3g+3w+2p per miss including retirement and binding+two per public wire+g+w per invocation, two per parent work bit per request. Rent per surviving program on entry and one nonempty probe, plus two structural tag events per admission (entry and eventual exit). Separately one decision per noncold request for a program, one update per eligible call, one per forced victim, and in gap one history decision per eligible call plus one expiry check per occupied slot before expiration. At each layout miss, M36 greedy planner fee if grouped, M26 learned scan fee if learned. Each learned run pays fixed M21 training once (359978). Ready sensitivity waives only initial training. Primary price per metadata access is 1. Reprice the same decisions at 0 and 4. All other tariffs remain fixed. Report hits separately from costs, physical and temporary gate peaks, each fee component, all bank replacements, total table scans, prefix state and bill, final cleanup and suffix hit origins.",
+  "decision": "Separate both folds. Primary candidate groups/learned:gap, additionally lru and one. For a given family/order/gate cap/bank, require a forward macro and a forward bundle hit in the suffix, each from an earlier job, and strictly less total cost than EVERY cold, whole, single-node, no-book grouping and ban control. Report failures and partial successes. For groups/no_book require a productive bundle and beating every whole, single node, cold no-book and own no-bundle control. Independently compare the fixed whole gap, lru, one to each other, cold and the best grouped choice, preserving every tie and reversal. To change the family recommendation require the same fixed contender to pass on every order, capacity and bank in both folds at primary price. No ex-post best is deployable by itself.",
+  "replication": "Recompute bills from a second implementation, check prefix equality across all three continuations, independently audit packing failures, forced replacements, all dirty inputs, retirement, and cohort exclusions. Preserve enough material for targeted single-stream replay. Distinguish controller state from the resource cost of observers and host-side analysis."
+}
