@@ -1,0 +1,17 @@
+{
+  "stage": "M55-shots",
+  "status": "Additional calibration registered after selecting three bounded-error policies. The 9 question policy is feasible at 58 visits. Proof of its joint cost lower bound is being checked separately.",
+  "policies_sha256": "95bb269b5ea185f8e7f200c8acc2143290b8c3024be955bf7cf27e9362feb350",
+  "domain": "The 96 M55 classes and the already chosen robust 9, 10, 11 question policies including the three fixed questions. Preserve their actual order and choice of the largest containing maximal child, breaking ties by smaller integer mask. Retain the exact intersection of compatible labels across all previous questions. Stop on a certified singleton. Failure includes rejection, an empty set or a returned class that is wrong.",
+  "model": "One fixed positive integer N per question, including even forced ones. Independently reprepare the same device N times per adaptive question. Each copy returns a Bernoulli result with its registered ideal probability, without readout bias, drift or memory across copies. Report X/N as the reply. The exact observer accepts only an absolute difference strictly below 27/512, for all previous observations. This is a statistical calculation for the simulation assumptions, not experimental data.",
+  "protocol": "Compute, per policy and target, the probability of correctly identifying the class. Sum binomial masses over integer success counts leading to the same next state. A step excluding the true target can never be repaired because survivors are intersected. Use exact integers or rigorous enclosing intervals for final confidence comparisons. Retain each class's bounds at any proposed winning N, and a class with a verified failure probability above 1 percent for every smaller N if claiming minimality. Do not rely on monotonicity in N. Include a direct count-by-count cross-check on small cases.",
+  "grid": [
+    256,
+    512,
+    768,
+    896,
+    960,
+    1024
+  ],
+  "criterion": "Find the least uniform N giving at least 99 percent success on every class for each fixed policy. Use its previously guaranteed sufficient Hoeffding allocation as an upper search limit. Report total sample and detector-visit upper bounds. Compare with the older estimates. Retain a non-monotone example if found. No minimization over policies, adaptive sample sizes, estimators, or prior distributions."
+}
