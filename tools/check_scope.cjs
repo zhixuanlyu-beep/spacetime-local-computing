@@ -160,11 +160,16 @@ function checkConnected(engine,t,truth,task,record,reduce,dual=false){
   const ic=engine!=="reversible", rep=engine.at(-1);
   const fw=ic?consumer(rep,t,task,false,dual):gates(t,task,dual);
   const rev=ic?consumer(rep,t,task,true,dual):null;
+  checkPhysical(engine,t,truth,task,record,reduce,fw,rev,target);
+}
+
+function checkPhysical(engine,t,truth,task,record,reduce,fw,rev,expected) {
+  const ic=engine!=="reversible";
   let bad=0,maxF=0,maxB=0,first=null;
   for(const r of range(32)){
     let work=0;
     for(const j of range(4)){
-      const slot=2*r+(j>>1), lifo=!!(j&1), bits=digits(slot,6), expect=target(truth,task,bits);
+      const slot=2*r+(j>>1), lifo=!!(j&1), bits=digits(slot,6), expect=expected(truth,task,bits);
       let result;
       if(!ic)result=runGate(fw,t,bits,lifo);
       else {
@@ -241,4 +246,5 @@ function main(){
     console.log("M56 independent wiring OK",engine,entries.length,calls,"dual",calls/2);
   }
 }
+module.exports={absolute, checkProbe, checkPhysical};
 if(require.main===module)main();

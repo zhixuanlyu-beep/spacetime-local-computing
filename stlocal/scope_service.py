@@ -15,7 +15,7 @@ from .resident import Resident, State
 class ServiceIC(NativeIC):
     """Decode the value only after the registered consumer has been connected."""
 
-    def __init__(self, tree, rep, name, inverse=False, dual=False):
+    def __init__(self, tree, rep, name, inverse=False, dual=False, *, consumer=None):
         self.rep = rep
         self.outputs = 6
         self.kinds = [-1]*self.outputs
@@ -23,8 +23,9 @@ class ServiceIC(NativeIC):
         self.inputs = []
         data = [self.literal(None) for _ in range(6)]
         uses = Counter(leaves(tree))
-        reads = {"tap": (), "left": (0,), "right": (0,), "choose": (1, 3)}[name]
-        banks = [self.fan(data[i], 1+uses[i]+int(i in reads)) for i in range(4)]
+        reads = (Counter({"tap": (), "left": (0,), "right": (0,), "choose": (1, 3)}[name])
+                 if consumer is None else consumer.reads)
+        banks = [self.fan(data[i], 1+uses[i]+reads[i]) for i in range(4)]
         exports = [b.popleft() for b in banks]
         banks.append(self.fan(data[4], uses[4]+int(inverse)))
 
@@ -47,7 +48,11 @@ class ServiceIC(NativeIC):
             control = banks[4].popleft()
         else:
             y, control = self.fan(y, 2)
-        if dual:
+        if consumer is not None:
+            if dual:
+                raise ValueError("specify the complete consumer at once")
+            term = consumer.emit(self, banks, control)
+        elif dual:
             if name not in ("left", "right"):
                 raise ValueError("no dual wiring for this consumer")
             source = banks[0].popleft()
@@ -118,28 +123,33 @@ def interaction(machines, row, direction, other, limits, bill):
 
 
 def service(engine, candidate, truth, name, limits, *, dual=False):
-    resident = engine == "reversible"
+    machine = (connect(candidate, name, dual) if engine == "reversible" else
+               tuple(ServiceIC(candidate, engine[-1], name, inv, dual) for inv in (False, True)))
+    return exercise(machine, lambda row: expected(truth, name, row), limits)
+
+
+def exercise(machine, target, limits):
+    """Exercise all 32 groups with both z values, schedules and actual-output returns."""
+    resident = isinstance(machine, Resident)
     bill = Counter()
     if resident:
-        machine = connect(candidate, name, dual)
         space = machine.resources()
         if space["data_bits"]+space["cursor_bits"] > limits["service_space"]:
             raise Cutoff("resident service space")
     else:
-        pair = tuple(ServiceIC(candidate, engine[-1], name, inv, dual) for inv in (False, True))
-        space = {"initial": [len(net.kinds)-net.outputs for net in pair]}
+        space = {"initial": [len(net.kinds)-net.outputs for net in machine]}
     trials, work, bad, first = [], [], 0, None
     for i in range(32):
         group = []
         for z in (0, 1):
             slot = (i << 1)+z
             row = bits_of(slot, 6)
-            goal = code(expected(truth, name, row))
+            goal = code(target(row))
             for direction, other in zip(POLICIES, POLICIES[::-1], strict=True):
                 if resident:
                     observed = gates(machine, row, direction, other, limits)
                 else:
-                    observed = interaction(pair, row, direction, other, limits, bill)
+                    observed = interaction(machine, row, direction, other, limits, bill)
                 if observed[:2] != [goal, slot]:
                     bad |= 1 << i
                     if first is None:
