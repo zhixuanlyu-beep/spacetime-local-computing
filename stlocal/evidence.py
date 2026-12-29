@@ -9,7 +9,7 @@ from tempfile import NamedTemporaryFile
 
 from .protocol import PROTOCOL_ID, ROOT, protocol
 
-STAGES = tuple(f"M{i}" for i in range(1, 58))
+STAGES = tuple(f"M{i}" for i in range(1, 59))
 
 
 def canonical(obj):
@@ -65,9 +65,15 @@ def path_for(stage):
     return ROOT / "results" / f"{stage}.json"
 
 
-def publications(stage, document):
+def publications(stage, document, files=None):
     """Derived reading copies belong to the same verification as their measurements."""
-    render = getattr(import_module(f"stlocal.{stage.lower()}"), "render", None)
+    module = import_module(f"stlocal.{stage.lower()}")
+    if hasattr(module, "render_from_files"):
+        if files is None:
+            files = {name: gzip.decompress((ROOT/"results"/name).read_bytes())
+                     for name in document["raw_sha256"]}
+        return module.render_from_files(document, files)
+    render = getattr(module, "render", None)
     return render(document) if render else {}
 
 
@@ -90,7 +96,7 @@ def write(stage):
     data = (json.dumps(document, allow_nan=False, ensure_ascii=False,
                        sort_keys=True, indent=2) + "\n").encode()
     check(parse(data), document)
-    derived = publications(stage, document)
+    derived = publications(stage, document, files)
     for name, raw in files.items():
         _replace(path.parent / name, gzip.compress(raw, mtime=0))
     for target, content in derived.items():
@@ -108,6 +114,6 @@ def verify(stage, path=None):
         with gzip.open(path.parent / name) as stream:
             if stream.read(len(raw) + 1) != raw:
                 raise ValueError(f"incorrect evidence bytes: {name}")
-    for target, content in publications(stage, expected).items():
+    for target, content in publications(stage, expected, files).items():
         if target.read_bytes() != content:
             raise ValueError(f"outdated publication: {target.name}")

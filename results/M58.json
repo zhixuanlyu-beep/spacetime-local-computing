@@ -1,0 +1,67 @@
+{
+  "format": 1,
+  "protocol": "8a17eeec5f115279e0145bd9932fdc3a929739395b023cca8a763ebb97c7711b",
+  "raw_sha256": {
+    "M58-observatory.json.gz": "9099543db4f5301ea52618dbd25f674062f58e2b9d13b6c5fcfbfab2dc4102c3"
+  },
+  "result": {
+    "checkpoints": {
+      "M51": {
+        "commit": "bb4793aa9a018ef836e87df6c2b1c5a12de4b0f2",
+        "sha256": "b46bf39481ff578720358215c37860c6fc023bd9b10515855c8842199f79beba"
+      },
+      "M52": {
+        "commit": "2130e192206289f297e98c8ac31c82315d89ce07",
+        "sha256": "e29c280129fe6942cf0274b52055de10766e006a98f54bd56898cb6c56e34b1d"
+      },
+      "M53": {
+        "commit": "f5fbc8d11cb3a324acb15fc3b78910d5ac563854",
+        "sha256": "d25d5bf4756f3a3237e44f21a4f8edf15146d6fbe5b65f2f04d6204a2fd99140"
+      },
+      "M54": {
+        "commit": "ad852def1629b32aaf9204fcbc8572001f172e07",
+        "sha256": "f485759bf928aa50eaace906782180f3b6e1db950f609a68d6c7c5a8b5adb1ec"
+      },
+      "M55": {
+        "commit": "1b192821d2c364a93ce065134f06cbcc114a919e",
+        "sha256": "4bc2b9a2cfdc059ae50dd9a2d5f92ee54cb451590393b7c83d4e269bc8ab70ed"
+      },
+      "M56": {
+        "commit": "98fcbdc1d7ca07982bb330ba4acf5a44c5003530",
+        "sha256": "6e568a6427a75bf22e2241f03718e4c7d3f1627fe618b1de5b0302c4683a5977"
+      },
+      "M57": {
+        "commit": "0dcd2fbe0a6e7caa20a8606e26e970b80682a310",
+        "sha256": "0f8029843c210ea30d12dc08b8b50e0ae57f6c1b5ad6bfc77b7bee0036fd4cac"
+      }
+    },
+    "coverage": {
+      "bills": 4698,
+      "checkpoints": 58,
+      "dual_calls": 3840,
+      "feedback_equal": 512,
+      "first_pair_interventions": 24,
+      "history_equal": 768,
+      "history_outcomes": 13080,
+      "inventory": {
+        "benchmarks": 16,
+        "experiments": 20,
+        "results": 12
+      },
+      "responses": 48600,
+      "tested_prefixes": 504,
+      "writes": 5904
+    },
+    "limits": "Timing of a local write differs from timing of a query or reset. Known devices and finite candidate grammars remain separate from new samples. No proof of autonomous observation, emergent gravity, universal advantage or common runtime. Keep ordered labels, reversible witnesses and scope exclusions explicit.",
+    "panels": {
+      "feedback": "M54. Record the actual open-pair and detector effects and conditional updates at F. Verify the five pair budgets and the overlapping M53 observables. Re-evolve an explicitly scoped one-pair intervention and both reverse arms for the default ten-site ring (s=2, t=4), including its eighth detector visit. Keep the distinction between internal state response and the externally specified ratio.",
+      "history": "M53. Compare coherent parity, fresh records and immediate undo on all 24 configurations. Recover the full history distribution, marginal odd mass, support and left-output probabilities. Check the link to M52 on every shared input and account for displaced records.",
+      "identify": "M55. Use the prior sealed 120 labels and 405 questions. Every exact response is dyadic, store with an exact common integer scale. Expose arbitrary pair comparisons, launch markers and phase pulse positions, and all observed costs of the original exact interrogation traces. Recompute the finite indistinguishability classes and a maximum uniform-error threshold from all labels. Do not infer all-word equivalence from finite tests.",
+      "record": "M52. Provide all 164 locations, four preparations, nine local writes and both work frontiers. Vary relative phase and compare the stationary mixer with a tag or passive swap. Verify the four probabilities, mixed state and schedule differences against the full effect matrices.",
+      "residency": "M57. Reprice all 4,698 receipts without a floating-point comparison. Show the selected and least expensive program, all ties, hits, base fee and access load. Display the three continuations and the least worst commitment regret of four whole policies. Verify exact integral bills and common-state lengths.",
+      "wiring": "M56. Recount every paid delivery and failed retry across all engines, demands and budgets. Inspect actual core outputs and returns on selected original consumers; re-run the dual connections as a specifically labelled post-study. No implicit certification outside the exact tested suffix."
+    },
+    "reader": "docs/observatory.html"
+  },
+  "stage": "M58"
+}

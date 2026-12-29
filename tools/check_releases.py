@@ -112,6 +112,48 @@ def sixth_history(cfg):
         chain(b+"challenge.json", f"{b}extra-{cohort}.json", "experiments/m50.json")
 
 
+def seventh_history(cfg):
+    """Check previous release bytes and strict introduction order for M52 through M57."""
+    commits = {}
+    for path, entry in cfg["inventory"].items():
+        stage = entry["stage"]
+        start = added(stage, path)
+        require(start == entry["commit"], f"wrong introduction: {path}")
+        commits[path] = start
+        for buf in (git("show", f"{start}:{path}"), released(stage, path), (ROOT/path).read_bytes()):
+            raw = gzip.decompress(buf) if path.endswith(".gz") else buf
+            require(sha256(raw).hexdigest() == entry["sha256"], f"changed data: {path}")
+
+    def order(*sequence):
+        revisions = [commits.get(p, p) for p in sequence]
+        for a, b in zip(revisions, revisions[1:]):
+            before(a, b)
+
+    for n, study in enumerate(("first", "return", "splice"), 52):
+        order(f"refs/tags/M{n-1}", f"experiments/m{n}.json", f"results/M{n}.json",
+              f"experiments/m{n}_{study}.json", f"benchmarks/M{n}-{study}.json")
+    order("refs/tags/M54", "experiments/m55.json", "experiments/m55_questions.json.gz",
+          "results/M55.json", "experiments/m55_margin.json", "benchmarks/M55-margin.json",
+          "benchmarks/M55-panel-extra.json.gz", "experiments/m55_adaptive.json",
+          "experiments/m55_shots.json", "benchmarks/M55-adaptive.json.gz",
+          "benchmarks/M55-shots.json")
+    order("refs/tags/M55", "experiments/m56.json", "experiments/m56_programs.json.gz",
+          added("M56", "stlocal/scope_policy.py"), "experiments/m56_standalone.json.gz",
+          "results/M56.json", "experiments/m56_wiring.json", "experiments/m56_predictions.json.gz",
+          "benchmarks/M56-wiring.json")
+    seal = parse(released("M57", "experiments/m57_seal.json"))
+    for path, fingerprint in seal["files"].items():
+        if path.startswith("stlocal/"):
+            start = added("M57", path)
+            order("experiments/m57.json", start, "experiments/m57_seal.json")
+            require(sha256(git("show", f"{start}:{path}")).hexdigest() == fingerprint, path)
+        for buf in (released("M57", path), (ROOT/path).read_bytes()):
+            require(sha256(buf).hexdigest() == fingerprint, path)
+    order("refs/tags/M56", "experiments/m57.json", "experiments/m57_seal.json",
+          "experiments/m57_programs.json.gz", "results/M57.json", "experiments/m57_price.json",
+          "benchmarks/M57-price.json")
+
+
 def main():
     first = parse((ROOT/"experiments/checkpoints.json").read_bytes())
     second = spec("M19")["checkpoints"]
@@ -120,10 +162,11 @@ def main():
     cfg = spec("M44")
     fifth = cfg["checkpoints"]
     sixth = spec("M51")
-    sets = (first, second, third, fourth, fifth, sixth["checkpoints"])
+    seventh = spec("M58")
+    sets = (first, second, third, fourth, fifth, sixth["checkpoints"], seventh["checkpoints"])
     refs = {k: v for batch in sets for k, v in batch.items()}
     require(len(refs) == sum(map(len, sets)), "duplicated stage")
-    require(set(refs) == {f"M{i}" for i in range(51)}, "missing M0–M50 record")
+    require(set(refs) == {f"M{i}" for i in range(58)}, "missing M0–M57 record")
     raw_count = 0
     prior = None
     for i in range(len(refs)):
@@ -156,9 +199,11 @@ def main():
             require(sha256(data).hexdigest() == expected, f"altered diagnostic: {path}")
     registrations(cfg)
     sixth_history(sixth)
+    seventh_history(seventh)
     print(f"Verified {len(refs)} tags, ancestry, reports, {raw_count} raw files, "
-          f"{len(supplements)} supplements, {len(cfg['registrations'])} fifth-campaign inputs "
-          f"and {len(sixth['inventory'])} sixth-campaign records.")
+          f"{len(supplements)} supplements, {len(cfg['registrations'])} fifth-campaign inputs, "
+          f"{len(sixth['inventory'])} sixth-campaign records and "
+          f"{len(seventh['inventory'])} seventh-campaign records.")
 
 
 if __name__ == "__main__":

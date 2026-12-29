@@ -1,6 +1,6 @@
 # 路线图
 
-M0 至 M57 已完成。[首轮报告](REPORT.md)、[第二份报告](SECOND_REPORT.md)、[第三份报告](THIRD_REPORT.md)、[第四份报告](FOURTH_REPORT.md)、[第五份报告](FIFTH_REPORT.md)和[第六份报告](SIXTH_REPORT.md)给出结论与反例。[后续计划](FOLLOW_UP.md)优先检验由站点自己触发读出和保存信息的条件，再考察能否改变后续接弦。后文保留各轮原设计。每阶段先冻结问题、预算和失败判据，再做实验。M0 至 M57 有[同名标签](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags)。各阶段的独立实现另有可重放记录。
+M0 至 M58 已完成。[首轮报告](REPORT.md)、[第二份报告](SECOND_REPORT.md)、[第三份报告](THIRD_REPORT.md)、[第四份报告](FOURTH_REPORT.md)、[第五份报告](FIFTH_REPORT.md)、[第六份报告](SIXTH_REPORT.md)和[第七份报告](SEVENTH_REPORT.md)给出结论与反例。[后续计划](FOLLOW_UP.md)优先检验局部可逆规则能否去掉每两次访问的固定补偿，并把物质、钟与观察记录的因果方向分开。后文保留各轮原设计。每阶段先冻结问题、预算和失败判据，再做实验。M0 至 M58 有[同名标签](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags)。各阶段的独立实现另有可重放记录。
 
 | 阶段 | 交付和通过条件 | 状态 |
 |---|---|---|
@@ -62,6 +62,7 @@ M0 至 M57 已完成。[首轮报告](REPORT.md)、[第二份报告](SECOND_REPO
 | M55 | [不完整读数和最少追问](docs/M55.md) | 120 个标签归为 96 种行为。统一误差严格小于 27/512 时，最少 9 题，最短 42 次探测，两者不能同时达到。 |
 | M56 | [程序发现和后继接线](docs/M56.md) | 两种 IC 的 64 张表中，首个独立解能接齐四种后继的各有 20 张。重试后全交付。等价换线使每侧另有 24 份程序失效。 |
 | M57 | [有界在线记忆和保留成本](docs/M57.md) | 两批 96 张新表。162 个主条件整图都达到最低价，固定间隔规则只在 43 个最低。45/54 个相同前段无法一次预选总是最省的整图规则。 |
+| M58 | [第七轮复核与离线实验室](docs/M58.md) | 将 48 份输入与六组可重放实验对齐。保留第八次读出相同的装置，并排比较另一台。见[第七份报告](SEVENTH_REPORT.md)。 |
 
 ## 第二轮顺序
 

@@ -2,9 +2,9 @@
 
 **如果只给出输入、允许的观察和资源上限，能找到可以保存、组合和反复执行的局部结构吗？**
 
-[第六份报告](SIXTH_REPORT.md) · [下载单页实验室](https://github.com/zhixuanlyu-beep/spacetime-local-computing/raw/refs/tags/M51/docs/conditions.html) · [复现说明](docs/REPLICATION.md) · [后续计划](FOLLOW_UP.md) · [全部阶段](PLAN.md)
+[第七份报告](SEVENTH_REPORT.md) · [下载单页实验室](https://github.com/zhixuanlyu-beep/spacetime-local-computing/raw/refs/tags/M58/docs/observatory.html) · [复现说明](docs/REPLICATION.md) · [后续计划](FOLLOW_UP.md) · [全部阶段](PLAN.md)
 
-**第七轮进展**　[探测站何时能自己写下相位信号](docs/M52.md)。零态开关下，656 组中有 88 组第一次写入就能区分输入相位。换成正负本征态各有 176 组，亮暗方向可以翻转。
+**第七轮结论**　[探测站何时能自己写下相位信号](docs/M52.md)。零态开关下，656 组中有 88 组第一次写入就能区分输入相位。换成正负本征态各有 176 组，亮暗方向可以翻转。
 
 [M53　把记录移出站以后](docs/M53.md)，外部仍能分辨来路。完整保留记录和只存奇偶，会改变后来粒子的干涉。一次比较中左输出从 55/64 降到 21/64。[返回时间公式](docs/M53-return.md)还能直接预测哪些历史可能出现。
 
@@ -15,6 +15,8 @@
 [M56　把后继接线写进交付条件](docs/M56.md)。两种 IC 首次找到的 64 个独立解各只有 20 个能接齐四种后继。付费重试能补齐。只改[逻辑等价的接线](docs/M56-wiring.md)，每侧又有 24 个曾经合格的程序失效。
 
 [M57　把保留程序的记忆也算进去](docs/M57.md)。在两批新表的 162 个条件中，整图都达到最低价，固定按间隔到期只在 43 个条件最低。读写免费时分组有 4 次优势。[精确临界价和预选代价](docs/M57-price.md)给出何时失去优势，以及看不到未来时至少可能多付多少。
+
+[M58　重做六组检验](docs/M58.md)。单次改接后，10 站装置的两种粒子读数在第 8 次同为 25/64，到第 14 次才分开。11 站装置在第 8 次已从 1 变成 0。离线页保留两项结果，可以逐次核对。
 
 **第六轮结论**　[相位能否被一个站读出，程序能否连续服务，保留它能否省工作](SIXTH_REPORT.md)，三项可以分别检验。先在[六组离线实验](docs/M51.md)中试着让位置记录消失，或把首解预算切换成总费用。
 
@@ -31,6 +33,7 @@
 [把两种物质位置送到同一台局部分束器](docs/M45.md)。保留位置记录会遮住条纹，沿相邻边传回记录并撤销可以恢复。72 种固定装置下，任意两条等长输入的场重叠只可能取 −1、−1/2、0、1/2、1。长度不同有反例。
 
 ```sh
+python tools/check_seventh.py
 python -m stlocal.finite_probe repeat uniform runs 62 large --method groups/no_book:lru --rate 25927/33936 --length 0
 python -m stlocal.scope_probe --engine IC-S --id 100 --context right
 python -m stlocal.question_probe --target 37 --adaptive 9 --samples 912 --seed 17
@@ -239,8 +242,9 @@ python -m stlocal.probe binary_08 10
 
 0 号候选在第七个探针失败。输入与目标为 `110`，应得 `111`，实际仍为 `110`。10 号候选使用一个 CCX，保留两个输入并按 AND 的结果翻转第三位。
 
-六份手册都能下载后用浏览器离线打开。GitHub 的文件页只显示源码。
+七份手册都能下载后用浏览器离线打开。GitHub 的文件页只显示源码。
 
+- [第七轮](docs/observatory.html) 可以逐次核对写入和记录处置，干预第一对接弦，选两个装置寻找区分题，换后继的接线或调节记忆读写价。
 - [第六轮](docs/conditions.html) 可以改变局部读出相位、选择异步切面、按二进制输入计算精确概率，查找可交付目标，比较指定策略和事后最低价。
 - [第五轮](docs/laboratory.html) 可以对照物质、接弦与相位，实际运行可逆预测器，检查搜索前缀与部署成本。
 - [第四轮](docs/fieldbook.html) 可以翻转短环外边、逐步查看受阻位置、调节钟口、比较记录和查询每一笔部署成本。
@@ -251,7 +255,7 @@ python -m stlocal.probe binary_08 10
 ## 复核证据
 
 - [M0 实验协议](docs/PROTOCOL.md) 和[冻结清单](experiments/protocol.json) 给出输入、预算与判定准则。
-- `python -m stlocal verify` 重新计算 M1 至 M57 的 Python 实验，核对 JSON、解压后的原始记录与离线报告。`python -m stlocal run` 会重建这些文件。
+- `python -m stlocal verify` 重新计算 M1 至 M58 的 Python 实验，核对 JSON、解压后的原始记录与离线报告。`python -m stlocal run` 会重建这些文件。
 - 另可重建[首解交付](independent/m49/README.md)和[在线驻留](independent/m50/README.md)的独立实验。使用 Node.js 18 以上版本，无需安装额外依赖。可运行 `node independent/m49/run.cjs direct/IC-S 4550` 检查首个失败。
 - [复现指南](docs/REPLICATION.md) 说明如何从三份原始 IC 档案重建精简表、检查个别阶段及验证浏览器读数。
-- [阶段标签](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags) 保留 M0 至 M57 的代码和证据。六份综合报告分别对应 `M8`、`M19`、`M25`、`M31`、`M44`、`M51`，`main` 是最近已推送阶段。
+- [阶段标签](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags) 保留 M0 至 M58 的代码和证据。七份综合报告分别对应 `M8`、`M19`、`M25`、`M31`、`M44`、`M51`、`M58`，`main` 是最近已推送阶段。
