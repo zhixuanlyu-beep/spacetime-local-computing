@@ -1,0 +1,66 @@
+{
+  "stage": "M64",
+  "version": 1,
+  "question": "Can a program discovered from readout trials predict a later record of an autonomous M61 observer, leave the source intact, compose with another reversible program and transfer to different apparatus? At what cuts is the answer genuinely inaccessible?",
+  "scope": "Use exact simulated observations of a finite device, not data from a laboratory. A paired calibration includes two known source preparations. Programs are selected externally for each capacity, effective clock sector and read ordinal. Do not supply the input label, wavefunction, time counter, geometry or future readings to the deployed decoder. Do not use the unrestricted reference as a local measurement. Report failure and abstention by access model.",
+  "prior": "The M61 primary results including the first six record distributions and the 24-round common recurrence in M61-orbits are known. Commit the design before new experiments. Lock the labeled training states and observations from the training apparatus. Commit the search code, ordered candidates, learned words, costs and failures before generating held-out observations. No repairs or pooled selection on transfers. Score the exact and finite-shot procedures separately.",
+  "capacities": [
+    1,
+    2,
+    3
+  ],
+  "frequencies": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "cuts": [
+    1,
+    24
+  ],
+  "target": 25,
+  "layouts": {
+    "train": [
+      3,
+      4,
+      0,
+      "1"
+    ],
+    "longer": [
+      4,
+      5,
+      1,
+      "01"
+    ],
+    "distant": [
+      6,
+      8,
+      21,
+      "01011"
+    ],
+    "flat": [
+      5,
+      6,
+      5,
+      "110"
+    ]
+  },
+  "preparation": "Single marker on the last outer edge, no initial delay data. The input is (P10+i^j P01)/sqrt(2) with the A center in frequency k, others k0. Effective u=k times the final prefix bit, modulo four. j=u+2a (mod 4), a=0,1. Use all k in all layouts. The training pair for a requested u uses layout train and k=u. At a flat prefix use the same u=0 programs for all four physical frequencies. In the longer layout also test a displaced quadrature j=u+2a+1 mod 4 without retraining. Tests with a mismatched clock use the learned word for (u+1) mod 4 on the ordinary longer layout at u.",
+  "observation": "Run the M61 apparatus gates and permits to 25 activations of O. Examine the common cut after O before E at each activation. Keep exact amplitudes of logical dual-rail bit B (10=0,01=1), latch D and ordered memory R (newest bit least significant). Check the full physical cut factorizes there and D=B on the supported configurations. Compare reduced D,R states to an independently scheduled high-priority run stopped locally at O. Invert the physical canonical run using opposite legal choices from its frontier. No observational projection or reset in the reference history.",
+  "labels": "Use the actual 25th latch as the balanced long-horizon target, checking deterministic equality to preparation bit a in all calibrated layouts. Separately classify the very next trigger from 1..24 as constant certain, equal uncertain, opposite deterministic or other by exact Born probabilities. Only opposite certain pairs count as nontrivial single-result next-step predictions. In these cases the selected decoder may flip orientation to answer the next task. Report constants and uncertainty separately. Treat the displaced quadrature as an out-of-calibration control, not as another deterministic target.",
+  "access": {
+    "memory_z": "R only, computational values",
+    "local_z": "D and R, computational values",
+    "memory": "R with local basis changes",
+    "local": "D and R with local basis changes",
+    "full": "The full active state B,D,R at a matched cut, including the particle. Diagnostic upper access."
+  },
+  "language": "Words are nonidentity tensor products of I,Z,X,Y on B,D,R from left to right with identities on unobserved lines. For classical access allow only I,Z. Search by cost sum I=0, Z=1, X=3, Y=5, then lexicographic in I,Z,X,Y order. These count rotations, parity CXs and undo, before a possible orientation X. To read X apply H, to read Y apply S-dagger then H. Toggle a supplied target y by parity of the selected values. Undo changes of basis, then apply X to y if required. Compose with a fresh CCX controlled by the resulting y and an arbitrary bit c, targeting z. B rotations are on the 10,01 dual rail and leave 00,11 invariant. Label this privileged interaction explicitly.",
+  "selection": "A query returns the Born distribution of one candidate's parity on independent fresh labeled preparations, not the hidden state. Exact host certification chooses the first word with opposite deterministic observations and orients by the label-zero observation. If none, abstain. For finite training use 4, 8 and 16 shots of each candidate per preparation, independent equiprobable bits for random outcomes drawn from low bits of the big-endian SHA-256 integer of ASCII M64/1/{r}/{u}/{m}/{word}/{a}, r capacity, m ordinal. Common candidates share samples, smaller counts are prefixes. Pay both complete labeled blocks, stop at first perfectly separating empirical word. Keep false positives. No postselection or phase use by the learner. Distinguish exact distribution queries from finite preparation counts.",
+  "certificates": "Separately compare the two restricted density matrices (dephase in Z first for classical access). Report equality, zero overlap or partial overlap using exact squared distance and Hilbert-Schmidt product. Supply pairs with identical accessible inputs and distinct targets, including exact density entries. An inconclusive search alone is not an impossibility proof.",
+  "billing": "For each candidate tested count two labeled preparation queries at exact-oracle level and the actual shot repetitions for finite training. Count the sum of issued apparatus permits needed to prepare each shot at the requested cut, parity probe gates and one read per shot. Count the cost of preparing supervised labels separately. For deployment count basis changes, selected controls, orientation X and successor CCX, the inverse and all wires. Training and evaluation are separate. Gate costs are logical local operations, not elapsed laboratory time or an implementation of quantum theory from classical graph rules.",
+  "execution": "Verify each exact selected circuit on the two input states for the training and held-out layouts. Use the per-wire partial order with opposite priority schedules forward and backward, both values of y,c,z, restoration of the active vector including phase and of every wire after inversion. Require the delivered value and composed z to be correct and no source disturbance before reversal. Independently check probabilities on finite-shot selections. A valid generalization must be from a fixed word with no refitting. Record the number of differing schedules. Keep training, evaluation and negative controls separate.",
+  "disturbance": "In the displaced quadrature on longer, test what happens if a calibrated prediction bit remains stored. Compare next D at the same physical cut with no probe, a retained reversible copy and complete uncomputation. Use coherent linearity of the verified action on both source columns, and an independent explicit physical cross-check. Only sum probabilities over orthogonal records. Do not equate correlation with irreversible decoherence.",
+  "decision": "Report all 288 calibration tasks per access model, all 864 matched transfers per access model, refusal, calibration errors, one-step outcomes, observability and exact costs. A claimed perfect read must work on both inputs. Never count an unknown target or a constant as a successful discovery. No claim of an internally running learner, universal access or a global time coordinate."
+}
