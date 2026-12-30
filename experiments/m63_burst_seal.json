@@ -1,0 +1,13 @@
+{
+  "files": {
+    "experiments/m63_burst.json": "5d3167143cf1067ffb5564a288c37f425cfe636dda89362953368d6af731900d",
+    "experiments/m63_programs.json.gz": "7d182fa8315b9c07112824cd0c1d5365342e8abee5df91eb1eb894d17ccb6741",
+    "experiments/m63_seal.json": "9ea1fcbcdfa64ae4966a4d270f63fb9449e1818b50f55f138cccb3ba7348ac98",
+    "stlocal/burst_inputs.py": "b7bd8a7e76f7fd50ae481a3a0f45f87d2c8aa22ed9458b0e302a4a0f5c847c68",
+    "stlocal/burst_store.py": "600cc2cd19899022309c9ad6b9f4ffe0c77cdb03dc6f448f6035c2ea31c28611",
+    "stlocal/promise_bound.py": "1952e3e2ec7f1c6f826a548faf81e35650b27c08f37e3026c2def71432536e80",
+    "stlocal/switch_inputs.py": "57d8cab43766ecf7447d80c6076dd27bbd16f2dc6a142fe816fafb74e884495e",
+    "stlocal/switch_store.py": "7cdc588d3388975069d447ebfa457ccca1d7798f6bc4005628a6e07a34587e6a"
+  },
+  "root": "10387f020705e957cbbd5c7964cc58f5a8373159a44adfd4e2a2cf58a3f7be79"
+}
