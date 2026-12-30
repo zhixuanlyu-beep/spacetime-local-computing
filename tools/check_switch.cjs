@@ -305,4 +305,5 @@ function main(){
   same([jobs,runs],[result.counts.jobs,result.counts.runs]);
   console.log("M63 independent OK",tables.length,"programs",jobs,"jobs",runs,"runs",intervals,"intervals");
 }
+module.exports={compile,run,read,words,word,seq,hash,bytes,tables,tidy};
 if(require.main===module)main();
