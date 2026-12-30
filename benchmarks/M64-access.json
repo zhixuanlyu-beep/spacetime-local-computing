@@ -1,0 +1,48 @@
+{
+  "fringe": {
+    "apparatus": 1536,
+    "changed_complement": 576,
+    "changed_standard": 0,
+    "displaced": 576,
+    "local_displaced": 456,
+    "phase_readings": 13824,
+    "programs": 3504,
+    "same_minimum": 124,
+    "sector_inverses": 1920,
+    "synthesized": 228,
+    "tasks": 288,
+    "trials": 1152
+  },
+  "mixed": {
+    "certain": 48,
+    "cuts": 480,
+    "exceptions": 216,
+    "flipped": 0,
+    "hidden": 264
+  },
+  "plus": {
+    "certain": 192,
+    "cuts": 480,
+    "exceptions": 72,
+    "flipped": 30,
+    "hidden": 264
+  },
+  "primary": "2fcba113f9538c11695280d4ccd97eeb4f2dec87ad89fcb5cfbddf79bb9b9102",
+  "protocol": "399bdc7c8ebeef7d91707db1eb31dcfbb1a24159019cb0ed988af4c44b272608",
+  "sha256": "6e445ed9eeac4f58023023a7d4a72398b07f9f322bbb1f12072c0d90ca021fbe",
+  "symbolic": {
+    "cuts": 187564,
+    "exhaustive": 80784,
+    "invisible": 1024,
+    "one_z": 107208,
+    "plain": 79332,
+    "propagated": 267504
+  },
+  "zero": {
+    "certain": 48,
+    "cuts": 480,
+    "exceptions": 0,
+    "flipped": 0,
+    "hidden": 48
+  }
+}
