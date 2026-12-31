@@ -1,0 +1,20 @@
+{
+  "stage": "M67-timing",
+  "version": 1,
+  "primary": "2af7b8d12316bbd77a761367477e173a33006c0e213422a8e59e410bbd353cad",
+  "prior": "Post hoc. The uncompressed 8-program shared bank costs 192 timing bits and 184 shifts per marked O. Keep that record. The early bank recovered 38/128 calibrated operations on its actual incoming states. The new question is how much of that timing cost is avoidable, and whether other shifts are equally harmful.",
+  "fixed": "Exactly the eight M67 programs, the same 24-slot phase, one control enable for every gated data event even when inactive. D,R recording and 118 guarded events unchanged. Use a static compiled serial port path, no external time comparisons. Count persistent timing state, scratch, extra selection gates, motion gates, data port uses and inverse work. Input c,z not counted as free control scratch.",
+  "designs": {
+    "individual": "Original eight independent 24-bit lanes, reproduce charges.",
+    "pulse": "One common one-hot position, connect its eight distinguished slots to corresponding program guards, advance by 23 adjacent swaps.",
+    "residues": "Two independent unary rings of lengths eight and three, rotate via 7+2 swaps. For each program compute and uncompute equality of its two slots with one clean CCX target reused across the eight programs.",
+    "binary": "Three-bit modulo-eight increment via CCX,CX,X. Independently use a two-bit three-cycle on nonzero pairs via two CX gates. Decode each designated residue pair with X for negative controls, a four-CCX chain into four clean helpers and the exact inverse after use. No compound gate charged as one. Report invalid encodings separately."
+  },
+  "hypotheses": [
+    "Any deterministic, input-independent, isolated periodic controller producing this exact address sequence without an external phase has at least 24 internal states. Thus at least five persistent binary digits are necessary if counting all phase information, with the instruction pointer at the same start edge.",
+    "The new encodings preserve the complete path of program triggers on the valid orbit and all reader gates. Generic one-hot sharing reduces both storage and work. Fewer state bits need not minimize wire events.",
+    "Every nonzero cyclic alignment error changes the program ID trace. Test the stronger claim that every nonzero error causes an incorrect actual action on at least one calibrated input. A program that reaches the right final parity after mistakes is not sufficient."
+  ],
+  "checks": "For every controller and every valid phase compare the enabled data operations, all controls and reverse, including from every instruction boundary. Check invalid timing words in the entire 5-bit code with blank temporary registers and every 11-bit unary-pair code without discarding invalid states. Check all scratch cleanup, no borrowed target and no schedule resynchronization. For all 24 offsets, all sectors and both calibration labels run the actual 48-cut logical service forward and local inverse with the corresponding phase. Commit errors and endpoint coincidences. Separately compare all 16 registered preparations in the aligned shared archive. Keep the high-dimensional source verification in the primary; the new check is linked by complete trigger equality.",
+  "scope": "No minimal total cost across all possible reversible controllers or circuits. Timing may be embedded in topology but still requires a distinguishable state. A prescribed orbit is not an inferred ordinal or a self-initializing reference."
+}
