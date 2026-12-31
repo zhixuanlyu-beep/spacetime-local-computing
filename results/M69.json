@@ -1,0 +1,418 @@
+{
+  "format": 1,
+  "protocol": "242c607efb71350066f9ac7ed61d2bbdc5dcacdeb5f1c0f2b3bfa66cdeee3634",
+  "raw_sha256": {
+    "M69-records.json.gz": "920e2371d8eba3fd2373cdf8a1c5570f5a72ec3e88105fbf228a1b9cd9676869"
+  },
+  "result": {
+    "access": {
+      "by_length": {
+        "1": {
+          "first": [
+            1,
+            1
+          ],
+          "full": 1,
+          "zero": 1
+        },
+        "10": {
+          "first": [
+            35,
+            128
+          ],
+          "full": 388,
+          "partial": 124,
+          "zero": 512
+        },
+        "11": {
+          "first": [
+            35,
+            128
+          ],
+          "full": 767,
+          "partial": 257,
+          "zero": 1024
+        },
+        "12": {
+          "first": [
+            63,
+            256
+          ],
+          "full": 1518,
+          "partial": 530,
+          "zero": 2048
+        },
+        "2": {
+          "first": [
+            1,
+            1
+          ],
+          "full": 2,
+          "zero": 2
+        },
+        "3": {
+          "first": [
+            1,
+            1
+          ],
+          "full": 4,
+          "zero": 4
+        },
+        "4": {
+          "first": [
+            1,
+            2
+          ],
+          "full": 7,
+          "partial": 1,
+          "zero": 8
+        },
+        "5": {
+          "first": [
+            1,
+            2
+          ],
+          "full": 13,
+          "partial": 3,
+          "zero": 16
+        },
+        "6": {
+          "first": [
+            3,
+            8
+          ],
+          "full": 26,
+          "partial": 6,
+          "zero": 32
+        },
+        "7": {
+          "first": [
+            3,
+            8
+          ],
+          "full": 51,
+          "partial": 13,
+          "zero": 64
+        },
+        "8": {
+          "first": [
+            5,
+            16
+          ],
+          "full": 99,
+          "partial": 29,
+          "zero": 128
+        },
+        "9": {
+          "first": [
+            5,
+            16
+          ],
+          "full": 196,
+          "partial": 60,
+          "zero": 256
+        }
+      },
+      "total": {
+        "complement": 126,
+        "decoded": 252,
+        "full": 3072,
+        "partial": 1023,
+        "zero": 4095
+      }
+    },
+    "delivery": {
+      "checks": {
+        "amplitudes": 4032,
+        "blocked": 4032,
+        "qubits": 48
+      },
+      "prices": {
+        "2/0": {
+          "CZ": 1,
+          "instructions": 48,
+          "inverse": 48,
+          "mobile_bit_transfers": 8,
+          "pointer_swaps": 20,
+          "program_positions": 49,
+          "signal": 8,
+          "stop": 2,
+          "swap": 24,
+          "token_positions": 5,
+          "walk": 4,
+          "wires": 33,
+          "xor": 11
+        },
+        "2/1": {
+          "CZ": 1,
+          "instructions": 52,
+          "inverse": 52,
+          "mobile_bit_transfers": 12,
+          "pointer_swaps": 20,
+          "program_positions": 53,
+          "signal": 8,
+          "stop": 2,
+          "swap": 26,
+          "token_positions": 5,
+          "walk": 6,
+          "wires": 33,
+          "xor": 11
+        },
+        "3/0": {
+          "CZ": 1,
+          "instructions": 50,
+          "inverse": 50,
+          "mobile_bit_transfers": 12,
+          "pointer_swaps": 20,
+          "program_positions": 51,
+          "signal": 8,
+          "stop": 3,
+          "swap": 24,
+          "token_positions": 6,
+          "walk": 6,
+          "wires": 37,
+          "xor": 11
+        },
+        "3/1": {
+          "CZ": 1,
+          "instructions": 56,
+          "inverse": 56,
+          "mobile_bit_transfers": 20,
+          "pointer_swaps": 20,
+          "program_positions": 57,
+          "signal": 8,
+          "stop": 3,
+          "swap": 26,
+          "token_positions": 6,
+          "walk": 10,
+          "wires": 37,
+          "xor": 11
+        },
+        "4/0": {
+          "CZ": 1,
+          "instructions": 59,
+          "inverse": 59,
+          "mobile_bit_transfers": 16,
+          "pointer_swaps": 24,
+          "program_positions": 60,
+          "signal": 8,
+          "stop": 4,
+          "swap": 28,
+          "token_positions": 7,
+          "walk": 8,
+          "wires": 45,
+          "xor": 14
+        },
+        "4/1": {
+          "CZ": 1,
+          "instructions": 67,
+          "inverse": 67,
+          "mobile_bit_transfers": 28,
+          "pointer_swaps": 24,
+          "program_positions": 68,
+          "signal": 8,
+          "stop": 4,
+          "swap": 30,
+          "token_positions": 7,
+          "walk": 14,
+          "wires": 45,
+          "xor": 14
+        },
+        "5/0": {
+          "CZ": 1,
+          "instructions": 61,
+          "inverse": 61,
+          "mobile_bit_transfers": 20,
+          "pointer_swaps": 24,
+          "program_positions": 62,
+          "signal": 8,
+          "stop": 5,
+          "swap": 28,
+          "token_positions": 8,
+          "walk": 10,
+          "wires": 49,
+          "xor": 14
+        },
+        "5/1": {
+          "CZ": 1,
+          "instructions": 71,
+          "inverse": 71,
+          "mobile_bit_transfers": 36,
+          "pointer_swaps": 24,
+          "program_positions": 72,
+          "signal": 8,
+          "stop": 5,
+          "swap": 30,
+          "token_positions": 8,
+          "walk": 18,
+          "wires": 49,
+          "xor": 14
+        },
+        "6/0": {
+          "CZ": 1,
+          "instructions": 63,
+          "inverse": 63,
+          "mobile_bit_transfers": 24,
+          "pointer_swaps": 24,
+          "program_positions": 64,
+          "signal": 8,
+          "stop": 6,
+          "swap": 28,
+          "token_positions": 9,
+          "walk": 12,
+          "wires": 53,
+          "xor": 14
+        },
+        "6/1": {
+          "CZ": 1,
+          "instructions": 75,
+          "inverse": 75,
+          "mobile_bit_transfers": 44,
+          "pointer_swaps": 24,
+          "program_positions": 76,
+          "signal": 8,
+          "stop": 6,
+          "swap": 30,
+          "token_positions": 9,
+          "walk": 22,
+          "wires": 53,
+          "xor": 14
+        },
+        "7/0": {
+          "CZ": 1,
+          "instructions": 65,
+          "inverse": 65,
+          "mobile_bit_transfers": 28,
+          "pointer_swaps": 24,
+          "program_positions": 66,
+          "signal": 8,
+          "stop": 7,
+          "swap": 28,
+          "token_positions": 10,
+          "walk": 14,
+          "wires": 57,
+          "xor": 14
+        },
+        "7/1": {
+          "CZ": 1,
+          "instructions": 79,
+          "inverse": 79,
+          "mobile_bit_transfers": 52,
+          "pointer_swaps": 24,
+          "program_positions": 80,
+          "signal": 8,
+          "stop": 7,
+          "swap": 30,
+          "token_positions": 10,
+          "walk": 26,
+          "wires": 57,
+          "xor": 14
+        }
+      }
+    },
+    "fresh": {
+      "by_overlap": {
+        "0/1": {
+          "bounds": 76,
+          "limits": [
+            "0",
+            "1"
+          ]
+        },
+        "1/1": {
+          "bounds": 0,
+          "limits": null
+        },
+        "12/13": {
+          "bounds": 76,
+          "limits": [
+            "144/25",
+            "313/25"
+          ]
+        },
+        "3/5": {
+          "bounds": 76,
+          "limits": [
+            "9/16",
+            "17/8"
+          ]
+        },
+        "4/5": {
+          "bounds": 76,
+          "limits": [
+            "16/9",
+            "41/9"
+          ]
+        },
+        "99/101": {
+          "bounds": 76,
+          "limits": [
+            "9801/400",
+            "10001/200"
+          ]
+        }
+      },
+      "counts": {
+        "bounds": 380,
+        "cuts": 768,
+        "series": 228
+      }
+    },
+    "rail": {
+      "0": {
+        "cells": 2,
+        "changed_point": 250,
+        "changed_state": 280,
+        "distinct": 0,
+        "independent": 48,
+        "old": 336,
+        "orders": 48,
+        "reads": 384,
+        "swaps": 384
+      },
+      "1": {
+        "cells": 4,
+        "changed_point": 210,
+        "changed_state": 240,
+        "distinct": 24,
+        "independent": 96,
+        "old": 288,
+        "orders": 48,
+        "reads": 384,
+        "swaps": 1152
+      },
+      "2": {
+        "cells": 6,
+        "changed_point": 170,
+        "changed_state": 200,
+        "distinct": 24,
+        "independent": 144,
+        "old": 240,
+        "orders": 48,
+        "reads": 384,
+        "swaps": 1920
+      },
+      "7": {
+        "cells": 16,
+        "changed_point": 0,
+        "changed_state": 0,
+        "distinct": 24,
+        "independent": 168,
+        "old": 0,
+        "orders": 48,
+        "reads": 168,
+        "swaps": 2520
+      }
+    },
+    "scope": [
+      "The local return map and its count word come from the selected M68 sector.",
+      "The channel and moment limits require fresh independent records at every return.",
+      "On a finite rail inverse transport reverses all couplings, including second passes.",
+      "Access subsets include the final particle and a coherent uncrossed count word.",
+      "A traced subsystem is not a projective read, a reset or a destroyed environment.",
+      "The courier runs after a chosen stop. Its program and path length depend on n.",
+      "The transfer factors out the source qubit. Cleaning the rest needs more work."
+    ]
+  },
+  "stage": "M69"
+}

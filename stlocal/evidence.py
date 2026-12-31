@@ -9,7 +9,7 @@ from tempfile import NamedTemporaryFile
 
 from .protocol import PROTOCOL_ID, ROOT, protocol
 
-STAGES = tuple(f"M{i}" for i in range(1, 69))
+STAGES = tuple(f"M{i}" for i in range(1, 70))
 
 
 def canonical(obj):
