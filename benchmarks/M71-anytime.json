@@ -1,0 +1,149 @@
+{
+  "catalogue": {
+    "fault": {
+      "pairs": [
+        0,
+        17
+      ],
+      "unsafe_mask": 2
+    },
+    "parities": [
+      2,
+      3,
+      6,
+      9,
+      12,
+      7,
+      11,
+      13,
+      15
+    ],
+    "same_length": {
+      "11": 2361,
+      "12": 1237,
+      "13": 1193,
+      "15": 1849,
+      "2": 13,
+      "3": 237,
+      "6": 3597,
+      "7": 2733,
+      "9": 4841
+    },
+    "unrestricted": [
+      8,
+      81
+    ]
+  },
+  "checks": {
+    "ample": 120,
+    "calibration_nodes": 1693,
+    "exact": 32,
+    "exhaustive": 4092,
+    "jobs": 230400,
+    "later": 512,
+    "policy_runs": 4320,
+    "prices": 3600,
+    "published": 1532,
+    "scenarios": 720,
+    "stale": 72,
+    "states": 498,
+    "tables": 52
+  },
+  "comparisons": {
+    "cold_dearer": 0,
+    "cold_more_misses": 0,
+    "cold_path_changes": 0,
+    "gap_dearer": 0,
+    "gap_more_misses": 98,
+    "gap_path_changes": 111,
+    "image_dearer": 0,
+    "image_more_misses": 0,
+    "image_path_changes": 0,
+    "oracle_dearer": 0,
+    "oracle_more_misses": 136,
+    "oracle_path_changes": 232,
+    "price_cases": 3600,
+    "proof_dearer": 0,
+    "proof_more_misses": 0,
+    "proof_path_changes": 0,
+    "rank_changes": 404,
+    "split_dearer": 0,
+    "split_more_misses": 0,
+    "split_path_changes": 0
+  },
+  "largest_increases": {
+    "cold": [
+      -200878,
+      "prior/burst/20/1/0"
+    ],
+    "gap": [
+      -56004,
+      "prior/burst/100/13/0"
+    ],
+    "image": [
+      -56004,
+      "prior/burst/100/19/0"
+    ],
+    "oracle": [
+      -56004,
+      "prior/burst/100/13/0"
+    ],
+    "proof": [
+      -56004,
+      "prior/burst/100/13/0"
+    ],
+    "split": [
+      -56004,
+      "prior/burst/100/13/0"
+    ]
+  },
+  "primary": "8e81dbf349b7268d8985d9faed4a3e98fc7159589db2d87d0e0bf8a73e8a8723",
+  "registration": "4d9f1bc9805d85290f4cf41a3878f2abc04992461ba015afb8a6c60173ddbe72",
+  "sha256": "3bcfe58a680b4367d6aeb50d7ca0ef1b99c3308c65d2248574164ed03682e1b5",
+  "tapes": {
+    "new": {
+      "after": 484,
+      "before": 4091,
+      "shortened": 100,
+      "visits": 100
+    },
+    "prior": {
+      "after": 401,
+      "before": 2692,
+      "shortened": 94,
+      "visits": 100
+    }
+  },
+  "worst": {
+    "cold": [
+      1139794,
+      "new/burst/100/19/0",
+      0
+    ],
+    "fixed": [
+      602099,
+      "new/round/100/3/1024",
+      0
+    ],
+    "gap": [
+      6649753,
+      "prior/round/100/1/1024",
+      65536
+    ],
+    "image": [
+      191211731,
+      "prior/round/100/19/100000",
+      65536
+    ],
+    "proof": [
+      54415037,
+      "prior/round/100/5/100000",
+      65536
+    ],
+    "split": [
+      191211731,
+      "prior/round/100/19/100000",
+      65536
+    ]
+  }
+}

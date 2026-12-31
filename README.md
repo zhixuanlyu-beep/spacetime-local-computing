@@ -14,6 +14,8 @@
 
 [M70　给三种实现相同的读数与后继](docs/M70.md)。完整校准并选择规范接线后，三者同样能一次交付 92 项。把记录先压成四位却漏掉 132 项。[逐站读取器](docs/M70-scan.md)能找到这 132 项，代价是逐站借位、通信和反算。
 
+[M71　保存证书，还是装好的门图](docs/M71.md)。同样做完 80 份校正并拒绝 20 份，五个槽位时只留证书更省，空间够时留图更好。[提前结束校准](docs/M71-anytime.md)将新组 100 次冷装的制备降到 484 份。普通读数分布相同的装置可能需要完全不同的程序。
+
 **第八轮结论**　[M59　快慢比还要事先规定吗](docs/M59.md)。保留环与两颗粒子，只把 `110` 换成 `101`，长期触发比从 9/8 变为 9/7。中心各走 56 次后，快站分别走了 63 和 72 次。代价是两端各加三位物质延迟，规则指定遇到 `01` 接弦。
 
 [M60　不同步的两个分量还能干涉吗](docs/M60.md)。相同的 86 条站点指令让两种分量分别执行 84 和 78 个事件。只在第一圈隔离一位，下一圈一次接弦的概率从 0 变成 1/2。[换到延迟匹配的环](docs/M60-align.md)，同一程序能覆盖任意二进制占据，不再需要逐组搜索。
@@ -57,6 +59,7 @@
 [把两种物质位置送到同一台局部分束器](docs/M45.md)。保留位置记录会遮住条纹，沿相邻边传回记录并撤销可以恢复。72 种固定装置下，任意两条等长输入的场重叠只可能取 −1、−1/2、0、1/2、1。长度不同有反例。
 
 ```sh
+python -m stlocal.binding_probe new burst --capacity 5 --policy proof --rank
 python -m stlocal.sign_probe --steps 6 --mask 9 --engine IC-S
 python -m stlocal.tag_probe --steps 6 --mask 9
 python -m stlocal.count_probe --steps 4 --size 4 --distribution
@@ -292,7 +295,7 @@ python -m stlocal.probe binary_08 10
 ## 复核证据
 
 - [M0 实验协议](docs/PROTOCOL.md) 和[冻结清单](experiments/protocol.json) 给出输入、预算与判定准则。
-- `python -m stlocal verify` 重新计算 M1 至 M70 的 Python 实验，核对 JSON、解压后的原始记录与离线报告。`python -m stlocal run` 会重建这些文件。
+- `python -m stlocal verify` 重新计算 M1 至 M71 的 Python 实验，核对 JSON、解压后的原始记录与离线报告。`python -m stlocal run` 会重建这些文件。
 - 另可重建[首解交付](independent/m49/README.md)和[在线驻留](independent/m50/README.md)的独立实验。使用 Node.js 18 以上版本，无需安装额外依赖。可运行 `node independent/m49/run.cjs direct/IC-S 4550` 检查首个失败。
 - [复现指南](docs/REPLICATION.md) 说明如何从三份原始 IC 档案重建精简表、检查个别阶段及验证浏览器读数。
-- [阶段标签](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags) 保留 M0 至 M70 的代码和证据。八份综合报告分别对应 `M8`、`M19`、`M25`、`M31`、`M44`、`M51`、`M58`、`M65`，`main` 是最近已推送阶段。
+- [阶段标签](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags) 保留 M0 至 M71 的代码和证据。八份综合报告分别对应 `M8`、`M19`、`M25`、`M31`、`M44`、`M51`、`M58`、`M65`，`main` 是最近已推送阶段。

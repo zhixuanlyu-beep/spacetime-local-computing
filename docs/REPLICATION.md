@@ -2,14 +2,14 @@
 
 ## M49 起的独立实验
 
-使用仓库的 `main` 分支或相应阶段提交。Node.js 18 以上版本可以直接重放，无需第三方模块。按 [M49 说明](../independent/m49/README.md)和 [M50 说明](../independent/m50/README.md)运行，或执行 `python -m unittest discover -s tests -p 'test_independent_m*.py'`。未安装 Node.js 时，Python 测试会明确跳过 JS 物理重放。下文的固定版本命令用于复现 M70 及以前的实验。
+使用仓库的 `main` 分支或相应阶段提交。Node.js 18 以上版本可以直接重放，无需第三方模块。按 [M49 说明](../independent/m49/README.md)和 [M50 说明](../independent/m50/README.md)运行，或执行 `python -m unittest discover -s tests -p 'test_independent_m*.py'`。未安装 Node.js 时，Python 测试会明确跳过 JS 物理重放。下文的固定版本命令用于复现 M71 及以前的实验。
 
 ## 1　固定版本
 
-在有 Git 和 Python 3.11 或 3.12 的环境执行。也可下载 [M70 源码压缩包](https://github.com/zhixuanlyu-beep/spacetime-local-computing/archive/refs/tags/M70.zip)，解压后从创建虚拟环境开始。
+在有 Git 和 Python 3.11 或 3.12 的环境执行。也可下载 [M71 源码压缩包](https://github.com/zhixuanlyu-beep/spacetime-local-computing/archive/refs/tags/M71.zip)，解压后从创建虚拟环境开始。
 
 ```sh
-git clone --branch M70 --depth 1 https://github.com/zhixuanlyu-beep/spacetime-local-computing.git
+git clone --branch M71 --depth 1 https://github.com/zhixuanlyu-beep/spacetime-local-computing.git
 cd spacetime-local-computing
 python -m venv .venv
 . .venv/bin/activate
@@ -18,7 +18,7 @@ python -m unittest discover -s tests -v
 python -m stlocal verify
 ```
 
-Windows PowerShell 可用 `.venv\Scripts\Activate.ps1` 激活。安装阶段需能取得 [固定依赖](../requirements.txt)。标准验证既不读取 Git 历史，也不访问网络。M0 的协议在每次构建前校验，M1 至 M70 逐一重算。只复现首轮可选择 `M8` 标签。发现不一致会抛出异常并以非零返回码退出。
+Windows PowerShell 可用 `.venv\Scripts\Activate.ps1` 激活。安装阶段需能取得 [固定依赖](../requirements.txt)。标准验证既不读取 Git 历史，也不访问网络。M0 的协议在每次构建前校验，M1 至 M71 逐一重算。只复现首轮可选择 `M8` 标签。发现不一致会抛出异常并以非零返回码退出。
 
 ## 2　分开重放各层
 
@@ -84,12 +84,13 @@ Windows PowerShell 可用 `.venv\Scripts\Activate.ps1` 激活。安装阶段需�
 | [累计读数、相位和长期平均钟速](M68.md) | `python -m stlocal verify M68`、`python -m stlocal.current_trial`、`python tools/check_counts.py`、`python -m stlocal.count_chart` |
 | [外移记录、弱耦合与精确恢复](M69.md) | `python -m stlocal verify M69`、`python -m stlocal.mask_trial`、`python tools/check_records.py` |
 | [同一读数合约下的发现和连续交付](M70.md) | `python -m stlocal verify M70`、`python -m stlocal.scan_trial`、`python tools/check_sign_tables.py`、`node tools/check_signs.cjs` |
+| [校准证书、驻留程序与身份费用](M71.md) | `python -m stlocal verify M71`、`python -m stlocal.anytime_trial`、`python tools/check_bindings.py` |
 | 重建所有实验结果和页面 | `python -m stlocal run` |
 | 隔离重建并比较，不覆盖当前结果 | `python tools/rebuild.py` |
 
 `verify` 是只读操作。`run` 会改写指定结果，建议在独立副本运行。M3、M4、M5 读取冻结的 M2，M7 需要 M6 的路由轨迹。M8 读取 M1 至 M7 的既有归档并重新计算汇总。M19 再核对 M8 与 M9 至 M18 的既有证据及其交叉引用。M25 核对 M19 至 M24 的记录，重做最短长度搜索和新增见证的服务测试，生成第三份离线手册。M31 核对 M25 至 M30，并重算选择器与末尾压缩两项补测。M44 从 M31 至 M43 的档案重建实验室，重新验证 M31、混合读数门图的指定输入、接弦记录、搜索前缀和部署计价。M51 逐一检查 M0 至 M50 的归档，重算第六轮六组读数与费用。M53 对照 M52 的奇偶效应。M58 对照 M51 至 M57 的归档与 48 份输入，重做两台装置的干预、接口读数与定价。M65 对照 M58 至 M64 的归档，重算六组跨阶段读数和费用，独立脚本再核对 42 份输入。M67 读取 M66 的逐项档案及已封存的分支树。单独核对汇总阶段不会重跑全部前置实验。需要从空的 `results` 重建时，运行全部阶段。默认单进程，若有空余核心可用 `python -m stlocal verify --workers 3` 或 `python tools/rebuild.py --workers 3`。并行任务等待同批次的依赖完成。单独点名的少数阶段仍需要已经存在的前置证据。
 
-[隔离重建脚本](../tools/rebuild.py) 创建临时目录，只带入 `stlocal` 和 `experiments`。脚本从没有结果的状态运行整个流程，逐项比较 70 份 JSON、70 份解压证据和 8 个离线页面。Python 3.12 的 CI 额外执行此检查。M29 的边界补测与依赖图核对见 [M29](M29.md)，第三种顺序的完整图重放另行运行。M28 单独核对固定的 M23 档案，另用 `test_rail.py` 重建原地压缩补测。M27 的选择器补测也可单独运行，完整命令见 [M27](M27.md)。M26 的事后接口干预在 `benchmarks`，由 `test_service.py` 单独重算。
+[隔离重建脚本](../tools/rebuild.py) 创建临时目录，只带入 `stlocal` 和 `experiments`。脚本从没有结果的状态运行整个流程，逐项比较 71 份 JSON、71 份解压证据和 8 个离线页面。Python 3.12 的 CI 额外执行此检查。M29 的边界补测与依赖图核对见 [M29](M29.md)，第三种顺序的完整图重放另行运行。M28 单独核对固定的 M23 档案，另用 `test_rail.py` 重建原地压缩补测。M27 的选择器补测也可单独运行，完整命令见 [M27](M27.md)。M26 的事后接口干预在 `benchmarks`，由 `test_service.py` 单独重算。
 
 ## 3　复核 IC 原始档案
 
@@ -127,6 +128,7 @@ python -m stlocal.baseline --directory /path/to/archives
 | `M68-counts.json.gz` | [M68](M68.md) 的无绕回计数、约化态、不同宽度与实际发令。补测见 `benchmarks/M68-current.json.gz`，`python -m stlocal.count_chart` 核对[静态图](counts.svg)。 |
 | `M69-records.json.gz` | [M69](M69.md) 的新位矩、有限环境、访问集合和信使程序。`benchmarks/M69-masks.json.gz` 保存最短奇偶、不可分对、加权成功率和缺钟界。 |
 | `M70-signs.json.gz` | [M70](M70.md) 的校准、程序、接续与费用。`benchmarks/M70-scan.json.gz` 保存新装置对照、有限表、逐站电路及阻断检查。 |
+| `M71-bindings.json.gz` | [M71](M71.md) 的保留状态、账单和提示临界价。`benchmarks/M71-anytime.json.gz` 保存完整表族、停止决策及提前校准后的费用。 |
 | `M65-relay.json.gz` | [M65](M65.md) 的六组复核与单页内嵌数据。 |
 | `M58-observatory.json.gz` | [M58](M58.md) 的六组读数与复核记录。离线页内嵌同一份 `book`。 |
 | `M51-conditions.json.gz` | [M51](M51.md) 的 6 组交叉检查。网页数据在 `M51.json` 的 `result.book`。 |
