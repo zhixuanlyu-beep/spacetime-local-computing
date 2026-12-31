@@ -1,0 +1,931 @@
+{
+  "format": 1,
+  "protocol": "034ecbaf544494922ee1c4380b82f46d5a82dbdbef17ef281e433eaa51449ad4",
+  "raw_sha256": {
+    "M66-advice.json.gz": "c5ebec4a10f09abc7cb7d941ef2049cba63f7cd8a1c79b69ea9928d0d8354986"
+  },
+  "result": {
+    "capacities": {
+      "1": {
+        "advice": {
+          "all": {
+            "measurement": [
+              7,
+              7
+            ],
+            "word": [
+              7,
+              7
+            ]
+          },
+          "cut": {
+            "measurement": [
+              4,
+              4
+            ],
+            "word": [
+              4,
+              4
+            ]
+          },
+          "sector": {
+            "measurement": [
+              5,
+              5
+            ],
+            "word": [
+              5,
+              5
+            ]
+          }
+        },
+        "checks": {
+          "adjacent": 92,
+          "brute_pairs": 1440,
+          "fresh": 4,
+          "selected_columns": 176,
+          "trained_columns": 192
+        },
+        "groups": {
+          "all": {
+            "groups": 1,
+            "hidden_member": 1,
+            "joint": 0,
+            "local": 0,
+            "members": 96
+          },
+          "all_ready": {
+            "conflict": 1,
+            "groups": 1,
+            "joint": 0,
+            "local": 0,
+            "members": 68
+          },
+          "cut": {
+            "conflict": 9,
+            "empty": 2,
+            "groups": 24,
+            "hidden_member": 12,
+            "joint": 5,
+            "local": 3,
+            "members": 96,
+            "word": 3
+          },
+          "cut_parity": {
+            "conflict": 10,
+            "empty": 14,
+            "groups": 48,
+            "hidden_member": 14,
+            "joint": 38,
+            "local": 24,
+            "members": 96,
+            "word": 24
+          },
+          "cut_parity_ready": {
+            "conflict": 10,
+            "groups": 34,
+            "joint": 34,
+            "local": 24,
+            "members": 68,
+            "word": 24
+          },
+          "cut_ready": {
+            "conflict": 11,
+            "groups": 22,
+            "joint": 14,
+            "local": 11,
+            "members": 68,
+            "word": 11
+          },
+          "known": {
+            "groups": 96,
+            "hidden_member": 28,
+            "joint": 96,
+            "local": 68,
+            "members": 96,
+            "word": 68
+          },
+          "pair": {
+            "conflict": 1768,
+            "groups": 4560,
+            "hidden_member": 2282,
+            "joint": 1020,
+            "local": 510,
+            "members": 9120,
+            "word": 510
+          },
+          "sector": {
+            "groups": 4,
+            "hidden_member": 4,
+            "joint": 0,
+            "local": 0,
+            "members": 96
+          },
+          "sector_ready": {
+            "conflict": 4,
+            "groups": 4,
+            "joint": 0,
+            "local": 0,
+            "members": 68
+          }
+        },
+        "open_bounds": 0,
+        "predictions_failed": []
+      },
+      "2": {
+        "advice": {
+          "all": {
+            "measurement": [
+              10,
+              10
+            ],
+            "word": [
+              10,
+              10
+            ]
+          },
+          "cut": {
+            "measurement": [
+              4,
+              4
+            ],
+            "word": [
+              4,
+              4
+            ]
+          },
+          "sector": {
+            "measurement": [
+              7,
+              7
+            ],
+            "word": [
+              7,
+              7
+            ]
+          }
+        },
+        "checks": {
+          "adjacent": 88,
+          "brute_pairs": 6048,
+          "fresh": 8,
+          "fresh_pairs": 4,
+          "selected_columns": 412,
+          "trained_columns": 192
+        },
+        "groups": {
+          "all": {
+            "groups": 1,
+            "hidden_member": 1,
+            "joint": 0,
+            "local": 0,
+            "members": 96
+          },
+          "all_ready": {
+            "conflict": 1,
+            "groups": 1,
+            "joint": 0,
+            "local": 0,
+            "members": 76
+          },
+          "cut": {
+            "conflict": 10,
+            "empty": 2,
+            "groups": 24,
+            "hidden_member": 8,
+            "joint": 10,
+            "local": 6,
+            "members": 96,
+            "word": 6
+          },
+          "cut_parity": {
+            "conflict": 5,
+            "empty": 10,
+            "groups": 48,
+            "hidden_member": 10,
+            "joint": 43,
+            "local": 33,
+            "members": 96,
+            "word": 33
+          },
+          "cut_parity_ready": {
+            "conflict": 5,
+            "groups": 38,
+            "joint": 38,
+            "local": 33,
+            "members": 76,
+            "word": 33
+          },
+          "cut_ready": {
+            "conflict": 10,
+            "groups": 22,
+            "joint": 14,
+            "local": 12,
+            "members": 76,
+            "word": 12
+          },
+          "known": {
+            "groups": 96,
+            "hidden_member": 20,
+            "joint": 96,
+            "local": 76,
+            "members": 96,
+            "word": 76
+          },
+          "pair": {
+            "conflict": 2333,
+            "groups": 4560,
+            "hidden_member": 1710,
+            "joint": 1075,
+            "local": 517,
+            "measurement_only": 70,
+            "members": 9120,
+            "routed": 70,
+            "word": 447
+          },
+          "sector": {
+            "groups": 4,
+            "hidden_member": 4,
+            "joint": 0,
+            "local": 0,
+            "members": 96
+          },
+          "sector_ready": {
+            "conflict": 4,
+            "groups": 4,
+            "joint": 0,
+            "local": 0,
+            "members": 76
+          }
+        },
+        "open_bounds": 0,
+        "predictions_failed": []
+      },
+      "3": {
+        "advice": {
+          "all": {
+            "measurement": [
+              14,
+              14
+            ],
+            "word": [
+              14,
+              14
+            ]
+          },
+          "cut": {
+            "measurement": [
+              4,
+              4
+            ],
+            "word": [
+              4,
+              4
+            ]
+          },
+          "sector": {
+            "measurement": [
+              8,
+              8
+            ],
+            "word": [
+              8,
+              8
+            ]
+          }
+        },
+        "checks": {
+          "adjacent": 84,
+          "brute_pairs": 24480,
+          "fresh": 12,
+          "fresh_pairs": 12,
+          "selected_columns": 792,
+          "trained_columns": 192
+        },
+        "groups": {
+          "all": {
+            "groups": 1,
+            "hidden_member": 1,
+            "joint": 0,
+            "local": 0,
+            "members": 96
+          },
+          "all_ready": {
+            "conflict": 1,
+            "groups": 1,
+            "joint": 0,
+            "local": 0,
+            "members": 84
+          },
+          "cut": {
+            "conflict": 12,
+            "empty": 2,
+            "groups": 24,
+            "hidden_member": 4,
+            "joint": 11,
+            "local": 8,
+            "measurement_only": 1,
+            "members": 96,
+            "word": 7
+          },
+          "cut_parity": {
+            "conflict": 6,
+            "empty": 6,
+            "groups": 48,
+            "hidden_member": 6,
+            "joint": 42,
+            "local": 36,
+            "members": 96,
+            "word": 36
+          },
+          "cut_parity_ready": {
+            "conflict": 6,
+            "groups": 42,
+            "joint": 42,
+            "local": 36,
+            "members": 84,
+            "word": 36
+          },
+          "cut_ready": {
+            "conflict": 12,
+            "groups": 22,
+            "joint": 13,
+            "local": 10,
+            "measurement_only": 1,
+            "members": 84,
+            "word": 9
+          },
+          "known": {
+            "groups": 96,
+            "hidden_member": 12,
+            "joint": 96,
+            "local": 84,
+            "members": 96,
+            "word": 84
+          },
+          "pair": {
+            "conflict": 2876,
+            "groups": 4560,
+            "hidden_member": 1074,
+            "joint": 1054,
+            "local": 610,
+            "measurement_only": 240,
+            "members": 9120,
+            "routed": 240,
+            "word": 370
+          },
+          "sector": {
+            "groups": 4,
+            "hidden_member": 4,
+            "joint": 0,
+            "local": 0,
+            "members": 96
+          },
+          "sector_ready": {
+            "conflict": 4,
+            "groups": 4,
+            "joint": 0,
+            "local": 0,
+            "members": 84
+          }
+        },
+        "open_bounds": 0,
+        "predictions_failed": []
+      },
+      "4": {
+        "advice": {
+          "all": {
+            "measurement": [
+              17,
+              17
+            ],
+            "word": [
+              18,
+              18
+            ]
+          },
+          "cut": {
+            "measurement": [
+              4,
+              4
+            ],
+            "word": [
+              4,
+              4
+            ]
+          },
+          "sector": {
+            "measurement": [
+              9,
+              9
+            ],
+            "word": [
+              9,
+              9
+            ]
+          }
+        },
+        "checks": {
+          "adjacent": 80,
+          "changed_order": 16,
+          "fresh": 16,
+          "fresh_pairs": 24,
+          "physical_columns": 128,
+          "reversed": 16,
+          "selected_columns": 1144
+        },
+        "groups": {
+          "all": {
+            "groups": 1,
+            "hidden_member": 1,
+            "joint": 0,
+            "local": 0,
+            "members": 96
+          },
+          "all_ready": {
+            "conflict": 1,
+            "groups": 1,
+            "joint": 0,
+            "local": 0,
+            "members": 86
+          },
+          "cut": {
+            "conflict": 11,
+            "empty": 1,
+            "groups": 24,
+            "hidden_member": 4,
+            "joint": 12,
+            "local": 9,
+            "members": 96,
+            "word": 9
+          },
+          "cut_parity": {
+            "conflict": 4,
+            "empty": 5,
+            "groups": 48,
+            "hidden_member": 5,
+            "joint": 44,
+            "local": 39,
+            "members": 96,
+            "word": 39
+          },
+          "cut_parity_ready": {
+            "conflict": 4,
+            "groups": 43,
+            "joint": 43,
+            "local": 39,
+            "members": 86,
+            "word": 39
+          },
+          "cut_ready": {
+            "conflict": 11,
+            "groups": 23,
+            "joint": 15,
+            "local": 12,
+            "members": 86,
+            "word": 12
+          },
+          "known": {
+            "groups": 96,
+            "hidden_member": 10,
+            "joint": 96,
+            "local": 86,
+            "members": 96,
+            "word": 86
+          },
+          "pair": {
+            "conflict": 2958,
+            "groups": 4560,
+            "hidden_member": 905,
+            "joint": 1084,
+            "local": 697,
+            "measurement_only": 350,
+            "members": 9120,
+            "routed": 350,
+            "word": 347
+          },
+          "sector": {
+            "groups": 4,
+            "hidden_member": 4,
+            "joint": 0,
+            "local": 0,
+            "members": 96
+          },
+          "sector_ready": {
+            "conflict": 4,
+            "groups": 4,
+            "joint": 0,
+            "local": 0,
+            "members": 86
+          }
+        },
+        "open_bounds": 0,
+        "predictions_failed": []
+      },
+      "5": {
+        "advice": {
+          "all": {
+            "measurement": [
+              18,
+              18
+            ],
+            "word": [
+              20,
+              20
+            ]
+          },
+          "cut": {
+            "measurement": [
+              2,
+              2
+            ],
+            "word": [
+              3,
+              3
+            ]
+          },
+          "sector": {
+            "measurement": [
+              11,
+              11
+            ],
+            "word": [
+              11,
+              11
+            ]
+          }
+        },
+        "checks": {
+          "adjacent": 76,
+          "changed_order": 16,
+          "fresh": 20,
+          "fresh_pairs": 40,
+          "physical_columns": 96,
+          "reversed": 16,
+          "selected_columns": 1680
+        },
+        "groups": {
+          "all": {
+            "groups": 1,
+            "hidden_member": 1,
+            "joint": 0,
+            "local": 0,
+            "members": 96
+          },
+          "all_ready": {
+            "conflict": 1,
+            "groups": 1,
+            "joint": 0,
+            "local": 0,
+            "members": 92
+          },
+          "cut": {
+            "conflict": 10,
+            "groups": 24,
+            "hidden_member": 2,
+            "joint": 16,
+            "local": 12,
+            "measurement_only": 1,
+            "members": 96,
+            "word": 11
+          },
+          "cut_parity": {
+            "conflict": 1,
+            "empty": 2,
+            "groups": 48,
+            "hidden_member": 2,
+            "joint": 47,
+            "local": 45,
+            "members": 96,
+            "word": 45
+          },
+          "cut_parity_ready": {
+            "conflict": 1,
+            "groups": 46,
+            "joint": 46,
+            "local": 45,
+            "members": 92,
+            "word": 45
+          },
+          "cut_ready": {
+            "conflict": 10,
+            "groups": 24,
+            "joint": 18,
+            "local": 14,
+            "measurement_only": 1,
+            "members": 92,
+            "word": 13
+          },
+          "known": {
+            "groups": 96,
+            "hidden_member": 4,
+            "joint": 96,
+            "local": 92,
+            "members": 96,
+            "word": 92
+          },
+          "pair": {
+            "conflict": 3115,
+            "groups": 4560,
+            "hidden_member": 374,
+            "joint": 1395,
+            "local": 1071,
+            "measurement_only": 720,
+            "members": 9120,
+            "routed": 720,
+            "word": 351
+          },
+          "sector": {
+            "groups": 4,
+            "hidden_member": 4,
+            "joint": 0,
+            "local": 0,
+            "members": 96
+          },
+          "sector_ready": {
+            "conflict": 4,
+            "groups": 4,
+            "joint": 0,
+            "local": 0,
+            "members": 92
+          }
+        },
+        "open_bounds": 0,
+        "predictions_failed": []
+      },
+      "6": {
+        "advice": {
+          "all": {
+            "measurement": [
+              22,
+              22
+            ],
+            "word": [
+              22,
+              22
+            ]
+          },
+          "cut": {
+            "measurement": [
+              4,
+              4
+            ],
+            "word": [
+              4,
+              4
+            ]
+          },
+          "sector": {
+            "measurement": [
+              12,
+              12
+            ],
+            "word": [
+              12,
+              12
+            ]
+          }
+        },
+        "checks": {
+          "adjacent": 72,
+          "changed_order": 16,
+          "fresh": 24,
+          "fresh_pairs": 60,
+          "physical_columns": 96,
+          "reversed": 16,
+          "selected_columns": 1432
+        },
+        "groups": {
+          "all": {
+            "groups": 1,
+            "hidden_member": 1,
+            "joint": 0,
+            "local": 0,
+            "members": 96
+          },
+          "all_ready": {
+            "conflict": 1,
+            "groups": 1,
+            "joint": 0,
+            "local": 0,
+            "members": 88
+          },
+          "cut": {
+            "conflict": 12,
+            "empty": 2,
+            "groups": 24,
+            "hidden_member": 2,
+            "joint": 12,
+            "local": 10,
+            "members": 96,
+            "word": 10
+          },
+          "cut_parity": {
+            "conflict": 3,
+            "empty": 4,
+            "groups": 48,
+            "hidden_member": 4,
+            "joint": 45,
+            "local": 41,
+            "members": 96,
+            "word": 41
+          },
+          "cut_parity_ready": {
+            "conflict": 3,
+            "groups": 44,
+            "joint": 44,
+            "local": 41,
+            "members": 88,
+            "word": 41
+          },
+          "cut_ready": {
+            "conflict": 12,
+            "groups": 22,
+            "joint": 12,
+            "local": 10,
+            "members": 88,
+            "word": 10
+          },
+          "known": {
+            "groups": 96,
+            "hidden_member": 8,
+            "joint": 96,
+            "local": 88,
+            "members": 96,
+            "word": 88
+          },
+          "pair": {
+            "conflict": 3017,
+            "groups": 4560,
+            "hidden_member": 732,
+            "joint": 1121,
+            "local": 811,
+            "measurement_only": 578,
+            "members": 9120,
+            "routed": 578,
+            "word": 233
+          },
+          "sector": {
+            "groups": 4,
+            "hidden_member": 4,
+            "joint": 0,
+            "local": 0,
+            "members": 96
+          },
+          "sector_ready": {
+            "conflict": 4,
+            "groups": 4,
+            "joint": 0,
+            "local": 0,
+            "members": 88
+          }
+        },
+        "open_bounds": 0,
+        "predictions_failed": []
+      },
+      "9": {
+        "advice": {
+          "all": {
+            "measurement": [
+              23,
+              25
+            ],
+            "word": [
+              24,
+              24
+            ]
+          },
+          "cut": {
+            "measurement": [
+              3,
+              3
+            ],
+            "word": [
+              3,
+              3
+            ]
+          },
+          "sector": {
+            "measurement": [
+              18,
+              18
+            ],
+            "word": [
+              18,
+              18
+            ]
+          }
+        },
+        "checks": {
+          "adjacent": 60,
+          "changed_order": 16,
+          "fresh": 36,
+          "fresh_pairs": 144,
+          "physical_columns": 64,
+          "reversed": 16,
+          "selected_columns": 1872
+        },
+        "groups": {
+          "all": {
+            "groups": 1,
+            "hidden_member": 1,
+            "joint": 0,
+            "local": 0,
+            "members": 96
+          },
+          "all_ready": {
+            "conflict": 1,
+            "groups": 1,
+            "joint": 0,
+            "local": 0,
+            "members": 94
+          },
+          "cut": {
+            "conflict": 7,
+            "groups": 24,
+            "hidden_member": 1,
+            "joint": 17,
+            "local": 16,
+            "members": 96,
+            "word": 16
+          },
+          "cut_parity": {
+            "conflict": 1,
+            "empty": 1,
+            "groups": 48,
+            "hidden_member": 1,
+            "joint": 47,
+            "local": 46,
+            "members": 96,
+            "word": 46
+          },
+          "cut_parity_ready": {
+            "conflict": 1,
+            "groups": 47,
+            "joint": 47,
+            "local": 46,
+            "members": 94,
+            "word": 46
+          },
+          "cut_ready": {
+            "conflict": 7,
+            "groups": 24,
+            "joint": 18,
+            "local": 17,
+            "members": 94,
+            "word": 17
+          },
+          "known": {
+            "groups": 96,
+            "hidden_member": 2,
+            "joint": 96,
+            "local": 94,
+            "members": 96,
+            "word": 94
+          },
+          "pair": {
+            "conflict": 3229,
+            "groups": 4560,
+            "hidden_member": 189,
+            "joint": 1317,
+            "local": 1142,
+            "measurement_only": 912,
+            "members": 9120,
+            "routed": 912,
+            "word": 230
+          },
+          "sector": {
+            "conflict": 2,
+            "groups": 4,
+            "hidden_member": 2,
+            "joint": 0,
+            "local": 0,
+            "members": 96
+          },
+          "sector_ready": {
+            "conflict": 4,
+            "groups": 4,
+            "joint": 0,
+            "local": 0,
+            "members": 94
+          }
+        },
+        "open_bounds": 1,
+        "predictions_failed": []
+      }
+    },
+    "checks": {
+      "adjacent": 552,
+      "brute_pairs": 31968,
+      "changed_order": 64,
+      "fresh": 120,
+      "fresh_pairs": 284,
+      "physical_columns": 384,
+      "reversed": 64,
+      "selected_columns": 7508,
+      "trained_columns": 576
+    },
+    "scope": "One copy at O. Availability assumed only for ready groups and tag costs. No internal tag generator or synthesis of arbitrary measurements."
+  },
+  "stage": "M66"
+}
