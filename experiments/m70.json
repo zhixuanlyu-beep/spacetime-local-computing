@@ -1,0 +1,91 @@
+{
+  "stage": "M70",
+  "version": 1,
+  "question": "With only four classical syndrome bits, can IC and reversible material independently find a phase correction, deliver it to a later consumer and use it repeatedly? Which losses come from data, search, wiring and coherent access?",
+  "known": "Extension of M69. Masks through n=13, the algebraic criterion and the M56/M62 frame issue were seen. New four-port compression, three-call service and joint costs. Do not use hidden labels or instrument geometry for ranking. Freeze candidate construction and standalone outputs before connecting consumers or generating the new instruments.",
+  "apparatus": {
+    "prior": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "new": [
+      14,
+      15,
+      16,
+      17
+    ],
+    "per_new": 128,
+    "rule": "n perfect outgoing tags, received b0, missing b1, all subsets of b2..b(n-1) at each prior length. For each new length take 128 distinct subsets in increasing SHA256 ASCII M70/mask/n/decimal_subset order. The final b_n and the coherent sharp clock are accessible. Countercontrols at each length: all other tags with b0 missing; all tags but no clock. Refuse both from missing prerequisites before the controller. Do not score them as successful services.",
+    "adapter": "M69 untranslation, cancel CZ, H on all received noninitial vertices. Input x is the low bit of the residual clock (MSB of x) then three XORs of the resulting neighbor bits z_i for received i>=1 including n, grouped by (i-1) mod 3, in order. No direct b1, no unrestricted clock value. Target t is the X readout of the recovered b0 for a known + preparation before correcting; t=e1. Use a new preparation for every calibration. Only (x,t) exposed. The apparatus may supply its support size for the complete-table experiment. Blank lines, clock increments, local CZ and basis changes, transfer in and out, measurements and phase actuator are to be priced separately from classical service. The common adapter is a stated external resource.",
+    "theory": "Under uniform hidden words (x,t) is uniform on a binary linear subspace. If t is ambiguous it is fair independent of x. Otherwise one parity suffices on the support. Separate loss to inaccessibility, loss to the four-bit fold and failure to discover or deliver a fitting program. Compare to M69 unrestricted exact recovery algebraically, including a concrete row collision.",
+    "controls": "Check direct pure amplitudes for every prior mask through n=7 and j=0..3. Compare measured x readout with the linear prediction including signs. Where possible verify phase restoration with the actual accepted program on y=z=0. Check the reversible variant as a coherent signed permutation compute, phase, uncompute with no read of x, including a superposition. IC only gets classical measurement and feed-forward. Do not claim coherent IC erasure or zero measurement cost."
+  },
+  "calibration": {
+    "complete": "The ideal certifier announces only the number D of different calibration pairs. Observe until all D different pairs have appeared. Count expected independent shots via coupon collection and retain a reproducible stopped stream. Without that number present passive prefixes as a separate, fallible setting.",
+    "seed": "random.Random(70000000+100000*n+mask), sample uniform ordered support with replacement. One stream until coverage. For passive tests start a new stream at seed+10000000 and draw 64 consecutive blocks of 14 with prefixes 4,8,14.",
+    "shots": [
+      4,
+      8,
+      14
+    ],
+    "blocks": 64,
+    "rule": "Keep the smallest nonempty parity by bit count then mask agreeing with all samples. Include zero in the passive consistency test and rank zero first. Reject if no consistent rule. Evaluate it on the whole source after learning. Report false acceptance, coverage, errors and exact probability of passing a consistency test on an ambiguous domain. Predict P(pass|rank k)=2^(k-K) after K shots, hence at most 2^-10 at K=14."
+  },
+  "engines": [
+    "IC-S",
+    "IC-P",
+    "reversible"
+  ],
+  "grammar": {
+    "inputs": 4,
+    "masks": "nonempty m=1..15 in (popcount,m) order, parity(x&m)",
+    "slots": [
+      "front",
+      "back",
+      "typed"
+    ],
+    "lowering": "Each parity with each M62 output form. IC compute the selected XOR by left fold via mux, then the two raw or one canonical y arm as in M62. Gates target y directly in ascending source order, through a clean scratch parity with uncomputation, or directly in reversed order. Exhaust 16 addresses and both y under FIFO and LIFO for each independent program. All three materials get the identical semantic candidate order, including shuffles. This is a restricted grammar, not arbitrary IC synthesis."
+  },
+  "limits": {
+    "per_probe_work": 10000,
+    "per_probe_space": 10000,
+    "service_work": 20000,
+    "service_space": 20000
+  },
+  "services": {
+    "tap": "preserve x, Y=y xor t, Z=z xor Y",
+    "right": "preserve x, Y=y xor t, Z=z xor (x0 AND Y) with x0 the high bit",
+    "chain": "Three consecutive tap requests with addresses (0,x,x). Both accumulators carried between calls. One actual connected graph, no intermediate decoding. Not all possible address sequences.",
+    "audit": "Each service must work on every attainable address, all four y,z, FIFO and LIFO and actual-output return under the other order, including clean scratch or full IC terminal census. Gate graph reversed in place, IC new functionally inverse net charged. A failure on an unattainable row is recorded but not a refusal. Require all three tests to deliver. Retain bad rows, costs and examples."
+  },
+  "search": {
+    "tickets": [
+      1,
+      2,
+      3,
+      4,
+      8,
+      12,
+      16,
+      24,
+      32,
+      45
+    ],
+    "policies": [
+      "scan",
+      "typed",
+      "fit",
+      "fit_typed"
+    ],
+    "contract": "A ticket submits one concrete program, pays exhaustive standalone work, and if matching the complete transcript pays all attainable rows of tap, right and chain. Retry through first success. Typed policies explicitly select the canonical slots. Fit policies precompute all 15 candidate parities on the observed calibration pairs, no physical failure oracle. Debit host comparisons separately. Record first fitting standalone failures and retry cost. Also compare direct first accept without checking the continuation. Do not turn tickets into common work prices.",
+    "shuffles": 64,
+    "ordering": "Primary order above, then 64 random.Random(7000+s) shuffles of the entire 45-program order applied identically, s=0..63. Reuse measurements. Count eligible targets only once per order. Report winners at fixed submission limits and per-material event and load counts separately."
+  },
+  "limits_of_claim": "Classical IC and gate options have the same actuator, calibration and converter. Their events, sites, rollback mechanisms and quantum capabilities differ. No global ranking by adding different primitive units. Full compiler and physical autonomy of the reference project are not assumed."
+}
