@@ -1,0 +1,27 @@
+{
+  "checks": {
+    "bounds": 8184,
+    "collisions": 2107,
+    "density_blocks": 21,
+    "enclosures": 22,
+    "exact": 6084,
+    "lost_source": 8191,
+    "needs_count_parity": 617,
+    "new": 8192,
+    "saves_by_count": 21,
+    "seen": 8190,
+    "weighted": 52
+  },
+  "parity_bits": {
+    "0": 4096,
+    "1": 1025,
+    "2": 285,
+    "3": 193,
+    "4": 288,
+    "5": 172,
+    "6": 25
+  },
+  "primary": "920e2371d8eba3fd2373cdf8a1c5570f5a72ec3e88105fbf228a1b9cd9676869",
+  "registration": "da9f6a8361509f6be240e9acaab725e57d100a6931f78d2c243ace1b109032c9",
+  "sha256": "3ea5a22471061267903b2c5861d43ad0a5dc8a741a5b1589471098b229efd780"
+}

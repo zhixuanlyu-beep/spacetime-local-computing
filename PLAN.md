@@ -1,6 +1,6 @@
 # 路线图
 
-M0 至 M68 已完成。[首轮报告](REPORT.md)、[第二份报告](SECOND_REPORT.md)、[第三份报告](THIRD_REPORT.md)、[第四份报告](FOURTH_REPORT.md)、[第五份报告](FIFTH_REPORT.md)、[第六份报告](SIXTH_REPORT.md)、[第七份报告](SEVENTH_REPORT.md)和[第八份报告](EIGHTH_REPORT.md)给出结论与反例。[后续计划](FOLLOW_UP.md)从隐藏取读条件开始，检验程序需要什么提示、观察者能否自己执行和清理，以及保留这种程序的收益。后文保留各轮原设计。每阶段先冻结问题、预算和失败判据，再做实验。M0 至 M68 有[同名标签](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags)。各阶段的独立实现另有可重放记录。
+M0 至 M69 已完成。[首轮报告](REPORT.md)、[第二份报告](SECOND_REPORT.md)、[第三份报告](THIRD_REPORT.md)、[第四份报告](FOURTH_REPORT.md)、[第五份报告](FIFTH_REPORT.md)、[第六份报告](SIXTH_REPORT.md)、[第七份报告](SEVENTH_REPORT.md)和[第八份报告](EIGHTH_REPORT.md)给出结论与反例。[后续计划](FOLLOW_UP.md)从隐藏取读条件开始，检验程序需要什么提示、观察者能否自己执行和清理，以及保留这种程序的收益。后文保留各轮原设计。每阶段先冻结问题、预算和失败判据，再做实验。M0 至 M69 有[同名标签](https://github.com/zhixuanlyu-beep/spacetime-local-computing/tags)。各阶段的独立实现另有可重放记录。
 
 | 阶段 | 交付和通过条件 | 状态 |
 |---|---|---|
@@ -73,6 +73,7 @@ M0 至 M68 已完成。[首轮报告](REPORT.md)、[第二份报告](SECOND_REPO
 | M66 | [隐藏取读时刻与频率的代价](docs/M66.md) | 证明初始窗口恰需 r+1 种提示。5 位记忆的 92 个可读情形至少需要 18 种提示，单条奇偶需 20 种。7 种容量都构造出达到一般测量下界的分支读法。 |
 | M67 | [观察站自行触发、接续与清理](docs/M67.md) | 119 份电路通过 9,920 次带后继的执行和逆程。共享定时把每次工作从 305 步降至 144 步。180 条中途错读的运行中有 100 条终点恢复。 |
 | M68 | [累计读数、相位和长期平均钟速](docs/M68.md) | 从同一位置分布制备相反相位，1,024 圈的每圈触发均值差 0.29256，极限为 1−1/√2。给出[逐圈矩和有限指针的证明](docs/M68-current.md)。 |
+| M69 | [外移记录、弱耦合与精确恢复](docs/M69.md) | 独立新位的重叠小于 1 时，平均钟速差趋于零。给出[恢复充要条件](docs/M69-masks.md)和付费的两位信使。 |
 
 ## 第二轮顺序
 
