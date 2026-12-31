@@ -1,0 +1,2220 @@
+{
+  "format": 1,
+  "protocol": "16f6dc7eee706e89054447ae3d12ad1f21c4ef95c4f9edd2b412afbcaa3a6636",
+  "raw_sha256": {
+    "M70-signs.json.gz": "406df2e4bc26ca5fa36376a85f147925b10719a040f296609e47bfb29dc75ec4"
+  },
+  "result": {
+    "amplitudes": {
+      "IC-P": 148,
+      "IC-S": 148,
+      "calibrations": 60,
+      "projections": 240,
+      "reversible": 148,
+      "unmeasured": 148
+    },
+    "cohorts": {
+      "new": {
+        "distinct": 39,
+        "expected_shots": [
+          210076944150382976,
+          4512611027925
+        ],
+        "passive": {
+          "14": {
+            "correct": 5886,
+            "false_accept": 21,
+            "refuse": 26859,
+            "wrong_extension": 2
+          },
+          "4": {
+            "correct": 3636,
+            "false_accept": 14371,
+            "refuse": 12509,
+            "wrong_extension": 2252
+          },
+          "8": {
+            "correct": 5718,
+            "false_accept": 1331,
+            "refuse": 25549,
+            "wrong_extension": 170
+          }
+        },
+        "search": {
+          "IC-P": {
+            "fit": {
+              "bad_first": 92,
+              "delivered": [
+                0,
+                0,
+                92,
+                92,
+                92,
+                92,
+                92,
+                92,
+                92,
+                92
+              ],
+              "full_cost": {
+                "fit_probes": 181500,
+                "retries": 184,
+                "service_IC_cells": 27885632,
+                "service_calls": 85824,
+                "service_forward": 23098216,
+                "service_returns": 57216,
+                "service_reverse": 12884800,
+                "solo_IC_cells": 1727232,
+                "solo_calls": 17664,
+                "solo_work": 1967232,
+                "tickets": 276,
+                "transcript_tests": 3576
+              },
+              "shuffle_bad_first": [
+                13,
+                3857,
+                92
+              ],
+              "shuffle_delivered": [
+                [
+                  0,
+                  2031,
+                  79
+                ],
+                [
+                  14,
+                  3741,
+                  90
+                ],
+                [
+                  64,
+                  5452,
+                  92
+                ],
+                [
+                  74,
+                  5733,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ]
+              ]
+            },
+            "fit_typed": {
+              "bad_first": 0,
+              "delivered": [
+                92,
+                92,
+                92,
+                92,
+                92,
+                92,
+                92,
+                92,
+                92,
+                92
+              ],
+              "full_cost": {
+                "fit_probes": 181500,
+                "retries": 0,
+                "service_IC_cells": 10880768,
+                "service_calls": 28608,
+                "service_forward": 6812160,
+                "service_returns": 28608,
+                "service_reverse": 6812160,
+                "solo_IC_cells": 528640,
+                "solo_calls": 5888,
+                "solo_work": 608640,
+                "tickets": 92,
+                "transcript_tests": 1192
+              },
+              "shuffle_bad_first": [
+                0,
+                0,
+                0
+              ],
+              "shuffle_delivered": [
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ]
+              ]
+            },
+            "scan": {
+              "bad_first": 92,
+              "delivered": [
+                0,
+                0,
+                0,
+                0,
+                17,
+                17,
+                20,
+                45,
+                54,
+                92
+              ],
+              "full_cost": {
+                "fit_probes": 0,
+                "retries": 184,
+                "service_IC_cells": 27885632,
+                "service_calls": 85824,
+                "service_forward": 23098216,
+                "service_returns": 57216,
+                "service_reverse": 12884800,
+                "solo_IC_cells": 129086592,
+                "solo_calls": 1363584,
+                "solo_work": 144427392,
+                "tickets": 21306,
+                "transcript_tests": 522324
+              },
+              "shuffle_bad_first": [
+                13,
+                3857,
+                92
+              ],
+              "shuffle_delivered": [
+                [
+                  0,
+                  240,
+                  34
+                ],
+                [
+                  0,
+                  405,
+                  50
+                ],
+                [
+                  0,
+                  664,
+                  50
+                ],
+                [
+                  0,
+                  875,
+                  61
+                ],
+                [
+                  0,
+                  1484,
+                  63
+                ],
+                [
+                  0,
+                  2022,
+                  78
+                ],
+                [
+                  0,
+                  2695,
+                  81
+                ],
+                [
+                  20,
+                  3792,
+                  91
+                ],
+                [
+                  38,
+                  4783,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ]
+              ]
+            },
+            "typed": {
+              "bad_first": 0,
+              "delivered": [
+                0,
+                17,
+                17,
+                17,
+                45,
+                74,
+                92,
+                92,
+                92,
+                92
+              ],
+              "full_cost": {
+                "fit_probes": 0,
+                "retries": 0,
+                "service_IC_cells": 10880768,
+                "service_calls": 28608,
+                "service_forward": 6812160,
+                "service_returns": 28608,
+                "service_reverse": 6812160,
+                "solo_IC_cells": 39392640,
+                "solo_calls": 454528,
+                "solo_work": 44506240,
+                "tickets": 7102,
+                "transcript_tests": 174108
+              },
+              "shuffle_bad_first": [
+                0,
+                0,
+                0
+              ],
+              "shuffle_delivered": [
+                [
+                  0,
+                  641,
+                  34
+                ],
+                [
+                  0,
+                  1178,
+                  51
+                ],
+                [
+                  0,
+                  1549,
+                  66
+                ],
+                [
+                  2,
+                  2145,
+                  66
+                ],
+                [
+                  19,
+                  3888,
+                  87
+                ],
+                [
+                  45,
+                  5050,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ]
+              ]
+            }
+          },
+          "IC-S": {
+            "fit": {
+              "bad_first": 92,
+              "delivered": [
+                0,
+                0,
+                92,
+                92,
+                92,
+                92,
+                92,
+                92,
+                92,
+                92
+              ],
+              "full_cost": {
+                "fit_probes": 181500,
+                "retries": 184,
+                "service_IC_cells": 22728448,
+                "service_calls": 85824,
+                "service_forward": 12363816,
+                "service_returns": 85824,
+                "service_reverse": 12437720,
+                "solo_IC_cells": 1139968,
+                "solo_calls": 17664,
+                "solo_work": 1123712,
+                "tickets": 276,
+                "transcript_tests": 3576
+              },
+              "shuffle_bad_first": [
+                13,
+                3857,
+                92
+              ],
+              "shuffle_delivered": [
+                [
+                  0,
+                  2031,
+                  79
+                ],
+                [
+                  14,
+                  3741,
+                  90
+                ],
+                [
+                  64,
+                  5452,
+                  92
+                ],
+                [
+                  74,
+                  5733,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ]
+              ]
+            },
+            "fit_typed": {
+              "bad_first": 0,
+              "delivered": [
+                92,
+                92,
+                92,
+                92,
+                92,
+                92,
+                92,
+                92,
+                92,
+                92
+              ],
+              "full_cost": {
+                "fit_probes": 181500,
+                "retries": 0,
+                "service_IC_cells": 7321856,
+                "service_calls": 28608,
+                "service_forward": 4098624,
+                "service_returns": 28608,
+                "service_reverse": 4098624,
+                "solo_IC_cells": 364288,
+                "solo_calls": 5888,
+                "solo_work": 366720,
+                "tickets": 92,
+                "transcript_tests": 1192
+              },
+              "shuffle_bad_first": [
+                0,
+                0,
+                0
+              ],
+              "shuffle_delivered": [
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ]
+              ]
+            },
+            "scan": {
+              "bad_first": 92,
+              "delivered": [
+                0,
+                0,
+                0,
+                0,
+                17,
+                17,
+                20,
+                45,
+                54,
+                92
+              ],
+              "full_cost": {
+                "fit_probes": 0,
+                "retries": 184,
+                "service_IC_cells": 22728448,
+                "service_calls": 85824,
+                "service_forward": 12363816,
+                "service_returns": 85824,
+                "service_reverse": 12437720,
+                "solo_IC_cells": 85451648,
+                "solo_calls": 1363584,
+                "solo_work": 82497472,
+                "tickets": 21306,
+                "transcript_tests": 522324
+              },
+              "shuffle_bad_first": [
+                13,
+                3857,
+                92
+              ],
+              "shuffle_delivered": [
+                [
+                  0,
+                  240,
+                  34
+                ],
+                [
+                  0,
+                  405,
+                  50
+                ],
+                [
+                  0,
+                  664,
+                  50
+                ],
+                [
+                  0,
+                  875,
+                  61
+                ],
+                [
+                  0,
+                  1484,
+                  63
+                ],
+                [
+                  0,
+                  2022,
+                  78
+                ],
+                [
+                  0,
+                  2695,
+                  81
+                ],
+                [
+                  20,
+                  3792,
+                  91
+                ],
+                [
+                  38,
+                  4783,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ]
+              ]
+            },
+            "typed": {
+              "bad_first": 0,
+              "delivered": [
+                0,
+                17,
+                17,
+                17,
+                45,
+                74,
+                92,
+                92,
+                92,
+                92
+              ],
+              "full_cost": {
+                "fit_probes": 0,
+                "retries": 0,
+                "service_IC_cells": 7321856,
+                "service_calls": 28608,
+                "service_forward": 4098624,
+                "service_returns": 28608,
+                "service_reverse": 4098624,
+                "solo_IC_cells": 27271808,
+                "solo_calls": 454528,
+                "solo_work": 26893120,
+                "tickets": 7102,
+                "transcript_tests": 174108
+              },
+              "shuffle_bad_first": [
+                0,
+                0,
+                0
+              ],
+              "shuffle_delivered": [
+                [
+                  0,
+                  641,
+                  34
+                ],
+                [
+                  0,
+                  1178,
+                  51
+                ],
+                [
+                  0,
+                  1549,
+                  66
+                ],
+                [
+                  2,
+                  2145,
+                  66
+                ],
+                [
+                  19,
+                  3888,
+                  87
+                ],
+                [
+                  45,
+                  5050,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ]
+              ]
+            }
+          },
+          "reversible": {
+            "fit": {
+              "bad_first": 0,
+              "delivered": [
+                92,
+                92,
+                92,
+                92,
+                92,
+                92,
+                92,
+                92,
+                92,
+                92
+              ],
+              "full_cost": {
+                "fit_probes": 181500,
+                "retries": 0,
+                "service_calls": 28608,
+                "service_forward": 441760,
+                "service_gate_sites": 894,
+                "service_returns": 28608,
+                "service_reverse": 441760,
+                "solo_calls": 5888,
+                "solo_gate_sites": 206,
+                "solo_work": 13184,
+                "tickets": 92,
+                "transcript_tests": 1192
+              },
+              "shuffle_bad_first": [
+                0,
+                0,
+                0
+              ],
+              "shuffle_delivered": [
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ]
+              ]
+            },
+            "fit_typed": {
+              "bad_first": 0,
+              "delivered": [
+                92,
+                92,
+                92,
+                92,
+                92,
+                92,
+                92,
+                92,
+                92,
+                92
+              ],
+              "full_cost": {
+                "fit_probes": 181500,
+                "retries": 0,
+                "service_calls": 28608,
+                "service_forward": 441760,
+                "service_gate_sites": 894,
+                "service_returns": 28608,
+                "service_reverse": 441760,
+                "solo_calls": 5888,
+                "solo_gate_sites": 206,
+                "solo_work": 13184,
+                "tickets": 92,
+                "transcript_tests": 1192
+              },
+              "shuffle_bad_first": [
+                0,
+                0,
+                0
+              ],
+              "shuffle_delivered": [
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ]
+              ]
+            },
+            "scan": {
+              "bad_first": 0,
+              "delivered": [
+                0,
+                0,
+                0,
+                17,
+                17,
+                17,
+                20,
+                45,
+                65,
+                92
+              ],
+              "full_cost": {
+                "fit_probes": 0,
+                "retries": 0,
+                "service_calls": 28608,
+                "service_forward": 441760,
+                "service_gate_sites": 894,
+                "service_returns": 28608,
+                "service_reverse": 441760,
+                "solo_calls": 1351808,
+                "solo_gate_sites": 65576,
+                "solo_work": 4196864,
+                "tickets": 21122,
+                "transcript_tests": 519940
+              },
+              "shuffle_bad_first": [
+                0,
+                0,
+                0
+              ],
+              "shuffle_delivered": [
+                [
+                  0,
+                  625,
+                  34
+                ],
+                [
+                  0,
+                  1019,
+                  51
+                ],
+                [
+                  0,
+                  1479,
+                  53
+                ],
+                [
+                  0,
+                  2010,
+                  64
+                ],
+                [
+                  13,
+                  3297,
+                  80
+                ],
+                [
+                  32,
+                  4206,
+                  91
+                ],
+                [
+                  45,
+                  4871,
+                  92
+                ],
+                [
+                  73,
+                  5590,
+                  92
+                ],
+                [
+                  77,
+                  5833,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ]
+              ]
+            },
+            "typed": {
+              "bad_first": 0,
+              "delivered": [
+                0,
+                17,
+                17,
+                17,
+                45,
+                74,
+                92,
+                92,
+                92,
+                92
+              ],
+              "full_cost": {
+                "fit_probes": 0,
+                "retries": 0,
+                "service_calls": 28608,
+                "service_forward": 441760,
+                "service_gate_sites": 894,
+                "service_returns": 28608,
+                "service_reverse": 441760,
+                "solo_calls": 454528,
+                "solo_gate_sites": 14796,
+                "solo_work": 946944,
+                "tickets": 7102,
+                "transcript_tests": 174108
+              },
+              "shuffle_bad_first": [
+                0,
+                0,
+                0
+              ],
+              "shuffle_delivered": [
+                [
+                  0,
+                  641,
+                  34
+                ],
+                [
+                  0,
+                  1178,
+                  51
+                ],
+                [
+                  0,
+                  1549,
+                  66
+                ],
+                [
+                  2,
+                  2145,
+                  66
+                ],
+                [
+                  19,
+                  3888,
+                  87
+                ],
+                [
+                  45,
+                  5050,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ],
+                [
+                  92,
+                  5888,
+                  92
+                ]
+              ]
+            }
+          }
+        },
+        "signals": {
+          "eligible": 92,
+          "fold_loss": 132,
+          "shots": 46264,
+          "total": 512,
+          "unreachable": 288
+        }
+      },
+      "prior": {
+        "distinct": 49,
+        "expected_shots": [
+          4496288910173612,
+          88482569175
+        ],
+        "passive": {
+          "14": {
+            "correct": 25528,
+            "false_accept": 18,
+            "refuse": 39726,
+            "wrong_extension": 8
+          },
+          "4": {
+            "correct": 17773,
+            "false_accept": 16412,
+            "refuse": 23332,
+            "wrong_extension": 7763
+          },
+          "8": {
+            "correct": 24983,
+            "false_accept": 1276,
+            "refuse": 38468,
+            "wrong_extension": 553
+          }
+        },
+        "search": {
+          "IC-P": {
+            "fit": {
+              "bad_first": 399,
+              "delivered": [
+                0,
+                0,
+                399,
+                399,
+                399,
+                399,
+                399,
+                399,
+                399,
+                399
+              ],
+              "full_cost": {
+                "fit_probes": 220980,
+                "retries": 798,
+                "service_IC_cells": 82802048,
+                "service_calls": 256896,
+                "service_forward": 68417680,
+                "service_returns": 171264,
+                "service_reverse": 38132624,
+                "solo_IC_cells": 7255104,
+                "solo_calls": 76608,
+                "solo_work": 8119104,
+                "tickets": 1197,
+                "transcript_tests": 10704
+              },
+              "shuffle_bad_first": [
+                29,
+                16828,
+                399
+              ],
+              "shuffle_delivered": [
+                [
+                  0,
+                  8708,
+                  370
+                ],
+                [
+                  37,
+                  15446,
+                  389
+                ],
+                [
+                  137,
+                  21274,
+                  399
+                ],
+                [
+                  226,
+                  23686,
+                  399
+                ],
+                [
+                  391,
+                  25520,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ]
+              ]
+            },
+            "fit_typed": {
+              "bad_first": 0,
+              "delivered": [
+                399,
+                399,
+                399,
+                399,
+                399,
+                399,
+                399,
+                399,
+                399,
+                399
+              ],
+              "full_cost": {
+                "fit_probes": 220980,
+                "retries": 0,
+                "service_IC_cells": 32291072,
+                "service_calls": 85632,
+                "service_forward": 20150112,
+                "service_returns": 85632,
+                "service_reverse": 20150112,
+                "solo_IC_cells": 2214080,
+                "solo_calls": 25536,
+                "solo_work": 2502080,
+                "tickets": 399,
+                "transcript_tests": 3568
+              },
+              "shuffle_bad_first": [
+                0,
+                0,
+                0
+              ],
+              "shuffle_delivered": [
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ]
+              ]
+            },
+            "scan": {
+              "bad_first": 399,
+              "delivered": [
+                0,
+                0,
+                0,
+                0,
+                80,
+                80,
+                102,
+                242,
+                286,
+                399
+              ],
+              "full_cost": {
+                "fit_probes": 0,
+                "retries": 798,
+                "service_IC_cells": 82802048,
+                "service_calls": 256896,
+                "service_forward": 68417680,
+                "service_returns": 171264,
+                "service_reverse": 38132624,
+                "solo_IC_cells": 222877824,
+                "solo_calls": 2395008,
+                "solo_work": 246934464,
+                "tickets": 37422,
+                "transcript_tests": 594840
+              },
+              "shuffle_bad_first": [
+                29,
+                16828,
+                399
+              ],
+              "shuffle_delivered": [
+                [
+                  0,
+                  1796,
+                  242
+                ],
+                [
+                  0,
+                  2792,
+                  306
+                ],
+                [
+                  0,
+                  4362,
+                  306
+                ],
+                [
+                  0,
+                  5730,
+                  340
+                ],
+                [
+                  0,
+                  9191,
+                  346
+                ],
+                [
+                  0,
+                  12003,
+                  377
+                ],
+                [
+                  0,
+                  15220,
+                  385
+                ],
+                [
+                  102,
+                  19752,
+                  398
+                ],
+                [
+                  209,
+                  22925,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ]
+              ]
+            },
+            "typed": {
+              "bad_first": 0,
+              "delivered": [
+                0,
+                80,
+                80,
+                80,
+                242,
+                355,
+                399,
+                399,
+                399,
+                399
+              ],
+              "full_cost": {
+                "fit_probes": 0,
+                "retries": 0,
+                "service_IC_cells": 32291072,
+                "service_calls": 85632,
+                "service_forward": 20150112,
+                "service_returns": 85632,
+                "service_reverse": 20150112,
+                "solo_IC_cells": 67905920,
+                "solo_calls": 798336,
+                "solo_work": 75924800,
+                "tickets": 12474,
+                "transcript_tests": 198280
+              },
+              "shuffle_bad_first": [
+                0,
+                0,
+                0
+              ],
+              "shuffle_delivered": [
+                [
+                  0,
+                  4308,
+                  242
+                ],
+                [
+                  0,
+                  7605,
+                  306
+                ],
+                [
+                  0,
+                  9504,
+                  346
+                ],
+                [
+                  39,
+                  12902,
+                  346
+                ],
+                [
+                  131,
+                  20116,
+                  393
+                ],
+                [
+                  279,
+                  23811,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ]
+              ]
+            }
+          },
+          "IC-S": {
+            "fit": {
+              "bad_first": 399,
+              "delivered": [
+                0,
+                0,
+                399,
+                399,
+                399,
+                399,
+                399,
+                399,
+                399,
+                399
+              ],
+              "full_cost": {
+                "fit_probes": 220980,
+                "retries": 798,
+                "service_IC_cells": 67532032,
+                "service_calls": 256896,
+                "service_forward": 36626544,
+                "service_returns": 256896,
+                "service_reverse": 36847760,
+                "solo_IC_cells": 4802496,
+                "solo_calls": 76608,
+                "solo_work": 4637664,
+                "tickets": 1197,
+                "transcript_tests": 10704
+              },
+              "shuffle_bad_first": [
+                29,
+                16828,
+                399
+              ],
+              "shuffle_delivered": [
+                [
+                  0,
+                  8708,
+                  370
+                ],
+                [
+                  37,
+                  15446,
+                  389
+                ],
+                [
+                  137,
+                  21274,
+                  399
+                ],
+                [
+                  226,
+                  23686,
+                  399
+                ],
+                [
+                  391,
+                  25520,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ]
+              ]
+            },
+            "fit_typed": {
+              "bad_first": 0,
+              "delivered": [
+                399,
+                399,
+                399,
+                399,
+                399,
+                399,
+                399,
+                399,
+                399,
+                399
+              ],
+              "full_cost": {
+                "fit_probes": 220980,
+                "retries": 0,
+                "service_IC_cells": 21749504,
+                "service_calls": 85632,
+                "service_forward": 12141056,
+                "service_returns": 85632,
+                "service_reverse": 12141056,
+                "solo_IC_cells": 1532736,
+                "solo_calls": 25536,
+                "solo_work": 1511840,
+                "tickets": 399,
+                "transcript_tests": 3568
+              },
+              "shuffle_bad_first": [
+                0,
+                0,
+                0
+              ],
+              "shuffle_delivered": [
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ]
+              ]
+            },
+            "scan": {
+              "bad_first": 399,
+              "delivered": [
+                0,
+                0,
+                0,
+                0,
+                80,
+                80,
+                102,
+                242,
+                286,
+                399
+              ],
+              "full_cost": {
+                "fit_probes": 0,
+                "retries": 798,
+                "service_IC_cells": 67532032,
+                "service_calls": 256896,
+                "service_forward": 36626544,
+                "service_returns": 256896,
+                "service_reverse": 36847760,
+                "solo_IC_cells": 147777408,
+                "solo_calls": 2395008,
+                "solo_work": 141048384,
+                "tickets": 37422,
+                "transcript_tests": 594840
+              },
+              "shuffle_bad_first": [
+                29,
+                16828,
+                399
+              ],
+              "shuffle_delivered": [
+                [
+                  0,
+                  1796,
+                  242
+                ],
+                [
+                  0,
+                  2792,
+                  306
+                ],
+                [
+                  0,
+                  4362,
+                  306
+                ],
+                [
+                  0,
+                  5730,
+                  340
+                ],
+                [
+                  0,
+                  9191,
+                  346
+                ],
+                [
+                  0,
+                  12003,
+                  377
+                ],
+                [
+                  0,
+                  15220,
+                  385
+                ],
+                [
+                  102,
+                  19752,
+                  398
+                ],
+                [
+                  209,
+                  22925,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ]
+              ]
+            },
+            "typed": {
+              "bad_first": 0,
+              "delivered": [
+                0,
+                80,
+                80,
+                80,
+                242,
+                355,
+                399,
+                399,
+                399,
+                399
+              ],
+              "full_cost": {
+                "fit_probes": 0,
+                "retries": 0,
+                "service_IC_cells": 21749504,
+                "service_calls": 85632,
+                "service_forward": 12141056,
+                "service_returns": 85632,
+                "service_reverse": 12141056,
+                "solo_IC_cells": 47130240,
+                "solo_calls": 798336,
+                "solo_work": 45951680,
+                "tickets": 12474,
+                "transcript_tests": 198280
+              },
+              "shuffle_bad_first": [
+                0,
+                0,
+                0
+              ],
+              "shuffle_delivered": [
+                [
+                  0,
+                  4308,
+                  242
+                ],
+                [
+                  0,
+                  7605,
+                  306
+                ],
+                [
+                  0,
+                  9504,
+                  346
+                ],
+                [
+                  39,
+                  12902,
+                  346
+                ],
+                [
+                  131,
+                  20116,
+                  393
+                ],
+                [
+                  279,
+                  23811,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ]
+              ]
+            }
+          },
+          "reversible": {
+            "fit": {
+              "bad_first": 0,
+              "delivered": [
+                399,
+                399,
+                399,
+                399,
+                399,
+                399,
+                399,
+                399,
+                399,
+                399
+              ],
+              "full_cost": {
+                "fit_probes": 220980,
+                "retries": 0,
+                "service_calls": 85632,
+                "service_forward": 1315360,
+                "service_gate_sites": 3693,
+                "service_returns": 85632,
+                "service_reverse": 1315360,
+                "solo_calls": 25536,
+                "solo_gate_sites": 832,
+                "solo_work": 53248,
+                "tickets": 399,
+                "transcript_tests": 3568
+              },
+              "shuffle_bad_first": [
+                0,
+                0,
+                0
+              ],
+              "shuffle_delivered": [
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ]
+              ]
+            },
+            "fit_typed": {
+              "bad_first": 0,
+              "delivered": [
+                399,
+                399,
+                399,
+                399,
+                399,
+                399,
+                399,
+                399,
+                399,
+                399
+              ],
+              "full_cost": {
+                "fit_probes": 220980,
+                "retries": 0,
+                "service_calls": 85632,
+                "service_forward": 1315360,
+                "service_gate_sites": 3693,
+                "service_returns": 85632,
+                "service_reverse": 1315360,
+                "solo_calls": 25536,
+                "solo_gate_sites": 832,
+                "solo_work": 53248,
+                "tickets": 399,
+                "transcript_tests": 3568
+              },
+              "shuffle_bad_first": [
+                0,
+                0,
+                0
+              ],
+              "shuffle_delivered": [
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ]
+              ]
+            },
+            "scan": {
+              "bad_first": 0,
+              "delivered": [
+                0,
+                0,
+                0,
+                80,
+                80,
+                80,
+                102,
+                242,
+                328,
+                399
+              ],
+              "full_cost": {
+                "fit_probes": 0,
+                "retries": 0,
+                "service_calls": 85632,
+                "service_forward": 1315360,
+                "service_gate_sites": 3693,
+                "service_returns": 85632,
+                "service_reverse": 1315360,
+                "solo_calls": 2343936,
+                "solo_gate_sites": 109519,
+                "solo_work": 7009216,
+                "tickets": 36624,
+                "transcript_tests": 587704
+              },
+              "shuffle_bad_first": [
+                0,
+                0,
+                0
+              ],
+              "shuffle_delivered": [
+                [
+                  0,
+                  4370,
+                  242
+                ],
+                [
+                  0,
+                  6904,
+                  306
+                ],
+                [
+                  0,
+                  9461,
+                  316
+                ],
+                [
+                  0,
+                  12460,
+                  350
+                ],
+                [
+                  77,
+                  18450,
+                  380
+                ],
+                [
+                  210,
+                  21506,
+                  399
+                ],
+                [
+                  269,
+                  23404,
+                  399
+                ],
+                [
+                  345,
+                  25005,
+                  399
+                ],
+                [
+                  378,
+                  25458,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ]
+              ]
+            },
+            "typed": {
+              "bad_first": 0,
+              "delivered": [
+                0,
+                80,
+                80,
+                80,
+                242,
+                355,
+                399,
+                399,
+                399,
+                399
+              ],
+              "full_cost": {
+                "fit_probes": 0,
+                "retries": 0,
+                "service_calls": 85632,
+                "service_forward": 1315360,
+                "service_gate_sites": 3693,
+                "service_returns": 85632,
+                "service_reverse": 1315360,
+                "solo_calls": 798336,
+                "solo_gate_sites": 24985,
+                "solo_work": 1599040,
+                "tickets": 12474,
+                "transcript_tests": 198280
+              },
+              "shuffle_bad_first": [
+                0,
+                0,
+                0
+              ],
+              "shuffle_delivered": [
+                [
+                  0,
+                  4308,
+                  242
+                ],
+                [
+                  0,
+                  7605,
+                  306
+                ],
+                [
+                  0,
+                  9504,
+                  346
+                ],
+                [
+                  39,
+                  12902,
+                  346
+                ],
+                [
+                  131,
+                  20116,
+                  393
+                ],
+                [
+                  279,
+                  23811,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ],
+                [
+                  399,
+                  25536,
+                  399
+                ]
+              ]
+            }
+          }
+        },
+        "signals": {
+          "eligible": 399,
+          "fold_loss": 128,
+          "shots": 51339,
+          "total": 1020,
+          "unreachable": 493
+        }
+      }
+    },
+    "independent": "ff1dbaa0299820b0e9cf9c556f4fdaf83cc1948fee30067a4528f4bc7e9e4344",
+    "physical": {
+      "IC-P": {
+        "chain": 15,
+        "chain_bad_rows": 720,
+        "forward_calls": 17280,
+        "passed_all": 15,
+        "return_calls": 11520,
+        "right": 16,
+        "right_bad_rows": 240,
+        "solo": 45,
+        "tap": 15,
+        "tap_bad_rows": 480,
+        "undecoded": 5760,
+        "work": 7034672
+      },
+      "IC-S": {
+        "chain": 15,
+        "chain_bad_rows": 480,
+        "forward_calls": 17280,
+        "passed_all": 15,
+        "return_calls": 17280,
+        "right": 16,
+        "right_bad_rows": 120,
+        "solo": 45,
+        "tap": 15,
+        "tap_bad_rows": 240,
+        "undecoded": 0,
+        "work": 4838400
+      },
+      "reversible": {
+        "chain": 45,
+        "chain_bad_rows": 0,
+        "forward_calls": 17280,
+        "passed_all": 45,
+        "return_calls": 17280,
+        "right": 45,
+        "right_bad_rows": 0,
+        "solo": 45,
+        "tap": 45,
+        "tap_bad_rows": 0,
+        "undecoded": 0,
+        "work": 605440
+      }
+    },
+    "scope": [
+      "Independent preparations. Exact coverage uses promised support size.",
+      "Both IC controllers consume measured inputs. Return uses a new net.",
+      "The gate option additionally signs an unmeasured amplitude and reverses.",
+      "Only (0,x,x) tested as a stream. Costs refer to distinct primitive units."
+    ],
+    "structural_refusals": 24
+  },
+  "stage": "M70"
+}
