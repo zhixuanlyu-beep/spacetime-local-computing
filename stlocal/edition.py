@@ -5,6 +5,7 @@ from .evidence import parse
 from .protocol import ROOT
 
 IDS = {
+    "M71": "73d30c86af4fa9a101a1fd9ee8177833b8ea72c98ab3b802a8c174ec194554c1",
     "M70": "16f6dc7eee706e89054447ae3d12ad1f21c4ef95c4f9edd2b412afbcaa3a6636",
     "M69": "242c607efb71350066f9ac7ed61d2bbdc5dcacdeb5f1c0f2b3bfa66cdeee3634",
     "M68": "f7235dc9afa7cc17f9402d86cdcee5a80a0f91ce8038e83e0059e06e9e2f8c65",
