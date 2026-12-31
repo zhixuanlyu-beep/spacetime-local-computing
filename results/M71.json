@@ -1,0 +1,1288 @@
+{
+  "format": 1,
+  "protocol": "73d30c86af4fa9a101a1fd9ee8177833b8ea72c98ab3b802a8c174ec194554c1",
+  "raw_sha256": {
+    "M71-bindings.json.gz": "8e81dbf349b7268d8985d9faed4a3e98fc7159589db2d87d0e0bf8a73e8a8723"
+  },
+  "result": {
+    "by_tariff": {
+      "0/0": {
+        "conditions": 144,
+        "gap": 144,
+        "image": 48,
+        "optimal": 0,
+        "oracle_strict": 144,
+        "proof": 80,
+        "split": 144,
+        "ties": 144
+      },
+      "0/1": {
+        "conditions": 144,
+        "gap": 144,
+        "image": 48,
+        "optimal": 0,
+        "oracle_strict": 144,
+        "proof": 80,
+        "split": 144,
+        "ties": 144
+      },
+      "0/32": {
+        "conditions": 144,
+        "gap": 144,
+        "image": 48,
+        "optimal": 0,
+        "oracle_strict": 144,
+        "proof": 80,
+        "split": 144,
+        "ties": 144
+      },
+      "0/4096": {
+        "cold": 19,
+        "conditions": 144,
+        "gap": 125,
+        "image": 34,
+        "optimal": 0,
+        "oracle_strict": 144,
+        "proof": 61,
+        "split": 125,
+        "ties": 125
+      },
+      "0/65536": {
+        "cold": 144,
+        "conditions": 144,
+        "optimal": 144,
+        "oracle_strict": 0,
+        "ties": 0
+      },
+      "100000/0": {
+        "cold": 144,
+        "conditions": 144,
+        "gap": 144,
+        "optimal": 132,
+        "oracle_strict": 12,
+        "ties": 144
+      },
+      "100000/1": {
+        "cold": 144,
+        "conditions": 144,
+        "optimal": 132,
+        "oracle_strict": 12,
+        "ties": 0
+      },
+      "100000/32": {
+        "cold": 144,
+        "conditions": 144,
+        "optimal": 132,
+        "oracle_strict": 12,
+        "ties": 0
+      },
+      "100000/4096": {
+        "cold": 144,
+        "conditions": 144,
+        "optimal": 144,
+        "oracle_strict": 0,
+        "ties": 0
+      },
+      "100000/65536": {
+        "cold": 144,
+        "conditions": 144,
+        "optimal": 144,
+        "oracle_strict": 0,
+        "ties": 0
+      },
+      "1024/0": {
+        "cold": 10,
+        "conditions": 144,
+        "gap": 118,
+        "image": 18,
+        "optimal": 0,
+        "oracle_strict": 144,
+        "proof": 90,
+        "split": 33,
+        "ties": 77
+      },
+      "1024/1": {
+        "cold": 10,
+        "conditions": 144,
+        "gap": 118,
+        "image": 18,
+        "optimal": 0,
+        "oracle_strict": 144,
+        "proof": 90,
+        "split": 33,
+        "ties": 77
+      },
+      "1024/32": {
+        "cold": 10,
+        "conditions": 144,
+        "gap": 118,
+        "image": 18,
+        "optimal": 0,
+        "oracle_strict": 144,
+        "proof": 90,
+        "split": 33,
+        "ties": 77
+      },
+      "1024/4096": {
+        "cold": 22,
+        "conditions": 144,
+        "gap": 106,
+        "image": 9,
+        "optimal": 0,
+        "oracle_strict": 144,
+        "proof": 81,
+        "split": 24,
+        "ties": 68
+      },
+      "1024/65536": {
+        "cold": 144,
+        "conditions": 144,
+        "optimal": 144,
+        "oracle_strict": 0,
+        "ties": 0
+      },
+      "16/0": {
+        "conditions": 144,
+        "gap": 72,
+        "image": 24,
+        "optimal": 0,
+        "oracle_strict": 144,
+        "proof": 144,
+        "split": 60,
+        "ties": 72
+      },
+      "16/1": {
+        "conditions": 144,
+        "gap": 72,
+        "image": 24,
+        "optimal": 0,
+        "oracle_strict": 144,
+        "proof": 144,
+        "split": 60,
+        "ties": 72
+      },
+      "16/32": {
+        "conditions": 144,
+        "gap": 72,
+        "image": 24,
+        "optimal": 0,
+        "oracle_strict": 144,
+        "proof": 144,
+        "split": 60,
+        "ties": 72
+      },
+      "16/4096": {
+        "cold": 19,
+        "conditions": 144,
+        "gap": 53,
+        "image": 10,
+        "optimal": 0,
+        "oracle_strict": 144,
+        "proof": 125,
+        "split": 41,
+        "ties": 53
+      },
+      "16/65536": {
+        "cold": 144,
+        "conditions": 144,
+        "optimal": 144,
+        "oracle_strict": 0,
+        "ties": 0
+      },
+      "2/0": {
+        "conditions": 144,
+        "gap": 68,
+        "image": 47,
+        "optimal": 0,
+        "oracle_strict": 144,
+        "proof": 101,
+        "split": 96,
+        "ties": 84
+      },
+      "2/1": {
+        "conditions": 144,
+        "gap": 68,
+        "image": 47,
+        "optimal": 0,
+        "oracle_strict": 144,
+        "proof": 101,
+        "split": 96,
+        "ties": 84
+      },
+      "2/32": {
+        "conditions": 144,
+        "gap": 68,
+        "image": 47,
+        "optimal": 0,
+        "oracle_strict": 144,
+        "proof": 101,
+        "split": 96,
+        "ties": 84
+      },
+      "2/4096": {
+        "cold": 19,
+        "conditions": 144,
+        "gap": 49,
+        "image": 33,
+        "optimal": 0,
+        "oracle_strict": 144,
+        "proof": 82,
+        "split": 77,
+        "ties": 65
+      },
+      "2/65536": {
+        "cold": 144,
+        "conditions": 144,
+        "optimal": 144,
+        "oracle_strict": 0,
+        "ties": 0
+      }
+    },
+    "checks": {
+      "ample": 120,
+      "jobs": 230400,
+      "policy_runs": 4320,
+      "prefixes": 1200,
+      "prices": 3600,
+      "scenarios": 720,
+      "truncations": 2400
+    },
+    "limits": [
+      "All tagged methods require trusted identity and correct epoch per visit.",
+      "The setup charge is paid on every proof miss, including a certified refusal.",
+      "The physical trigger and issuer of a trustworthy support count are external.",
+      "Planning work is not part of the deployment tariff. The store is classical.",
+      "Request order and prices are experimental inputs, not a new material ranking."
+    ],
+    "nominal": {
+      "new/burst/100/1/2": {
+        "lower": 1180415,
+        "totals": {
+          "cold": 4450872,
+          "gap": 1378665,
+          "image": 1378665,
+          "oracle": 1180415,
+          "proof": 1378665,
+          "split": 1378665
+        },
+        "winners": [
+          "proof",
+          "image",
+          "split",
+          "gap"
+        ]
+      },
+      "new/burst/100/13/2": {
+        "lower": 288570,
+        "totals": {
+          "cold": 4450872,
+          "gap": 289883,
+          "image": 1265033,
+          "oracle": 288570,
+          "proof": 290982,
+          "split": 289657
+        },
+        "winners": [
+          "split"
+        ]
+      },
+      "new/burst/100/19/2": {
+        "lower": 288545,
+        "totals": {
+          "cold": 4450872,
+          "gap": 290573,
+          "image": 290384,
+          "oracle": 288545,
+          "proof": 290982,
+          "split": 290384
+        },
+        "winners": [
+          "image",
+          "split"
+        ]
+      },
+      "new/burst/100/3/2": {
+        "lower": 617729,
+        "totals": {
+          "cold": 4450872,
+          "gap": 1219048,
+          "image": 1299558,
+          "oracle": 617729,
+          "proof": 1219048,
+          "split": 1219048
+        },
+        "winners": [
+          "proof",
+          "split",
+          "gap"
+        ]
+      },
+      "new/burst/100/5/2": {
+        "lower": 290531,
+        "totals": {
+          "cold": 4450872,
+          "gap": 290994,
+          "image": 1318481,
+          "oracle": 290531,
+          "proof": 290982,
+          "split": 290994
+        },
+        "winners": [
+          "proof"
+        ]
+      },
+      "new/burst/100/8/2": {
+        "lower": 289229,
+        "totals": {
+          "cold": 4450872,
+          "gap": 290579,
+          "image": 1318106,
+          "oracle": 289229,
+          "proof": 290982,
+          "split": 290506
+        },
+        "winners": [
+          "split"
+        ]
+      },
+      "new/mixed/100/1/2": {
+        "lower": 2363835,
+        "totals": {
+          "cold": 4450872,
+          "gap": 3054145,
+          "image": 3054145,
+          "oracle": 2363835,
+          "proof": 3054145,
+          "split": 3054145
+        },
+        "winners": [
+          "proof",
+          "image",
+          "split",
+          "gap"
+        ]
+      },
+      "new/mixed/100/13/2": {
+        "lower": 289722,
+        "totals": {
+          "cold": 4450872,
+          "gap": 290901,
+          "image": 2388074,
+          "oracle": 289722,
+          "proof": 290982,
+          "split": 290955
+        },
+        "winners": [
+          "gap"
+        ]
+      },
+      "new/mixed/100/19/2": {
+        "lower": 289626,
+        "totals": {
+          "cold": 4450872,
+          "gap": 290622,
+          "image": 290384,
+          "oracle": 289626,
+          "proof": 290982,
+          "split": 290384
+        },
+        "winners": [
+          "image",
+          "split"
+        ]
+      },
+      "new/mixed/100/3/2": {
+        "lower": 1024163,
+        "totals": {
+          "cold": 4450872,
+          "gap": 2480570,
+          "image": 2816486,
+          "oracle": 1024163,
+          "proof": 2480570,
+          "split": 2480570
+        },
+        "winners": [
+          "proof",
+          "split",
+          "gap"
+        ]
+      },
+      "new/mixed/100/5/2": {
+        "lower": 290944,
+        "totals": {
+          "cold": 4450872,
+          "gap": 290994,
+          "image": 2888209,
+          "oracle": 290944,
+          "proof": 290982,
+          "split": 290994
+        },
+        "winners": [
+          "proof"
+        ]
+      },
+      "new/mixed/100/8/2": {
+        "lower": 290411,
+        "totals": {
+          "cold": 4450872,
+          "gap": 290918,
+          "image": 2937299,
+          "oracle": 290411,
+          "proof": 290982,
+          "split": 290989
+        },
+        "winners": [
+          "gap"
+        ]
+      },
+      "new/permuted/100/1/2": {
+        "lower": 2639205,
+        "totals": {
+          "cold": 4450872,
+          "gap": 3740355,
+          "image": 3740355,
+          "oracle": 2639205,
+          "proof": 3740355,
+          "split": 3740355
+        },
+        "winners": [
+          "proof",
+          "image",
+          "split",
+          "gap"
+        ]
+      },
+      "new/permuted/100/13/2": {
+        "lower": 289759,
+        "totals": {
+          "cold": 4450872,
+          "gap": 290871,
+          "image": 2150413,
+          "oracle": 289759,
+          "proof": 290982,
+          "split": 290934
+        },
+        "winners": [
+          "gap"
+        ]
+      },
+      "new/permuted/100/19/2": {
+        "lower": 289693,
+        "totals": {
+          "cold": 4450872,
+          "gap": 290614,
+          "image": 290384,
+          "oracle": 289693,
+          "proof": 290982,
+          "split": 290384
+        },
+        "winners": [
+          "image",
+          "split"
+        ]
+      },
+      "new/permuted/100/3/2": {
+        "lower": 1118887,
+        "totals": {
+          "cold": 4450872,
+          "gap": 2366836,
+          "image": 3276102,
+          "oracle": 1118887,
+          "proof": 2366836,
+          "split": 2366836
+        },
+        "winners": [
+          "proof",
+          "split",
+          "gap"
+        ]
+      },
+      "new/permuted/100/5/2": {
+        "lower": 290944,
+        "totals": {
+          "cold": 4450872,
+          "gap": 290994,
+          "image": 3254187,
+          "oracle": 290944,
+          "proof": 290982,
+          "split": 290994
+        },
+        "winners": [
+          "proof"
+        ]
+      },
+      "new/permuted/100/8/2": {
+        "lower": 290528,
+        "totals": {
+          "cold": 4450872,
+          "gap": 290920,
+          "image": 3236422,
+          "oracle": 290528,
+          "proof": 290982,
+          "split": 291117
+        },
+        "winners": [
+          "gap"
+        ]
+      },
+      "new/round/100/1/2": {
+        "lower": 3060668,
+        "totals": {
+          "cold": 4450872,
+          "gap": 4318872,
+          "image": 4318872,
+          "oracle": 3060668,
+          "proof": 4318872,
+          "split": 4318872
+        },
+        "winners": [
+          "proof",
+          "image",
+          "split",
+          "gap"
+        ]
+      },
+      "new/round/100/13/2": {
+        "lower": 290198,
+        "totals": {
+          "cold": 4450872,
+          "gap": 291503,
+          "image": 3313005,
+          "oracle": 290198,
+          "proof": 290982,
+          "split": 291630
+        },
+        "winners": [
+          "proof"
+        ]
+      },
+      "new/round/100/19/2": {
+        "lower": 290061,
+        "totals": {
+          "cold": 4450872,
+          "gap": 290693,
+          "image": 290384,
+          "oracle": 290061,
+          "proof": 290982,
+          "split": 290384
+        },
+        "winners": [
+          "image",
+          "split"
+        ]
+      },
+      "new/round/100/3/2": {
+        "lower": 1266903,
+        "totals": {
+          "cold": 4450872,
+          "gap": 3366756,
+          "image": 3895507,
+          "oracle": 1266903,
+          "proof": 3366756,
+          "split": 3366756
+        },
+        "winners": [
+          "proof",
+          "split",
+          "gap"
+        ]
+      },
+      "new/round/100/5/2": {
+        "lower": 290944,
+        "totals": {
+          "cold": 4450872,
+          "gap": 290994,
+          "image": 4047620,
+          "oracle": 290944,
+          "proof": 290982,
+          "split": 290994
+        },
+        "winners": [
+          "proof"
+        ]
+      },
+      "new/round/100/8/2": {
+        "lower": 290603,
+        "totals": {
+          "cold": 4450872,
+          "gap": 290965,
+          "image": 3974331,
+          "oracle": 290603,
+          "proof": 290982,
+          "split": 291218
+        },
+        "winners": [
+          "gap"
+        ]
+      },
+      "prior/burst/100/1/2": {
+        "lower": 422627,
+        "totals": {
+          "cold": 1675872,
+          "gap": 536107,
+          "image": 536107,
+          "oracle": 422627,
+          "proof": 536107,
+          "split": 536107
+        },
+        "winners": [
+          "proof",
+          "image",
+          "split",
+          "gap"
+        ]
+      },
+      "prior/burst/100/13/2": {
+        "lower": 119543,
+        "totals": {
+          "cold": 1675872,
+          "gap": 120923,
+          "image": 402059,
+          "oracle": 119543,
+          "proof": 121923,
+          "split": 120640
+        },
+        "winners": [
+          "split"
+        ]
+      },
+      "prior/burst/100/19/2": {
+        "lower": 119517,
+        "totals": {
+          "cold": 1675872,
+          "gap": 121649,
+          "image": 121353,
+          "oracle": 119517,
+          "proof": 121923,
+          "split": 121353
+        },
+        "winners": [
+          "image",
+          "split"
+        ]
+      },
+      "prior/burst/100/3/2": {
+        "lower": 165951,
+        "totals": {
+          "cold": 1675872,
+          "gap": 426915,
+          "image": 485898,
+          "oracle": 165951,
+          "proof": 426915,
+          "split": 426915
+        },
+        "winners": [
+          "proof",
+          "split",
+          "gap"
+        ]
+      },
+      "prior/burst/100/5/2": {
+        "lower": 121472,
+        "totals": {
+          "cold": 1675872,
+          "gap": 121923,
+          "image": 451380,
+          "oracle": 121472,
+          "proof": 121923,
+          "split": 121923
+        },
+        "winners": [
+          "proof",
+          "split",
+          "gap"
+        ]
+      },
+      "prior/burst/100/8/2": {
+        "lower": 120157,
+        "totals": {
+          "cold": 1675872,
+          "gap": 121478,
+          "image": 506668,
+          "oracle": 120157,
+          "proof": 121923,
+          "split": 121336
+        },
+        "winners": [
+          "split"
+        ]
+      },
+      "prior/mixed/100/1/2": {
+        "lower": 739286,
+        "totals": {
+          "cold": 1675872,
+          "gap": 1123236,
+          "image": 1123236,
+          "oracle": 739286,
+          "proof": 1123236,
+          "split": 1123236
+        },
+        "winners": [
+          "proof",
+          "image",
+          "split",
+          "gap"
+        ]
+      },
+      "prior/mixed/100/13/2": {
+        "lower": 120616,
+        "totals": {
+          "cold": 1675872,
+          "gap": 121891,
+          "image": 885213,
+          "oracle": 120616,
+          "proof": 121923,
+          "split": 121812
+        },
+        "winners": [
+          "split"
+        ]
+      },
+      "prior/mixed/100/19/2": {
+        "lower": 120530,
+        "totals": {
+          "cold": 1675872,
+          "gap": 121601,
+          "image": 121353,
+          "oracle": 120530,
+          "proof": 121923,
+          "split": 121353
+        },
+        "winners": [
+          "image",
+          "split"
+        ]
+      },
+      "prior/mixed/100/3/2": {
+        "lower": 236980,
+        "totals": {
+          "cold": 1675872,
+          "gap": 913568,
+          "image": 1034979,
+          "oracle": 236980,
+          "proof": 913568,
+          "split": 913568
+        },
+        "winners": [
+          "proof",
+          "split",
+          "gap"
+        ]
+      },
+      "prior/mixed/100/5/2": {
+        "lower": 121885,
+        "totals": {
+          "cold": 1675872,
+          "gap": 121923,
+          "image": 1025853,
+          "oracle": 121885,
+          "proof": 121923,
+          "split": 121923
+        },
+        "winners": [
+          "proof",
+          "split",
+          "gap"
+        ]
+      },
+      "prior/mixed/100/8/2": {
+        "lower": 121329,
+        "totals": {
+          "cold": 1675872,
+          "gap": 121883,
+          "image": 1060015,
+          "oracle": 121329,
+          "proof": 121923,
+          "split": 121881
+        },
+        "winners": [
+          "split"
+        ]
+      },
+      "prior/permuted/100/1/2": {
+        "lower": 782037,
+        "totals": {
+          "cold": 1675872,
+          "gap": 1397228,
+          "image": 1397228,
+          "oracle": 782037,
+          "proof": 1397228,
+          "split": 1397228
+        },
+        "winners": [
+          "proof",
+          "image",
+          "split",
+          "gap"
+        ]
+      },
+      "prior/permuted/100/13/2": {
+        "lower": 120765,
+        "totals": {
+          "cold": 1675872,
+          "gap": 122106,
+          "image": 816413,
+          "oracle": 120765,
+          "proof": 121923,
+          "split": 122061
+        },
+        "winners": [
+          "proof"
+        ]
+      },
+      "prior/permuted/100/19/2": {
+        "lower": 120656,
+        "totals": {
+          "cold": 1675872,
+          "gap": 121730,
+          "image": 121353,
+          "oracle": 120656,
+          "proof": 121923,
+          "split": 121353
+        },
+        "winners": [
+          "image",
+          "split"
+        ]
+      },
+      "prior/permuted/100/3/2": {
+        "lower": 233383,
+        "totals": {
+          "cold": 1675872,
+          "gap": 757844,
+          "image": 963488,
+          "oracle": 233383,
+          "proof": 757844,
+          "split": 757844
+        },
+        "winners": [
+          "proof",
+          "split",
+          "gap"
+        ]
+      },
+      "prior/permuted/100/5/2": {
+        "lower": 121861,
+        "totals": {
+          "cold": 1675872,
+          "gap": 121923,
+          "image": 1189245,
+          "oracle": 121861,
+          "proof": 121923,
+          "split": 121923
+        },
+        "winners": [
+          "proof",
+          "split",
+          "gap"
+        ]
+      },
+      "prior/permuted/100/8/2": {
+        "lower": 121285,
+        "totals": {
+          "cold": 1675872,
+          "gap": 121930,
+          "image": 1232664,
+          "oracle": 121285,
+          "proof": 121923,
+          "split": 121909
+        },
+        "winners": [
+          "split"
+        ]
+      },
+      "prior/round/100/1/2": {
+        "lower": 846449,
+        "totals": {
+          "cold": 1675872,
+          "gap": 1647187,
+          "image": 1647187,
+          "oracle": 846449,
+          "proof": 1647187,
+          "split": 1647187
+        },
+        "winners": [
+          "proof",
+          "image",
+          "split",
+          "gap"
+        ]
+      },
+      "prior/round/100/13/2": {
+        "lower": 121198,
+        "totals": {
+          "cold": 1675872,
+          "gap": 122542,
+          "image": 1142650,
+          "oracle": 121198,
+          "proof": 121923,
+          "split": 122525
+        },
+        "winners": [
+          "proof"
+        ]
+      },
+      "prior/round/100/19/2": {
+        "lower": 121049,
+        "totals": {
+          "cold": 1675872,
+          "gap": 121677,
+          "image": 121353,
+          "oracle": 121049,
+          "proof": 121923,
+          "split": 121353
+        },
+        "winners": [
+          "image",
+          "split"
+        ]
+      },
+      "prior/round/100/3/2": {
+        "lower": 247095,
+        "totals": {
+          "cold": 1675872,
+          "gap": 1167664,
+          "image": 1297948,
+          "oracle": 247095,
+          "proof": 1167664,
+          "split": 1167664
+        },
+        "winners": [
+          "proof",
+          "split",
+          "gap"
+        ]
+      },
+      "prior/round/100/5/2": {
+        "lower": 121885,
+        "totals": {
+          "cold": 1675872,
+          "gap": 121923,
+          "image": 1476301,
+          "oracle": 121885,
+          "proof": 121923,
+          "split": 121923
+        },
+        "winners": [
+          "proof",
+          "split",
+          "gap"
+        ]
+      },
+      "prior/round/100/8/2": {
+        "lower": 121549,
+        "totals": {
+          "cold": 1675872,
+          "gap": 122034,
+          "image": 1561645,
+          "oracle": 121549,
+          "proof": 121923,
+          "split": 122137
+        },
+        "winners": [
+          "proof"
+        ]
+      }
+    },
+    "tapes": "f68a0930f24ed6a56ccbee1cfc0dfab6877aa677f3e9fba1079172f0536e9108",
+    "tasks": {
+      "new": [
+        {
+          "P": 33,
+          "R": 849,
+          "expected": [
+            365799383,
+            6435
+          ],
+          "fixed": 10651,
+          "g": 2,
+          "instrument": "14/8909",
+          "live": 866,
+          "pairs": [
+            0,
+            2,
+            5,
+            7,
+            8,
+            10,
+            13,
+            15,
+            16,
+            18,
+            21,
+            23,
+            24,
+            26,
+            29,
+            31
+          ],
+          "parity": 2
+        },
+        {
+          "P": 40,
+          "R": 897,
+          "expected": [
+            900902,
+            35
+          ],
+          "fixed": 6128,
+          "g": 3,
+          "instrument": "14/4733",
+          "live": 916,
+          "pairs": [
+            0,
+            3,
+            4,
+            7,
+            17,
+            18,
+            21,
+            22
+          ],
+          "parity": 9
+        },
+        {
+          "P": 47,
+          "R": 872,
+          "expected": [
+            907252,
+            35
+          ],
+          "fixed": 6853,
+          "g": 4,
+          "instrument": "14/4041",
+          "live": 893,
+          "pairs": [
+            0,
+            3,
+            5,
+            6,
+            17,
+            18,
+            20,
+            23
+          ],
+          "parity": 11
+        },
+        {
+          "P": 54,
+          "R": 1049,
+          "expected": [
+            3232366756,
+            45045
+          ],
+          "fixed": 14746,
+          "g": 5,
+          "instrument": "16/52425",
+          "live": 1072,
+          "pairs": [
+            0,
+            3,
+            5,
+            6,
+            9,
+            10,
+            12,
+            15,
+            17,
+            18,
+            20,
+            23,
+            24,
+            27,
+            29,
+            30
+          ],
+          "parity": 15
+        },
+        {
+          "P": 0,
+          "R": 721,
+          "expected": [
+            53931898,
+            1365
+          ],
+          "fixed": 240,
+          "g": 0,
+          "instrument": "14/13",
+          "live": 0,
+          "pairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "parity": null
+        }
+      ],
+      "prior": [
+        {
+          "P": 33,
+          "R": 179,
+          "expected": [
+            2019,
+            1
+          ],
+          "fixed": 1467,
+          "g": 2,
+          "instrument": "4/13",
+          "live": 196,
+          "pairs": [
+            0,
+            21
+          ],
+          "parity": 2
+        },
+        {
+          "P": 40,
+          "R": 157,
+          "expected": [
+            4534,
+            1
+          ],
+          "fixed": 3184,
+          "g": 3,
+          "instrument": "4/5",
+          "live": 176,
+          "pairs": [
+            0,
+            9,
+            21,
+            28
+          ],
+          "parity": 6
+        },
+        {
+          "P": 47,
+          "R": 291,
+          "expected": [
+            465111,
+            35
+          ],
+          "fixed": 6853,
+          "g": 4,
+          "instrument": "7/25",
+          "live": 312,
+          "pairs": [
+            0,
+            3,
+            9,
+            10,
+            17,
+            18,
+            24,
+            27
+          ],
+          "parity": 13
+        },
+        {
+          "P": 54,
+          "R": 573,
+          "expected": [
+            2072564672,
+            45045
+          ],
+          "fixed": 14746,
+          "g": 5,
+          "instrument": "11/409",
+          "live": 596,
+          "pairs": [
+            0,
+            3,
+            5,
+            6,
+            9,
+            10,
+            12,
+            15,
+            17,
+            18,
+            20,
+            23,
+            24,
+            27,
+            29,
+            30
+          ],
+          "parity": 15
+        },
+        {
+          "P": 0,
+          "R": 355,
+          "expected": [
+            19732712,
+            1001
+          ],
+          "fixed": 240,
+          "g": 0,
+          "instrument": "8/13",
+          "live": 0,
+          "pairs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "parity": null
+        }
+      ]
+    },
+    "worst": {
+      "cold": [
+        4164354,
+        "new/burst/100/19/0",
+        0
+      ],
+      "fixed": [
+        2115183,
+        "new/round/100/3/1024",
+        0
+      ],
+      "gap": [
+        6625993,
+        "prior/round/100/1/1024",
+        65536
+      ],
+      "image": [
+        190295275,
+        "prior/round/100/19/100000",
+        65536
+      ],
+      "proof": [
+        53498581,
+        "prior/round/100/5/100000",
+        65536
+      ],
+      "split": [
+        190295275,
+        "prior/round/100/19/100000",
+        65536
+      ]
+    }
+  },
+  "stage": "M71"
+}
