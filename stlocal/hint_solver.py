@@ -60,23 +60,38 @@ def color(edges, budget=BUDGET):
         rest ^= 1 << v
     nodes = 0
 
-    def decide(rest, parts, limit):
+    def decide(rest, parts, banned, limit):
         nonlocal nodes
         if not rest:
             return parts
         if nodes >= budget:
             raise TimeoutError
         nodes += 1
-        v = select(rest, parts)
-        for branch in extensions(v, parts, limit):
-            answer = decide(rest ^ (1 << v), branch, limit)
+        # Cache each vertex's adjacent colors. Tie breaks and search-node
+        # accounting match the direct saturation computation in select().
+        v = max(ids(rest), key=lambda i: (banned[i].bit_count(),
+                                          (edges[i] & rest).bit_count()))
+        remaining = rest ^ (1 << v)
+        others = tuple(ids(edges[v] & remaining))
+        for c in range(min(len(parts)+1, limit)):
+            if banned[v] & (1 << c):
+                continue
+            nxt = list(banned)
+            for i in others:
+                nxt[i] |= 1 << c
+            branch = list(parts)
+            if c == len(parts):
+                branch.append(0)
+            branch[c] |= 1 << v
+            answer = decide(remaining, branch, nxt, limit)
             if answer is not None:
                 return answer
         return None
 
+    initial = [sum(1 << c for c, part in enumerate(start) if part & mask) for mask in edges]
     try:
         while lower < len(best):
-            solution = decide(todo, start, lower)
+            solution = decide(todo, start, initial, lower)
             if solution is not None:
                 best = solution
                 break

@@ -1,0 +1,393 @@
+{
+  "capacities": {
+    "1": {
+      "bounds": [
+        7,
+        7
+      ],
+      "clique": 7,
+      "extensions": [],
+      "tests": {
+        "anchored": 8,
+        "gap_pairs": 92
+      },
+      "trees": {
+        "certified": {
+          "branches": 0,
+          "contexts": 68,
+          "depth": 0,
+          "groups": 7,
+          "leaves": 7,
+          "passed": 7,
+          "routed": 0
+        },
+        "cut": {
+          "branches": 0,
+          "contexts": 12,
+          "depth": 0,
+          "groups": 3,
+          "leaves": 3,
+          "passed": 3,
+          "routed": 0
+        },
+        "pair": {},
+        "primary": {
+          "branches": 0,
+          "contexts": 68,
+          "depth": 0,
+          "groups": 7,
+          "leaves": 7,
+          "passed": 7,
+          "routed": 0
+        }
+      },
+      "words": 7
+    },
+    "10": {
+      "tests": {
+        "anchored": 44,
+        "gap_pairs": 260
+      }
+    },
+    "2": {
+      "bounds": [
+        10,
+        10
+      ],
+      "clique": 10,
+      "extensions": [],
+      "tests": {
+        "anchored": 12,
+        "gap_pairs": 180
+      },
+      "trees": {
+        "certified": {
+          "branches": 0,
+          "contexts": 76,
+          "depth": 0,
+          "groups": 10,
+          "leaves": 10,
+          "passed": 10,
+          "routed": 0
+        },
+        "cut": {
+          "branches": 0,
+          "contexts": 24,
+          "depth": 0,
+          "groups": 6,
+          "leaves": 6,
+          "passed": 6,
+          "routed": 0
+        },
+        "pair": {
+          "branches": 70,
+          "contexts": 140,
+          "depth": 1,
+          "groups": 70,
+          "leaves": 140,
+          "passed": 70,
+          "routed": 70
+        },
+        "primary": {
+          "branches": 0,
+          "contexts": 76,
+          "depth": 0,
+          "groups": 10,
+          "leaves": 10,
+          "passed": 10,
+          "routed": 0
+        }
+      },
+      "words": 10
+    },
+    "3": {
+      "bounds": [
+        14,
+        14
+      ],
+      "clique": 14,
+      "extensions": [],
+      "tests": {
+        "anchored": 16,
+        "gap_pairs": 264
+      },
+      "trees": {
+        "certified": {
+          "branches": 0,
+          "contexts": 84,
+          "depth": 0,
+          "groups": 14,
+          "leaves": 14,
+          "passed": 14,
+          "routed": 0
+        },
+        "cut": {
+          "branches": 1,
+          "contexts": 32,
+          "depth": 1,
+          "groups": 8,
+          "leaves": 9,
+          "passed": 8,
+          "routed": 1
+        },
+        "pair": {
+          "branches": 240,
+          "contexts": 480,
+          "depth": 1,
+          "groups": 240,
+          "leaves": 480,
+          "passed": 240,
+          "routed": 240
+        },
+        "primary": {
+          "branches": 0,
+          "contexts": 84,
+          "depth": 0,
+          "groups": 14,
+          "leaves": 14,
+          "passed": 14,
+          "routed": 0
+        }
+      },
+      "words": 14
+    },
+    "4": {
+      "bounds": [
+        17,
+        17
+      ],
+      "clique": 17,
+      "extensions": [],
+      "tests": {
+        "anchored": 20,
+        "gap_pairs": 344
+      },
+      "trees": {
+        "certified": {
+          "branches": 7,
+          "contexts": 86,
+          "depth": 2,
+          "groups": 17,
+          "leaves": 24,
+          "passed": 17,
+          "routed": 5
+        },
+        "cut": {
+          "branches": 0,
+          "contexts": 36,
+          "depth": 0,
+          "groups": 9,
+          "leaves": 9,
+          "passed": 9,
+          "routed": 0
+        },
+        "pair": {
+          "branches": 350,
+          "contexts": 700,
+          "depth": 1,
+          "groups": 350,
+          "leaves": 700,
+          "passed": 350,
+          "routed": 350
+        },
+        "primary": {
+          "branches": 7,
+          "contexts": 86,
+          "depth": 2,
+          "groups": 17,
+          "leaves": 24,
+          "passed": 17,
+          "routed": 5
+        }
+      },
+      "words": 18
+    },
+    "5": {
+      "bounds": [
+        18,
+        18
+      ],
+      "clique": 17,
+      "extensions": [
+        [
+          17,
+          "impossible",
+          26
+        ]
+      ],
+      "tests": {
+        "anchored": 24,
+        "gap_pairs": 420
+      },
+      "trees": {
+        "certified": {
+          "branches": 6,
+          "contexts": 92,
+          "depth": 1,
+          "groups": 18,
+          "leaves": 24,
+          "passed": 18,
+          "routed": 6
+        },
+        "cut": {
+          "branches": 1,
+          "contexts": 48,
+          "depth": 1,
+          "groups": 12,
+          "leaves": 13,
+          "passed": 12,
+          "routed": 1
+        },
+        "pair": {
+          "branches": 720,
+          "contexts": 1440,
+          "depth": 1,
+          "groups": 720,
+          "leaves": 1440,
+          "passed": 720,
+          "routed": 720
+        },
+        "primary": {
+          "branches": 6,
+          "contexts": 92,
+          "depth": 1,
+          "groups": 18,
+          "leaves": 24,
+          "passed": 18,
+          "routed": 6
+        }
+      },
+      "words": 20
+    },
+    "6": {
+      "bounds": [
+        22,
+        22
+      ],
+      "clique": 22,
+      "extensions": [],
+      "tests": {
+        "anchored": 28,
+        "gap_pairs": 492
+      },
+      "trees": {
+        "certified": {
+          "branches": 12,
+          "contexts": 88,
+          "depth": 2,
+          "groups": 22,
+          "leaves": 34,
+          "passed": 22,
+          "routed": 10
+        },
+        "cut": {
+          "branches": 0,
+          "contexts": 40,
+          "depth": 0,
+          "groups": 10,
+          "leaves": 10,
+          "passed": 10,
+          "routed": 0
+        },
+        "pair": {
+          "branches": 578,
+          "contexts": 1156,
+          "depth": 1,
+          "groups": 578,
+          "leaves": 1156,
+          "passed": 578,
+          "routed": 578
+        },
+        "primary": {
+          "branches": 12,
+          "contexts": 88,
+          "depth": 2,
+          "groups": 22,
+          "leaves": 34,
+          "passed": 22,
+          "routed": 10
+        }
+      },
+      "words": 22
+    },
+    "7": {
+      "tests": {
+        "anchored": 32,
+        "gap_pairs": 140
+      }
+    },
+    "8": {
+      "tests": {
+        "anchored": 36,
+        "gap_pairs": 176
+      }
+    },
+    "9": {
+      "bounds": [
+        23,
+        23
+      ],
+      "clique": 23,
+      "extensions": [
+        [
+          23,
+          "feasible",
+          71
+        ]
+      ],
+      "tests": {
+        "anchored": 40,
+        "gap_pairs": 684
+      },
+      "trees": {
+        "certified": {
+          "branches": 3,
+          "contexts": 94,
+          "depth": 1,
+          "groups": 23,
+          "leaves": 26,
+          "passed": 23,
+          "routed": 3
+        },
+        "cut": {
+          "branches": 0,
+          "contexts": 64,
+          "depth": 0,
+          "groups": 16,
+          "leaves": 16,
+          "passed": 16,
+          "routed": 0
+        },
+        "pair": {
+          "branches": 912,
+          "contexts": 1824,
+          "depth": 1,
+          "groups": 912,
+          "leaves": 1824,
+          "passed": 912,
+          "routed": 912
+        },
+        "primary": {
+          "branches": 8,
+          "contexts": 89,
+          "depth": 1,
+          "failed": 1,
+          "groups": 25,
+          "leaves": 32,
+          "passed": 24,
+          "routed": 8
+        }
+      },
+      "words": 24
+    }
+  },
+  "checks": {
+    "anchored": 260,
+    "certified": 7,
+    "gap_pairs": 3052,
+    "pair_switches": 2870
+  },
+  "primary": "c5ebec4a10f09abc7cb7d941ef2049cba63f7cd8a1c79b69ea9928d0d8354986",
+  "registration": "1326ba19b13cb8002200b46ff5a53d3470cff2c275c6a5e6d8cfd9f011598534",
+  "sha256": "4b6acefc156c7478e974709a64e41680501be08100d680f0ccc6ca657f747964"
+}
