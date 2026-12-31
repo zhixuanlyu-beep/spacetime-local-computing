@@ -1,0 +1,54 @@
+{
+  "stage": "M66",
+  "version": 1,
+  "question": "How much information about the observation cut or the apparatus must be supplied to recover a bit, even with an arbitrary joint measurement on the allowed registers? When does a single signed Pauli fail strictly earlier?",
+  "known": "M64 and M64-access contain individual visibility, transfer and wrong-frequency data. Capacities 1..3 reanalyze the frozen M64 calibration. Reduced vectors for capacities up to 6 were used for individual access, and the access law was already checked symbolically through 128. Cross-context discrimination, advice and conditional switches are new. Do not present these as new training samples.",
+  "capacities": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9
+  ],
+  "sectors": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "cuts": [
+    1,
+    24
+  ],
+  "source": "Matched one-marker zero-memory family just after O before E. For each (r,u,m) take the two M64 preparation labels a. For r<=3 the target is also D25. For larger r the target is the preparation bit; a late latch is not assumed to be a label. Never sum amplitudes over unknown settings. No global phase comparison between them.",
+  "predictions": [
+    "For m<=r the memory bit of age m-1 is the preparation bit for all u.",
+    "For fixed u the normalized full-state squared overlap of label one at m and label zero at n, 1<=m<n<=r, is 2^-(n-m). Test also the same orientation for a gap of one at all later cuts. This would force at least r distinct hints on the first r cuts even with joint access to B,D,R.",
+    "The single-cut obstruction is exactly T(r,u)|m from M64-access, even at r=9. There is no single local decoder for the entire set of individually readable tasks once r>=2."
+  ],
+  "checks": {
+    "calibration": "Compare all effective active vectors with the sealed M64 training cuts modulo a common global phase, and the first oriented word using M64 ordering. Compare both target values.",
+    "layout": [
+      5,
+      7,
+      9,
+      "1001"
+    ],
+    "physical": "Check a different matched physical ring in both legal orders via the M61 permit device, with reverse restoration. Exercise both labels at all four frequencies for r=4 through cut 8, r=5 and 6 through cut 6, and r=9 through cut 4. Compare local densities under the second priority and unrestricted vectors up to a scalar phase at the canonical cut."
+  },
+  "access": "Local D,R only. Allow arbitrary measurements as an upper bound, and price the signed single Pauli language of M64 separately. B,D,R joint measurement is privileged and diagnostic. No extra material, read counter, clock, hints correlated with a, multiple copies or subsequent measurement. The side channel is classical, a deterministic function of (u,m) given r, one tag to one selected measurement. It has no access to a.",
+  "groups": [
+    "known (u,m)",
+    "known m",
+    "known m and u mod 2",
+    "known u",
+    "neither",
+    "all unordered pairs of contexts at fixed r"
+  ],
+  "test": "Classify each whole group including inaccessible members. Store separately an analysis restricted to the tasks that are individually locally readable. That restriction presupposes availability and cannot yield a free success on a rejected task. Count groups, not distinct states. Exact deterministic recovery by arbitrary measurement iff every opposite-label overlap across the group vanishes. Save exact unnormalized witnesses and denominators. Derive separating signed Pauli sets by propagating the input eigenoperators with every memory Z mask. Test every selected word on the two source columns. Compare explicitly enumerated parity probabilities at r<=3.",
+  "branches": "For pairs measurable on D,R that have no common signed word, test a two-branch construction: any local Pauli with one fixed sign on both columns of one context and the opposite sign on both columns of the other. If available use it to route to the two context-specific decoders. Retain a failed case if there is one. Count this separately from a single word.",
+  "advice": "For the locally readable contexts together and separately within each known m and each known u, minimize the number of distinct tag values. For arbitrary D,R measurement color the conflict graph, and for single signed words cover all contexts by their program supports. Provide feasible assignments and lower bounds from cliques or exhaustive finite branching. For fixed-m groups include the maximum number of tag values needed across cuts. Full access is compared on the same visible tasks and on all tasks by overlap and a lower bound for the first r. Do not claim to have synthesized arbitrary projectors.",
+  "limits": "Allow up to 250000 deterministic search nodes per cover or coloring instance, excluding preprocessing. Report uncertified intervals at the bound, preserve counterexamples and do not discard difficult cases. Exact arithmetic throughout. Keep programs and signed orientation distinct. Refusal, inability to calibrate, insufficient language and measurement obstruction are four distinct concepts. Prices for synthesis and internal tag timing are not measured here."
+}
