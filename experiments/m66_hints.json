@@ -1,0 +1,15 @@
+{
+  "stage": "M66-hints",
+  "version": 1,
+  "primary": "c5ebec4a10f09abc7cb7d941ef2049cba63f7cd8a1c79b69ea9928d0d8354986",
+  "prior": "Post hoc. Preserve 2d3ba9e, including the 250000-node r=9 joint grouping interval 23..25. The parity cover already narrows its upper end to 24. Capacities 4,5 have a strict language gap and all pairwise gaps admitted a fixed context flag. Full-group successes include m=r+1.",
+  "questions": [
+    "Can the full set of locally readable r=9 contexts be assigned exactly 23 or 24 local measurement tags? Verify all lower and upper certificates, with a new exact conflict-graph search if necessary.",
+    "Can elementary nondisturbing parity tests realize the fewer-tag assignments of unrestricted local measurements? Compare a fixed tree for each best recorded assignment and any verified improvements, and study the complete all-frequency groups at each m. Do not infer a general language obstruction from one failed partition.",
+    "Can unknown m be repaired by r+1 tags on a window of length r+1 even if u is unknown? Prove the anchored statement 1..r+1 and the spacing lower bound for a general window. Distinguish a clock running from a known start from a context tag. Do not assert achievability outside the anchored window."
+  ],
+  "proofs": "Store a coloring and a clique or a checked infeasibility certificate. Reconstruct the graph from unnormalized integer overlaps. Use clique search with a coloring bound, and if needed k-colorable extension with symmetry breaking and a deterministic budget of 2,000,000 nodes per r. Keep the primary interval even if later narrowed. For covers use the recorded clique, otherwise verify any necessary stronger bound.",
+  "trees": "For each r and any reported minimum unrestricted partition, allow branches triggered only by a signed Pauli with a fixed label-independent value in each remaining context and both outcomes represented. Leaves use one common signed separating Pauli. Build deterministic recursive witnesses or exhaust all partitions obtainable by such tests at the first failed node. Also check every context pair requiring a switch and each all-frequency same-cut group allowing joint local recovery. Do not require a universal context label. Count real branches, leaves and tests. This is a logical construction; activation and program costs are separate.",
+  "anchored": "Prove the full opposite-label overlap for every m>=1, 1<=gap<=r at fixed u, and the common signed words on 1..r+1. Check all published 24-cut capacities where applicable, plus direct integer propagation at r=7,8,10 and all four sectors through r+2. Compare exactly. No unbounded physical ring simulation assumed.",
+  "scope": "This is an extra audit and extension, not additional blinded evidence. Preserve the original order, the original selection, and both target orientations. Supplementary computation is a separate command."
+}
