@@ -1,0 +1,14 @@
+{
+  "stage": "M71-anytime",
+  "version": 1,
+  "primary": "8e81dbf349b7268d8985d9faed4a3e98fc7159589db2d87d0e0bf8a73e8a8723",
+  "prior": "M70 four-wire port and M71 setup tapes. Observed the costs and the existence of two full-address devices with distinct signs. This is a structural audit and repricing of the same data, not a fresh benchmark.",
+  "questions": [
+    "What goes wrong if a device changes while keeping its old slot? Which hints could safely replace an opaque epoch?",
+    "If D is trusted and the response space is linear, how many calibration shots are actually needed?"
+  ],
+  "family": "For all n>=4 retain b0, lose b1, allow arbitrary remaining masks. Four-bit M70 group by position modulo 3 plus clock parity. Enumerate the complete finite family of subspaces of (x,t) over all lengths by closing a prefix automaton of adjacent accessibility, position modulo 3 and prior span. Exhibit shortest accepted layouts for each. Check all archived M70 layouts, every mask through n=13 and independent later lengths by direct local column derivation.",
+  "advice": "Enumerate a smallest set of parity codes covering the exact profiles, add one refusal code. Test whether arbitrary Boolean decoders can use fewer trusted hints using an explicit clique lower bound or exact conflict coloring. A code must give one consistent program for all compatible x and may depend on geometry but not on the requested sign. Supply two stale-key witnesses with identical observable address law and conflicting labels, or record failure. Decide if exact finite positive authorization from only passive samples without even D is possible.",
+  "calibration": "Compare expected duration on every reachable profile of (a) waiting for the entire support, (b) waiting for rank log2 D, (c) with the reachable family known, stopping on the first observed span for which every compatible profile of size D is a refusal or every one has a shared nonempty parity program. No prior distribution over profiles. Give exact rational expectations by recursion, justify earliest zero-error stopping for that language, save a failure case if the family assumption is false. Include ambiguity. Never test an unknown live source to learn its label.",
+  "reprice": "Keep full-rank certificates for (b) to preserve M71 verification and program choices. On each of the 200 already sealed calibration tapes cut at the first spanning prefix. Every term except actual and expected calibration duration is unchanged. Rerun all 720 cases, identity fees and optimal store plans. Audit steps with a second interval solver. Retain deltas in misses, paid amount, ties, regret and changed lowest-price policy sets. Check if performing less work per miss can induce higher on-policy total cost. The catalog-only earliest stop is not used to shorten the full-rank invoices."
+}
