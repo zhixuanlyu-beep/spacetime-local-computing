@@ -1,0 +1,55 @@
+{
+  "stage": "M69",
+  "version": 1,
+  "question": "Does persistent phase bias survive a small independent loss of path information at every return? If records move away, which ones must a bounded observer regain to recover the qubit, and what must travel?",
+  "known": "M68 compared only a sharp count pointer, binomial fresh orthogonal tags and an initial mixture. M53 examined a different scattering site. This study uses the M68 matched return map, not the full ring on every trial. Commit formulae and failure conditions before new data.",
+  "preparation": "M68 layout 0 with J0=8,J1=7 and old k=0. Compare at successive returns. The physical pointer y advances by J_b; x=8n-y is only an analysis coordinate. Its size exceeds 8n. After translating and immediately before the matter mixer, b conditionally rotates the first outbound environmental bit at the local M port. Empty |0> becomes lambda|0>+mu|1> for b=1, with lambda^2+mu^2=1. Use the real planar rotation and its inverse, not a sample or a phenomenological probability. The global shift, rotation, H and all transport have inverses. No private transcript.",
+  "overlaps": [
+    [
+      1,
+      0,
+      1
+    ],
+    [
+      99,
+      20,
+      101
+    ],
+    [
+      12,
+      5,
+      13
+    ],
+    [
+      4,
+      3,
+      5
+    ],
+    [
+      3,
+      4,
+      5
+    ],
+    [
+      0,
+      1,
+      1
+    ]
+  ],
+  "phases": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "moments": "On a sufficiently long fresh line trace out all records. Propagate the reduced density over the cumulative coordinate and matter through n=32 for all (j,lambda). Each off-diagonal in the incoming b gets one overlap. Verify exact moments, probabilities and normalization against full state evolution through n=7. Independently compute the analytic first and second moments through n=2048, retaining powers of two and every small cut. All claims depend on fresh independent tags. Save the original lambda=1 and lambda=0 limits.",
+  "predictions": [
+    "Let Y=n-2x, Q=lambda^2, C(t)=[1-t sqrt((1-Q t^2)/(1-Q t^4))]/(1-t), c_d=[t^d]C(t). Expect E[Y]=cos(j pi/2) sum_{d=1}^n c_d and E[Y^2]=n+2 sum_{d=1}^{n-1}(n-d)c_d.",
+    "At fixed 0<=lambda<1 the mean Y tends to Q/(1-Q) cos(j pi/2), and E[Y^2]/n to (1+Q)/(1-Q). The phase difference in average center ticks then tends to zero. At lambda=1 use the M68 formulas. Finite experimental tests do not suffice for either limit; supply a proof or mark the prediction open.",
+    "If the oldest tag is inaccessible and was not recycled, arbitrary local operations on the rest cannot distinguish the two opposite phases with trace distance above lambda. At lambda=0 they are identical even if all remaining records, the pointer and the particle are accessible. Recovery is a coherent qubit transfer, not a known-state reset."
+  ],
+  "rail": "Use two parallel lines A_i,B_i, i=0..L with M at 0. After the controlled rotation swap A_i with B_(i+1) on each edge and exchange A_i,B_i at each site. At open ends this makes one permutation of 2(L+1) cells. On n<=L the oldest tag is at A_n, the newest at A_1. Keep resident blank cost, every shift, local precedence and the return path. For L=7 run every pair through 7 encounters using two orders of disjoint swaps and inverse. Then at L in {0,1,2} run through 16 encounters without resetting; with first reuse compare distributions to the fresh predictions through 16. All old terms and angular information must be restored. One label comparison per finite group is insufficient. Include a zero-rotation and a complete record control.",
+  "access": "Perfect orthogonal tags, n=1..12. Exhaust all 2^n accessible subsets of the emitted b0..b(n-1), also allowing final b_n and y. Stabilize once, do not allow a second preparation for the same read. Compute optimum equal-prior trace distance V between j=0 and j=2. If b0 missing predict V=0. Otherwise put every retained bit back into y to remove its contribution, undo signs between retained neighbors and apply H on each retained bit except b0, including b_n. With hidden word e, available syndrome is its Hamming weight and each retained non-initial vertex's hidden-neighbor parity on the path b0..b_n. Predict V=sum_s |N0(s)-N1(s)| / 2^#hidden where Ns split on b1 (or use V=1 if b1 is retained). V=1 should give coherent recovery of an arbitrary source. Compare with direct circuit outcomes for all subsets up to n=6, including all four phases. Test the reduced states of complementary records separately, keep failures. For only b0 accessible and n>=3 predict V=binom(n-3,floor((n-3)/2))/2^(n-3).",
+  "transport": "At a fixed read boundary, use the smallest explicit recovery with the oldest two tags on n=2..7, checking whether the first alone suffices. Access to y is charged: move a w=bit_length(8n) pointer along two links from A.C to M, two adjacent swaps per digit, and return its updated contents. A two-bit courier launched by a local request at M must make a round trip along the line, with explicit reversible load/unload, no silent resets or prior messages. Account for outbound and inbound motion, load, recovery, detector proximity, controlled increment, inverse and blank capacity. Include a blocked link. Prove any nearest-neighbor observer without advance communication fails before information can arrive from distance n when lambda=0. Distinguish the general light cone bound from the round-trip cost of this courier. Record whether a successful read cleans up the whole environment or only transfers the qubit.",
+  "scope": "This is a finite reversible dilation with a specified starting sector, geometry, port maps and timing for each trial. Costs are model gates, hand increments and courier transfers. No thermodynamic erasure or fundamental nonunitarity. Environmental return is not the same as tracing away a record. Use no fit of a probability of decoherence."
+}
