@@ -1,0 +1,87 @@
+{
+  "stage": "M67",
+  "version": 1,
+  "question": "Can one station execute the preselected M66 branching readers on its own local trigger, use the bit, clean up and repeat? What physical work and stored timing replace external selection?",
+  "prior": "The M66 groups and programs and the M61 24-round return are known. Freeze the exact certified M66 trees, the full same-cut r=3 trees, register layout and compiler before running service trials. Never use a label, hidden sector, ordinal, global cycle boundary or amplitude to dispatch a resident bank.",
+  "primary": "c5ebec4a10f09abc7cb7d941ef2049cba63f7cd8a1c79b69ea9928d0d8354986",
+  "trees": "4b6acefc156c7478e974709a64e41680501be08100d680f0ccc6ca657f747964",
+  "compiler": "All 113 or otherwise actually recorded minimum partitions across the seven capacities. For each tree synthesize H, S, S-dagger, X, CX, CCX with port arity <=3. Disabled lanes only transport packets. Compute a leaf parity into clean y, use CCX(y,c,z), then undo the reader. Branches compute the context flag coherently into a clean bit, compute each subtree in turn into another clean bit, conditionally use that bit, uncompute the subtree, and uncompute the flag. No measurement or external classification inside this circuit. No use of B. Attempt every promised context and both columns at all four c,z inputs. Check every amplitude, all scratch, output and reverse in two dataflow orders. Also test the eight whole same-cut r=3 readers. Separate port events and peak storage from term counts.",
+  "station": "Use the M61 port graph, with O expanded into a serial local path. A marked O admits one service token and holds its local conflicting permissions until completion. The first gates implement D XOR into the oldest R followed by r-1 adjacent swaps. Then a prewired circuit for every lane, guarded by the front bit of that lane, then the forward cyclic rotation of every 24-slot lane by 23 adjacent swaps. Every guarded gate consumes and passes the lane bit unchanged, each port on a data wire connects successive uses without fanout. One token and serial chain order all O body steps. Only the entrance and exit interact with M61. Every enabled gate, idle pass, shift, material permit and reverse action counts. Reversal undoes rotation before testing lanes. The loader supplies initial tape and all blank helpers. The calendar is local physical state, not a learned clock.",
+  "resident": "r=3. A resident bank has one tape lane per distinct tree, positions numbered 1..24. Advance once per marked O. Use the same tape for unknown sectors at all eight shared cuts, one lane for only cut 10, a specialized compiler with known u using first words at every readable cut, and a blank shared tape with hardware still present. Add one-slot-early shared and a specialized tape for (u+1)%4. Phase and frequency shifts are diagnostics. No repairs. Marked visits outside the table period repeat. An absent marker must never advance tape or touch the output.",
+  "logical": {
+    "sectors": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "labels": [
+      0,
+      1
+    ],
+    "quadratures": [
+      0,
+      1
+    ],
+    "modes": [
+      "blank",
+      "single",
+      "shared",
+      "known",
+      "early",
+      "wrong"
+    ],
+    "visits": 48,
+    "c": 1,
+    "z": 0
+  },
+  "logical_checks": "On all combinations use the exact M61 one-round unitary in logical coordinates and the actual gated service circuit. Compare to no service at every visit. Count activations, output and scratch weights, D, reduced D,R Hilbert-Schmidt distance and pure-state reference fidelity after tracing z and all helpers. For calibrated columns test the accumulated parity z ^= a at each valid activation. For displaced inputs the two columns have equal weight. Predict fidelity 1/2 on odd accepted counts, 1 on even counts with clean scratch in matched banks. Do not use parity predictions to replace dynamics. Preserve all failures on mistimed and wrong-frequency banks. Also report correct actual read actions on the calibration columns without treating blanks as successes.",
+  "physical": {
+    "layouts": [
+      [
+        3,
+        4,
+        0,
+        "1"
+      ],
+      [
+        4,
+        5,
+        1,
+        "01"
+      ]
+    ],
+    "through": 14,
+    "primary_modes": [
+      "shared",
+      "early"
+    ],
+    "primary_sectors": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "primary_phases": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "secondary_modes": [
+      "shared",
+      "single"
+    ],
+    "secondary_sectors": [
+      1
+    ],
+    "secondary_phases": [
+      1,
+      2,
+      3
+    ],
+    "controls": "Calibrated and displaced through visits 10,13,14. c=1,z=0. On the first layout add shared u=1 source 3 c=0,z=1, and shared with an absent marker through the equivalent reader permissions. Every run uses two legal local priority orders and a different rollback priority, retaining the calibrated and displaced comparisons by source j=(u+2a+offset)%4. Do not postselect."
+  },
+  "physical_checks": "Compare input-independent guards, local joint D,R and workspace statistics with the logical implementation after each service. Verify exact amplitude and control restoration on reverse, retaining global phases. Show a witness of interleaving within the expanded O path by adjacent independent permutations. Report maximum one-event data and control support, storage and total permitted and inactive work. Do not claim a geometric embedding or a self-starting learner.",
+  "failure": "If an inactive request consumes a label, a matched scratch is not restored, a projected continuation differs from the exact reference or legal orders give different local states, save the counterexample and narrow the claim. Mismatches are reported, not dropped. The specified tape, access to D,R, actual branch trees, marker and reference initial timing are resources."
+}
