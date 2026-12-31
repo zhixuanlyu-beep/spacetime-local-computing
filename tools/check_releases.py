@@ -112,8 +112,8 @@ def sixth_history(cfg):
         chain(b+"challenge.json", f"{b}extra-{cohort}.json", "experiments/m50.json")
 
 
-def seventh_history(cfg):
-    """Check previous release bytes and strict introduction order for M52 through M57."""
+def release_order(cfg):
+    """Check raw bytes, first introductions and tags, then provide an order checker."""
     commits = {}
     for path, entry in cfg["inventory"].items():
         stage = entry["stage"]
@@ -129,6 +129,11 @@ def seventh_history(cfg):
         for a, b in zip(revisions, revisions[1:]):
             before(a, b)
 
+    return order
+
+
+def seventh_history(cfg):
+    order = release_order(cfg)
     for n, study in enumerate(("first", "return", "splice"), 52):
         order(f"refs/tags/M{n-1}", f"experiments/m{n}.json", f"results/M{n}.json",
               f"experiments/m{n}_{study}.json", f"benchmarks/M{n}-{study}.json")
@@ -154,6 +159,32 @@ def seventh_history(cfg):
           "benchmarks/M57-price.json")
 
 
+def eighth_history(cfg):
+    """Check M59–64 evidence and the two pre-draw controller seals."""
+    order = release_order(cfg)
+    order("refs/tags/M58", "experiments/m59.json", "results/M59.json")
+    for n, extra in ((60, "align"), (61, "orbits")):
+        order(f"refs/tags/M{n-1}", f"experiments/m{n}.json", f"results/M{n}.json",
+              f"experiments/m{n}_{extra}.json", f"benchmarks/M{n}-{extra}.json.gz")
+    order("refs/tags/M61", "experiments/m62.json", "experiments/m62_catalogue.json.gz",
+          "experiments/m62_forecasts.json.gz", "results/M62.json", "experiments/m62_frames.json",
+          "experiments/m62_tree_forecasts.json.gz", "benchmarks/M62-frames.json")
+    order("refs/tags/M62", "experiments/m63.json", "experiments/m63_seal.json",
+          "experiments/m63_programs.json.gz", "results/M63.json", "experiments/m63_burst.json",
+          "experiments/m63_burst_seal.json", "experiments/m63_burst_programs.json.gz",
+          "benchmarks/M63-burst.json")
+    for kind in ("", "_burst"):
+        filename = f"experiments/m63{kind}_seal.json"
+        commit = added("M63", filename)
+        seal = parse(released("M63", filename))
+        for name, digest in seal["files"].items():
+            for buf in (git("show", f"{commit}:{name}"), released("M63", name), (ROOT/name).read_bytes()):
+                require(sha256(buf).hexdigest() == digest, f"controller seal mismatch: {name}")
+    order("refs/tags/M63", "experiments/m64.json", "experiments/m64_train.json.gz",
+          "experiments/m64_words.json.gz", "results/M64.json", "experiments/m64_access.json",
+          "benchmarks/M64-access.json")
+
+
 def main():
     first = parse((ROOT/"experiments/checkpoints.json").read_bytes())
     second = spec("M19")["checkpoints"]
@@ -163,10 +194,12 @@ def main():
     fifth = cfg["checkpoints"]
     sixth = spec("M51")
     seventh = spec("M58")
-    sets = (first, second, third, fourth, fifth, sixth["checkpoints"], seventh["checkpoints"])
+    eighth = spec("M65")
+    sets = (first, second, third, fourth, fifth, sixth["checkpoints"], seventh["checkpoints"],
+            eighth["checkpoints"])
     refs = {k: v for batch in sets for k, v in batch.items()}
     require(len(refs) == sum(map(len, sets)), "duplicated stage")
-    require(set(refs) == {f"M{i}" for i in range(58)}, "missing M0–M57 record")
+    require(set(refs) == {f"M{i}" for i in range(65)}, "missing M0–M64 record")
     raw_count = 0
     prior = None
     for i in range(len(refs)):
@@ -200,10 +233,12 @@ def main():
     registrations(cfg)
     sixth_history(sixth)
     seventh_history(seventh)
+    eighth_history(eighth)
     print(f"Verified {len(refs)} tags, ancestry, reports, {raw_count} raw files, "
           f"{len(supplements)} supplements, {len(cfg['registrations'])} fifth-campaign inputs, "
-          f"{len(sixth['inventory'])} sixth-campaign records and "
-          f"{len(seventh['inventory'])} seventh-campaign records.")
+          f"{len(sixth['inventory'])} sixth-campaign records, "
+          f"{len(seventh['inventory'])} seventh-campaign records and "
+          f"{len(eighth['inventory'])} eighth-campaign records.")
 
 
 if __name__ == "__main__":

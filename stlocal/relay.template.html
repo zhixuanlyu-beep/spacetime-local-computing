@@ -1,0 +1,646 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>局部计算实验册 08 · 时空局域计算</title>
+<style>
+:root{--paper:#f5f5ee;--ink:#152e32;--mid:#4d6365;--line:#cad3cd;--wash:#e9efe9;--card:#fffefa;--main:#006c61;--tint:#d9f0e7;--hot:#a94118;--warm:#fce5d2;--vio:#645196;--nav:#143d3d;--active:#fffef9;--shadow:rgba(24,58,55,.055);--mono:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace;color-scheme:light}
+:root[data-theme=dark]{--paper:#0e1c20;--ink:#eef5ee;--mid:#b6cbc6;--line:#435a5d;--wash:#22393c;--card:#172b30;--main:#82decf;--tint:#1a4441;--hot:#ffad7d;--warm:#4c332d;--vio:#cdbfff;--nav:#9ae1d2;--active:#10232a;--shadow:rgba(0,0,0,.11);color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 system-ui,"PingFang SC","Noto Sans CJK SC","Microsoft Yahei",sans-serif;font-variant-numeric:tabular-nums}
+button,select,input{font:inherit;color:inherit;accent-color:var(--main)}
+button,select{background:var(--card);border:1px solid var(--line);border-radius:7px;min-height:38px;padding:6px 10px;cursor:pointer}
+select{font-weight:560;width:100%;min-width:0}
+button:hover,select:hover{border-color:var(--main);color:var(--main)}
+button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid var(--vio);outline-offset:3px}
+h1,h2,h3,p,figure{margin:0}
+h1{text-wrap:balance;font-size:clamp(26px,3.25vw,44px);letter-spacing:-.03em;line-height:1.35;font-weight:730;margin:4px 0 8px}
+h2{font-size:18px;line-height:1.45;letter-spacing:.003em}
+h3{font-size:15px}
+b,strong{font-weight:680}
+p{line-height:1.8}
+code,.num{font-family:var(--mono)}
+code,p,td,span{overflow-wrap:anywhere}
+small,.muted{font-size:13px;color:var(--mid)}
+.teal{color:var(--main)}.orange{color:var(--hot)}.purple{color:var(--vio)}
+.page{width:95%;max-width:1340px;margin:auto;padding:0 13px}
+.top,.brand,.actions,.caption,.step,.legend,.row,.status{display:flex;align-items:center;gap:12px}
+.top,.row,.caption{justify-content:space-between}
+.top{min-height:72px}
+.brand svg{width:41px;height:41px}
+.brand b{font-size:18px;letter-spacing:.01em}
+.book{border-left:1px solid var(--line);padding-left:13px;color:var(--mid);font-size:14px}
+.kicker{font:630 12px/1.55 var(--mono);letter-spacing:.11em;color:var(--main)}
+.actions button{background:transparent;font-size:13px}
+nav{display:grid;grid-template-columns:repeat(6,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+nav a{text-decoration:none;display:flex;align-items:center;justify-content:center;gap:11px;padding:12px 4px;color:var(--mid);font-size:15px;font-weight:640;background:var(--card)}
+nav a:focus-visible{outline-offset:-4px}
+nav a small{font:500 13px var(--mono);color:inherit}
+nav a:hover{background:var(--tint)}
+nav a[aria-current=page]{color:var(--active);background:var(--nav)}
+.intro{padding:24px 0 21px}
+.intro p{color:var(--mid);font-size:16px;text-wrap:pretty}
+.layout{display:grid;grid-template-columns:minmax(218px,240px) minmax(0,1fr);gap:18px;align-items:start}
+main,aside,section,div,figure{min-width:0}
+.panel,.settings{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:19px;box-shadow:0 3px 8px var(--shadow)}
+.settings{padding:17px}
+.settings .caption{border-bottom:1px solid var(--line);padding-bottom:11px;margin-bottom:12px}
+.reset{color:var(--main);font-size:13px;padding:1px 4px;border:0;min-height:26px}
+#fields,.stack{display:grid;gap:14px}
+.field label,.label{display:block;font-size:13px;font-weight:560;color:var(--mid);padding-bottom:5px}
+.pills{display:flex;flex-wrap:wrap;gap:5px}
+.pills button{flex:1 1 auto;min-width:39px;padding:5px 7px;line-height:1.4;font-size:14px}
+.pills button[aria-pressed=true]{background:var(--tint);color:var(--main);border-color:var(--main);font-weight:690;box-shadow:inset 0 0 0 1px var(--main)}
+.guide{margin-top:17px;border-top:1px dashed var(--line);padding-top:14px;color:var(--mid);font-size:13px;line-height:1.85}
+.caption{gap:7px;flex-wrap:wrap;margin-bottom:14px}
+.note{padding:12px 15px;background:var(--wash);border-radius:8px;line-height:1.8;font-size:14px}
+.status{align-items:flex-start;border-left:3px solid var(--main);padding:13px 16px;background:var(--tint);border-radius:2px 9px 9px 2px;font-size:14px;line-height:1.8}
+.status.warn{background:var(--warm);border-color:var(--hot)}
+.status>b{color:var(--main);flex:none}.status.warn>b{color:var(--hot)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.grid.narrow{grid-template-columns:1fr 1.12fr}
+.metric{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px}
+.metric b,.big{font:650 clamp(23px,2.4vw,32px)/1.24 var(--mono);letter-spacing:-.045em;color:var(--main)}
+.metric span{font-size:13px;color:var(--mid)}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:14px}
+.metrics>div{display:grid;align-content:start;gap:4px}
+.metric.orange b{color:var(--hot)}
+.rule{margin:16px 0;border:none;border-top:1px solid var(--line)}
+.row,.legend{gap:9px;flex-wrap:wrap}
+.legend{font-size:13px;color:var(--mid);gap:13px}
+.dot{display:inline-block;background:currentColor;width:10px;height:10px;border-radius:50%;margin-right:5px}
+.tag{display:inline-block;font:600 13px/1.6 var(--mono);color:var(--main);padding:2px 7px;background:var(--tint);border-radius:5px}
+.step{justify-content:space-between;gap:9px}
+.step input{min-width:0;width:100%;height:30px}
+.step button{flex:0 0 38px;padding:3px;font-size:18px}
+.step output{font:600 14px var(--mono);white-space:nowrap}
+svg{display:block;width:100%;max-width:100%;overflow:visible}
+svg text{fill:var(--mid);font:13px system-ui,"Noto Sans CJK SC",sans-serif}
+svg .digit{fill:var(--ink);font:600 14px var(--mono)}
+svg .map{font:650 15px var(--mono);fill:var(--ink)}
+svg .small{font:13px var(--mono)}
+svg .hot{fill:var(--hot)}svg .cold{fill:var(--main)}
+.sample{display:flex;gap:4px;align-items:center;font-size:14px}
+.sample code{min-width:0;flex:1;text-align:center;background:var(--wash);padding:6px 1px;font-weight:630;border-radius:4px}
+.sample code.filled{background:var(--tint);color:var(--main)}
+.sample code.mark{outline:2px solid var(--hot);outline-offset:-2px}
+.bits{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px}
+.bits button{font:600 14px var(--mono);padding:5px 1px;min-height:37px;display:grid;place-content:center;gap:4px}
+.bits button small{font-size:11px;color:inherit}
+.bits button.miss{background:var(--warm);color:var(--hot)}
+.bits button.ok{background:var(--tint);color:var(--main)}
+.bits button.pick,.window.pick{outline:2px solid var(--ink);outline-offset:1px}
+.bits button:focus-visible,.window:focus-visible{outline:3px solid var(--vio)}
+.distribution{display:grid;gap:9px}
+.dist{display:grid;grid-template-columns:minmax(70px,auto) minmax(12px,1fr) minmax(50px,auto);align-items:center;gap:9px;font-size:14px}
+.dist .amount{font:600 14px var(--mono);text-align:right;max-width:100%;overflow-wrap:anywhere}
+.track{height:11px;border-radius:2px;background:var(--wash);overflow:hidden}
+.fill{height:100%;background:var(--main)}
+.fill.orange{background:var(--hot)}.fill.purple{background:var(--vio)}
+figure figcaption{color:var(--mid);font-size:13px;margin-top:9px;line-height:1.7}
+#conclusion{line-height:1.8;font-size:13px;color:var(--mid);padding:16px 0}
+footer{border-top:1px solid var(--line);padding:16px 0 26px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--mid);font-size:13px}
+footer a{color:var(--main);text-decoration:none;font-weight:650}
+table{font-size:14px;width:100%;text-align:right;border-collapse:collapse}
+th{color:var(--mid);font-size:13px;font-weight:560}
+th,td{padding:7px 5px;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+td:not(:first-child){font-family:var(--mono)}
+tr:last-child td{border-bottom:none}
+tr.now{background:var(--tint);color:var(--main)}
+details summary{color:var(--main);font-size:14px;font-weight:600;cursor:pointer}
+details[open] summary{margin-bottom:10px}
+.pattern{display:grid;grid-template-columns:repeat(20,1fr);gap:5px}
+.window{display:grid;place-content:center;gap:3px;min-height:48px;padding:4px 0;font:600 13px/1.32 var(--mono)}
+.window small{font:600 11px/1.2 var(--mono);color:inherit}
+@media(max-width:1100px){.pattern{grid-template-columns:repeat(10,1fr)}}
+ .window:nth-child(-n+4){border-style:dashed;border-width:2px}
+.window:not(.c){background:var(--tint);color:var(--main)}
+.window.g,.window.l{background:var(--warm);color:var(--hot)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(min-width:1110px){.settings{position:sticky;top:12px}.ring{max-width:410px;margin:auto}}
+@media(max-width:1060px){.page{width:97%}.layout{grid-template-columns:205px minmax(0,1fr);gap:14px}.panel,.settings{padding:15px}.grid,.grid.narrow{gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}.step{gap:6px}}
+@media(max-width:940px){.layout{grid-template-columns:1fr}.page{width:96%}#fields{grid-template-columns:repeat(auto-fit,minmax(145px,1fr));align-items:end}.guide{display:none}.settings .caption{border:0;margin-bottom:7px;padding:0}nav a{gap:5px;font-size:14px}.intro{padding:18px 0}}
+@media(max-width:710px){.book,.actions .muted{display:none}.page{width:100%;padding:0 14px}.brand b{font-size:15px}.brand svg{width:32px;height:32px}.top{min-height:61px}nav{grid-template-columns:repeat(3,1fr)}nav a{padding:9px 1px}
+ .grid,.grid.narrow{grid-template-columns:1fr}.intro p{font-size:14px}.intro{padding:16px 1px}.pattern{grid-template-columns:repeat(10,1fr);gap:6px}.panel,.settings{padding:14px}.settings .caption h2{font-size:15px}#fields{gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}.brand{gap:7px}
+ .field.wide{grid-column:span 2}.ring{max-width:375px;margin:auto}.pills button{min-width:34px;font-size:13px}.pills,.step{gap:4px}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .bits{gap:5px}.bits button{font-size:13px}.status{flex-direction:column;gap:3px}.actions button{padding:4px 8px}.dist{font-size:13px;gap:8px}.tag{font-size:12px}select{font-size:14px;padding-left:6px}
+ .field>label,.label{font-size:12px}.step output{font-size:12px}h2{font-size:17px}table{font-size:13px}th,td{padding:6px 3px}}
+@media(max-width:400px){.page{padding:0 10px}.panel,.settings{padding:11px}.brand b{font-size:14px}.bits{grid-template-columns:repeat(6,minmax(0,1fr))}.bits.binary{grid-template-columns:repeat(4,minmax(0,1fr))}nav a{font-size:13px}nav a small{font-size:11px}.pills button{padding:5px 3px}.status{font-size:13px}.field>label{font-size:12px}h1{font-size:24px}}
+@media(max-width:450px){.pattern{grid-template-columns:repeat(5,1fr)}}
+@media print{nav,.settings,.actions,.step button,footer{display:none}.page{width:100%}.layout{display:block}.panel{box-shadow:none;break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="top">
+    <div class="brand">
+      <svg viewBox="0 0 42 42" aria-hidden="true">
+        <circle cx="21" cy="21" r="16" fill="none" stroke="var(--main)" stroke-width="2.2"/>
+        <path d="M8 12L33 31M8 12L7 29L33 31" stroke="var(--main)" stroke-width="2" fill="none"/>
+        <g fill="var(--main)"><circle cx="8" cy="12" r="4"/><circle cx="7" cy="29" r="4"/><circle cx="33" cy="31" r="4"/></g>
+        <circle cx="32" cy="9" r="5" fill="var(--hot)" stroke="var(--paper)" stroke-width="2"/>
+      </svg>
+      <b>时空局域计算</b><span class="book">实验册 <span class="num">08</span></span>
+    </div>
+    <div class="actions"><span class="muted">离线版　M59 – M64</span><button id="theme">深色模式</button></div>
+  </header>
+  <nav aria-label="六组实验" id="nav">
+    <a href="#stream" id="stream"><small>01</small>物质与钟</a>
+    <a href="#pulse" id="pulse"><small>02</small>相位反馈</a>
+    <a href="#observer" id="observer"><small>03</small>内部取读</a>
+    <a href="#consumer" id="consumer"><small>04</small>后继接线</a>
+    <a href="#switching" id="switching"><small>05</small>保留策略</a>
+    <a href="#decoder" id="decoder"><small>06</small>预测与干涉</a>
+  </nav>
+  <main>
+    <div class="intro"><div id="eyebrow" class="kicker"></div><h1 id="title"></h1><p id="intro"></p></div>
+    <div class="layout">
+      <aside class="settings">
+        <div class="caption"><h2>实验设置</h2><button class="reset" id="reset">↺　重置</button></div>
+        <div id="fields"></div><div class="guide" id="guide"></div>
+      </aside>
+      <div><div class="stack" id="view"></div><div id="conclusion"></div></div>
+    </div>
+    <p class="sr" role="status" id="announce"></p>
+  </main>
+  <footer><span>第八轮实验 · 来自冻结的模拟记录。滑动进度只改变查看位置。</span><a id="next"></a></footer>
+</div>
+<noscript>请启用 JavaScript 重放实验。所有数据均已随页面提供。</noscript>
+<script type="application/json" id="kit">@@DATA@@</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const D=JSON.parse($('kit').textContent);
+const range=n=>Array.from({length:n},(_,i)=>i);
+const fmt=x=>x.toLocaleString('zh-CN');
+const bits=(x,n)=>x.toString(2).padStart(n,'0');
+const p2=p=>['0','1/2','1'][p];
+const diff=n=>n>0?'+'+fmt(n):fmt(n);
+const PH=['0','π/2','π','3π/2'];
+const HAND={k0:'k0',k1:'k1',k2:'k2',k3:'k3',z:'位置 0'};
+const price={cold:'冷装',one:'只留最近',gap:'按间隔',lru:'最近使用',switch:'逐窗切换',wait:'再等一窗',many:'切换至 LRU'};
+const describe={
+ stream:['物质与钟','两颗粒子，能改变钟速吗？','交换粒子的位置，保持总数和环的大小不变。比较中心站 C 完成同样多次动作时，快站 F 实际走了几次。',
+ 'F 每次接收一位，送出三位延迟里最老的一位。检测到相邻的 01 时，局部三角形接弦，允许 F 多执行一次。',
+ '两端各有三位初始为空的延迟。物质改变了长期触发比，探测规则和局部接线由实验者给定。这里的比值尚未对应引力场。'],
+ pulse:['相位反馈','一次隔离，会改变下一圈的连接吗？','两条占据路径接受同一串站点指令。只在第一圈把第三位暂存到平行通道，回到入口就换回来，再看第二圈的局部接弦。',
+ '两条路径起始概率各半，相对相位可以改变。k 表示钟的移位本征频率。位置 0 表示钟针初始指向零，两种制备不同。',
+ '普通与隔离两组各自先确定指令。隔离另用一条并行通道和两次交换。第二圈恢复普通规则，另备一只新钟。不同的合法调度没有作为量子路径求和。'],
+ observer:['内部取读','谁决定何时写下一位？','沿环移动的标记抵达观察站时，装置自行取读。试着减小记忆容量，看最新一格是否还能代表这一次的出口。',
+ 'M 混合并写入暂存 D，O 先异或再旋转记忆 R，E 用粒子解除暂存。外部可以记录触发次序，三个操作都不查询总步数。',
+ '424 对调度共核对 2,592 次取读。许可计数与触发计数分开。站内使用可回流的有限记忆，观察者没有免费保存所有历史。'],
+ consumer:['后继接线','单独合格，接上后继还合格吗？','同一份已通过独立测试的程序，接入不同的后继。逐行对照事先给出的失败预测和真实正逆运行。',
+ '程序把四位地址 x 对应的值异或进 y，得到 Y。后继按选择树求值，再异或进 z。每行测试两个 z 初值和两个调度顺序。',
+ 'IC 按交互计，门图按本地动作计。不能把两个模型的计数直接相除作为加速比。此处复查事前的五种判断，看到结果后推导的端口规则另行报告。'],
+ switching:['保留策略','什么时候换策略，反而更贵？','前 64 次请求完全相同，后续需求分为七种。让控制器只根据历史选用一个缓存，比较读写、清空和换策略都计费后的总支出。',
+ '每 16 次请求构成一个窗口。决定下一窗口时只能看已发生的请求。切换时要清空原有驻留状态，命中和写入统计一并计费。',
+ '这里比较已给出同一批程序时的复用费用。最佳固定价和已知未来的分段下界都用到了事后信息。逐请求逐出的新策略使用另一批任务，未混入主实验。'],
+ decoder:['预测与干涉','读得出第 25 次，能预测下一次吗？','外部学习器只收到奇偶测量的统计。为两种制备找一个能倒放的读出程序，再把同一个程序接到未参与选择的装置上。',
+ 'B 是粒子的双轨编码，D 是本次出口的暂存，R 是有限记忆。I 不碰该位，Z 读原值，X 与 Y 先改变读出基底。程序从左至右按 B、D、R 排列。',
+ '训练、访问范围、制备和切面都由外部给定。匹配的 3 套留出装置共有 864 个问题。仅操作 D、R 能交付 688 个，其余 176 个有相同约化态见证。互补读法属于另行登记的补测。']
+};
+const names=Object.keys(describe);
+const seed={
+ stream:{mode:'rise',src:'101',high:'0',event:630},
+ pulse:{direction:'0',hand:'k1',phase:'1',ablation:'normal',side:'0',pulse:86},
+ observer:{group:'primary',prefix:'1',hand:'k1',phase:'1',r:'3',pos:'2',read:4},
+ consumer:{engine:'IC-P',program:'14',context:'nested',method:'demand',row:4},
+ switching:{fold:'first',family:'uniform',tail:'rapid',cap:'124',bank:'single',policy:'switch',rate:'1',window:6},
+ decoder:{layout:'longer',r:'2',hand:'1',m:4,scope:'local',shot:'exact',a:'0'}
+};
+const memory=Object.fromEntries(names.map(k=>[k,{...seed[k]}]));
+let current,s;
+const dot=(name,color='teal')=>`<span><i class="dot ${color}"></i>${name}</span>`;
+const hd=(name,tail='')=>`<div class="caption"><h2>${name}</h2><span class="muted">${tail}</span></div>`;
+const note=(title,message,warn=false)=>`<div class="status ${warn?'warn':''}"><b>${title}</b><span>${message}</span></div>`;
+const panel=(name,body,tail='')=>`<section class="panel">${hd(name,tail)}${body}</section>`;
+const metric=(name,value,unit='',cls='')=>`<div><small>${name}</small><div class="metric ${cls}"><b>${value}</b><span>${unit}</span></div></div>`;
+const metrics=(...items)=>`<div class="metrics">${items.join('')}</div>`;
+const split=(a,b,c='')=>`<div class="grid ${c}">${a}${b}</div>`;
+const line='<hr class="rule">';
+const table=(labels,rows)=>`<table><thead><tr>${labels.map(v=>`<th scope="col">${v}</th>`).join('')}</tr></thead><tbody>${rows.map(([values,sel])=>`<tr class="${sel?'now':''}">${values.map(t=>`<td>${t}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+const options=values=>Array.isArray(values)?values.map(v=>[v,v]):Object.entries(values);
+function select(k,label,values,wide=false){
+  return `<div class="field ${wide?'wide':''}"><label for="f_${k}">${label}</label><select id="f_${k}" data-field="${k}">${options(values).map(([id,name])=>`<option value="${id}" ${String(id)===String(s[k])?'selected':''}>${name}</option>`).join('')}</select></div>`;
+}
+function pills(k,label,values,wide=false){
+  return `<div class="field ${wide?'wide':''}"><span class="label">${label}</span><div class="pills" role="group" aria-label="${label}">${options(values).map(([id,n])=>`<button id="f_${k}_${id}" data-field="${k}" data-value="${id}" aria-pressed="${String(id)===String(s[k])}">${n}</button>`).join('')}</div></div>`;
+}
+const phases=()=>pills('phase','制备相位',Object.fromEntries(PH.map((n,j)=>[j,n])),true);
+function rangeControl(k,name,from,to){
+  return `<div class="step"><button data-set="${k}" data-v="${s[k]-1}" aria-label="上一个${name}" id="back_${k}" ${s[k]<=from?'disabled':''}>−</button>
+   <input id="v_${k}" type="range" aria-label="${name}" data-range="${k}" min="${from}" max="${to}" value="${s[k]}">
+   <button data-set="${k}" data-v="${+s[k]+1}" aria-label="下一个${name}" id="next_${k}" ${s[k]>=to?'disabled':''}>+</button>
+   <output for="v_${k}">${s[k]} / ${to}</output></div>`;
+}
+const jump=(k,v,label)=>`<button data-set="${k}" data-v="${v}" id="goto_${k}_${v}">${label}</button>`;
+const bar=(label,n,val,shade='')=>`<div class="dist"><span>${label}</span><div class="track"><div class="fill ${shade}" style="width:${Math.max(0,Math.min(100,n*100))}%"></div></div><span class="amount">${val}</span></div>`;
+const chart=(width,height,label,inside,cls='')=>`<svg viewBox="0 0 ${width} ${height}" role="img" aria-label="${label}" class="${cls}">${inside}</svg>`;
+const txt=(x,y,label,cls='',anchor='middle')=>`<text class="${cls}" x="${x}" y="${y}" text-anchor="${anchor}">${label}</text>`;
+const stroke=(x,y,X,Y,color='line',size=1,attr='')=>`<line x1="${x}" y1="${y}" x2="${X}" y2="${Y}" stroke="var(--${color})" stroke-width="${size}" ${attr}/>`;
+const circle=(x,y,r,fill,edge='line',w=1)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="var(--${fill})" stroke="var(--${edge})" stroke-width="${w}"/>`;
+const caption=(figure,text)=>`<figure>${figure}<figcaption>${text}</figcaption></figure>`;
+const dashes='stroke-dasharray="4 3"';
+const mini=(k,i,label,title,cls='',sub='')=>`<button class="${cls} ${s[k]===i?'pick':''}" id="pt_${k}_${i}" data-set="${k}" data-v="${i}" aria-label="${title}" title="${title}" aria-pressed="${s[k]===i}">${label}${sub?`<small>${sub}</small>`:''}</button>`;
+let dragging=null;
+function show(fields,body,status){
+  if(dragging){
+    // Keep the input and its ancestors mounted throughout a pointer drag.
+    const next=document.createElement('div');
+    next.innerHTML=body;
+    function patch(old,update){
+      const fresh=[...update.childNodes];
+      for(const [i,node] of [...old.childNodes].entries()){
+        if(node===dragging)continue;
+        if(node.contains(dragging))patch(node,fresh[i]);
+        else node.replaceWith(fresh[i]);
+      }
+    }
+    patch($('view'),next);
+  }else{
+    $('fields').innerHTML=fields;
+    $('view').innerHTML=body;
+  }
+  $('announce').textContent=status;
+}
+function diagram(row) {
+  const [x,black,a,b,qa,qb,particles,f,c]=row;
+  const pos=[[301,58],[230,31],[130,31],[59,58],[28,131],[72,203],[144,216],[216,216],[288,203],[332,131]];
+  const label=['C','1','2','C','W','F','6','7','F','W'];
+  let lines='',nodes='';
+  function edge(i,j,reverse,color,dash=false){
+    const [[x1,y1],[x2,y2]]=reverse?[pos[j],pos[i]]:[pos[i],pos[j]];
+    const dx=x2-x1,dy=y2-y1,deg=Math.atan2(dy,dx)*180/Math.PI;
+    return stroke(x1,y1,x2,y2,color,dash?1.5:2,dash?dashes:'')+(dash?'':`<path d="M-5,-4 L3,0 L-5,4Z" fill="var(--${color})" transform="translate(${x1+.54*dx} ${y1+.54*dy}) rotate(${deg})"/>`);
+  }
+  for(let j=0;j<10;j++){
+    const [px,py]=pos[j],on=x===j,local=j===0||j===8;
+    lines+=edge(j,(j+1)%10,!(black&(1<<j)),j>=5&&j<=7?'main':'mid');
+    if(on)nodes+=circle(px,py,22,'warm','hot',1.4);
+    nodes+=circle(px,py,16,local?'tint':'card',on?'hot':local?'main':'mid',on?2.8:1.5);
+    nodes+=txt(px,py+5,label[j],'map '+(on?'hot':local?'cold':''));
+  }
+  lines+=edge(0,8,a===0,a===-1?'line':'hot',a===-1);
+  lines+=edge(3,5,b===0,b===-1?'line':'hot',b===-1);
+  for(let i=0;i<3;i++){
+    const p=(particles>>i)&1;
+    lines+=circle((pos[5+i][0]+pos[6+i][0])/2,237,4.7,p?'hot':'card',p?'hot':'mid',1.5);
+  }
+  const state=v=>v===-1?'弦收起':v===0?'F → C':'C → F';
+  const middle=txt(102,100,'B 端')+txt(258,100,'A 端','cold')+
+    txt(102,126,bits(qb,3),'map')+txt(258,126,bits(qa,3),'map')+
+    txt(102,152,state(b),b===-1?'':'hot')+txt(258,152,state(a),a===-1?'':'hot')+
+    txt(180,126,'延迟')+txt(180,152,'接弦')+txt(180,74,'慢路')+txt(180,192,'快路');
+  return chart(360,252,'十站环。当前快站完成 '+f+' 次，中心完成 '+c+' 次。',lines+nodes+middle,'ring');
+}
+function compareCurve(m){
+  const top=20,base=164,w=344;
+  const X=n=>26+n*(w-41)/56,Y=n=>base-9*n;
+  let svg='';
+  for(const y of [0,4,8,12,16])svg+=stroke(26,Y(y),w-15,Y(y))+txt(18,Y(y)+4,y,'small','end');
+  for(const n of [0,14,28,42,56])svg+=txt(X(n),184,n,'small');
+  svg+=stroke(X(m),top,X(m),base,'mid',1.3,dashes);
+  for(const [source,clr] of [['011','vio'],['110','main'],['101','hot']]){
+    const v=D.stream[s.mode+'/'+source].series[+s.high];
+    const a=v.stops.map((j,i)=>v.log[j][7]-i);
+    svg+=`<polyline fill="none" points="${a.map((v,i)=>X(i)+','+Y(v)).join(' ')}" stroke="var(--${clr})" stroke-width="2.6" stroke-linejoin="round" ${source==='011'?dashes:''}/>`;
+    svg+=circle(X(m),Y(a[m]),4.8,clr,'card',1.8);
+  }
+  return chart(w,194,'中心完成零至五十六次时，三种占据的累计快慢差',svg);
+}
+function stream(){
+  const item=D.stream[s.mode+'/'+s.src],series=item.series[+s.high];
+  s.event=Math.max(0,Math.min(s.event,series.log.length-1));
+  const row=series.log[s.event],[x,,,,,,,f,c]=row;
+  const places=['A 中心 C','慢站 1','慢站 2','B 中心 C','B 中站 W','B 快站 F','快站 6','快站 7','A 快站 F','A 中站 W'];
+  const turn=item.rate.join(' / '),visit=j=>series.stops[Math.min(56,j)];
+  const left=[...series.stops].reverse().find(t=>t<s.event)??0;
+  const right=series.stops.find(t=>t>s.event)??series.log.length-1;
+  const labels='位置 '+s.src+'，中心 '+c+' 次，快站 '+f+' 次';
+  const settings=pills('src','初始占据 · B 至 A',['110','101','011'])+
+    pills('mode','接弦规则',{rise:'遇 01 接弦',off:'关闭'})+pills('high','调度顺序',{0:'小号优先',1:'大号优先'})+
+    `<div class="field wide"><span class="label">跳到 A 的中心次数</span><div class="pills">${[0,5,14,56].map(j=>jump('event',visit(j),j+' 次')).join('')}</div></div>`;
+  const ring=hd(s.event?'环上第 '+s.event+' 个事件':'初始切面',x===-1?'未触发':places[x])+
+    caption(diagram(row),'橙色外圈标出刚动作的站。下方三个小圆点是快路上的物质位，实心表示有粒子。虚线表示弦已收起。')+
+    line+rangeControl('event','局部事件',0,series.log.length-1)+
+    `<div class="row" style="margin-top:12px"><button data-set="event" id="prevC" data-v="${left}" ${s.event===0?'disabled':''}>← 上一次 C</button><button data-set="event" id="nextC" data-v="${right}" ${s.event===right?'disabled':''}>下一次 C →</button></div>`;
+  const readings=['110','101','011'].map(v=>{
+    const d=D.stream[s.mode+'/'+v],p=d.series[+s.high],e=p.stops[c],t=p.log[e];
+    return [[v,d.rate.join('/'),t[7],t[7]%4,e],s.src===v];
+  });
+  const chart1=hd('快站多走了几次？','纵轴 F − C')+
+    `<div class="legend">${dot('110')+dot('101','orange')+dot('011','purple')}<span>横轴　中心 C 次数</span></div>`+
+    compareCurve(c)+hd('刚完成第 '+c+' 次 C 时')+
+    table(['占据','长期比','F 次数','F 钟','总事件'],readings);
+  const delta=readings[1][0][2]-readings[0][0][2];
+  const explain=s.mode==='off'?'关闭接弦后，三种占据都给出 9/9。沿快路的物质交换照常进行。':
+    '以第 '+c+' 次中心动作结束为准，101 和 110 的快站次数之差为 '+delta+'。110 和 011 的长期比相同，完成相同中心次数时的总工作可以不同。';
+  const now=metrics(metric('快站 F',f,'次'),metric('中心 C',c,'次'),metric('四态钟 F，C',f%4+'，'+c%4),metric('长期触发比',turn,'','orange'));
+  const sample=`<div class="sample">${[...item.samples[0]].map((v,i,arr)=>`<code class="${v==='1'?'filled':''} ${s.mode==='rise'&&v==='1'&&arr[(i+8)%9]==='0'?'mark':''}">${v}</code>`).join('')}</div>`;
+  show(settings,`<div class="panel">${now}</div>`+split(`<section class="panel">${ring}</section>`,`<section class="panel">${chart1}</section>`,'narrow')+
+      note('读数边界',explain+(series.stops[c]===s.event?'':' 当前停在两次中心动作之间，上方计数会先于对照表变化。'))+
+      panel('A 端一圈收到的九个位',sample+'<p class="muted" style="margin-top:8px">橙框表示遇到 01 的第二位，允许 F 在 C 到达前再动作一次。每圈九次快站动作，中心次数等于九减去橙框数。</p>','初始两端延迟均为 000'),labels);
+}
+function pulse(){
+  const d=D.pulse[s.direction],len=d.sites.length;
+  const point=s.hand+'/'+s.phase,answer=d.response[point][s.ablation];
+  const strategies={normal:'原装置',clock:'停止首圈钟',mixer:'撤去混合',mixed:'改成等权混合态',tag:'保留路径标记',undo:'撤销路径标记'};
+  const fields=select('direction','外边方向字',range(16))+select('hand','A 中心钟初态',HAND)+phases()+
+      select('ablation','对照条件',strategies,true)+pills('side','第二圈观察位置',{0:'A 端',1:'B 端'});
+  function weight(sample,p){
+    return d.open.reduce((a,v,i)=>a+(v[+s.side].includes(sample)?(i?2-p:p):0),0);
+  }
+  s.pulse=Math.min(len,s.pulse);
+  const changes=range(9).filter(i=>weight(i+1,answer[0])!==weight(i+1,answer[1])).map(i=>i+1);
+  const renderSample=val=>`<div class="sample">${range(9).map(i=>{
+    const p=weight(i+1,val);
+    return `<code title="第 ${i+1} 次快站动作" class="${p?'filled':''} ${changes.includes(i+1)?'mark':''}">${p2(p)}</code>`;
+  }).join('')}</div>`;
+  const hist=ans=>{
+    const dist=[0,0,0,0];d.center.normal.forEach((n,j)=>dist[n%4]+=j?2-ans:ans);
+    return dist.map(p2).join('　');
+  };
+  const samples=panel('第二圈接弦概率',`<div class="stack"><div><h3>普通首圈</h3>${renderSample(answer[0])}</div>
+    <div><h3>首圈隔离第三位</h3>${renderSample(answer[1])}</div>
+    <p class="muted">从左到右是当地 F 的第 1 至第 9 次动作。橙框标出两组概率不同的位置。</p></div>`,(+s.side?'B':'A')+' 端');
+  const measured=panel('混合后仍在 110 的概率',`<div class="distribution">${['普通首圈','首圈隔离'].map((name,i)=>bar(name,answer[i]/2,p2(answer[i]),i?'orange':'')).join('')}</div>`+
+      line+hd('第二圈新钟的概率','钟位 0，1，2，3')+
+      `<div class="row"><span>普通</span><span class="num">${hist(answer[0])}</span></div><div class="row"><span>隔离</span><span class="num">${hist(answer[1])}</span></div>`);
+  const side=s.side==='0'?'A':'B';
+  const verdict=changes.length?side+' 端第 '+changes.join('、')+' 次 F 的接弦概率改变。':'此设置下，'+side+' 端各次接弦概率相同。';
+  const work=d.moved.map(x=>x.slice(0,s.pulse).split('1').length-1);
+  const width=590,step=(width-60)/len;
+  let mask='';
+  for(let i=0;i<2;i++){
+    mask+=txt(3,27+i*35,['110','101'][i],'digit','start');
+    for(let j=0;j<len;j++){
+      const flag=d.moved[i][j]==='1';
+      mask+=`<rect x="${43+j*step}" y="${10+i*35}" width="${Math.max(1,step-1)}" height="22" rx="1"
+          fill="var(--${flag?(i?'hot':'main'):'line'})" opacity="${j>=s.pulse ? .25 : 1}"/>`;
+    }
+  }
+  const cx=43+step*s.pulse;
+  mask+=stroke(cx,3,cx,73,'ink',1.8);
+  const action=d.moved.map(row=>row[s.pulse-1]==='1'?'动作':'等待');
+  const strip=panel('普通首圈的共用指令',metrics(
+    metric('110 实际动作',work[0],'次'),metric('101 实际动作',work[1],'次','orange'),metric('已发指令',s.pulse,'条'))+
+    line+chart(width,76,'普通首圈每条指令是否触发动作',mask)+rangeControl('pulse','指令位置',1,len)+
+    `<p class="muted" style="margin-top:10px">第 ${s.pulse} 条指向 ${d.sites[s.pulse-1]} 号站。110 ${action[0]}，101 ${action[1]}。浅灰格表示发出指令后没有动作。这里只重放普通首圈，隔离另有两次通道交换。</p>`,'只移动查看位置');
+  const compare=panel('换相位时，输出在哪里分开？',table(['制备相位','普通 P(110)','隔离 P(110)','接弦变化处'],PH.map((x,i)=>{
+    const p=d.response[s.hand+'/'+i][s.ablation];
+    return [[x,...p.map(p2),range(9).filter(n=>weight(n+1,p[0])!==weight(n+1,p[1])).map(n=>n+1).join('、')||'无'],+s.phase===i];
+  })),'第二圈用原装置');
+  const message='两分量的中心动作数，普通时为 '+d.center.normal.join('、')+'，隔离时为 '+d.center.blind.join('、')+'。';
+  show(fields,split(measured,samples)+note('隔离效果',message+verdict,changes.length===0)+strip+compare,verdict);
+}
+function exact([a,b,c]){
+  if(!b)return c===1?String(a):a+'/'+c;
+  const top=(a?String(a):'')+(b<0?'−':a?'+':'')+(Math.abs(b)===1?'':Math.abs(b))+'√2';
+  return c===1?top:(a?'('+top+')':top)+'/'+c;
+}
+const decimal=([a,b,c])=>(a+b*Math.SQRT2)/c;
+const reduceProb=([x,y,d])=>{
+  function gcd(a,b){return b?gcd(b,a%b):Math.abs(a)}
+  const g=gcd(d,gcd(x,y));return [x/g,y/g,d/g];
+};
+function observer(){
+  let list=D.observer.filter(v=>v.group===s.group);
+  const fields=[select('group','装置组',{primary:'主例',transfer:'更长的环',offset:'移动标记'},true)];
+  function narrow(k,name,labels){
+    const options=[...new Set(list.map(v=>String(v[k])))];
+    if(!options.includes(s[k]))s[k]=options[0];
+    if(options.length>1)fields.push(select(k,name,Object.fromEntries(options.map(v=>[v,labels?.[v]??v]))));
+    list=list.filter(v=>String(v[k])===s[k]);
+  }
+  narrow('prefix','粒子前缀 P');
+  narrow('hand','初始钟',HAND);
+  narrow('phase','制备相位',PH);
+  narrow('r','记忆位数');
+  narrow('pos','起始槽号',{dense:'每格都有',absent:'无标记'});
+  if(list.length!==1)throw Error('ambiguous observer');
+  const d=list[0],read=d.series;
+  const header=`<div class="note">慢路 ${d.layout[0]}，快路 ${d.layout[1]}，方向字 ${d.layout[2]}。前缀 ${d.prefix}，钟 ${HAND[d.hand]}，相位 ${PH[d.phase]}，记忆 ${d.r} 位，${d.pos==='dense'?'全部槽有标记':d.pos==='absent'?'无标记':'标记在槽 '+d.pos}。</div>`;
+  if(!read.length){
+    show(fields.join(''),header+note('没有写入','观察站 O 获得了 54 次许可。没有标记抵达，M、O、E 的触发次数都为零。',true),'没有标记，未写入');
+    return;
+  }
+  s.read=Math.max(1,Math.min(s.read,read.length));
+  const [fire,lo,hi,min,max,Dp,Rp,joint]=read[s.read-1];
+  const [den,weights]=joint;
+  const stale=weights.filter(([i])=>(i>>d.r)!==(i&1));
+  const wrong=reduceProb([stale.reduce((sum,v)=>sum+v[1],0),stale.reduce((sum,v)=>sum+v[2],0),den]);
+  const ticket=hd('同一次写入，两种调度','第 '+fire+' 次 O 许可触发')+
+    metrics(metric('小号优先',lo,'次许可'),metric('大号优先',hi,'次许可','orange'))+line+
+    `<div class="distribution">${[lo,hi].map((n,i)=>bar(i?'大号在先':'小号在先',(n-min)/(max-min||1),fmt(n),i?'orange':'')).join('')}</div>`+
+    `<p class="muted" style="margin-top:10px">横轴为可到达的许可总数 ${min} – ${max}。两次运行的联合分布相同。</p>`;
+  const read1=hd('这一次读到了什么？')+`<div class="distribution">${bar('暂存 D = 1',decimal(Dp),exact(Dp))}${Rp?bar('最新位 = 1',decimal(Rp),exact(Rp),'orange')+bar('二者不同',decimal(wrong),exact(wrong),'purple'):'<span class="muted">记忆容量为零，未保存。</span>'}</div>`+
+       line+`<span class="muted">本次运行的全部 ${read.length} 次写入共用 ${d.cost[0]} 次受控异或、${d.cost[1]} 次相邻交换。反向恢复另计。</span>`;
+  const wires=read.map((v,i)=>mini('read',i+1,i+1,'第 '+(i+1)+' 次写入','',exact(v[5]).length>6?(decimal(v[5])*100).toFixed(1)+'%':exact(v[5]))).join('');
+  const chosen=panel('选择第几次写入',`<div class="bits">${wires}</div>`+line+rangeControl('read','写入序号',1,read.length),'下排为 D = 1 的概率，百分比为近似值');
+  const t=table(['暂存 D','记忆 R','联合概率'],weights.map(([i,x,y])=>[[i>>d.r,d.r?bits(i%(1<<d.r),d.r):'空',exact(reduceProb([x,y,den]))],d.r&&(i>>d.r)!==(i&1)]));
+  const msg=!Rp?'不给记忆位，D 仍可取读，释放后站内不保留这一位。':decimal(wrong)>0?'这一格曾经被写过。最新位保存了多次值的奇偶，与 D 不同的概率为 '+exact(wrong)+'。':'此切面最新一格与暂存 D 相同。重复使用后，它们不一定一直相同。';
+  show(fields.join(''),header+chosen+split(`<section class="panel">${ticket}</section>`,`<section class="panel">${read1}</section>`)+
+     note('记忆检查',msg,Boolean(Rp&&decimal(wrong)>0))+panel('暂存与记忆的联合分布',t,'记忆右端最新，着色行为不一致的结果'),msg);
+}
+function consumer(){
+  const d=D.consumer,bank=d.rows[s.engine];
+  if(!bank[s.program])s.program=Object.keys(bank)[0];
+  const filters={none:'直接放行',open:'检查开放端口',influence:'查看逻辑依赖',demand:'查看访问分支',compressed:'压缩检查'};
+  const fields=select('engine','实现',{ 'IC-P':'IC-P','IC-S':'IC-S',reversible:'可逆门图'})+
+    select('program','程序编号',Object.keys(bank))+select('context','后继接线',d.names)+select('method','事前预测',filters);
+  const core=bank[s.program],result=core.cells[s.context],mi=d.methods.indexOf(s.method)+1;
+  const actual=result[0],predict=result[mi];
+  const at=(mask,i)=>(mask>>>i)&1;
+  const count=mask=>range(32).reduce((n,j)=>n+at(mask,j),0);
+  const text=(n)=>n?'失败':'通过';
+  const classify=(p,q)=>p===q?(q?'正确拦截':'正确放行'):q?'漏报':'误拒';
+  const cell=range(32).map(i=>{
+    const p=at(predict,i),q=at(actual,i);
+    return mini('row',i,i,'行 '+i+'，'+classify(p,q),p!==q?'miss':p?'':'ok',p+' / '+q);
+  }).join('');
+  const i=s.row,x=i>>1,y=i&1,Y=(core.table>>>x&1)^y;
+  const inputs=[...bits(x,4)].map(Number).concat([Y,0,1]);
+  const term=d.terms[s.context];
+  const expr=t=>Number.isInteger(t)?['a','b','c','d','Y','0','1'][t]:'('+expr(t[0])+' ? '+expr(t[1])+' : '+expr(t[2])+')';
+  const calc=t=>Number.isInteger(t)?inputs[t]:calc(calc(t[0])?t[1]:t[2]);
+  const leading=panel('逐行对照',`<div class="bits binary">${cell}</div>`+
+    `<div class="legend" style="margin-top:12px">${dot('都通过')+dot('不一致','orange')}<span>灰白格　都失败</span><span>0 通过　1 失败</span></div>`,'上方为行号，下方为预测 / 实测');
+  const unit=s.engine==='reversible'?'本地动作':'交互';
+  const verdict=!predict&&actual?'漏放不合格程序':predict&&!actual?'拒绝合格程序':predict!==actual?'整体验收一致，逐行有误':'逐行预测一致';
+  const outcome=panel('整份程序的验收',metrics(metric('预测失败',count(predict),'行'),metric('实测失败',count(actual),'行','orange'))+
+    line+`<p>后继 <code>${expr(term)}</code></p><p class="muted">a、b、c、d 从左到右对应地址的四位。问号后先列真分支，再列假分支。输入的 y 经程序更新为 Y。</p>`);
+  const p=at(predict,i),q=at(actual,i);
+  const pick=panel('第 '+i+' 行 · '+classify(p,q),table(['输入 xyz','应交付 xYz′'],[0,1].map(z=>[[bits(x,4)+y+z,bits(x,4)+Y+(z^calc(term))]]))+
+    line+`<div class="row"><span>预测${text(p)}，实测${text(q)}</span><b>${fmt(result.at(-1)[i])} 次${unit}</b></div>`+
+    '<p class="muted">每行累计两个 z 初值和两种调度的正向与回程工作。任一次输出错误或未能清理都判为失败。</p>');
+  const matched=s.engine==='IC-P'&&s.program==='14'&&s.context==='nested'&&i===4;
+  const witness=matched?note('残留见证','地址 0010，y = z = 0。该分支本应跳过 Y。实际正行 '+d.witness.fifo[2]+' 次交互后，仍有 '+d.witness.supplement.measured_closed_cells+' 个断开的节点，不能完成回程。把后继切到 both，保持同一逻辑值再试。',true):'';
+  const methods=panel('同一程序的五种预判',table(['预判方法','漏报行','误拒行','整体验收预测'],d.methods.map((v,j)=>{
+    const test=result[j+1];
+    return [[filters[v],count(actual&~test),count(test&~actual),text(test)],s.method===v];
+  })),'预测和验收都要求 32 行全部通过');
+  show(fields,stripStatus()+leading+split(outcome,pick)+witness+methods,verdict+'，第 '+i+' 行'+classify(p,q));
+  function stripStatus(){return note(verdict,'预测整体验收'+text(predict)+'，实测'+text(actual)+'。32 行里有 '+count(predict^actual)+' 行预测错误。',predict!==actual)}
+}
+function switching(){
+  const d=D.switching;
+  const tails={pairs:'成对',runs:'长短混合',return:'两组轮转',drift:'分段漂移',rapid:'每窗交替',offset:'错开切换',rotation:'轮换'};
+  const fields=pills('fold','样本批次',{first:'第一批',repeat:'第二批'})+
+    select('family','任务来源',{formula:'公式',routed:'路由',uniform:'任意表'})+select('tail','后续请求',tails)+
+    select('bank','记忆档位',{single:'单槽',small:'小',medium:'中',large:'大'})+
+    pills('cap','门位上限',[31,62,124])+pills('rate','单字读写价格',[0,1,4])+
+    select('policy','在线策略',{switch:'逐窗切换',wait:'再等一窗',many:'切换至 LRU'},true);
+  const id=[s.fold,s.family,s.cap,s.bank,s.tail].join('/');
+  const rec=d.cases[id],rows=rec.windows[s.policy],priceNow=([v,io])=>v+(+s.rate-1)*io;
+  const modes=Object.keys(rec.prices).filter(k=>!Object.hasOwn(rec.windows,k));
+  const costs=Object.fromEntries([...modes,s.policy].map(k=>[k,priceNow(rec.prices[k])]));
+  const opt=Math.min(...modes.map(k=>costs[k])),gap=costs[s.policy]-opt;
+  const best=modes.filter(k=>costs[k]===opt).map(k=>price[k]).join('、');
+  const [slots,history,words]=d.banks[s.bank];
+  const total=metrics(metric('在线费用',fmt(costs[s.policy])),metric('最佳固定',fmt(opt)),metric('在线减固定',diff(gap),'',gap>0?'orange':'teal'));
+  const cap=`<div class="note">${slots} 个标签槽，${history} 格历史，${words} 个记忆字。320 次请求中，${rec.fits} 次用到的程序可以装入。${+s.rate===1?'':'只更改单价，保留既有决策。'}</div>`;
+  const grid=rows.map(([key,hits],j)=>{
+    const gain=hits-(j?rows[j-1][1]:0);
+    return mini('window',j+1,j+1,'第 '+(j+1)+' 窗，'+price[key]+'，命中 '+gain+' 次','window '+key[0],key[0].toUpperCase()+'·'+gain);
+  }).join('');
+  const j=s.window-1,[mode,hits,...bill]=rows[j],start=j?rows[j-1]:['',0,0,0];
+  const charge=priceNow(bill)-priceNow(start.slice(2)),changed=Boolean(j&&mode!==start[0]);
+  const end=costs[s.policy]-priceNow(rows.at(-1).slice(2));
+  const block=panel('每个窗口处理 16 次请求',`<div class="pattern">${grid}</div><p class="muted" style="margin-top:12px">虚线为共同前 64 项。下排为策略和本窗命中数。C 冷装，O 只留最近，G 按间隔，L 最近使用。</p>`+
+      line+rangeControl('window','窗口',1,20)+line+metrics(metric('请求编号',j*16+'–'+(j*16+15)),metric('命中',hits-start[1],'/ 16'),metric('本窗新增费用',fmt(charge)),metric('累计费用',fmt(priceNow(bill))))+
+      `<p style="margin-top:12px">${j?(changed?'从「'+price[start[0]]+'」切换到':'继续使用'):'从第一窗采用'}「${price[mode]}」。全部窗口结束后的清理费用为 ${fmt(end)}。</p>`,'点击窗口逐项核对');
+  const ranks=Object.keys(costs).sort((a,b)=>costs[a]-costs[b]);
+  const scale=costs[ranks.at(-1)];
+  const graph=panel('同一条请求流',`<div class="distribution">${ranks.map(k=>bar(price[k],costs[k]/scale,fmt(costs[k]),k===s.policy?'orange':'')).join('')}</div>`+
+       line+'<p class="muted">最低的固定策略为'+best+'。单槽装置没有历史字，无法按间隔入驻。</p>','含最后清理');
+  let first=1;
+  const segments=rec.plan.map(([last,rule])=>{const i=first;first=last+1;return [[i===last?i:i+'–'+last,price[rule]]];});
+  const bounds=panel('提前知道未来',+s.rate===1?metrics(metric('可切换的最低费用',fmt(rec.oracle)))+
+    line+'<details><summary>查看 '+segments.length+' 段最优接续方案</summary>'+table(['窗口范围','使用策略'],segments)+'</details><p class="muted" style="margin-top:12px">只允许整窗换策略。已计清空和重配置，再从全部合法分段中选最低费用。</p>':
+    '<p>只在读写单价为 1 时计算分段最优。切回 1 即可查看完整方案。</p>');
+  const message=gap>0?'比最佳固定策略多付 '+fmt(gap)+'。':gap===0?'与最佳固定策略同价。':'比最佳固定策略节省 '+fmt(-gap)+'。';
+  show(fields,`<section class="panel">${total}${line}${cap}</section>`+note('事后比较',message+'最佳固定价用到了整条流的信息，在线策略只看历史。',gap>0)+block+split(graph,bounds),message);
+}
+function decoder(){
+  const d=D.decoder,layout=d.layouts[s.layout];
+  const u=Number(s.hand)*Number(layout[3].at(-1));
+  const tasks=range(24).map(j=>d.tasks[[s.r,u,j+1].join('/')]);
+  const data=tasks[s.m-1],record=data.select[s.scope],choice=record[s.shot];
+  const [word,ok,n,permits,probes,predicted]=choice;
+  const scopes={memory_z:'R · 只读数值',local_z:'D、R · 只读数值',memory:'R · 可以换基',local:'D、R · 可以换基',full:'加入粒子 B · 参照'};
+  const settings=select('layout','重放装置',{train:'训练装置',longer:'留出 · 长环',distant:'留出 · 远端',flat:'留出 · 末位为 0'})+
+    pills('r','记忆位数',[1,2,3])+pills('hand','物理钟频率 k',[0,1,2,3])+select('scope','允许访问',scopes,true)+
+    select('shot','训练时每输入查询',{exact:'精确概率',4:'抽样 4 次',8:'抽样 8 次',16:'抽样 16 次'},true);
+  const heading=`<div class="note">前缀 <code>${layout[3]}</code>，有效频率 u = ${u}。${s.layout==='train'?'这一装置用于选择程序。':'按有效频率复用已冻结的程序，不重新训练。'} 两种输入各对应第 25 次的确定读数 0 和 1。</div>`;
+  const outcome=v=>v===null?'拒答':v?'通过':'误报';
+  const cells=tasks.map((v,j)=>{
+    const result=v.select[s.scope][s.shot][1];
+    return mini('m',j+1,j+1,'第 '+(j+1)+' 次，'+outcome(result),result===null?'':result?'ok':'miss',outcome(result));
+  }).join('');
+  const cuts=panel('在哪次写入后，提前读第 25 次？',`<div class="bits">${cells}</div>`+line+rangeControl('m','写入序号',1,24),
+    '通过 '+tasks.filter(v=>v.select[s.scope][s.shot][1]===true).length+' / 24');
+  const hidden=record.access==='identical';
+  const msg=ok===false?'有限抽样选中了误报。实际重放没有得到两份正确答案，不能交付。':
+    hidden?'两种输入在所选访问范围内的状态完全相同。即使更换读法，只要遵守该访问限制就无法区分。':
+    '两种输入在允许的接口上正交。执行时保留源态，把预测异或进目标位，再接一个双控制门。';
+  const label=word?(word[1]?'NOT ':'')+word[0]:'无程序';
+  const certificate=note(outcome(ok)+' · '+label,msg,ok!==true);
+  const rows=[['此刻 D',...data.current.map(p2)],['下一次 D',...data.next.map(p2)],['第 25 次 D','0','1'],['预测位',...(predicted?predicted.map(p2):['—','—'])]];
+  const actual=panel('两种制备的输出',table(['概率','输入 0','输入 1'],rows.map((v,i)=>[v,i===3]))+
+    '<p class="muted">各格为读到 1 的概率。预测位初值为零，下一次 D 取自未插入预测器的参考运行。</p>','第 '+s.m+' 次写入后');
+  const budget=panel('训练费用',table(['项目','计数'],[[[s.shot==='exact'?'精确查询':'实际抽样',fmt(n)]],[['制备许可',fmt(permits)]],[['探测门',fmt(probes)]],[['读数',fmt(n)]]])+
+    '<p class="muted">单题从头制备。另计全训练集共用的 24 份监督标签，合计 75,576 次许可。</p>',hidden?'状态相同':'状态正交');
+  let circuit='';
+  if(ok){
+    const plan=d.programs[word.join('/')];
+    const desc=plan.gates.map(([gate,...lanes],j)=>[[j,gate==='Sd'?'S†':gate,lanes.join(' → ')]]);
+    const gateOrder=plan.orders.map(([forward,back],j)=>[['调度 '+(j+1),forward.join(' '),back.join(' ')]]);
+    circuit=panel('预测程序接上后继',metrics(metric('正向门数',plan.gates.length),metric('逆向门数',plan.gates.length),metric('门深度',plan.depth),metric('逻辑线数',plan.width))+
+      line+`<details><summary>查看 ${label} 的每个门与两种执行顺序</summary>${table(['编号','门','线号，目标线在末尾'],desc)}
+      <p class="muted">线 0 是最新的记忆位。随后向上排列其余记忆、D、B、目标 y、控制 c 与后继目标 z。两次顺序可能相同。</p>
+      ${table(['选择','正向','逆向'],gateOrder)}</details>`,'含方向修正和后继');
+  }
+  let phase='';
+  if(s.layout==='longer'&&ok&&s.shot==='exact'){
+    const x=data.fringe[+s.a];
+    const tab=table(['第 25 次','0','π/2','π','3π/2'],[['none','无预测'],['retained','保留'],['erased','撤销']].map(([k,v])=>[[v,...x[k].map(p2)],k==='retained']));
+    phase=panel('多转四分之一圈后，干涉还能恢复吗？',pills('a','偏相制备标签',{0:'输入 0',1:'输入 1'})+
+       line+tab+'<p class="muted">表头是第 25 次混合前由实验者额外施加的相位，表中为 D = 1 的概率。保留预测位时，四个角度读数相同。撤销预测位后恢复角度差异。</p>','另行登记的偏相补测');
+  }else{
+    phase='<div class="note">偏相补测只在长环运行。选择「留出 · 长环」和「精确概率」，再点一个通过的切面，可查看留下预测位和撤销它的区别。</div>';
+  }
+  show(settings,heading+cuts+certificate+split(actual,budget)+circuit+phase,'第 '+s.m+' 次写入。'+outcome(ok)+'，'+label);
+}
+const views={stream,pulse,observer,consumer,switching,decoder};
+function openChapter(){
+  const slug=location.hash.slice(1);
+  current=names.includes(slug)?slug:'stream';
+  s=memory[current];
+  const i=names.indexOf(current),[name,title,intro,guide,limit]=describe[current];
+  for(const slug of names){
+    if(slug===current)$(slug).setAttribute('aria-current','page');
+    else $(slug).removeAttribute('aria-current');
+  }
+  $('eyebrow').textContent='M'+(59+i)+'　/　'+name;
+  $('title').textContent=title;
+  $('intro').textContent=intro;
+  $('guide').textContent=guide;
+  $('conclusion').textContent='适用范围　'+limit;
+  const next=names[(i+1)%names.length];
+  $('next').href='#'+next;
+  $('next').textContent=(i===names.length-1?'回到':'下一组')+'　'+describe[next][0]+' →';
+  document.title=name+' · 局部计算实验册 08';
+  views[current]();
+  window.scrollTo(0,0);
+}
+function change(k,value,control){
+  if(!Object.hasOwn(s,k))return;
+  if(current==='stream'&&['src','mode','high'].includes(k)){
+    const finished=D.stream[s.mode+'/'+s.src].series[+s.high].log[s.event][8];
+    s[k]=value;
+    s.event=D.stream[s.mode+'/'+s.src].series[+s.high].stops[finished];
+  }else if(current==='pulse'&&k==='direction'){
+    s.direction=value;
+    s.pulse=D.pulse[value].sites.length;
+  }else s[k]=value;
+  const id=control.id;
+  views[current]();
+  const refreshed=$(id);
+  if(refreshed&&!refreshed.disabled)refreshed.focus({preventScroll:true});
+  else if($('v_'+k))$('v_'+k).focus({preventScroll:true});
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button');
+  if(!b||b.disabled)return;
+  if(b.id==='reset'){
+    s=memory[current]={...seed[current]};
+    views[current]();
+  }else if(b.id==='theme'){
+    const dark=document.documentElement.dataset.theme!=='dark';
+    document.documentElement.dataset.theme=dark?'dark':'light';
+    b.textContent=dark?'浅色模式':'深色模式';
+  }else if(b.dataset.field)change(b.dataset.field,b.dataset.value,b);
+  else if(b.dataset.set)change(b.dataset.set,+b.dataset.v,b);
+});
+document.addEventListener('input',e=>{
+  const el=e.target;
+  if(!el.dataset.range)return;
+  dragging=el;
+  s[el.dataset.range]=+el.value;
+  try{views[current]()}finally{dragging=null}
+});
+document.addEventListener('change',e=>{
+  const el=e.target;
+  if(el.dataset.field)change(el.dataset.field,el.value,el);
+  else if(el.dataset.range&&s[el.dataset.range]!==+el.value)change(el.dataset.range,+el.value,el);
+});
+window.addEventListener('hashchange',openChapter);
+openChapter();
+</script>
+</body>
+</html>

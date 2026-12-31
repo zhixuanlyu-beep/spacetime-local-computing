@@ -1,0 +1,102 @@
+{
+  "format": 1,
+  "protocol": "0c4542c1c55ceb685c38e4962290545a5ec4c963da5979f52942e3ab2d4a13f9",
+  "raw_sha256": {
+    "M65-relay.json.gz": "6c375c84529be3e8718c81198440c65d156e65f2aba262661a076e8ab325574f"
+  },
+  "result": {
+    "checkpoints": {
+      "M58": {
+        "commit": "28b79b031c12c5d11fd2f515bafae5ec14d9728e",
+        "sha256": "189b34983d0e2a977d6c5e589e7780ce36fa31fe2035975876e9cdbedead355e"
+      },
+      "M59": {
+        "commit": "2280643e05b580d3fea9424dbcc889ddcd02e2ea",
+        "sha256": "e68dcaa9bcbd09a04af23cb39d76d62c2aa415298f7a4293af1c63a63a921364"
+      },
+      "M60": {
+        "commit": "6e3efe4c0d019bd8e77a9d7c98053fb8b04b363a",
+        "sha256": "f7e60329896189d3268564ca718292b1657a6aea5c9bd467ce5774e528554d59"
+      },
+      "M61": {
+        "commit": "7b0104f7d15b8fc8e5687ec7123397a11f32dccc",
+        "sha256": "1567a3973c31ebfc38ad2df46401c8285533f2bcfc1348c84074b4cc1f44e97c"
+      },
+      "M62": {
+        "commit": "2fbc8ef2e0ef2f986fb48a4c22ab96e3ecf9ff87",
+        "sha256": "3020680b5906c849bf3a6396a70d840694bf48c08c235eac35d2984a6f8935c7"
+      },
+      "M63": {
+        "commit": "bbed87cf11f26aba3c94623c77c284bac97cb056",
+        "sha256": "1ea3544d479668ce0b4f63fc8d11f73ff9c23a7cefce4e7fcede315a1add29c5"
+      },
+      "M64": {
+        "commit": "e15731bc01fbe32d52e0bfa065e1ce43fc2455cb",
+        "sha256": "589904c02913adae16b771d3ae444996e665dfcd2172ce1d2e73a9a73ddbb100"
+      }
+    },
+    "coverage": {
+      "consumer": {
+        "calls": 230400,
+        "contexts": 1800,
+        "programs": 180
+      },
+      "decoder": {
+        "cuts": 288,
+        "decisions": 5760,
+        "delivered": 688,
+        "held_out": 864,
+        "hidden": 60,
+        "predictions": 23040
+      },
+      "observer": {
+        "cross_reads": 204,
+        "different_stops": 424,
+        "different_work": 2592,
+        "irrational": 24,
+        "pairs": 424,
+        "reads": 2592,
+        "reordered": 848
+      },
+      "pulse": {
+        "clock": 144,
+        "left": 144,
+        "openings": 144,
+        "paired": 320,
+        "read": 96,
+        "runs": 3840,
+        "tag": 136
+      },
+      "stream": {
+        "events": 7016,
+        "paths": 12,
+        "readings": 672,
+        "turns": 10200
+      },
+      "switching": {
+        "conditions": 504,
+        "intervals": 396900,
+        "jobs": 1088640,
+        "prefixes": 486,
+        "runs": 3402,
+        "traffic": 7076346,
+        "wins": 2
+      }
+    },
+    "inventory": {
+      "benchmarks": 10,
+      "experiments": 20,
+      "results": 12
+    },
+    "limitations": [
+      "Common causal order does not justify adding amplitudes for different schedules.",
+      "Sustained rate change requires the chosen local detector and delays. No derivation of gravity or unitarity from local graph rules.",
+      "A local activation, the ability to observe, and the program chosen by a host are distinct resources.",
+      "At matched costs there is no global winner demonstrated for IC versus reversible discovery and continued service.",
+      "No selection on held-out apparatus. Keep later interventions and late policies separate from original controls."
+    ],
+    "reader": "docs/relay.html",
+    "stages": 65
+  },
+  "stage": "M65"
+}
