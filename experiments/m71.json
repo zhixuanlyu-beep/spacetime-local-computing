@@ -1,0 +1,62 @@
+{
+  "stage": "M71",
+  "version": 1,
+  "question": "What should outlive a request: a calibration certificate, the installed reversible graph, both or neither? Does avoiding repeated preparation change the decision under local memory pressure?",
+  "known": "Reuse the M70 prior and new apparatus records. This is a modeling experiment over measured tape and graph costs, not a new blind classification result. Only the request orders, finite calibration tapes and retention trials are new. Commit generator, selected instruments and traces before policy evaluation. The service is coherent tap plus verified return on the same reversible material. The IC alternatives were compared separately at M70.",
+  "primary": "406df2e4bc26ca5fa36376a85f147925b10719a040f296609e47bfb29dc75ec4",
+  "devices": "In each M70 cohort, take the numerically smallest (n,mask) at each smallest fitting parity weight 1,2,3,4, then the first fold loss despite sufficient unrestricted access. Five distinct opaque identity keys. Cache tags require a trusted epoch, priced explicitly. Certify via M70 fit_typed using its first admissible parity. A negative entry is an authenticated refusal certificate; require all other services to deliver and report calibration costs spent on refusals separately.",
+  "lengths": [
+    20,
+    40,
+    100
+  ],
+  "streams": [
+    "round",
+    "burst",
+    "permuted",
+    "mixed"
+  ],
+  "random": "For cohort index c=0 (prior) or 1 (new) generate 20 tapes per key i using random.Random(710000+100*c+i). For each visit repeatedly choose a pair from sorted M70 support until all promised D pairs seen. Then for a positive visit draw an independent live pair. Seal all tapes. Policies may never inspect an avoided tape. Prefix 4 independently shuffled rounds of the five keys with random.Random(710100+c). For suffix s=0..3 use random.Random(710200+10*c+s). round is 16 more independent shuffled rounds. burst is two shuffled rounds with eight consecutive uses each. permuted shuffles 16 copies each of 0..4 together. mixed is a shuffled burst with 4 uses per key, four shuffled rounds, another such burst and four more shuffled rounds. Same visit ordinal per key has the same latent tape across all orderings. No policy sees cohort, future requests, trace length or ordinal; release all resources on a common terminal marker.",
+  "capacities": [
+    1,
+    3,
+    5,
+    8,
+    13,
+    19
+  ],
+  "rent": [
+    0,
+    2,
+    16,
+    1024,
+    100000
+  ],
+  "hint": [
+    0,
+    1,
+    32,
+    4096,
+    65536
+  ],
+  "nominal": [
+    2,
+    1
+  ],
+  "prices": "Reservation tariff, integer workload units, not elapsed physical time. One preparation R pays M70 rail swaps, couplings, mixers, 8n reserved center moves, carrier hops, loads/parks, pointer swaps, signals, CZ, H, controlled increment gates and fold CX. One calibration shot R+5. Complete setup C pays actual shots, M70 fit_typed host comparisons, closed solo gate work, connected verification and return. Also pay graph installation 1+3g+3w+2p for each of the solo, right and chain validation fixtures (g gates, w lanes, p ports). Last tap validation uses the live installation. Its install+retire P for k selected bits is 19+7(k+1), billed unless this image survived. On live service add R+one CZ+actual tap and inverse events. Negative setup pays shots and fit probes only, no live or image. No omitted demand counts as savings. Keep cold baselines, calls, refusals, hits, amounts and physical units separate.",
+  "retention": "At most one record per key, strength 0 none, 1 proof, 2 proof and gate image (positives only). Costs in 64-bit slots: 1 per record plus k+1 installed gate cells for image. Scratch separate, one transient installation allowed. Allocate 32 pair bitmap bits, 4 parity, 3 key, 8 epoch, 7 last timestamp and validity and status bits. For tagged operation pay h per request, including misses. Every interval charge r per occupied slot plus one directory scan per retained label. Charge two reserved label operations when the requested key is retained for a new interval, including renewal and retirement. Can evict or downgrade others but only increase the current item after running or refusing it. Initial and final state empty. A proof hit skips setup. The image hit also saves installation. A miss cannot pretend a known proof just because the experiment supplies its evaluation data.",
+  "policies": {
+    "cold": "Untagged, no retention or hints, full setup every time.",
+    "proof": "LRU of certificates only.",
+    "image": "LRU of complete images. If an image exceeds capacity or negative use proof only; evict whole records until it fits.",
+    "split": "Keep proofs first. Give current key one, demote least recent images to fit, then evict oldest records if necessary. Promote current positive if it fits by demoting older images alone.",
+    "gap": "Split policy with a test on the requested key. Use 1 on a miss or the observed gap on a hit. Assume this interval repeats. Keep a proof only if the expected full setup fee exceeds 2+gap*(1+r), using D times the harmonic sum for the shot count, and only seek the image when P>gap*r*(k+1). No unretained history. Report planner limitations.",
+    "oracle": "Dynamic optimum over all legal retention strengths knowing the stream and all latent invoices. Compare to bypass with no hints. Keep an action witness, explicit regret of the policies and best fixed choice after observing the trace. Group prices by constant per-request hint after computing all policies."
+  },
+  "hypotheses": [
+    "Retaining the graph alone cannot stand in for trusted task identity and proof. Under contention an image-only preference may increase re-calibration, even on traces where it saves installations.",
+    "For an isolated gap d, an image can beat the same proof only when P > d*r*(k+1). With sufficient capacity predict an exact interval-savings formula, and verify the offline optimizer against it. Compute break-even hint prices rather than assuming identity is free.",
+    "Provide independent validation of billed actions, all prefix-identical policy comparisons and the knowledge-of-future bound. Separate observations, hypotheses and limitations."
+  ],
+  "scope": "Fixed reserved primitives. Untrusted drift without a new epoch is out of contract. Host evaluation of heuristic and hindsight planning is not a free autonomous circuit or a claimed unitary cache controller."
+}
