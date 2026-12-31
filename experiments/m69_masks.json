@@ -1,0 +1,33 @@
+{
+  "stage": "M69-masks",
+  "version": 1,
+  "primary": "920e2371d8eba3fd2373cdf8a1c5570f5a72ec3e88105fbf228a1b9cd9676869",
+  "known": "Reanalysis of every n<=12 mask after M69. Seen cases have 3072 full, 1023 partial, 4095 zero. Do not use as an unseen trial. Everything below uses sharp y, n complete records, measured subset independent of the source, b_n available.",
+  "questions": [
+    "Does coherent exact recovery ever need more than a parity after the fixed change of basis, if the entire residual integer is available?",
+    "What happens for long histories with independently accessible records?",
+    "What if the clock is out of reach even with every tag?"
+  ],
+  "conjecture": "If b0 lost then V=0. Otherwise for b1 lost exact recovery iff the coefficient selecting b1 belongs to the GF(2) span of the all-hidden-bits parity and each received noninitial vertex's hidden-neighbor parity. Every null word with first hidden bit and even weight should split into an equal-weight collision of two messages. Otherwise exhibit a minimum size parity or a refutation. Treat accessible b1 as a zero-correction case after cancelling signs.",
+  "reanalyze": "Use a search over combinations for shortest recovery and a derivation by free components on the line. Match the trace-distance optimum from all archived masks through 12. Save first failing message pairs and successful minimum parities. Count full masks independently by determinizing a finite scan of possible adjacent bits of the difference word, imposing its total parity on exit. Reconcile exact weighted probabilities at every old length.",
+  "probability": [
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      9,
+      10
+    ]
+  ],
+  "future": "Use the scan on n=13..1024 without enumerating 2^n observations. Compute full and no-clock-parity full (y used for coherent untranslation in both cases), each weighted by accessibility p. Report exact numerator and denominator at 13,14,15,16 and powers of two thereafter. Predict limit p^2/(1-p+p^2) at fixed 0<p<1 with either syndrome. Prove convergence, give a finite error bound and check it at every n>=2. Cross-check all 2^13 new masks by independently deriving optimal parity or collision. Extrapolation alone does not suffice.",
+  "without_clock": "Keep all tags and b_n but trace out the sharp count hand. For opposite input phases predict V=2^-(n-1) sum_{r=1}^{n-1} sqrt[C(n-1,r) C(n-1,r-1)] <1 for all finite n. Derive it, enclose by integer square roots through 16 and powers of two to 1024 with width <10^-12. Check small states by an independent density calculation. Do not identify partial contrast with quantum error correction."
+}
