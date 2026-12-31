@@ -1,0 +1,83 @@
+{
+  "checks": {
+    "blocked": 1280,
+    "enumerated": 59040,
+    "layouts": 2300,
+    "local_rows": 66560,
+    "success_or_refusal": 1280,
+    "words": 3776416
+  },
+  "circuit": {
+    "read": {
+      "controls": 8,
+      "gates": {
+        "CCX": 420,
+        "CX": 251,
+        "X": 1
+      },
+      "outputs": 2,
+      "scratch": 7
+    },
+    "transition": {
+      "controls": 9,
+      "gates": {
+        "CCX": 992,
+        "CX": 1575,
+        "X": 1
+      },
+      "outputs": 7,
+      "scratch": 8
+    }
+  },
+  "cohorts": {
+    "holdout": {
+      "bank": 54,
+      "evens": 252,
+      "full": 300,
+      "gain": 201,
+      "gained_even": 213,
+      "keep": 39,
+      "learned": 240,
+      "lost": 15,
+      "lost_even": 15,
+      "saved_by_scan": 246,
+      "total": 768
+    },
+    "new": {
+      "bank": 92,
+      "evens": 169,
+      "full": 224,
+      "gain": 113,
+      "gained_even": 119,
+      "keep": 46,
+      "learned": 159,
+      "lost": 46,
+      "lost_even": 42,
+      "saved_by_scan": 132,
+      "total": 512
+    },
+    "prior": {
+      "bank": 399,
+      "evens": 337,
+      "full": 527,
+      "gain": 104,
+      "gained_even": 106,
+      "keep": 243,
+      "learned": 347,
+      "lost": 156,
+      "lost_even": 168,
+      "saved_by_scan": 128,
+      "total": 1020
+    }
+  },
+  "primary": "406df2e4bc26ca5fa36376a85f147925b10719a040f296609e47bfb29dc75ec4",
+  "registration": "9632debe4a7449dbb2e4eca27b8b9b40d656722552f61de06ecc661855466cc4",
+  "selected": [
+    2,
+    3,
+    4
+  ],
+  "sha256": "c8e8ce8466f3ce6c64fb0bbef0edd586925ac91e0aae32e191a4bf5c6279bc13",
+  "states": 88,
+  "training": "c1656f841c08f1e9bf56fc2b8501788389fd70d27db4c3b7eebd049c87fdda2f"
+}
