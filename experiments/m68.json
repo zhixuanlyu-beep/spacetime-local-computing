@@ -1,0 +1,125 @@
+{
+  "stage": "M68",
+  "version": 1,
+  "question": "In the matched feedback ring, can a relative phase imposed once at preparation leave a sustained, observable difference in the number of real center events? What is lost by replacing a count by a finite hand or by repeatedly recording each step?",
+  "prior": "M59 proved the rates of pure streams, M60 the effect on later chords, M61 the one-marker dynamics and M61-orbits a common recurrence for four-state clocks. This is a new register measuring real center actions, not a passive reconstruction of histories in the previous circuits. Publish predictions before data. Do not transfer the result to a graph without that register or to arbitrary Hamiltonians.",
+  "layouts": [
+    [
+      3,
+      4,
+      0,
+      "1"
+    ],
+    [
+      4,
+      5,
+      1,
+      "01"
+    ],
+    [
+      6,
+      8,
+      21,
+      "01011"
+    ],
+    [
+      3,
+      4,
+      0,
+      "0"
+    ]
+  ],
+  "source": "Single M61 marker aligned at entry, no rolling observation memory (r=0), original A.C hand in fixed eigenmode k, all other old hands in mode zero. Prepare (P10+i^j P01)/sqrt2 independent of k. Attach a second reversible count pointer at A.C initially at position zero, translated by one on each actual event at that center and never consulted by an enabling guard. Its width N is positive. A matched return at each marked O is the comparison surface. Keep track of real physical hand position y, as well as the external coordinate x=n J0-y mod N. The full pointer state and the old hands are both included in reversibility.",
+  "logical": "Write b=0 for P10, 1 for P01, delta the last prefix bit and L=t+5. Expect J_b=J0-delta*b with J_b=L minus the number of cyclic 01 transitions in the padded occupation. Removing i^(k*n*J0) and using x as a coordinate gives a step: shift x by delta*b, multiply by i^(-k*delta*b), apply Hadamard to b. Keep exact Gaussian integer numerators with a common power of two denominator. No intermediate conditioning. For a position-uncertain uniform pointer use the equivalent N=1 reference. Compare the reduced matter without monitoring the pointer, not a measurement of x at every step.",
+  "finite": {
+    "sizes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      12,
+      16,
+      24,
+      31,
+      32,
+      65
+    ],
+    "cuts": 64,
+    "phases": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "sectors": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "prefix": "1",
+    "checks": "Record every exact pointer distribution, the two-by-two reduced B at matched return (D reversibly cleared), next expected actual C count and coherence. Verify inverse, norms and a projection of the infinite-line amplitudes, without replacing coherent wrap by probability addition. Compare B marginal with the line until and through the first alias. Compare sectors at fixed preparation and phase at fixed sector."
+  },
+  "line": {
+    "phases": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "sector": 0,
+    "length": 1024,
+    "records": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      12,
+      16,
+      24,
+      31,
+      32,
+      48,
+      64,
+      96,
+      128,
+      192,
+      256,
+      384,
+      512,
+      768,
+      1024
+    ],
+    "checks": "Record integer moments and B density at each n, selected complete distributions, reverse all the way, and compare to a dephased input mixture (equal average over j=0,2), an orthogonal tag at every visit (binomial), no mixing (the two endpoints), and a flat prefix with delta=0. For the absolute hand take N=8193 to exceed J0*1024. Keep the ambiguity of a wrapped physical hand distinct from the absence of collisions of x."
+  },
+  "predictions": [
+    "At fixed u=k*delta the line amplitudes differ by the coordinate phase i^(-k x) from sector zero. With a sharp pointer, the matter and pointer position probabilities cannot see k before alias, or ever if 4 divides N. With N=1 no extra record and k is active. This statement concerns aligned position or reduced particle observations, not other joint observables.",
+    "At n=N the pointer probability equals the folded line probability. The change in Pr(b=1) relative to the line is (-1)^N cos((j-k*N)pi/2)/2^N for delta=1; the full B density can differ even if this diagonal effect vanishes. Later position probabilities can differ from folded probabilities.",
+    "For delta=1 and no alias define Y=n-2x. As n grows, E[Y]/n tends to A cos(j*pi/2) and E[Y^2]/n^2 to A=1-1/sqrt(2). Test the bounds |E[Y]/n-A cos|<=sqrt(2)/n and 0<=E[Y^2]/n^2-A<=2/n^2 with exact arithmetic. Thus E[y]/n tends to J0-1/2+A cos/2. Phase j=0 minus j=2 leaves a difference A in mean events per return.",
+    "A complete fresh orthogonal history makes Var(x)=n/4. Without such records the coherent line has a variance proportional to n^2 even for a mixture of input phases. The flat-prefix control has zero difference in the number of center events. This comparison concerns distributions on matched surfaces, not a sharply concentrated speed in an individual history."
+  ],
+  "physical": {
+    "visits": 9,
+    "sizes": [
+      1,
+      3,
+      4,
+      10,
+      128
+    ],
+    "primary": "First layout, all (k,j), every N in sizes.",
+    "transfer": "All other layouts at (k,j)=(0,0),(1,1),(1,2),(3,0) for N=4,128.",
+    "procedure": "Move a cyclic register on each actual A.C pulse, not on permissions. Compare two legal local orders, using a full per-site equal-permission cut after each return. Include source, old-clock phases and y. Compare full physical amplitudes with logical propagation up to the known common phase, reverse without the forward order, report counts, worst support and any mismatches. A high-arity increment is not free. Separately charge a reversible binary ripple implementation for power-of-two sizes."
+  },
+  "scope": "A position pointer plus a fixed-frequency hand, special delays and a local mixer are supplied. Changing pointer preparation or width can change the dynamics. Report timing, records, breadth and rotations. Do not interpret a phase-sensitive mean, a unitary extension, or a recurrence as deriving gravity, irreversible decoherence, or classical histories from unitarity."
+}
